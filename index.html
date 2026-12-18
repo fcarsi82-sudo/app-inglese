@@ -253,12 +253,12 @@ function tabHome(){const ni=st.nodes.findIndex(n=>n.s==='now'),n=st.nodes[ni>=0?
  <h3 style="margin:8px 0">Per te oggi</h3>
  <button class="card" data-k="rip"><b>🎯 Ripasso mirato</b> <span class="es">+20 XP</span><div class="mut">${st.errs.length?st.errs.length+' errori da rivedere':'Rinforza ciò che hai già visto'}</div></button>
  <button class="card" data-k="conv"><b>🎥 Videochiamata con Lily</b> <span class="es">+15 XP</span><div class="mut">Parla a voce: check-in in albergo</div></button>
- <button class="card" data-k="parole"><b>🃏 Parole da ripassare</b> <span class="es">14 schede</span><div class="mut">Comprese quelle che ti mancavano nelle conversazioni</div></button>
+ <button class="card" data-k="parole"><b>🃏 Parole da ripassare</b> <span class="es">${buildCards().length} schede</span><div class="mut">Comprese quelle che ti mancavano nelle conversazioni</div></button>
  <button class="card" data-k="test"><b>📝 Test di livello</b><div class="mut">Non l’hai ancora fatto: ci vogliono 5 minuti</div></button></div></div>`;}
 function tabRip(){return `${hdr()}<div class="scroll"><div style="padding:0 16px 10px"><h1>Ripasso</h1><div class="card or"><h3>🎯 Ripasso mirato</h3><div class="mut" style="color:#7a5a38">${st.errs.length?st.errs.length+' errori da rivedere, mischiati ad altri esercizi':'Nessun errore da rivedere: ripassi gli esercizi delle lezioni'}</div><button class="btn or" data-k="rip">Inizia +20 XP</button></div>
  <h3 style="margin:6px 0">Conversazione</h3><button class="card" data-k="conv"><b>🎥 Videochiamata</b> <span class="es">NOVITÀ</span><div class="mut">Parla a voce con un personaggio</div></button>
  <h3 style="margin:6px 0">Ripasso delle competenze</h3>
- <button class="card" data-k="rip"><b>🔁 Errori</b> <span class="es">${st.errs.length}</span></button><button class="card" data-k="parole"><b>🃏 Parole</b> <span class="es">30+</span><div class="mut">Flashcard a intervalli, anche le «parole che ti mancavano»</div></button><button class="card" data-k="asc"><b>🎧 Ascolto</b></button></div></div>`;}
+ <button class="card" data-k="rip"><b>🔁 Errori</b> <span class="es">${st.errs.length}</span></button><button class="card" data-k="parole"><b>🃏 Parole</b> <span class="es">${buildCards().length}</span><div class="mut">Flashcard a intervalli, anche le «parole che ti mancavano»</div></button><button class="card" data-k="asc"><b>🎧 Ascolto</b></button></div></div>`;}
 function tabMis(){return `${hdr()}<div class="scroll"><div style="padding:0 16px 10px"><button class="ghost" style="text-align:left;padding-left:0" data-tab="home">← Torna alla Home</button><h1>Missioni</h1><div class="mut">Completa le missioni per guadagnare premi ${ES}</div>
  <h3 style="margin:14px 0 6px">MISSIONE GIORNALIERA</h3><div class="card"><b>Fai una lezione</b><div class="meter" style="margin:6px 0"><i style="width:0%"></i></div><span class="mut">0/1 · premio: 🎁</span></div>
  <div class="card"><b>Fai una conversazione a voce</b><div class="meter" style="margin:6px 0"><i style="width:0%"></i></div><span class="mut">0/1 · premio: 🎁</span></div>
@@ -374,7 +374,26 @@ function sfi(){const G=st.G,it=ASC[1];
  if(G.step==='play'){const pairs=G.pairs;return `<div class="topbar"><button class="x" data-exit>✕</button><div class="prog"><i id="tbar" style="width:${G.left/G.max*100}%;background:var(--red)"></i></div><b id="tnum">${Math.ceil(G.left)}s</b></div><main><h2>Abbina più in fretta che puoi</h2><div class="pair"><div>${pairs.map(p=>`<button class="opt ${G.done.includes(p[0])?'ok':G.a===p[0]?'sel':''}" data-ga="${p[0]}" ${G.done.includes(p[0])?'disabled style="opacity:.4"':''}>${p[0]}</button>`).join('')}</div><div>${G.shuf.map(w=>`<button class="opt ${G.done.includes(pairs.find(p=>p[1]===w)[0])?'ok':G.fl===w?'no':''}" data-gb="${w}" ${G.done.includes(pairs.find(p=>p[1]===w)[0])?'disabled style="opacity:.4"':''}>${w}</button>`).join('')}</div></div></main>`}
  return `<main><div class="sp"></div><div class="big">${G.win?'🏅':'⏱️'}</div><h1 style="text-align:center">${G.win?'Sfida vinta!':'Tempo scaduto'}</h1><p class="mut" style="text-align:center">+${G.win?Math.round(20+G.left*.9):10} XP</p><div class="sp"></div><button class="btn" data-gend>Continua</button></main>`;}
 // ---------- altri
-function parole(){const w=WORDS[st.w%WORDS.length];return `<div class="topbar"><button class="x" data-exit>✕</button><div class="prog"><i style="width:${(st.w%WORDS.length)/WORDS.length*100}%"></i></div></div><main><p class="mut">Parole · scheda ${st.w%WORDS.length+1} di ${WORDS.length}</p><button class="flash" data-flip>${st.flip?`<div>${w[1]}<small>${w[2]}</small></div>`:`<div>${w[0]}<small>${w[3]?'💡 dalla conversazione':'tocca per girare'}</small></div>`}</button><button class="btn blue" data-say="${w[0]}. ${w[2]}">🔊 Pronuncia ed esempio</button><div class="r2"><button class="pill" style="background:#ffe0e0" data-nw>😖 Non la so</button><button class="pill" data-nw>🤔 Difficile</button><button class="pill" style="background:#dff6e8" data-nw>😎 La so</button></div><div class="sp"></div></main>`}
+const INT=[1,2,4,8,16,32];
+function buildCards(){const today=oggi(),due=[],nuove=[],known=new Set();
+ sbloccate().forEach(U=>(U.parole||[]).forEach(p=>{known.add(p[0]);const r=st.pdb[p[0]];
+  if(!r)nuove.push({en:p[0],it:p[1],ex:p[2],sc:0,conv:false});
+  else if(r.prossimo_ripasso<=today)due.push({en:p[0],it:p[1],ex:p[2]||r.esempio||'',sc:r.scatola,conv:false})}));
+ Object.values(st.pdb).forEach(r=>{if(!known.has(r.parola)&&r.prossimo_ripasso<=today)due.push({en:r.parola,it:r.traduzione,ex:r.esempio||'',sc:r.scatola,conv:r.fonte==='conversazione'})});
+ return shuf(due).slice(0,20).concat(nuove.slice(0,8))}
+function startP(){st.P={q:buildCards(),i:0,flip:false,n:0,t0:Date.now()};st.screen='par'}
+function rateP(r){const P=st.P,c=P&&P.q[P.i];if(!c)return;let sc=c.sc||0;
+ if(r===0)sc=0;else if(r===2)sc=Math.min(5,sc+1);
+ const dd=r===0?1:r===1?Math.max(1,INT[sc]>>1):INT[sc];const d=new Date();d.setDate(d.getDate()+dd);
+ const row={parola:c.en,traduzione:c.it,esempio:c.ex||null,fonte:c.conv?'conversazione':'corso',scatola:sc,prossimo_ripasso:d.toLocaleDateString('sv')};
+ st.pdb[c.en]=Object.assign({},row);
+ if(sess)manda('/rest/v1/parole?on_conflict=user_id,parola','POST',[Object.assign({user_id:sess.user.id},row)],{Prefer:'resolution=merge-duplicates,return=minimal'});
+ if(r===0&&!c.again)P.q.push(Object.assign({},c,{again:true,sc:0}));
+ P.n++;P.i++;P.flip=false;sfx(r===2?'ok':'tap');
+ if(P.i>=P.q.length)attivita(P.n,Math.max(1,Math.round((Date.now()-P.t0)/60000)))}
+function parole(){if(!st.P)startP();const P=st.P,c=P.q[P.i];
+ if(!c)return `<div class="topbar"><button class="x" data-exit>✕</button><div class="prog"><i style="width:100%"></i></div></div><main><div class="sp"></div><div class="big">🎉</div><h1 style="text-align:center">${P.n?'Ripasso fatto!':'Nessuna parola da ripassare'}</h1><p class="mut" style="text-align:center">${P.n?P.n+' schede riviste. Tornano a intervalli: più le sai, più tardi le rivedi.':'Tornano quando è il momento. Le parole nuove arrivano con le lezioni e le conversazioni.'}</p><div class="sp"></div><button class="btn" data-exit>Continua</button></main>`;
+ return `<div class="topbar"><button class="x" data-exit>✕</button><div class="prog"><i style="width:${P.i/P.q.length*100}%"></i></div></div><main><p class="mut">Parole · scheda ${P.i+1} di ${P.q.length}</p><button class="flash" data-flip>${P.flip?`<div>${escH(c.it)}<small>${escH(c.ex||'')}</small></div>`:`<div>${escH(c.en)}<small>${c.conv?'💡 dalla conversazione':'tocca per girare'}</small></div>`}</button><button class="btn blue" data-say="${escH(c.en)}${c.ex?'. '+escH(c.ex):''}">🔊 Pronuncia ed esempio</button><div class="r2"><button class="pill" style="background:#ffe0e0" data-rt="0">😖 Non la so</button><button class="pill" data-rt="1">🤔 Difficile</button><button class="pill" style="background:#dff6e8" data-rt="2">😎 La so</button></div><div class="sp"></div></main>`}
 function scrigno(){return `<main><div class="sp"></div><div class="big">🎁</div><h1 style="text-align:center">Hai aperto lo scrigno!</h1><p class="mut" style="text-align:center">+30 XP per te</p><div class="sp"></div><button class="btn" data-sc>Continua</button></main>`}
 function accesso(){return `<main class="login"><div class="sp"></div><div class="big">🦉</div><h1 style="text-align:center">App Inglese</h1><p class="mut" style="text-align:center">Entra con il tuo account. Lo fai una volta sola: poi il telefono resta collegato.</p>${st.err?`<div class="err">${st.err}</div>`:''}<label class="mut" for="em">Email</label><input id="em" type="email" autocomplete="username" inputmode="email" value="${st.email}"><label class="mut" for="pw">Password</label><input id="pw" type="password" autocomplete="current-password"><button class="btn or" data-login>Entra</button><div class="sp"></div></main>`}
 function bootScr(){return `<main><div class="sp"></div><div class="big">🦉</div><p class="mut" style="text-align:center">Un attimo…</p>${st.err?`<div class="err">${st.err}</div><button class="btn" data-retry>Riprova</button>`:''}<div class="sp"></div></main>`}
@@ -563,9 +582,9 @@ document.addEventListener('click',e=>{const b=e.target.closest('button,select');
  if(d.startnow!==undefined){const i=st.nodes.findIndex(n=>n.s==='now');startNode(i>=0?i:0);return}
  if(d.start!==undefined){startNode(+d.start);return}
  if(d.tab){sfx('tap');st.tab=d.tab;st.screen=null;st.pop=null;draw();return}
- if(d.k){go();if(d.k==='conv'){st.C={step:'call',t:0,i:null};st.screen='conv'}else if(d.k==='parole'){st.screen='par'}else if(d.k==='test'){startL('test',null)}else startL(d.k,null);draw();return}
+ if(d.k){go();if(d.k==='conv'){st.C={step:'call',t:0,i:null};st.screen='conv'}else if(d.k==='parole'){startP()}else if(d.k==='test'){startL('test',null)}else startL(d.k,null);draw();return}
  if(d.jump){const j=d.jump;go();st.screen=null;clearInterval(st.timer);
-  if(j==='acc')st.screen='acc';else if(j==='test')startL('test',null);else if(j==='lez')startL('lez',null);else if(j==='lez2')startL('lez2',null);else if(j==='conv'){st.C={step:'call',t:0,i:null};st.screen='conv'}else if(j==='asc')startL('asc',null);else if(j==='sfi'){st.G={step:'intro',i:null};st.screen='sfi'}else if(j==='rip')startL('rip',null);else if(j==='par')st.screen='par';else if(j==='scr')st.screen='scr';else{st.tab=j}
+  if(j==='acc')st.screen='acc';else if(j==='test')startL('test',null);else if(j==='lez')startL('lez',null);else if(j==='lez2')startL('lez2',null);else if(j==='conv'){st.C={step:'call',t:0,i:null};st.screen='conv'}else if(j==='asc')startL('asc',null);else if(j==='sfi'){st.G={step:'intro',i:null};st.screen='sfi'}else if(j==='rip')startL('rip',null);else if(j==='par')startP();else if(j==='scr')st.screen='scr';else{st.tab=j}
   draw();return}
  // lezione
  if(d.sel!==undefined){if(!st.ck){sfx('tap');st.sel=+d.sel}}
@@ -583,7 +602,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button,select');
  else if(d.fin!==undefined){sfx('xp');st.L.fin++}
  else if(d.x!==undefined){if(st.screen==='conv')st.C.cfm=true;else st.cfm=true}
  else if(d.cont!==undefined){st.cfm=false;if(st.C)st.C.cfm=false}
- else if(d.exit!==undefined){stopConv();st.cfm=false;st.screen=null;clearInterval(st.timer);if(st.C)st.C.cfm=false}
+ else if(d.exit!==undefined){stopConv();st.P=null;st.cfm=false;st.screen=null;clearInterval(st.timer);if(st.C)st.C.cfm=false}
  else if(d.go==='home'){st.screen=null;st.tab='perc'}
  else if(d.go==='accesso'){st.screen='acc'}
  else if(d.user2){st.user=d.user2;st.screen=null;st.tab='home';sfx('pop')}
@@ -606,8 +625,8 @@ document.addEventListener('click',e=>{const b=e.target.closest('button,select');
  else if(d.gb!==undefined){const G=st.G;if(G.a){const p=G.pairs.find(p=>p[0]===G.a);if(p[1]===d.gb){sfx('pair');G.done.push(p[0]);if(G.done.length===G.pairs.length){G.step='end';G.win=true;clearInterval(st.timer)}}else{sfx('no');G.fl=d.gb};G.a=null}}
  else if(d.gend!==undefined){sfx('xp');markDone(st.G.i,st.G.win?Math.round(20+st.G.left*.9):10,2);st.screen=null}
  // altri
- else if(d.flip!==undefined)st.flip=!st.flip;
- else if(d.nw!==undefined){st.w++;st.flip=false}
+ else if(d.flip!==undefined){if(st.P)st.P.flip=!st.P.flip}
+ else if(d.rt!==undefined){rateP(+d.rt)}
  else if(d.sc!==undefined){sfx('xp');markDone(st.scrI,30,1);st.screen=null}
  else return;
  draw()});
