@@ -264,12 +264,19 @@ function tabMis(){return `${hdr()}<div class="scroll"><div style="padding:0 16px
  <h3 style="margin:14px 0 6px">MISSIONE GIORNALIERA</h3><div class="card"><b>Fai una lezione</b><div class="meter" style="margin:6px 0"><i style="width:0%"></i></div><span class="mut">0/1 · premio: 🎁</span></div>
  <div class="card"><b>Fai una conversazione a voce</b><div class="meter" style="margin:6px 0"><i style="width:0%"></i></div><span class="mut">0/1 · premio: 🎁</span></div>
  <h3 style="margin:14px 0 6px">IN ARRIVO</h3><div class="card" style="opacity:.55">🔒 Si sbloccherà tra 6 giorni</div></div></div>`;}
-function tabProg(){return `${hdr()}<div class="scroll"><div style="padding:0 16px 10px"><h1>Progressi</h1>
- <div class="stat"><div><b>${st.prof.giorni_di_fila} 🔥</b>giorni di fila</div><div><b>214</b>parole</div><div><b>86%</b>quiz</div></div>
- <div class="card"><h3>Livello stimato</h3><b style="font-size:22px;color:var(--or)">A2</b> <span class="mut">→ verso B1 · 30% ${ES}</span></div>
- <div class="card"><h3>Minuti per settimana</h3><div class="weeks">${[40,65,30,80,95,70,105,90].map(v=>`<span style="height:${v*.85}%"></span>`).join('')}</div></div>
- <div class="card"><h3>Per abilità</h3>${[['Ascolto',60],['Lettura',70],['Parole',55],['Grammatica',45],['Parlato',50]].map(p=>`<div style="margin-bottom:8px"><div style="display:flex;justify-content:space-between"><span>${p[0]}</span><span class="mut">${p[1]}%</span></div><div class="meter"><i style="width:${p[1]}%"></i></div></div>`).join('')}</div>
- <div class="card"><h3>Errori più frequenti</h3><div class="mut">passato irregolare (4), preposizioni (3)</div></div></div></div>`;}
+function errLabel(e){const m=/^u(\d+)\.(lez\d|asc\d):/.exec(e.tipo||'');if(!m)return 'Dalle conversazioni';const U=UNITS()[+m[1]-1];if(!U)return 'Lezioni';const ix=+m[2].slice(-1);return U.nodi[ix]?U.nodi[ix][1]:'Lezioni'}
+function tabProg(){const P=st.prof,pv=Object.values(st.pdb),imp=pv.filter(r=>r.scatola>=3).length,fatte=st.nodes.filter(n=>n.s==='done').length;
+ const wk=[3,2,1,0].map(k=>{let t=0;for(let d=0;d<7;d++){const x=new Date();x.setDate(x.getDate()-k*7-d);t+=st.days[x.toLocaleDateString('sv')]||0}return t}),mx=Math.max(1,...wk);
+ const cnt={};st.errs.forEach(e=>{const l=errLabel(e);cnt[l]=(cnt[l]||0)+1});const top=Object.entries(cnt).sort((a,b)=>b[1]-a[1]).slice(0,4);
+ const rec=st.errs.slice(0,3);
+ return `${hdr()}<div class="scroll"><div style="padding:0 16px 10px"><h1>Progressi</h1>
+ <div class="stat"><div><b>${P.giorni_di_fila} 🔥</b>giorni di fila</div><div><b>${pv.length}</b>parole viste</div><div><b>${P.xp||0}</b>punti XP</div></div>
+ <div class="card"><h3>Livello</h3><b style="font-size:22px;color:var(--or)">${P.livello||'A2'}</b> <span class="mut">${fatte} di ${st.nodes.length} tappe fatte</span><div class="meter" style="margin-top:6px"><i style="width:${Math.round(fatte/st.nodes.length*100)}%"></i></div></div>
+ <div class="card"><h3>Minuti per settimana</h3><div class="weeks">${wk.map(v=>`<span style="height:${Math.max(4,v/mx*85)}%" title="${v} min"></span>`).join('')}</div><div class="mut" style="display:flex;justify-content:space-between"><span>3 sett. fa</span><span>questa: ${wk[3]} min</span></div></div>
+ <div class="card"><h3>Parole</h3><div class="mut">${imp} ben conosciute · ${pv.length-imp} da rinforzare</div><div class="meter" style="margin-top:6px"><i style="width:${pv.length?Math.round(imp/pv.length*100):0}%"></i></div></div>
+ <div class="card"><h3>Dove sbagli di più</h3>${top.length?top.map(t=>`<div style="display:flex;justify-content:space-between;margin-bottom:4px"><span>${escH(t[0])}</span><b>${t[1]}</b></div>`).join(''):'<div class="mut">Nessun errore da rivedere. Bravo!</div>'}</div>
+ ${rec.length?`<div class="card"><h3>Ultimi errori</h3>${rec.map(e=>`<div style="margin-bottom:6px"><span class="mut">${escH(e.frase||'')}</span><br><b>${escH(e.correzione||'')}</b></div>`).join('')}<button class="ghost" data-k="rip">🎯 Ripassali ora</button></div>`:''}
+ </div></div>`;}
 function tabAltro(){return `${hdr()}<div class="scroll"><div style="padding:0 16px 10px"><h1>Altro</h1>
  <div class="set">Account <span class="mut">${st.user} · ${st.email}</span></div>
  <div class="set">Minuti al giorno <select><option>10</option><option selected>15</option><option>20</option></select></div>
@@ -298,7 +305,7 @@ function startL(kind,idx){
  if(U&&kind==='lez')items=U['lez'+j];
  else if(U&&kind==='asc')items=U['asc'+j];
  else if(kind==='rip'||kind==='fin')items=ripItems(U,10).items;
- if(!items)items=kind==='lez2'?LEZ2:kind==='test'?TEST:kind==='asc'?ASC:LEZ;
+ if(!items)items=kind==='lez2'?LEZ2:kind==='test'?TEST.concat(UNITS().flatMap(U=>shuf(poolOf([U])).slice(0,4))):kind==='asc'?ASC:LEZ;
  st.L={kind,idx,items,i:0,combo:0,max:0,err:0,fin:-1,xp:0};resetItem();st.screen='lez';}
 function resetItem(){Object.assign(st,{txt:'',pp:0,sel:null,ord:[],ck:false,right:false,heard:false,vf:null,m:{a:null,done:[],flash:null},shuf:null,play:false});}
 function cur(){return st.L.items[st.L.i]}
@@ -347,7 +354,7 @@ function lez(){const L=st.L,it=cur(),pt=(L.i+(st.ck?1:0))/L.items.length*100;
  return `<div class="topbar"><button class="x" data-x>✕</button><div class="prog"><i style="width:${pt}%"></i></div></div><div class="combo">${L.combo>=2?'COMBO ×'+L.combo+' 🔥':''}</div><main>${bodyItem()}<div class="sp"></div>${strip}</main>${btn}${st.cfm?`<div class="modal"><div><h2>Vuoi uscire?</h2><p class="mut">Se esci perdi i progressi di questa lezione.</p><button class="btn" data-cont>Continua a imparare</button><button class="ghost" data-exit>Esci</button></div></div>`:''}`;}
 function finL(){const L=st.L,f=L.fin,pc=Math.max(40,Math.round(100-L.err*100/L.items.length*.6));
  const doneNode=()=>{if(L.idx!=null)markDone(L.idx,L.xp+8,5);else attivita(L.xp+8,5)};
- if(L.kind==='test'&&f===0)return `<main><div class="sp"></div><div class="big">🎯</div><h1 style="text-align:center">Il tuo livello: A2</h1><p class="mut" style="text-align:center">Ascolto A2 · Parole A2 · Grammatica A1+<br>Partenza consigliata: <b>Check-in in albergo</b></p><button class="btn" data-go="home">Cominciamo</button><div class="sp"></div></main>`;
+ if(L.kind==='test'&&f===0){const n=L.items.length,pc=Math.round((n-L.err)/n*100),lv=pc>=90?'B1':pc>=55?'A2':'A1',sug=lv==='B1'?'Unità 2: In viaggio e in salute':lv==='A2'?'Unità 1: Al bar, acquisti, albergo':'Unità 1: parti con calma dal bar';if(sess&&st.prof.livello!==lv){st.prof.livello=lv;manda('/rest/v1/profiles?id=eq.'+sess.user.id,'PATCH',{livello:lv},{Prefer:'return=minimal'})}return `<main><div class="sp"></div><div class="big">🎯</div><h1 style="text-align:center">Il tuo livello: ${lv}</h1><p class="mut" style="text-align:center">${n-L.err} risposte giuste su ${n} (${pc}%)<br>Partenza consigliata: <b>${sug}</b></p><button class="btn" data-go="home">Cominciamo</button><div class="sp"></div></main>`}
  if(f===0)return `<main><div class="sp"></div><div class="big">🦉</div><h1 style="text-align:center">${L.err===0?'0 errori!':L.err+(L.err===1?' errore':' errori')}</h1><p class="mut" style="text-align:center">${L.kind==='fin'?(L.err<=2?'Livello superato! Servivano 8 risposte giuste su 10.':'Ci sei quasi: servono almeno 8 risposte giuste su 10. Riprova!'):L.err===0?'Dovresti donare il tuo incredibile cervello alla scienza.':'Gli errori tornano nei ripassi.'}</p><div class="r2" style="justify-content:center;margin:14px 0"><div class="card" style="text-align:center;margin:0"><b style="color:var(--or);font-size:22px">⚡ ${L.max}</b><div class="mut">combo</div></div><div class="card" style="text-align:center;margin:0"><b style="color:var(--grn);font-size:22px">${pc}%</b><div class="mut">precisione</div></div></div><div class="sp"></div><button class="btn blue" data-fin>Ricevi XP +${L.xp+8}</button></main>`;
  if(f===1)return `<main><div class="sp"></div><div class="flame">🔥</div><h1 style="text-align:center;color:var(--or)">${st.prof.giorni_di_fila} ${st.prof.giorni_di_fila===1?'giorno':'giorni'} di fila!</h1><div class="wk">${[6,5,4,3,2,1,0].map(k=>{const d=new Date();d.setDate(d.getDate()-k);const key=d.toLocaleDateString('sv'),on=(st.days[key]||0)>0||k===0;return `<div>${'DLMMGVS'[d.getDay()]}<i class="${on?'on':''}">${on?'✓':''}</i></div>`}).join('')}</div>${(()=>{const w=L.items.filter(x=>x.t==='coppie').flatMap(x=>x.pairs.map(p=>p[0]));return w.length?`<div class="card or" style="text-align:center"><b>Parole della lezione:</b> ${w.join(', ')}<div class="mut">Le ritrovi nelle flashcard</div></div>`:''})()}<div class="sp"></div><button class="btn" data-fin>Continua</button></main>`;
  if(L.kind==='fin'&&L.err>2){startL('fin',L.idx);return lez()}
