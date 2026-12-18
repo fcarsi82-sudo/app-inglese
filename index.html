@@ -590,6 +590,7 @@ document.addEventListener('change',e=>{if(e.target.dataset&&e.target.dataset.use
 draw();
 avvia();
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+let _rl=0;if('serviceWorker' in navigator)navigator.serviceWorker.addEventListener('controllerchange',()=>{if(_rl||!navigator.serviceWorker.controller||(st.screen==='conv'&&st.C&&st.C.step==='talk'))return;_rl=1;location.reload()});
 }
 </script>
 </body>
