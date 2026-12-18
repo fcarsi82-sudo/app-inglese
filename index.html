@@ -149,6 +149,7 @@ select{font:inherit;padding:6px 8px;border-radius:10px;border:2px solid var(--li
  </aside>
 </div>
 <script src="audio/map.js"></script>
+<script src="unita1.js"></script>
 <script>
 {
 const $=i=>document.getElementById(i);
@@ -213,7 +214,7 @@ const LEZ2=[
  {t:'tessere',q:'Rimetti in ordine il dialogo',it:'Entri in un ristorante.',par:['Thank you.','Hello, a table for two?','Of course, follow me.'],sol:['Hello, a table for two?','Of course, follow me.','Thank you.'],mean:'Salve, un tavolo per due? / Certo, mi segua. / Grazie.'},
  {t:'scelta',q:'Che ora è?',au:'It is a quarter past three.',o:['2:45','3:15','3:45'],a:1,mean:'Sono le tre e un quarto.',why:'«A quarter past three» = le 3 e 15.'},
  {t:'scelta',q:'Falso amico: cosa vuol dire «receipt»?',o:['ricetta','scontrino','ricevimento'],a:1,mean:'Receipt = scontrino.',why:'La ricetta di cucina è recipe.'}];
-const WORDS=[['to book','prenotare','I’d like to book a table.',0],['receipt','scontrino','Can I have the receipt?',0],['plaster','cerotto (UK)','I need a small plaster.',1],['actually','in realtà','Actually, I’m Italian.',0]];
+const WORDS=window.U1?window.U1.parole.map(p=>[p[0],p[1],p[2],0]):[['to book','prenotare','I’d like to book a table.',0],['receipt','scontrino','Can I have the receipt?',0],['plaster','cerotto (UK)','I need a small plaster.',1],['actually','in realtà','Actually, I’m Italian.',0]];
 const SCENE=[
  {ai:'Good afternoon! Welcome to the Royal Hotel.',it:'Buon pomeriggio! Benvenuto al Royal Hotel.',me:'Hello! I have a reservation.',fb:['ok','Ottimo uso di «I have a reservation».']},
  {ai:'What name is it under?',it:'A che nome è?',me:'It is under Carsi. C-A-R-S-I.',fb:['ok','Ottimo: hai fatto lo spelling.'],bonus:'Di’ il tuo nome e fai lo spelling · BONUS +6 XP'},
@@ -234,14 +235,14 @@ function tabPerc(){
  st.nodes.forEach((n,i)=>{const x=POS[i%POS.length],d=DECO[i];
   const cls=n.s==='done'?'done':n.s==='now'?'now':'lock';
   rows+=`<div class="row">${d?`<span class="deco" style="${d[1]==='l'?'left':'right'}:${d[1]==='l'?(x<40?72:12):(x>60?72:12)}%">${d[0]}</span>`:''}<button class="node ${cls}" style="left:${x}%" data-node="${i}" aria-label="${n.t}">${n.s==='lock'?'🔒':n.s==='done'&&n.k==='lez'?'✓':IC[n.k]}${n.s==='now'?'<span class="start">INIZIA</span>':''}</button></div>`;
-  if(st.pop===i){const nn=n;rows+=`<div class="pop" style="--ax:${x}%;margin-top:-6px"><h3>${nn.t}</h3><p>${{lez:'Lezione · 10 esercizi (nel vero: 20)',conv:'Videochiamata a voce con un personaggio',rip:'Ripassa gli errori e le parole deboli',asc:'Ascolto: podcast, coppie, vero/falso',sfi:'Batti il tempo e guadagna fino a 60 XP',scr:'Premio del capitolo',fin:'Dimostra le tue competenze'}[nn.k]}</p>${nn.s==='done'?`<button class="pbtn" data-start="${i}">Ripassa +5 XP</button>`:`<button class="pbtn" data-start="${i}">Inizia +${nn.k==='conv'?15:20} XP</button>`}</div><div style="height:130px"></div>`}
-  if(i===5)rows+=`<div class="sep">CAPITOLO 4 · DAL MEDICO</div>`;
+  if(st.pop===i){const nn=n;rows+=`<div class="pop" style="--ax:${x}%;margin-top:-6px"><h3>${nn.t}</h3><p>${{lez:'Lezione · 10 esercizi',conv:'Videochiamata a voce con un personaggio',rip:'Ripassa gli errori e le parole deboli',asc:'Ascolto: podcast, coppie, vero/falso',sfi:'Batti il tempo e guadagna fino a 60 XP',scr:'Premio del capitolo',fin:'Dimostra le tue competenze'}[nn.k]}</p>${nn.s==='done'?`<button class="pbtn" data-start="${i}">Ripassa +5 XP</button>`:`<button class="pbtn" data-start="${i}">Inizia +${nn.k==='conv'?15:20} XP</button>`}</div><div style="height:130px"></div>`}
+  if(i===st.nodes.length-1)rows+=`<div class="sep">UNITÀ 2 · IN ARRIVO</div>`;
  });
- return `${hdr()}<div class="scroll" id="sc"><div class="ban"><div><small>SEZIONE 1, CAPITOLO 3</small><b>Check-in in albergo</b></div><i>📖</i></div><div class="path">${rows}</div></div>`;}
+ return `${hdr()}<div class="scroll" id="sc"><div class="ban"><div><small>SEZIONE 1 · UNITÀ 1</small><b>${window.U1?window.U1.titolo:'Unità 1'}</b></div><i>📖</i></div><div class="path">${rows}</div></div>`;}
 function tabHome(){const ni=st.nodes.findIndex(n=>n.s==='now'),n=st.nodes[ni>=0?ni:0];
  return `${hdr()}<div class="scroll"><div style="padding:0 16px 14px"><h1>Ciao ${st.user}! 👋</h1><div class="mut">${(d=>d.charAt(0).toUpperCase()+d.slice(1))(new Date().toLocaleDateString('it-IT',{weekday:'long',day:'numeric',month:'long'}))}</div>
  <div class="scene" style="margin-top:10px"><div class="char">${AV()}</div><div class="say">Pronto per l’inglese di oggi? Bastano ${st.prof.obiettivo_minuti} minuti.<small>Obiettivo di oggi: ${minOggi()} su ${st.prof.obiettivo_minuti} minuti</small></div></div>
- <div class="card or"><div class="mut" style="color:#7a5a38;font-weight:800">CONTINUA DA DOVE ERI</div><h3>${n.t}</h3><div class="mut" style="color:#7a5a38">Capitolo 3 · Check-in in albergo</div><button class="btn or" data-startnow>▶ Continua · +20 XP</button><button class="ghost" data-tab="perc">Apri il percorso</button></div>
+ <div class="card or"><div class="mut" style="color:#7a5a38;font-weight:800">CONTINUA DA DOVE ERI</div><h3>${n.t}</h3><div class="mut" style="color:#7a5a38">Unità 1 · ${window.U1?window.U1.titolo:''}</div><button class="btn or" data-startnow>▶ Continua · +20 XP</button><button class="ghost" data-tab="perc">Apri il percorso</button></div>
  <div class="card"><div style="display:flex;justify-content:space-between;align-items:center"><b>🔥 ${st.prof.giorni_di_fila} ${st.prof.giorni_di_fila===1?'giorno':'giorni'} di fila</b><span class="mut">${minOggi()>0?'oggi: fatto ✓':'oggi: ancora da fare'}</span></div><div class="wk">${[6,5,4,3,2,1,0].map(k=>{const d=new Date();d.setDate(d.getDate()-k);const key=d.toLocaleDateString('sv'),on=(st.days[key]||0)>0;return `<div>${'DLMMGVS'[d.getDay()]}<i class="${on?'on':''}">${on?'✓':''}</i></div>`}).join('')}</div><div class="meter"><i style="width:${Math.min(100,Math.round(minOggi()/st.prof.obiettivo_minuti*100))}%"></i></div><div class="mut" style="margin-top:4px">${minOggi()} / ${st.prof.obiettivo_minuti} minuti</div></div>
  <h3 style="margin:8px 0">Missioni di oggi</h3>
  <div class="card"><b>Fai una lezione</b><div class="meter" style="margin:6px 0"><i style="width:0%"></i></div><span class="mut">0/1 · premio 🎁</span></div>
@@ -278,8 +279,14 @@ function tabAltro(){return `${hdr()}<div class="scroll"><div style="padding:0 16
  <button class="ghost" data-logout>Esci dall'account</button></div></div>`;}
 const TABS=[['home','Home','🏠',tabHome],['perc','Percorso','🗺️',tabPerc],['rip','Ripasso','🎯',tabRip],['prog','Progressi','📊',tabProg],['altro','Altro','⚙️',tabAltro],['mis','Missioni','📦',tabMis]];
 // ---------- lezione
+const shuf=a=>{const b=[...a];for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b};
+const U1pool=n=>{const U=window.U1;const all=[...U.lez0,...U.lez1,...U.lez3].filter(x=>x.t!=='pron'&&x.t!=='coppie'&&x.t!=='gruppi');return shuf(all).slice(0,n)};
 function startL(kind,idx){
- const items=kind==='lez2'?LEZ2:kind==='test'?TEST:kind==='asc'?ASC:kind==='rip'?[LEZ[7],LEZ[9],LEZ[1],LEZ[2]]:LEZ;
+ const U=window.U1;let items=null;
+ if(U&&kind==='lez'&&idx!=null)items=U['lez'+idx];
+ else if(U&&kind==='asc'&&idx!=null)items=U['asc'+idx];
+ else if(U&&(kind==='rip'||kind==='fin'))items=U1pool(10);
+ if(!items)items=kind==='lez2'?LEZ2:kind==='test'?TEST:kind==='asc'?ASC:kind==='rip'?[LEZ[7],LEZ[9],LEZ[1],LEZ[2]]:LEZ;
  st.L={kind,idx,items,i:0,combo:0,max:0,err:0,fin:-1,xp:0};resetItem();st.screen='lez';}
 function resetItem(){Object.assign(st,{txt:'',pp:0,sel:null,ord:[],ck:false,right:false,heard:false,vf:null,m:{a:null,done:[],flash:null},shuf:null,play:false});}
 function cur(){return st.L.items[st.L.i]}
@@ -321,10 +328,11 @@ function lez(){const L=st.L,it=cur(),pt=(L.i+(st.ck?1:0))/L.items.length*100;
  const btn=st.ck?'':`<div class="bar"><button class="btn ${auto?'off':ready()?'':'off'}" data-check>${auto?'Abbina tutte le coppie':'Controlla'}</button></div>`;
  return `<div class="topbar"><button class="x" data-x>✕</button><div class="prog"><i style="width:${pt}%"></i></div></div><div class="combo">${L.combo>=2?'COMBO ×'+L.combo+' 🔥':''}</div><main>${bodyItem()}<div class="sp"></div>${strip}</main>${btn}${st.cfm?`<div class="modal"><div><h2>Vuoi uscire?</h2><p class="mut">Se esci perdi i progressi di questa lezione.</p><button class="btn" data-cont>Continua a imparare</button><button class="ghost" data-exit>Esci</button></div></div>`:''}`;}
 function finL(){const L=st.L,f=L.fin,pc=Math.max(40,Math.round(100-L.err*100/L.items.length*.6));
- const doneNode=()=>{if(L.idx!=null)markDone(L.idx);else attivita(L.xp+8,5)};
- if(L.kind==='test'&&f===0)return `<main><div class="sp"></div><div class="big">🎯</div><h1 style="text-align:center">Il tuo livello: A2 ${ES}</h1><p class="mut" style="text-align:center">Ascolto A2 · Parole A2 · Grammatica A1+<br>Partenza consigliata: <b>Check-in in albergo</b></p><button class="btn" data-go="home">Cominciamo</button><div class="sp"></div></main>`;
- if(f===0)return `<main><div class="sp"></div><div class="big">🦉</div><h1 style="text-align:center">${L.err===0?'0 errori!':L.err+' errori'}</h1><p class="mut" style="text-align:center">${L.err===0?'Dovresti donare il tuo incredibile cervello alla scienza.':'Gli errori tornano nei ripassi.'}</p><div class="r2" style="justify-content:center;margin:14px 0"><div class="card" style="text-align:center;margin:0"><b style="color:var(--or);font-size:22px">⚡ ${L.max}</b><div class="mut">combo</div></div><div class="card" style="text-align:center;margin:0"><b style="color:var(--grn);font-size:22px">${pc}%</b><div class="mut">precisione</div></div></div><div class="sp"></div><button class="btn blue" data-fin>Ricevi XP +${L.xp+8}</button></main>`;
- if(f===1)return `<main><div class="sp"></div><div class="flame">🔥</div><h1 style="text-align:center;color:var(--or)">13 giorni di fila!</h1><div class="wk">${['V','S','D','L','M','M','G'].map((d,i)=>`<div>${d}<i class="${i===0?'on':''}">${i===0?'✓':''}</i></div>`).join('')}</div><div class="card or" style="text-align:center"><b>Parole nuove:</b> reservation, key card, lift, floor<div class="mut">Già nelle tue flashcard</div></div><div class="sp"></div><button class="btn" data-fin>Continua</button></main>`;
+ const doneNode=()=>{if(L.idx!=null)markDone(L.idx,L.xp+8,5);else attivita(L.xp+8,5)};
+ if(L.kind==='test'&&f===0)return `<main><div class="sp"></div><div class="big">🎯</div><h1 style="text-align:center">Il tuo livello: A2</h1><p class="mut" style="text-align:center">Ascolto A2 · Parole A2 · Grammatica A1+<br>Partenza consigliata: <b>Check-in in albergo</b></p><button class="btn" data-go="home">Cominciamo</button><div class="sp"></div></main>`;
+ if(f===0)return `<main><div class="sp"></div><div class="big">🦉</div><h1 style="text-align:center">${L.err===0?'0 errori!':L.err+(L.err===1?' errore':' errori')}</h1><p class="mut" style="text-align:center">${L.kind==='fin'?(L.err<=2?'Livello superato! Servivano 8 risposte giuste su 10.':'Ci sei quasi: servono almeno 8 risposte giuste su 10. Riprova!'):L.err===0?'Dovresti donare il tuo incredibile cervello alla scienza.':'Gli errori tornano nei ripassi.'}</p><div class="r2" style="justify-content:center;margin:14px 0"><div class="card" style="text-align:center;margin:0"><b style="color:var(--or);font-size:22px">⚡ ${L.max}</b><div class="mut">combo</div></div><div class="card" style="text-align:center;margin:0"><b style="color:var(--grn);font-size:22px">${pc}%</b><div class="mut">precisione</div></div></div><div class="sp"></div><button class="btn blue" data-fin>Ricevi XP +${L.xp+8}</button></main>`;
+ if(f===1)return `<main><div class="sp"></div><div class="flame">🔥</div><h1 style="text-align:center;color:var(--or)">${st.prof.giorni_di_fila} ${st.prof.giorni_di_fila===1?'giorno':'giorni'} di fila!</h1><div class="wk">${[6,5,4,3,2,1,0].map(k=>{const d=new Date();d.setDate(d.getDate()-k);const key=d.toLocaleDateString('sv'),on=(st.days[key]||0)>0||k===0;return `<div>${'DLMMGVS'[d.getDay()]}<i class="${on?'on':''}">${on?'✓':''}</i></div>`}).join('')}</div>${(()=>{const w=L.items.filter(x=>x.t==='coppie').flatMap(x=>x.pairs.map(p=>p[0]));return w.length?`<div class="card or" style="text-align:center"><b>Parole della lezione:</b> ${w.join(', ')}<div class="mut">Le ritrovi nelle flashcard</div></div>`:''})()}<div class="sp"></div><button class="btn" data-fin>Continua</button></main>`;
+ if(L.kind==='fin'&&L.err>2){startL('fin',L.idx);return lez()}
  doneNode();st.screen=null;return tabsView();}
 // ---------- videochiamata
 function conv(){const C=st.C;if(!C.sc)C.sc='hotel';const sc=scenOf(C);
@@ -347,10 +355,10 @@ function conv(){const C=st.C;if(!C.sc)C.sc='hotel';const sc=scenOf(C);
 function sfi(){const G=st.G,it=ASC[1];
  if(G.step==='intro')return `<main style="background:#1b2230;color:#fff;margin:0;padding-top:60px"><div class="sp"></div><div class="big" style="background:#ee7b78;width:200px;height:200px;border-radius:50%;margin:0 auto;display:grid;place-items:center;font-size:90px">🧩</div><h1 style="text-align:center;margin-top:20px">Batti il tempo e guadagna fino a <span style="color:#ee7b78">60 XP</span> con Le Coppie Pazze!</h1><div class="sp"></div><button class="btn red" data-gstart>Accetta la sfida</button><button class="ghost" style="color:#ee7b78" data-exit>No, grazie</button></main>`;
  if(G.step==='play'){const pairs=G.pairs;return `<div class="topbar"><button class="x" data-exit>✕</button><div class="prog"><i id="tbar" style="width:${G.left/G.max*100}%;background:var(--red)"></i></div><b id="tnum">${Math.ceil(G.left)}s</b></div><main><h2>Abbina più in fretta che puoi</h2><div class="pair"><div>${pairs.map(p=>`<button class="opt ${G.done.includes(p[0])?'ok':G.a===p[0]?'sel':''}" data-ga="${p[0]}" ${G.done.includes(p[0])?'disabled style="opacity:.4"':''}>${p[0]}</button>`).join('')}</div><div>${G.shuf.map(w=>`<button class="opt ${G.done.includes(pairs.find(p=>p[1]===w)[0])?'ok':G.fl===w?'no':''}" data-gb="${w}" ${G.done.includes(pairs.find(p=>p[1]===w)[0])?'disabled style="opacity:.4"':''}>${w}</button>`).join('')}</div></div></main>`}
- return `<main><div class="sp"></div><div class="big">${G.win?'🏅':'⏱️'}</div><h1 style="text-align:center">${G.win?'Sfida vinta!':'Tempo scaduto'}</h1><p class="mut" style="text-align:center">+${G.win?Math.round(20+G.left*.9):10} XP ${ES}</p><div class="sp"></div><button class="btn" data-gend>Continua</button></main>`;}
+ return `<main><div class="sp"></div><div class="big">${G.win?'🏅':'⏱️'}</div><h1 style="text-align:center">${G.win?'Sfida vinta!':'Tempo scaduto'}</h1><p class="mut" style="text-align:center">+${G.win?Math.round(20+G.left*.9):10} XP</p><div class="sp"></div><button class="btn" data-gend>Continua</button></main>`;}
 // ---------- altri
-function parole(){const w=WORDS[st.w%WORDS.length];return `<div class="topbar"><button class="x" data-exit>✕</button><div class="prog"><i style="width:${(st.w%WORDS.length)/WORDS.length*100}%"></i></div></div><main><p class="mut">Parole · scheda ${st.w%WORDS.length+1} di 14 ${ES}</p><button class="flash" data-flip>${st.flip?`<div>${w[1]}<small>${w[2]}</small></div>`:`<div>${w[0]}<small>${w[3]?'💡 dalla conversazione':'tocca per girare'}</small></div>`}</button><button class="btn blue" data-say="${w[0]}. ${w[2]}">🔊 Pronuncia ed esempio</button><div class="r2"><button class="pill" style="background:#ffe0e0" data-nw>😖 Non la so</button><button class="pill" data-nw>🤔 Difficile</button><button class="pill" style="background:#dff6e8" data-nw>😎 La so</button></div><div class="sp"></div></main>`}
-function scrigno(){return `<main><div class="sp"></div><div class="big">🎁</div><h1 style="text-align:center">Hai aperto lo scrigno!</h1><p class="mut" style="text-align:center">+30 XP e uno scudo per i giorni di fila ${ES}</p><div class="sp"></div><button class="btn" data-sc>Continua</button></main>`}
+function parole(){const w=WORDS[st.w%WORDS.length];return `<div class="topbar"><button class="x" data-exit>✕</button><div class="prog"><i style="width:${(st.w%WORDS.length)/WORDS.length*100}%"></i></div></div><main><p class="mut">Parole · scheda ${st.w%WORDS.length+1} di ${WORDS.length}</p><button class="flash" data-flip>${st.flip?`<div>${w[1]}<small>${w[2]}</small></div>`:`<div>${w[0]}<small>${w[3]?'💡 dalla conversazione':'tocca per girare'}</small></div>`}</button><button class="btn blue" data-say="${w[0]}. ${w[2]}">🔊 Pronuncia ed esempio</button><div class="r2"><button class="pill" style="background:#ffe0e0" data-nw>😖 Non la so</button><button class="pill" data-nw>🤔 Difficile</button><button class="pill" style="background:#dff6e8" data-nw>😎 La so</button></div><div class="sp"></div></main>`}
+function scrigno(){return `<main><div class="sp"></div><div class="big">🎁</div><h1 style="text-align:center">Hai aperto lo scrigno!</h1><p class="mut" style="text-align:center">+30 XP per te</p><div class="sp"></div><button class="btn" data-sc>Continua</button></main>`}
 function accesso(){return `<main class="login"><div class="sp"></div><div class="big">🦉</div><h1 style="text-align:center">App Inglese</h1><p class="mut" style="text-align:center">Entra con il tuo account. Lo fai una volta sola: poi il telefono resta collegato.</p>${st.err?`<div class="err">${st.err}</div>`:''}<label class="mut" for="em">Email</label><input id="em" type="email" autocomplete="username" inputmode="email" value="${st.email}"><label class="mut" for="pw">Password</label><input id="pw" type="password" autocomplete="current-password"><button class="btn or" data-login>Entra</button><div class="sp"></div></main>`}
 function bootScr(){return `<main><div class="sp"></div><div class="big">🦉</div><p class="mut" style="text-align:center">Un attimo…</p>${st.err?`<div class="err">${st.err}</div><button class="btn" data-retry>Riprova</button>`:''}<div class="sp"></div></main>`}
 function tabsView(){const t=TABS.find(x=>x[0]===st.tab);return `${t[3]()}<nav class="bot">${TABS.filter(x=>x[0]!=='mis').map(x=>`<button class="${st.tab===x[0]?'on':''}" data-tab="${x[0]}"><b>${x[2]}</b>${x[1]}</button>`).join('')}</nav>`}
@@ -364,13 +372,13 @@ function draw(){let h;const s=st.screen;if(s!=='lez')lastAu='';else autoAudio();
  $('list').innerHTML=jumps.map(j=>`<li><button data-jump="${j[0]}">${j[1]}</button></li>`).join('');}
 function go(){st.pop=null}
 function startNode(i){const n=st.nodes[i];go();
- if(n.k==='lez'&&n.s!=='done'){startL('lez',i)}else if(n.k==='lez'||n.k==='fin'){startL('lez2',i)}else if(n.k==='rip'){startL('rip',i)}else if(n.k==='asc'){startL('asc',i)}
- else if(n.k==='conv'){st.C={step:'call',t:0,i};st.screen='conv'}else if(n.k==='sfi'){st.G={step:'intro',i};st.screen='sfi'}else if(n.k==='scr'){st.screen='scr';st.scrI=i}
+ if(n.k==='lez'){startL('lez',i)}else if(n.k==='fin'){startL('fin',i)}else if(n.k==='rip'){startL('rip',i)}else if(n.k==='asc'){startL('asc',i)}
+ else if(n.k==='conv'){st.C={step:'call',t:0,i,sc:i===2?'bar':'hotel'};st.screen='conv'}else if(n.k==='sfi'){st.G={step:'intro',i};st.screen='sfi'}else if(n.k==='scr'){st.screen='scr';st.scrI=i}
  draw()}
-function startG(){const pairs=ASC[1].pairs.concat([['good','buono'],['day','giorno']]);st.G=Object.assign(st.G,{step:'play',pairs,shuf:fish(pairs.map(p=>p[1])),done:[],a:null,fl:null,left:40,max:40});
+function startG(){const pairs=window.U1?shuf(window.U1.sfi).slice(0,6):ASC[1].pairs.concat([['good','buono'],['day','giorno']]);st.G=Object.assign(st.G,{step:'play',pairs,shuf:fish(pairs.map(p=>p[1])),done:[],a:null,fl:null,left:40,max:40});
  clearInterval(st.timer);st.timer=setInterval(()=>{const G=st.G;if(!G||G.step!=='play'){clearInterval(st.timer);return}G.left-=.5;const b=$('tbar');if(b)b.style.width=G.left/G.max*100+'%';const n=$('tnum');if(n)n.textContent=Math.ceil(G.left)+'s';if(G.left<=0){clearInterval(st.timer);G.step='end';G.win=false;draw()}},500);draw()}
 function markDone(i,xo,mo){if(i==null)return;const n=st.nodes[i],era=n.s==='done';n.s='done';const nx=st.nodes[i+1];const ch=[i];if(nx&&nx.s==='lock'){nx.s='now';ch.push(i+1)}
- attivita(xo!=null?xo:era?5:({conv:15,sfi:30,scr:30}[n.k]||20),mo!=null?mo:era?3:6);salvaNodi(ch)}
+ attivita(xo!=null?(era?Math.min(xo,5):xo):era?5:({conv:15,sfi:30,scr:30}[n.k]||20),mo!=null?mo:era?3:6);salvaNodi(ch)}
 
 // ====== rete: accesso e dati su Supabase (solo fetch, nessuna libreria) ======
 const SBU='https://mbqmvknaavpcipuonbry.supabase.co',SBK='sb_publishable_37zYXUG-du87bhq0BQ9JZg_bh9VwKym';
@@ -577,11 +585,11 @@ document.addEventListener('click',e=>{const b=e.target.closest('button,select');
  else if(d.gstart!==undefined){sfx('pop');startG();return}
  else if(d.ga!==undefined){st.G.a=d.ga;st.G.fl=null;say(d.ga)}
  else if(d.gb!==undefined){const G=st.G;if(G.a){const p=G.pairs.find(p=>p[0]===G.a);if(p[1]===d.gb){sfx('pair');G.done.push(p[0]);if(G.done.length===G.pairs.length){G.step='end';G.win=true;clearInterval(st.timer)}}else{sfx('no');G.fl=d.gb};G.a=null}}
- else if(d.gend!==undefined){sfx('xp');markDone(st.G.i);st.screen=null}
+ else if(d.gend!==undefined){sfx('xp');markDone(st.G.i,st.G.win?Math.round(20+st.G.left*.9):10,2);st.screen=null}
  // altri
  else if(d.flip!==undefined)st.flip=!st.flip;
  else if(d.nw!==undefined){st.w++;st.flip=false}
- else if(d.sc!==undefined){sfx('xp');markDone(st.scrI);st.screen=null}
+ else if(d.sc!==undefined){sfx('xp');markDone(st.scrI,30,1);st.screen=null}
  else return;
  draw()});
 document.addEventListener('input',e=>{if(e.target.id==='dett'){st.txt=e.target.value;const b=document.querySelector('[data-check]');if(b)b.classList.toggle('off',!(st.txt.trim()))}});
