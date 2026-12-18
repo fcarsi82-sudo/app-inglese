@@ -462,7 +462,7 @@ async function speakC(C,t,fresh){
  if(!t)return;
  if(C.aurl&&!fresh){playUrl(C.aurl);return}
  try{C.st='Preparo la voce…';draw();
-  const j=await gem(TTSM,{contents:[{parts:[{text:'Say in a warm, natural British accent: '+t}]}],generationConfig:{responseModalities:['AUDIO'],speechConfig:{voiceConfig:{prebuiltVoiceConfig:{voiceName:'Kore'}}}}});
+  const j=await gem(TTSM,{contents:[{parts:[{text:t}]}],generationConfig:{responseModalities:['AUDIO'],speechConfig:{languageCode:'en-GB',voiceConfig:{prebuiltVoiceConfig:{voiceName:'Kore'}}}}});
   const p=j.candidates[0].content.parts.find(x=>x.inlineData),bin=atob(p.inlineData.data),u=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);
   const mt=p.inlineData.mimeType,rate=+((mt.match(/rate=(\d+)/)||[])[1]||24000),buf=/wav/i.test(mt)?u.buffer:wavB(new Int16Array(u.buffer),rate);
   if(C.aurl)try{URL.revokeObjectURL(C.aurl)}catch(e){}
