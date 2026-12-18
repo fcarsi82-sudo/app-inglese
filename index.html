@@ -151,6 +151,7 @@ select{font:inherit;padding:6px 8px;border-radius:10px;border:2px solid var(--li
 <script src="audio/map.js"></script>
 <script src="unita1.js"></script>
 <script src="unita2.js"></script>
+<script src="unita3.js"></script>
 <script>
 {
 const $=i=>document.getElementById(i);
@@ -183,7 +184,7 @@ const autoAudio=()=>{if(st.screen!=='lez'||st.ck||!st.L||st.L.fin>=0)return;cons
 const ES='<span class="es">ESEMPIO</span>';
 // ---------- dati di ESEMPIO
 const IC={lez:'⭐',conv:'🎥',rip:'🔁',asc:'🎧',sfi:'🧩',scr:'🎁',fin:'🏆'};
-const UNITS=()=>[window.U1,window.U2].filter(Boolean);
+const UNITS=()=>[window.U1,window.U2,window.U3].filter(Boolean);
 const NODES=UNITS().flatMap(U=>U.nodi.map(n=>[n[0],n[1],'lock']));
 UNITS().forEach((U,ui)=>['lez0','lez1','lez3','asc4'].forEach(k=>(U[k]||[]).forEach((it,i)=>{it._k='u'+(ui+1)+'.'+k+':'+i})));
 const unitOf=i=>UNITS()[Math.floor((i==null?0:i)/10)]||UNITS()[0];
@@ -236,6 +237,10 @@ const fish=a=>a.slice().sort((x,y)=>(x.length*7+x.charCodeAt(0))%5-(y.length*7+y
 // ---------- tab
 const AV=()=>st.user==='Claudia'?'👱‍♀️':'🧔';
 const oggi=()=>new Date().toLocaleDateString('sv');
+const miss=()=>{try{const m=JSON.parse(localStorage.getItem('ai_miss')||'{}');return m.d===oggi()?m:{d:oggi(),lez:0,conv:0,par:0}}catch(e){return{d:oggi(),lez:0,conv:0,par:0}}};
+const missInc=k=>{try{const m=miss();m[k]=(m[k]||0)+1;localStorage.setItem('ai_miss',JSON.stringify(m))}catch(e){}};
+const missCard=(t,n,tot)=>`<div class="card"><b>${t}</b>${n>=tot?' ✅':''}<div class="meter" style="margin:6px 0"><i style="width:${Math.min(100,Math.round(n/tot*100))}%"></i></div><span class="mut">${Math.min(n,tot)}/${tot} · premio 🎁</span></div>`;
+const missHtml=()=>{const m=miss();return missCard('Fai una lezione',m.lez,1)+missCard('Fai una conversazione a voce',m.conv,1)+missCard('Ripassa 5 parole',m.par,5)};
 const ieri=()=>{const d=new Date();d.setDate(d.getDate()-1);return d.toLocaleDateString('sv')};
 const minOggi=()=>st.days[oggi()]||0;
 const hdr=()=>`<div class="hdr"><span>🇬🇧 A2</span><span>⚡ ${st.prof.xp}</span><span>🔥 ${st.prof.giorni_di_fila}</span><span>${AV()}</span></div>`;
@@ -255,8 +260,7 @@ function tabHome(){const ni=st.nodes.findIndex(n=>n.s==='now'),n=st.nodes[ni>=0?
  <div class="card or"><div class="mut" style="color:#7a5a38;font-weight:800">CONTINUA DA DOVE ERI</div><h3>${n.t}</h3><div class="mut" style="color:#7a5a38">Unità ${Math.floor((ni>=0?ni:0)/10)+1} · ${unitOf(ni>=0?ni:0).titolo}</div><button class="btn or" data-startnow>▶ Continua · +20 XP</button><button class="ghost" data-tab="perc">Apri il percorso</button></div>
  <div class="card"><div style="display:flex;justify-content:space-between;align-items:center"><b>🔥 ${st.prof.giorni_di_fila} ${st.prof.giorni_di_fila===1?'giorno':'giorni'} di fila</b><span class="mut">${minOggi()>0?'oggi: fatto ✓':'oggi: ancora da fare'}</span></div><div class="wk">${[6,5,4,3,2,1,0].map(k=>{const d=new Date();d.setDate(d.getDate()-k);const key=d.toLocaleDateString('sv'),on=(st.days[key]||0)>0;return `<div>${'DLMMGVS'[d.getDay()]}<i class="${on?'on':''}">${on?'✓':''}</i></div>`}).join('')}</div><div class="meter"><i style="width:${Math.min(100,Math.round(minOggi()/st.prof.obiettivo_minuti*100))}%"></i></div><div class="mut" style="margin-top:4px">${minOggi()} / ${st.prof.obiettivo_minuti} minuti</div></div>
  <h3 style="margin:8px 0">Missioni di oggi</h3>
- <div class="card"><b>Fai una lezione</b><div class="meter" style="margin:6px 0"><i style="width:0%"></i></div><span class="mut">0/1 · premio 🎁</span></div>
- <div class="card"><b>Fai una conversazione a voce</b><div class="meter" style="margin:6px 0"><i style="width:0%"></i></div><span class="mut">0/1 · premio 🎁</span></div>
+ ${missHtml()}
  <button class="ghost" data-tab="mis">Vedi tutte le missioni</button>
  <h3 style="margin:8px 0">Per te oggi</h3>
  <button class="card" data-k="rip"><b>🎯 Ripasso mirato</b> <span class="es">+20 XP</span><div class="mut">${st.errs.length?st.errs.length+' errori da rivedere':'Rinforza ciò che hai già visto'}</div></button>
@@ -268,9 +272,8 @@ function tabRip(){return `${hdr()}<div class="scroll"><div style="padding:0 16px
  <h3 style="margin:6px 0">Ripasso delle competenze</h3>
  <button class="card" data-k="rip"><b>🔁 Errori</b> <span class="es">${st.errs.length}</span></button><button class="card" data-k="parole"><b>🃏 Parole</b> <span class="es">${buildCards().length}</span><div class="mut">Flashcard a intervalli, anche le «parole che ti mancavano»</div></button><button class="card" data-k="asc"><b>🎧 Ascolto</b></button></div></div>`;}
 function tabMis(){return `${hdr()}<div class="scroll"><div style="padding:0 16px 10px"><button class="ghost" style="text-align:left;padding-left:0" data-tab="home">← Torna alla Home</button><h1>Missioni</h1><div class="mut">Completa le missioni per guadagnare premi ${ES}</div>
- <h3 style="margin:14px 0 6px">MISSIONE GIORNALIERA</h3><div class="card"><b>Fai una lezione</b><div class="meter" style="margin:6px 0"><i style="width:0%"></i></div><span class="mut">0/1 · premio: 🎁</span></div>
- <div class="card"><b>Fai una conversazione a voce</b><div class="meter" style="margin:6px 0"><i style="width:0%"></i></div><span class="mut">0/1 · premio: 🎁</span></div>
- <h3 style="margin:14px 0 6px">IN ARRIVO</h3><div class="card" style="opacity:.55">🔒 Si sbloccherà tra 6 giorni</div></div></div>`;}
+ <h3 style="margin:14px 0 6px">MISSIONE GIORNALIERA</h3>${missHtml()}
+ <h3 style="margin:14px 0 6px">IN ARRIVO</h3><div class="card" style="opacity:.55">🔒 Missioni settimanali: in arrivo</div></div></div>`;}
 function errLabel(e){const m=/^u(\d+)\.(lez\d|asc\d):/.exec(e.tipo||'');if(!m)return 'Dalle conversazioni';const U=UNITS()[+m[1]-1];if(!U)return 'Lezioni';const ix=+m[2].slice(-1);return U.nodi[ix]?U.nodi[ix][1]:'Lezioni'}
 function tabProg(){const P=st.prof,pv=Object.values(st.pdb),imp=pv.filter(r=>r.scatola>=3).length,fatte=st.nodes.filter(n=>n.s==='done').length;
  const wk=[3,2,1,0].map(k=>{let t=0;for(let d=0;d<7;d++){const x=new Date();x.setDate(x.getDate()-k*7-d);t+=st.days[x.toLocaleDateString('sv')]||0}return t}),mx=Math.max(1,...wk);
@@ -404,7 +407,7 @@ function rateP(r){const P=st.P,c=P&&P.q[P.i];if(!c)return;let sc=c.sc||0;
  st.pdb[c.en]=Object.assign({},row);
  if(sess)manda('/rest/v1/parole?on_conflict=user_id,parola','POST',[Object.assign({user_id:sess.user.id},row)],{Prefer:'resolution=merge-duplicates,return=minimal'});
  if(r===0&&!c.again)P.q.push(Object.assign({},c,{again:true,sc:0}));
- P.n++;P.i++;P.flip=false;sfx(r===2?'ok':'tap');
+ P.n++;missInc('par');P.i++;P.flip=false;sfx(r===2?'ok':'tap');
  if(P.i>=P.q.length)attivita(P.n,Math.max(1,Math.round((Date.now()-P.t0)/60000)))}
 function parole(){if(!st.P)startP();const P=st.P,c=P.q[P.i];
  if(!c)return `<div class="topbar"><button class="x" data-exit>✕</button><div class="prog"><i style="width:100%"></i></div></div><main><div class="sp"></div><div class="big">🎉</div><h1 style="text-align:center">${P.n?'Ripasso fatto!':'Nessuna parola da ripassare'}</h1><p class="mut" style="text-align:center">${P.n?P.n+' schede riviste. Tornano a intervalli: più le sai, più tardi le rivedi.':'Tornano quando è il momento. Le parole nuove arrivano con le lezioni e le conversazioni.'}</p><div class="sp"></div><button class="btn" data-exit>Continua</button></main>`;
@@ -428,7 +431,7 @@ function startNode(i){const n=st.nodes[i];go();
  draw()}
 function startG(){const pairs=window.U1?shuf(unitOf(st.G.i).sfi).slice(0,6):ASC[1].pairs.concat([['good','buono'],['day','giorno']]);st.G=Object.assign(st.G,{step:'play',pairs,shuf:fish(pairs.map(p=>p[1])),done:[],a:null,fl:null,left:40,max:40});
  clearInterval(st.timer);st.timer=setInterval(()=>{const G=st.G;if(!G||G.step!=='play'){clearInterval(st.timer);return}G.left-=.5;const b=$('tbar');if(b)b.style.width=G.left/G.max*100+'%';const n=$('tnum');if(n)n.textContent=Math.ceil(G.left)+'s';if(G.left<=0){clearInterval(st.timer);G.step='end';G.win=false;draw()}},500);draw()}
-function markDone(i,xo,mo){if(i==null)return;const n=st.nodes[i],era=n.s==='done';n.s='done';const nx=st.nodes[i+1];const ch=[i];if(nx&&nx.s==='lock'){nx.s='now';ch.push(i+1)}
+function markDone(i,xo,mo){if(i==null)return;if(st.nodes[i]&&['lez','asc','rip','fin'].includes(st.nodes[i].k))missInc('lez');const n=st.nodes[i],era=n.s==='done';n.s='done';const nx=st.nodes[i+1];const ch=[i];if(nx&&nx.s==='lock'){nx.s='now';ch.push(i+1)}
  attivita(xo!=null?(era?Math.min(xo,5):xo):era?5:({conv:15,sfi:30,scr:30}[n.k]||20),mo!=null?mo:era?3:6);salvaNodi(ch)}
 
 // ====== rete: accesso e dati su Supabase (solo fetch, nessuna libreria) ======
@@ -579,7 +582,7 @@ async function endConv(){const C=st.C;stopConv();C.cfm=false;
   C.sum=j.candidates[0].content.parts.map(p=>p.text||'').join('')}
  catch(e){C.sum='Riepilogo non disponibile ora.'}
  if(st.screen==='conv')draw()}
-function saveConv(){const C=st.C;const mins=Math.max(1,Math.round((Date.now()-C.t0)/60000));
+function saveConv(){const C=st.C;missInc('conv');const mins=Math.max(1,Math.round((Date.now()-C.t0)/60000));
  if(sess){
   manda('/rest/v1/conversazioni','POST',[{user_id:sess.user.id,scena:scenOf(C)[0],riepilogo:{turni:C.uturns,punti:C.pts,minuti:mins,parole:C.words,valutazione:C.r,testo:C.sum||''}}],{Prefer:'return=minimal'});
   const rows=[];C.words.forEach(w=>String(w).split(';').forEach(p=>{const m=p.split('=');if(m.length<2)return;const it=m[0].trim(),en=m.slice(1).join('=').split('/')[0].trim();if(it&&en)rows.push({user_id:sess.user.id,parola:en,traduzione:it,fonte:'conversazione'})}));
