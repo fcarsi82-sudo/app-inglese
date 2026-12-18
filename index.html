@@ -327,14 +327,21 @@ function finL(){const L=st.L,f=L.fin,pc=Math.max(40,Math.round(100-L.err*100/L.i
  if(f===1)return `<main><div class="sp"></div><div class="flame">🔥</div><h1 style="text-align:center;color:var(--or)">13 giorni di fila!</h1><div class="wk">${['V','S','D','L','M','M','G'].map((d,i)=>`<div>${d}<i class="${i===0?'on':''}">${i===0?'✓':''}</i></div>`).join('')}</div><div class="card or" style="text-align:center"><b>Parole nuove:</b> reservation, key card, lift, floor<div class="mut">Già nelle tue flashcard</div></div><div class="sp"></div><button class="btn" data-fin>Continua</button></main>`;
  doneNode();st.screen=null;return tabsView();}
 // ---------- videochiamata
-function conv(){const C=st.C;
- if(C.step==='call')return `<div class="call"><div style="opacity:.7;font-weight:800;margin-top:8px">Segreteria telefonica</div><h1 style="font-size:38px">Lily</h1><div class="face">👩‍🎤</div><div style="font-size:13px;font-weight:800;color:#d3b8ff">⚡ RICHIAMA +15 XP</div><p style="font-size:19px;font-weight:700;margin:6px 0 14px">Ciao! Sono Lily, la receptionist del Royal Hotel. Parliamo del tuo check-in?</p><div class="sp"></div><div class="r2" style="gap:30px"><button class="cbtn" style="background:#6a5f8a" data-exit>✕</button><button class="cbtn" style="background:var(--grn)" data-cstart>🎥</button></div></div>`;
- if(C.step==='talk'){const t=SCENE[C.t];return `<div class="vid n"><div class="topbar" style="padding-top:30px"><button class="x" data-x style="color:#fff">✕</button><div class="prog"><i style="width:${(C.t)/SCENE.length*100}%"></i></div></div><div class="face">👩‍🎤</div><div class="sub">${t.ai}${C.cc?`<br><small style="opacity:.7">${t.it}</small>`:''}</div>
- ${C.ext?`<div class="bonus"><b>⚡ BONUS +16 XP</b><div style="font-weight:800;margin:2px 0 8px">Vuoi prolungare la chiamata?</div><div class="r2"><button class="pill" style="background:#2f80ff;color:#fff;border-color:#2f80ff" data-ext="1">Sì</button><button class="pill" style="background:#2a3345;color:#fff;border-color:#2a3345" data-ext="0">No</button></div></div>`:t.bonus&&!C.hint?`<div class="bonus"><b>⚡ BONUS +6 XP</b><div style="font-weight:800">${t.bonus.split(' · ')[0]}</div></div>`:''}
- ${C.hint?`<div class="bonus"><b>💡 SUGGERIMENTO</b><div>Puoi dire: «${t.me||'Thank you!'}»</div></div>`:''}
- <div class="mic"><button class="i" data-rep aria-label="Ripeti">↻</button><button class="m ${C.rec?'rec':''}" data-talk>${C.rec?'🎙 Ti ascolto…':'🎙 Tocca per parlare'}</button><button class="i" data-hint aria-label="Suggerimento">💡</button><button class="pill" data-cc style="flex:none;background:#2a3345;color:#6cb8ff;border-color:#2a3345;padding:12px 10px">CC</button></div>${C.cfm?`<div class="modal"><div><h2>Vuoi uscire?</h2><button class="btn" data-cont>Continua la chiamata</button><button class="ghost" data-exit>Esci</button></div></div>`:''}</div>`}
- if(C.step==='review'){return `<main style="padding-top:34px"><h1>Ripassa la tua conversazione</h1><div class="card or"><b style="color:#6a3fc2">💡 CONCETTO CHIAVE</b><div>Dopo «two» il nome va al plurale: <b>two nights</b>. ${ES}</div></div><div style="display:flex;flex-direction:column">${SCENE.filter(s=>s.me).map(s=>`<div class="bub">${s.ai}</div><div class="bub me">${s.me}</div><div class="fbk ${s.fb[0]}">${s.fb[0]==='ok'?'✓ Ottimo! ':'✦ Suggerimento: '}${s.fb[1]}</div>`).join('')}</div><div class="sp"></div><button class="btn blue" data-cnext>Continua</button></main>`}
- if(C.step==='words')return `<main><div class="sp"></div><div class="big">🎸</div><h1 style="text-align:center;color:var(--yel)">Hai usato 15 parole</h1><p class="mut" style="text-align:center">Finalmente una chiacchierata intelligente. ${ES}</p><div class="card"><b>Parole che ti mancavano</b><br>cassaforte = <b>safe</b> <span class="mut">→ aggiunta alle flashcard</span></div><div class="sp"></div><button class="btn blue" data-cnext>Ricevi XP +32</button></main>`;
+function conv(){const C=st.C;if(!C.sc)C.sc='hotel';const sc=scenOf(C);
+ if(C.step==='call')return `<div class="call"><div style="opacity:.7;font-weight:800;margin-top:8px">Segreteria telefonica</div><h1 style="font-size:38px">Lily</h1><div class="face">👩‍🎤</div><div style="font-size:13px;font-weight:800;color:#d3b8ff">⚡ RICHIAMA +15 XP</div><p style="font-size:18px;font-weight:700;margin:6px 0 8px">Ciao! Sono Lily, ${sc[6]}. Parliamo?</p><div style="font-size:14px;opacity:.85;margin:0 0 8px">🎯 ${sc[5]}</div><div style="display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:0 8px">${SCEN.map(s=>`<button data-csc="${s[0]}" style="padding:7px 11px;border-radius:999px;font-weight:800;font-size:13px;border:2px solid ${s[0]===C.sc?'#fff':'rgba(255,255,255,.3)'};background:${s[0]===C.sc?'#6a3fc2':'rgba(255,255,255,.12)'};color:#fff">${s[1]} ${s[2]}</button>`).join('')}</div><div class="sp"></div><div class="r2" style="gap:30px"><button class="cbtn" style="background:#6a5f8a" data-exit>✕</button><button class="cbtn" style="background:var(--grn)" data-cstart>🎥</button></div></div>`;
+ if(C.step==='talk'){const f=C.fbk;
+  const fbx=f?(f[0]==='ok'?`<div class="bonus" style="background:#1f6b3a"><b>✅ Perfetto, continua così!</b></div>`:`<div class="bonus" style="background:#8a4a14"><b>✏️ Quasi!</b><div>❌ Hai detto: «${escH(f[1].said)}»<br>✅ Si dice: «<b>${escH(f[1].correct)}</b>»${f[1].why?`<br>📘 ${escH(f[1].why)}`:''}</div></div>`):'';
+  const wn=C.wnew&&f?`<div class="bonus"><b>💡 Nuova parola</b><div>${escH(C.wnew)}</div></div>`:'';
+  const goal=C.uturns>=GOALT&&!C.busy&&!C.goalOff?`<div class="bonus"><b>⚡ BEL LAVORO! ${C.uturns} scambi</b><div class="r2" style="margin-top:8px"><button class="pill" style="background:#2f80ff;color:#fff;border-color:#2f80ff" data-cend>Concludi</button><button class="pill" style="background:#2a3345;color:#fff;border-color:#2a3345" data-cgo>Continua</button></div></div>`:'';
+  return `<div class="vid n"><div class="topbar" style="padding-top:30px"><button class="x" data-x style="color:#fff">✕</button><div class="prog"><i style="width:${Math.min(100,C.uturns/GOALT*100)}%"></i></div></div><div class="face">👩‍🎤</div>
+ <div class="sub">${C.cur.reply?escH(C.cur.reply):'…'}${C.cc&&C.cur.it?`<br><small style="opacity:.7">${escH(C.cur.it)}</small>`:''}</div>
+ ${C.heard&&C.uturns?`<div style="align-self:center;color:#cbd3e6;font-size:13px;margin:0 16px 6px;text-align:center">🗣 ${escH(C.heard)}</div>`:''}
+ ${fbx}${wn}${goal}${C.hintTxt?`<div class="bonus"><b>💡 POTRESTI DIRE</b><div>${C.hintTxt}</div></div>`:''}
+ ${C.st?`<div style="align-self:center;color:#ffd98a;font-size:13px;font-weight:700;margin:0 16px 6px;text-align:center">${escH(C.st)}</div>`:''}
+ ${C.txtOpen?`<div style="display:flex;gap:6px;margin:0 14px 8px"><input id="ctx" placeholder="type in English" style="flex:1;font:inherit;padding:10px;border-radius:12px;border:0"><button class="pill" style="background:#6cb8ff;color:#08284d;border-color:#6cb8ff;flex:none" data-csend>Invia</button></div>`:''}
+ <div class="mic"><button class="i" data-rep aria-label="Riascolta">↻</button><button class="m ${C.rec?'rec':''}" data-talk ${C.busy?'disabled style="opacity:.5"':''}>${C.rec?'⏹ Ti ascolto… tocca per finire':C.busy?'…':'🎙 Tocca per parlare'}</button><button class="i" data-hint aria-label="Suggerimento">💡</button><button class="i" data-ctxt aria-label="Scrivi">⌨️</button><button class="pill" data-cc style="flex:none;background:#2a3345;color:#6cb8ff;border-color:#2a3345;padding:12px 10px">CC</button></div>${C.cfm?`<div class="modal"><div><h2>Vuoi uscire?</h2><button class="btn" data-cont>Continua la chiamata</button>${C.uturns?`<button class="btn blue" data-cend>Concludi e vedi il riepilogo</button>`:''}<button class="ghost" data-exit>Esci senza salvare</button></div></div>`:''}</div>`}
+ if(C.step==='review'){return `<main style="padding-top:34px"><h1>Ripassa la tua conversazione</h1><div class="card or"><b style="color:#6a3fc2">💡 RIEPILOGO</b><div style="white-space:pre-wrap">${C.sum==null?'Preparo il riepilogo…':escH(C.sum)}</div></div><div style="display:flex;flex-direction:column">${C.turns.map(s=>`${s.ai?`<div class="bub">${escH(s.ai)}</div>`:''}<div class="bub me">${escH(s.me)}</div>${s.fix&&typeof s.fix==='object'?`<div class="fbk sg">✦ Meglio: <b>${escH(s.fix.correct)}</b>${s.fix.why?`<br>${escH(s.fix.why)}`:''}</div>`:`<div class="fbk ok">✓ Ottimo!</div>`}`).join('')}</div><div class="sp"></div><button class="btn blue ${C.sum==null?'off':''}" data-cnext>Continua</button></main>`}
+ if(C.step==='words')return `<main><div class="sp"></div><div class="big">🎸</div><h1 style="text-align:center;color:var(--yel)">${C.uturns} scambi in inglese</h1><div class="card"><b>Parole che ti mancavano</b><br>${C.words.length?C.words.map(w=>escH(w)).join('<br>')+'<br><span class="mut">→ aggiunte alle flashcard</span>':'<span class="mut">Nessuna: hai trovato tutte le parole da solo!</span>'}</div><div class="sp"></div><button class="btn blue" data-cnext>Ricevi XP +${15+C.pts}</button></main>`;
  if(C.step==='rate')return `<main style="padding-top:60px"><h1 style="text-align:center">Com’è andata la chiamata?</h1><div class="sp"></div>${['Troppo facile','Adatta al mio livello','Troppo difficile'].map((o,i)=>`<button class="opt ${C.r===i?'sel':''}" data-rate="${i}">${o}</button>`).join('')}<div class="sp"></div><button class="btn ${C.r!=null?'':'off'}" data-cnext>Continua</button></main>`;}
 // ---------- sfida
 function sfi(){const G=st.G,it=ASC[1];
@@ -362,8 +369,8 @@ function startNode(i){const n=st.nodes[i];go();
  draw()}
 function startG(){const pairs=ASC[1].pairs.concat([['good','buono'],['day','giorno']]);st.G=Object.assign(st.G,{step:'play',pairs,shuf:fish(pairs.map(p=>p[1])),done:[],a:null,fl:null,left:40,max:40});
  clearInterval(st.timer);st.timer=setInterval(()=>{const G=st.G;if(!G||G.step!=='play'){clearInterval(st.timer);return}G.left-=.5;const b=$('tbar');if(b)b.style.width=G.left/G.max*100+'%';const n=$('tnum');if(n)n.textContent=Math.ceil(G.left)+'s';if(G.left<=0){clearInterval(st.timer);G.step='end';G.win=false;draw()}},500);draw()}
-function markDone(i){if(i==null)return;const n=st.nodes[i],era=n.s==='done';n.s='done';const nx=st.nodes[i+1];const ch=[i];if(nx&&nx.s==='lock'){nx.s='now';ch.push(i+1)}
- attivita(era?5:({conv:15,sfi:30,scr:30}[n.k]||20),era?3:6);salvaNodi(ch)}
+function markDone(i,xo,mo){if(i==null)return;const n=st.nodes[i],era=n.s==='done';n.s='done';const nx=st.nodes[i+1];const ch=[i];if(nx&&nx.s==='lock'){nx.s='now';ch.push(i+1)}
+ attivita(xo!=null?xo:era?5:({conv:15,sfi:30,scr:30}[n.k]||20),mo!=null?mo:era?3:6);salvaNodi(ch)}
 
 // ====== rete: accesso e dati su Supabase (solo fetch, nessuna libreria) ======
 const SBU='https://mbqmvknaavpcipuonbry.supabase.co',SBK='sb_publishable_37zYXUG-du87bhq0BQ9JZg_bh9VwKym';
@@ -411,6 +418,113 @@ async function entra(){const em=($('em').value||'').trim(),pw=$('pw').value||'';
  catch(e){st.err='Nessuna connessione. Riprova.';draw()}}
 async function esci(){try{if(sess)await raw('/auth/v1/logout',{method:'POST'})}catch(e){}setSess(null);localStorage.removeItem('ai_coda');coda=[];
  st.prof={xp:0,giorni_di_fila:0,ultimo_giorno:null,obiettivo_minuti:15,nome:''};st.days={};st.nodes.forEach((n,i)=>n.s=i===0?'now':'lock');st.user='';st.email='';st.tab='home';st.screen='acc';draw()}
+// ====== conversazione vera con Gemini (la chiave sta sul server, funzione «gemini») ======
+const escH=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const SCEN=[
+ ['hotel','🛎️','Albergo','the receptionist of the Royal Hotel in London','give your name, say how many nights, ask what time breakfast is','dai il nome, di\' quante notti, chiedi l\'orario della colazione','la receptionist del Royal Hotel'],
+ ['bar','☕','Al bar','a barista in a London café','order a drink and something to eat, ask the price','ordina da bere e da mangiare, chiedi il prezzo','la barista di un caffè di Londra'],
+ ['train','🚆','Treno','a ticket office clerk at a UK train station','buy a return ticket to Oxford, ask the platform and the time','compra un andata e ritorno per Oxford, chiedi binario e orario','la bigliettaia di una stazione inglese'],
+ ['chem','💊','Farmacia','a pharmacist in a UK chemist shop','buy something for a small cut on your finger and ask how to use it','compra qualcosa per un taglio al dito e chiedi come usarlo','la farmacista di una farmacia inglese'],
+ ['doctor','🩺','Dal medico','a GP (family doctor) in the UK','explain you have a sore throat since 3 days and ask what to do','spiega che hai mal di gola da 3 giorni e chiedi cosa fare','la dottoressa di base'],
+ ['free','💬','Chiacchiera','a friendly English friend','talk about your day, your work and your hobbies','parla della tua giornata, del lavoro e degli hobby','una tua amica inglese']];
+const MOD0=['gemini-3.1-flash-lite','gemini-flash-lite-latest','gemini-3.5-flash-lite','gemini-flash-latest'];
+const TTSM='gemini-3.8-flash-lite-tts';
+const GOALT=8;
+let ac=null;
+const lsg=k=>{try{return localStorage.getItem(k)||''}catch(e){return ''}};
+const lss=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+const scenOf=C=>SCEN.find(x=>x[0]===C.sc)||SCEN[0];
+async function gem(model,body){
+ const r=await sb('/functions/v1/gemini',{method:'POST',body:{model,body}});
+ const j=await r.json().catch(()=>({}));
+ if(!r.ok){const e=new Error((j.error&&j.error.message)||('HTTP '+r.status));e.status=r.status;throw e}
+ return j}
+async function ask(body,C){
+ const good=lsg('ai_model'),list=good&&MOD0.includes(good)?[good,...MOD0.filter(x=>x!==good)]:MOD0;
+ let last;
+ for(const m of list){for(let k=0;k<(m===list[0]?2:1);k++){
+  try{if(C){C.st='Ci penso…';draw()}const j=await gem(m,body);lss('ai_model',m);return j}
+  catch(e){last=e;if(e.status===401||e.status===403||e.status===413)throw e;if(e.status!==503&&e.status!==429&&e.status!==500)break;await new Promise(r=>setTimeout(r,800))}}}
+ throw last}
+function sysP(C){const s=scenOf(C),lv=st.prof.livello||'A2';
+ return `You are Lily, ${s[3]}. You talk with ${st.user||'the user'}, an Italian adult learning English at CEFR level ${lv}. Stay in character, speak natural British English adapted to level ${lv}: short sentences, max 2 sentences per reply, always end with a question or prompt so the conversation continues. The user's goal: ${s[4]}.
+You receive the user's turn as audio (or text). Return ONLY JSON: {"heard": exact transcription of what the user said in English (keep their mistakes), "reply": your spoken reply in English, "it": Italian translation of your reply, "word": if the user used Italian words or asked how to say something (e.g. "come si dice", "how do you say"), give the English for them in the form "cerotto = plaster (UK) / band-aid (US)", several separated by "; ", otherwise an empty string, "fix": ONLY if the user made a real grammar or vocabulary mistake, an object {"said": the wrong words exactly as the user said them (only the wrong part, a few words), "correct": the same part corrected in English, "why": IN ITALIAN, 1-2 short simple sentences naming the mistake and the rule (e.g. "Con «yesterday» serve il passato (past simple). «Buy» è irregolare: il passato è «bought».")}; if there are several mistakes, focus on the most important one; otherwise an empty string. Never invent mistakes, never comment on names or accent; Italian words used because the user did not know the English word are NOT mistakes: they go in "word"}.
+The user may get stuck and mix Italian into English: understand them, never stop the scene, never lecture, reply in character in English as if they had said it in English (you may naturally use the English word in your reply).`}
+function wavB(pcm16,rate){const b=new ArrayBuffer(44+pcm16.byteLength),v=new DataView(b),w=(o,s)=>[...s].forEach((c,i)=>v.setUint8(o+i,c.charCodeAt(0)));w(0,'RIFF');v.setUint32(4,36+pcm16.byteLength,true);w(8,'WAVE');w(12,'fmt ');v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,rate,true);v.setUint32(28,rate*2,true);v.setUint16(32,2,true);v.setUint16(34,16,true);w(36,'data');v.setUint32(40,pcm16.byteLength,true);new Uint8Array(b,44).set(new Uint8Array(pcm16.buffer,pcm16.byteOffset,pcm16.byteLength));return b}
+const b64=buf=>{let s='',u=new Uint8Array(buf);for(let i=0;i<u.length;i+=0x8000)s+=String.fromCharCode.apply(null,u.subarray(i,i+0x8000));return btoa(s)};
+async function toWav16k(blob){
+ const ab=await blob.arrayBuffer();const dec=await new Promise((ok,ko)=>{const p=ac.decodeAudioData(ab,ok,ko);if(p&&p.then)p.then(ok,ko)});
+ const len=Math.ceil(dec.duration*16000),oc=new OfflineAudioContext(1,len,16000),src=oc.createBufferSource();src.buffer=dec;src.connect(oc.destination);src.start();
+ const out=(await oc.startRendering()).getChannelData(0),pcm=new Int16Array(out.length);for(let i=0;i<out.length;i++){const x=Math.max(-1,Math.min(1,out[i]));pcm[i]=x<0?x*0x8000:x*0x7fff}
+ return{data:b64(wavB(pcm,16000)),sec:dec.duration}}
+function playUrl(u){try{AU.pause();AU.src=u;AU.playbackRate=1;AU.play().catch(()=>{})}catch(e){}}
+async function speakC(C,t,fresh){
+ if(!t)return;
+ if(C.aurl&&!fresh){playUrl(C.aurl);return}
+ try{C.st='Preparo la voce…';draw();
+  const j=await gem(TTSM,{contents:[{parts:[{text:'Say in a warm, natural British accent: '+t}]}],generationConfig:{responseModalities:['AUDIO'],speechConfig:{voiceConfig:{prebuiltVoiceConfig:{voiceName:'Kore'}}}}});
+  const p=j.candidates[0].content.parts.find(x=>x.inlineData),bin=atob(p.inlineData.data),u=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);
+  const mt=p.inlineData.mimeType,rate=+((mt.match(/rate=(\d+)/)||[])[1]||24000),buf=/wav/i.test(mt)?u.buffer:wavB(new Int16Array(u.buffer),rate);
+  if(C.aurl)try{URL.revokeObjectURL(C.aurl)}catch(e){}
+  C.aurl=URL.createObjectURL(new Blob([buf],{type:'audio/wav'}));C.st='';playUrl(C.aurl)}
+ catch(e){C.st='Voce non disponibile: leggi il testo';say2(t,.92)}
+ draw()}
+async function turnC(part,label,isUser){
+ const C=st.C;C.busy=true;C.hintTxt='';C.fbk=null;if(isUser&&label)C.heard=label;draw();
+ const body={systemInstruction:{parts:[{text:sysP(C)}]},contents:[...C.hist,{role:'user',parts:[part]}],generationConfig:{responseMimeType:'application/json'}};
+ try{
+  const j=await ask(body,C);const txt=j.candidates[0].content.parts.map(p=>p.text||'').join('');let o;
+  try{o=JSON.parse(txt)}catch(e){o={heard:label||'',reply:txt,it:'',fix:''}}
+  C.cur={reply:o.reply||'',it:o.it||''};
+  if(isUser){const heard=o.heard||label||'';C.uturns++;C.heard=heard;
+   const tn={ai:C.prevAi||'',it:C.prevIt||'',me:heard,fix:o.fix||null};C.turns.push(tn);
+   if(o.fix&&typeof o.fix==='object'){C.pts+=1;C.fbk=['sg',o.fix];
+    if(sess)manda('/rest/v1/errori','POST',[{user_id:sess.user.id,tipo:'conversazione',frase:String(o.fix.said||''),correzione:String(o.fix.correct||''),spiegazione:String(o.fix.why||''),fonte:'conversazione'}],{Prefer:'return=minimal'});
+    sfx('no')}
+   else{C.pts+=2;C.fbk=['ok',null];sfx('ok')}
+   if(o.word){if(!C.words.includes(o.word))C.words.push(o.word);C.wnew=o.word}}
+  C.prevAi=C.cur.reply;C.prevIt=C.cur.it;
+  C.hist.push({role:'user',parts:[{text:(isUser?(o.heard||label):'')||'Hello'}]},{role:'model',parts:[{text:C.cur.reply}]});
+  C.busy=false;C.st='';draw();
+  await speakC(C,C.cur.reply,true)}
+ catch(e){C.busy=false;C.st=e.status===401?'Accesso scaduto: esci e rientra.':(e.message&&/chiave/i.test(e.message)?e.message:'Errore: '+(e.message||'riprova'));draw()}}
+function startConv(){const C=st.C;
+ Object.assign(C,{step:'talk',hist:[],turns:[],cur:{reply:'',it:''},uturns:0,pts:0,words:[],heard:'',fbk:null,hintTxt:'',st:'',busy:false,rec:false,t0:Date.now(),sum:null,aurl:null,prevAi:'',prevIt:''});
+ try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume()}catch(e){}
+ turnC({text:'(The conversation starts now. Greet me and open the scene. Put an empty string in "heard", "word" and "fix".)'},'',false)}
+async function micC(){const C=st.C;if(C.busy)return;
+ if(C.rec){try{C.mr.stop()}catch(e){}return}
+ try{C.stream=C.stream||await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true}})}catch(e){C.st='Microfono non permesso: '+e.message;draw();return}
+ try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume()}catch(e){}
+ try{AU.pause();speechSynthesis.cancel()}catch(e){}
+ C.chunks=[];C.mr=new MediaRecorder(C.stream);C.mr.ondataavailable=e=>e.data.size&&C.chunks.push(e.data);
+ C.mr.onstop=async()=>{C.rec=false;const blob=new Blob(C.chunks,{type:C.mr.mimeType});
+  try{C.st='Ascolto quello che hai detto…';draw();const w=await toWav16k(blob);if(w.sec<.4){C.st='Troppo corto, riprova';draw();return}
+   await turnC({inlineData:{mimeType:'audio/wav',data:w.data}},'',true)}
+  catch(e){C.st='Audio non leggibile: '+e.message;draw()}};
+ C.mr.start();C.rec=true;C.st='';sfx('tap');draw()}
+function sendTxt(){const C=st.C,el=document.getElementById('ctx');if(!el||C.busy)return;const t=el.value.trim();if(!t)return;el.value='';C.txtOpen=false;turnC({text:t},t,true)}
+async function helpC(){const C=st.C;if(C.busy||!C.hist.length)return;C.busy=true;C.st='Cerco qualche idea…';draw();
+ try{const j=await ask({systemInstruction:{parts:[{text:sysP(C)}]},contents:[...C.hist,{role:'user',parts:[{text:'(I am stuck. Do NOT continue the scene. Suggest exactly 2 short, different things I could say next, at my level. Return ONLY JSON: {"options":[{"en":"...","it":"Italian translation"},{"en":"...","it":"..."}]})'}]}],generationConfig:{responseMimeType:'application/json'}},C);
+  const o=JSON.parse(j.candidates[0].content.parts.map(p=>p.text||'').join(''));
+  C.hintTxt=(o.options||[]).map(x=>`• <b>${escH(x.en)}</b><br><small style="opacity:.75">${escH(x.it)}</small>`).join('<br>');C.st=''}
+ catch(e){C.st='Errore: '+(e.message||'riprova')}
+ C.busy=false;draw()}
+function stopConv(){const C=st.C;if(!C)return;try{if(C.mr&&C.rec)C.mr.stop()}catch(e){}C.rec=false;try{if(C.stream)C.stream.getTracks().forEach(t=>t.stop())}catch(e){}C.stream=null;try{AU.pause()}catch(e){}}
+async function endConv(){const C=st.C;stopConv();C.cfm=false;
+ if(!C.uturns){st.screen=null;return}
+ C.step='review';C.sum=null;draw();
+ try{const j=await ask({contents:[{role:'user',parts:[{text:'Questa è una conversazione di pratica di inglese. Il ruolo "STUDENTE" è lo studente italiano. Scrivi in italiano, breve: 1) cosa ha fatto bene, 2) i 3 errori più importanti: per ognuno cosa ha detto, la frase corretta e in una riga la regola (perché è sbagliato), 3) 3 frasi utili da ripassare. Se lo studente ha usato spesso l\'italiano, consiglia con gentilezza la prossima volta di provare a descrivere la cosa con parole semplici (es. "the thing you use for…"). Testo semplice, senza markdown.\n\n'+C.hist.filter(h=>h.parts[0].text!=='Hello').map(h=>(h.role==='user'?'STUDENTE: ':'IA: ')+h.parts[0].text).join('\n')}]}]});
+  C.sum=j.candidates[0].content.parts.map(p=>p.text||'').join('')}
+ catch(e){C.sum='Riepilogo non disponibile ora.'}
+ if(st.screen==='conv')draw()}
+function saveConv(){const C=st.C;const mins=Math.max(1,Math.round((Date.now()-C.t0)/60000));
+ if(sess){
+  manda('/rest/v1/conversazioni','POST',[{user_id:sess.user.id,scena:scenOf(C)[0],riepilogo:{turni:C.uturns,punti:C.pts,minuti:mins,parole:C.words,valutazione:C.r,testo:C.sum||''}}],{Prefer:'return=minimal'});
+  const rows=[];C.words.forEach(w=>String(w).split(';').forEach(p=>{const m=p.split('=');if(m.length<2)return;const it=m[0].trim(),en=m.slice(1).join('=').split('/')[0].trim();if(it&&en)rows.push({user_id:sess.user.id,parola:en,traduzione:it,fonte:'conversazione'})}));
+  if(rows.length)manda('/rest/v1/parole?on_conflict=user_id,parola','POST',rows,{Prefer:'resolution=ignore-duplicates,return=minimal'})}
+ const xp=15+C.pts;
+ if(C.i!=null)markDone(C.i,xp,mins);else attivita(xp,mins)}
 document.addEventListener('click',e=>{const b=e.target.closest('button,select');if(!b)return;const d=b.dataset;
  if(b.tagName==='SELECT')return;
  if(d.login!==undefined){entra();return}
@@ -442,18 +556,22 @@ document.addEventListener('click',e=>{const b=e.target.closest('button,select');
  else if(d.fin!==undefined){sfx('xp');st.L.fin++}
  else if(d.x!==undefined){if(st.screen==='conv')st.C.cfm=true;else st.cfm=true}
  else if(d.cont!==undefined){st.cfm=false;if(st.C)st.C.cfm=false}
- else if(d.exit!==undefined){st.cfm=false;st.screen=null;clearInterval(st.timer);if(st.C)st.C.cfm=false}
+ else if(d.exit!==undefined){stopConv();st.cfm=false;st.screen=null;clearInterval(st.timer);if(st.C)st.C.cfm=false}
  else if(d.go==='home'){st.screen=null;st.tab='perc'}
  else if(d.go==='accesso'){st.screen='acc'}
  else if(d.user2){st.user=d.user2;st.screen=null;st.tab='home';sfx('pop')}
  // conversazione
- else if(d.cstart!==undefined){sfx('pop');st.C.step='talk';st.C.t=0;say(SCENE[0].ai)}
- else if(d.talk!==undefined){const C=st.C;if(C.rec)return;sfx('tap');C.rec=true;C.hint=false;draw();setTimeout(()=>{sfx('pop');C.rec=false;if(C.t>=SCENE.length-1){C.step='review'}else{C.t++;C.ext=!!SCENE[C.t-1].ext;if(!C.ext)say(SCENE[C.t].ai)}draw()},1200);return}
- else if(d.ext!==undefined){const C=st.C;C.ext=false;if(d.ext==='0'){C.t=SCENE.length-1}say(SCENE[C.t].ai)}
- else if(d.hint!==undefined){st.C.hint=!st.C.hint}
+ else if(d.csc!==undefined){st.C.sc=d.csc;sfx('tap')}
+ else if(d.cstart!==undefined){sfx('pop');startConv();return}
+ else if(d.talk!==undefined){micC();return}
+ else if(d.rep!==undefined){const C=st.C;if(C.aurl)playUrl(C.aurl);else speakC(C,C.cur&&C.cur.reply,true);return}
+ else if(d.hint!==undefined){helpC();return}
  else if(d.cc!==undefined){st.C.cc=!st.C.cc}
- else if(d.rep!==undefined){say(SCENE[st.C.t].ai);return}
- else if(d.cnext!==undefined){const C=st.C;sfx(C.step==='words'?'xp':'pop');if(C.step==='review')C.step='words';else if(C.step==='words')C.step='rate';else{markDone(C.i);st.screen=null}}
+ else if(d.ctxt!==undefined){st.C.txtOpen=!st.C.txtOpen}
+ else if(d.csend!==undefined){sendTxt();return}
+ else if(d.cgo!==undefined){st.C.goalOff=true}
+ else if(d.cend!==undefined){endConv();return}
+ else if(d.cnext!==undefined){const C=st.C;sfx(C.step==='words'?'xp':'pop');if(C.step==='review')C.step='words';else if(C.step==='words')C.step='rate';else{saveConv();st.screen=null}}
  else if(d.rate!==undefined){st.C.r=+d.rate}
  // sfida
  else if(d.gstart!==undefined){sfx('pop');startG();return}
@@ -467,7 +585,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button,select');
  else return;
  draw()});
 document.addEventListener('input',e=>{if(e.target.id==='dett'){st.txt=e.target.value;const b=document.querySelector('[data-check]');if(b)b.classList.toggle('off',!(st.txt.trim()))}});
-document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target&&(e.target.id==='pw'||e.target.id==='em'))entra()});
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target&&(e.target.id==='pw'||e.target.id==='em'))entra();else if(e.key==='Enter'&&e.target&&e.target.id==='ctx')sendTxt()});
 document.addEventListener('change',e=>{if(e.target.dataset&&e.target.dataset.user!==undefined){st.user=e.target.value}});
 draw();
 avvia();
