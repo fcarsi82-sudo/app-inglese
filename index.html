@@ -166,7 +166,14 @@ document.addEventListener('pointerdown',unlock,{once:true});document.addEventLis
 const say=(t,r=.9)=>{try{if(!t)return;window.__said[nkey(t)]=String(t).replace(/<[^>]*>/g,'');
  const f=(window.AUDIO_MAP||{})[nkey(t)];
  if(f){try{speechSynthesis.cancel()}catch(e){}AU.pause();AU.src='audio/'+f;AU.playbackRate=r<.8?.7:1;AU.play().catch(()=>say2(t,r));return}
- say2(t,r)}catch(e){}};
+ if(typeof sess!=='undefined'&&sess&&typeof gem==='function'&&navigator.onLine!==false)sayTTS(t,r);else say2(t,r)}catch(e){}};
+const TTSC={};
+async function sayTTS(t,r){const k=nkey(t);try{let u=TTSC[k];
+ if(!u){const j=await gem(TTSM,{contents:[{parts:[{text:String(t).replace(/<[^>]*>/g,'')}]}],generationConfig:{responseModalities:['AUDIO'],speechConfig:{languageCode:'en-GB',voiceConfig:{prebuiltVoiceConfig:{voiceName:'Kore'}}}}});
+  const p=j.candidates[0].content.parts.find(x=>x.inlineData),bin=atob(p.inlineData.data),a=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)a[i]=bin.charCodeAt(i);
+  const mt=p.inlineData.mimeType,rate=+((mt.match(/rate=(\d+)/)||[])[1]||24000),buf=/wav/i.test(mt)?a.buffer:wavB(new Int16Array(a.buffer),rate);
+  u=TTSC[k]=URL.createObjectURL(new Blob([buf],{type:'audio/wav'}))}
+ AU.pause();AU.src=u;AU.playbackRate=r<.8?.7:1;await AU.play()}catch(e){say2(t,r)}}
 const say2=(t,r=.9)=>{try{if(!t)return;const S=window.speechSynthesis;if(!S){return}const u=new SpeechSynthesisUtterance(String(t).replace(/<[^>]*>/g,''));const vs=S.getVoices();const v=vs.find(x=>x.lang==='en-GB')||vs.find(x=>/^en[-_]/i.test(x.lang))||null;if(v){u.voice=v;u.lang=v.lang}else u.lang='en-GB';u.rate=r;S.cancel();S.resume&&S.resume();S.speak(u)}catch(e){}};
 try{speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>speechSynthesis.getVoices()}catch(e){}
 let lastAu='';
@@ -508,7 +515,7 @@ function wavB(pcm16,rate){const b=new ArrayBuffer(44+pcm16.byteLength),v=new Dat
 const b64=buf=>{let s='',u=new Uint8Array(buf);for(let i=0;i<u.length;i+=0x8000)s+=String.fromCharCode.apply(null,u.subarray(i,i+0x8000));return btoa(s)};
 async function toWav16k(blob){
  const ab=await blob.arrayBuffer();const dec=await new Promise((ok,ko)=>{const p=ac.decodeAudioData(ab,ok,ko);if(p&&p.then)p.then(ok,ko)});
- const len=Math.ceil(dec.duration*16000),oc=new OfflineAudioContext(1,len,16000),src=oc.createBufferSource();src.buffer=dec;src.connect(oc.destination);src.start();
+ const len=Math.ceil(dec.duration*16000),oc=new (window.OfflineAudioContext||window.webkitOfflineAudioContext)(1,len,16000),src=oc.createBufferSource();src.buffer=dec;src.connect(oc.destination);src.start();
  const out=(await oc.startRendering()).getChannelData(0),pcm=new Int16Array(out.length);for(let i=0;i<out.length;i++){const x=Math.max(-1,Math.min(1,out[i]));pcm[i]=x<0?x*0x8000:x*0x7fff}
  return{data:b64(wavB(pcm,16000)),sec:dec.duration}}
 function playUrl(u){try{AU.pause();AU.src=u;AU.playbackRate=1;AU.play().catch(()=>{})}catch(e){}}
@@ -551,8 +558,8 @@ async function micC(){const C=st.C;if(C.busy)return;
  try{C.stream=C.stream||await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true}})}catch(e){C.st='Microfono non permesso: '+e.message;draw();return}
  try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume()}catch(e){}
  try{AU.pause();speechSynthesis.cancel()}catch(e){}
- C.chunks=[];C.mr=new MediaRecorder(C.stream);C.mr.ondataavailable=e=>e.data.size&&C.chunks.push(e.data);
- C.mr.onstop=async()=>{C.rec=false;const blob=new Blob(C.chunks,{type:C.mr.mimeType});
+ C.chunks=[];{const MT=['audio/mp4','audio/webm;codecs=opus','audio/webm','audio/ogg'].find(m=>window.MediaRecorder&&MediaRecorder.isTypeSupported&&MediaRecorder.isTypeSupported(m));C.mr=MT?new MediaRecorder(C.stream,{mimeType:MT}):new MediaRecorder(C.stream)}C.mr.ondataavailable=e=>e.data.size&&C.chunks.push(e.data);
+ C.mr.onstop=async()=>{C.rec=false;const blob=new Blob(C.chunks,{type:C.mr.mimeType||'audio/mp4'});
   try{C.st='Ascolto quello che hai detto…';draw();const w=await toWav16k(blob);if(w.sec<.4){C.st='Troppo corto, riprova';draw();return}
    await turnC({inlineData:{mimeType:'audio/wav',data:w.data}},'',true)}
   catch(e){C.st='Audio non leggibile: '+e.message;draw()}};
