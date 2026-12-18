@@ -2,6 +2,9 @@
 // Formati: stessi dell'app (scelta, tessere, ascolta, coppie, vf, pron, podcast, pronpar, dettato, errore, gruppi).
 window.U1={
 titolo:'Al bar, acquisti, albergo',
+numero:1,
+nodi:[['lez','Al bar e al ristorante'],['lez','Fare acquisti'],['conv','Videochiamata: al bar'],['lez','Check-in in albergo'],['asc','Ascolto: in albergo'],['sfi','Sfida: le coppie pazze'],['conv','Videochiamata: in albergo'],['rip','Ripasso dell\'unità'],['scr','Scrigno'],['fin','Livello finale']],
+conv:{2:'bar',6:'hotel'},
 // ---- Lezione 1: Al bar e al ristorante
 lez0:[
  {t:'scelta',q:'Al bar: come chiedi un caffè in modo gentile?',o:['Give me a coffee.','Could I have a coffee, please?','I want coffee.'],a:1,mean:'Potrei avere un caffè, per favore?',why:'«Could I have…?» è il modo cortese di chiedere. «Give me» e «I want» suonano maleducati.'},

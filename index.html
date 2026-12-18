@@ -175,10 +175,11 @@ const autoAudio=()=>{if(st.screen!=='lez'||st.ck||!st.L||st.L.fin>=0)return;cons
 const ES='<span class="es">ESEMPIO</span>';
 // ---------- dati di ESEMPIO
 const IC={lez:'⭐',conv:'🎥',rip:'🔁',asc:'🎧',sfi:'🧩',scr:'🎁',fin:'🏆'};
-const NODES=[
- ['lez','Al bar e al ristorante','done'],['lez','Fare acquisti','done'],['conv','Videochiamata: al bar','done'],
- ['lez','Check-in in albergo','now'],['asc','Ascolto: in albergo','lock'],['sfi','Sfida: le coppie pazze','lock'],
- ['conv','Videochiamata: in albergo','lock'],['rip','Ripasso del capitolo','lock'],['scr','Scrigno','lock'],['fin','Livello finale','lock']];
+const UNITS=()=>[window.U1,window.U2].filter(Boolean);
+const NODES=UNITS().flatMap(U=>U.nodi.map(n=>[n[0],n[1],'lock']));
+UNITS().forEach((U,ui)=>['lez0','lez1','lez3','asc4'].forEach(k=>(U[k]||[]).forEach((it,i)=>{it._k='u'+(ui+1)+'.'+k+':'+i})));
+const unitOf=i=>UNITS()[Math.floor((i==null?0:i)/10)]||UNITS()[0];
+function findItem(k){const m=/^u(\d+)\.(\w+):(\d+)$/.exec(k||'');if(!m)return null;const U=UNITS()[+m[1]-1];return U&&U[m[2]]?U[m[2]][+m[3]]:null}
 const POS=[50,34,22,34,50,66,78,66,50,34];
 const DECO={1:['🧑‍💼','l'],3:['🐻','r'],6:['🦊','l'],8:['🎒','r']};
 const LEZ=[
@@ -222,7 +223,7 @@ const SCENE=[
  {ai:'Breakfast is from seven to ten. Is that okay?',it:'La colazione è dalle sette alle dieci. Va bene?',me:'Yes, perfect. Where is the lift?',fb:['ok','Ottimo: hai chiesto «Where is the lift?».'],ext:true},
  {ai:'The lift is on your left. Enjoy your stay!',it:'L’ascensore è a sinistra. Buon soggiorno!',me:null}];
 // ---------- stato
-let st={tab:'home',pop:null,L:null,C:null,G:null,screen:'boot',user:'',email:'',prof:{xp:0,giorni_di_fila:0,ultimo_giorno:null,obiettivo_minuti:15,nome:''},days:{},err:'',nodes:NODES.map((n,i)=>({k:n[0],t:n[1],s:i===0?'now':'lock'})),w:0,flip:false,cfm:false,timer:null};
+let st={tab:'home',pop:null,L:null,C:null,G:null,screen:'boot',user:'',email:'',prof:{xp:0,giorni_di_fila:0,ultimo_giorno:null,obiettivo_minuti:15,nome:''},days:{},errs:[],pdb:{},err:'',nodes:NODES.map((n,i)=>({k:n[0],t:n[1],s:i===0?'now':'lock'})),w:0,flip:false,cfm:false,timer:null};
 const fish=a=>a.slice().sort((x,y)=>(x.length*7+x.charCodeAt(0))%5-(y.length*7+y.charCodeAt(0))%5);
 // ---------- tab
 const AV=()=>st.user==='Claudia'?'👱‍♀️':'🧔';
@@ -232,31 +233,32 @@ const minOggi=()=>st.days[oggi()]||0;
 const hdr=()=>`<div class="hdr"><span>🇬🇧 A2</span><span>⚡ ${st.prof.xp}</span><span>🔥 ${st.prof.giorni_di_fila}</span><span>${AV()}</span></div>`;
 function tabPerc(){
  let rows='';
- st.nodes.forEach((n,i)=>{const x=POS[i%POS.length],d=DECO[i];
+ st.nodes.forEach((n,i)=>{const x=POS[i%POS.length],d=DECO[i%10];
+  if(i>0&&i%10===0)rows+=`<div class="sep">UNITÀ ${i/10+1} · ${unitOf(i).titolo}</div>`;
   const cls=n.s==='done'?'done':n.s==='now'?'now':'lock';
   rows+=`<div class="row">${d?`<span class="deco" style="${d[1]==='l'?'left':'right'}:${d[1]==='l'?(x<40?72:12):(x>60?72:12)}%">${d[0]}</span>`:''}<button class="node ${cls}" style="left:${x}%" data-node="${i}" aria-label="${n.t}">${n.s==='lock'?'🔒':n.s==='done'&&n.k==='lez'?'✓':IC[n.k]}${n.s==='now'?'<span class="start">INIZIA</span>':''}</button></div>`;
   if(st.pop===i){const nn=n;rows+=`<div class="pop" style="--ax:${x}%;margin-top:-6px"><h3>${nn.t}</h3><p>${{lez:'Lezione · 10 esercizi',conv:'Videochiamata a voce con un personaggio',rip:'Ripassa gli errori e le parole deboli',asc:'Ascolto: podcast, coppie, vero/falso',sfi:'Batti il tempo e guadagna fino a 60 XP',scr:'Premio del capitolo',fin:'Dimostra le tue competenze'}[nn.k]}</p>${nn.s==='done'?`<button class="pbtn" data-start="${i}">Ripassa +5 XP</button>`:`<button class="pbtn" data-start="${i}">Inizia +${nn.k==='conv'?15:20} XP</button>`}</div><div style="height:130px"></div>`}
-  if(i===st.nodes.length-1)rows+=`<div class="sep">UNITÀ 2 · IN ARRIVO</div>`;
+  if(i===st.nodes.length-1)rows+=`<div class="sep">UNITÀ ${st.nodes.length/10+1} · IN ARRIVO</div>`;
  });
- return `${hdr()}<div class="scroll" id="sc"><div class="ban"><div><small>SEZIONE 1 · UNITÀ 1</small><b>${window.U1?window.U1.titolo:'Unità 1'}</b></div><i>📖</i></div><div class="path">${rows}</div></div>`;}
+ return `${hdr()}<div class="scroll" id="sc"><div class="ban"><div><small>SEZIONE 1 · UNITÀ ${Math.floor(Math.max(0,st.nodes.findIndex(n=>n.s==='now'))/10)+1}</small><b>${unitOf(Math.max(0,st.nodes.findIndex(n=>n.s==='now'))).titolo}</b></div><i>📖</i></div><div class="path">${rows}</div></div>`;}
 function tabHome(){const ni=st.nodes.findIndex(n=>n.s==='now'),n=st.nodes[ni>=0?ni:0];
  return `${hdr()}<div class="scroll"><div style="padding:0 16px 14px"><h1>Ciao ${st.user}! 👋</h1><div class="mut">${(d=>d.charAt(0).toUpperCase()+d.slice(1))(new Date().toLocaleDateString('it-IT',{weekday:'long',day:'numeric',month:'long'}))}</div>
  <div class="scene" style="margin-top:10px"><div class="char">${AV()}</div><div class="say">Pronto per l’inglese di oggi? Bastano ${st.prof.obiettivo_minuti} minuti.<small>Obiettivo di oggi: ${minOggi()} su ${st.prof.obiettivo_minuti} minuti</small></div></div>
- <div class="card or"><div class="mut" style="color:#7a5a38;font-weight:800">CONTINUA DA DOVE ERI</div><h3>${n.t}</h3><div class="mut" style="color:#7a5a38">Unità 1 · ${window.U1?window.U1.titolo:''}</div><button class="btn or" data-startnow>▶ Continua · +20 XP</button><button class="ghost" data-tab="perc">Apri il percorso</button></div>
+ <div class="card or"><div class="mut" style="color:#7a5a38;font-weight:800">CONTINUA DA DOVE ERI</div><h3>${n.t}</h3><div class="mut" style="color:#7a5a38">Unità ${Math.floor((ni>=0?ni:0)/10)+1} · ${unitOf(ni>=0?ni:0).titolo}</div><button class="btn or" data-startnow>▶ Continua · +20 XP</button><button class="ghost" data-tab="perc">Apri il percorso</button></div>
  <div class="card"><div style="display:flex;justify-content:space-between;align-items:center"><b>🔥 ${st.prof.giorni_di_fila} ${st.prof.giorni_di_fila===1?'giorno':'giorni'} di fila</b><span class="mut">${minOggi()>0?'oggi: fatto ✓':'oggi: ancora da fare'}</span></div><div class="wk">${[6,5,4,3,2,1,0].map(k=>{const d=new Date();d.setDate(d.getDate()-k);const key=d.toLocaleDateString('sv'),on=(st.days[key]||0)>0;return `<div>${'DLMMGVS'[d.getDay()]}<i class="${on?'on':''}">${on?'✓':''}</i></div>`}).join('')}</div><div class="meter"><i style="width:${Math.min(100,Math.round(minOggi()/st.prof.obiettivo_minuti*100))}%"></i></div><div class="mut" style="margin-top:4px">${minOggi()} / ${st.prof.obiettivo_minuti} minuti</div></div>
  <h3 style="margin:8px 0">Missioni di oggi</h3>
  <div class="card"><b>Fai una lezione</b><div class="meter" style="margin:6px 0"><i style="width:0%"></i></div><span class="mut">0/1 · premio 🎁</span></div>
  <div class="card"><b>Fai una conversazione a voce</b><div class="meter" style="margin:6px 0"><i style="width:0%"></i></div><span class="mut">0/1 · premio 🎁</span></div>
  <button class="ghost" data-tab="mis">Vedi tutte le missioni</button>
  <h3 style="margin:8px 0">Per te oggi</h3>
- <button class="card" data-k="rip"><b>🎯 Ripasso mirato</b> <span class="es">+20 XP</span><div class="mut">Rinforza le aree più deboli: passato irregolare, preposizioni</div></button>
+ <button class="card" data-k="rip"><b>🎯 Ripasso mirato</b> <span class="es">+20 XP</span><div class="mut">${st.errs.length?st.errs.length+' errori da rivedere':'Rinforza ciò che hai già visto'}</div></button>
  <button class="card" data-k="conv"><b>🎥 Videochiamata con Lily</b> <span class="es">+15 XP</span><div class="mut">Parla a voce: check-in in albergo</div></button>
  <button class="card" data-k="parole"><b>🃏 Parole da ripassare</b> <span class="es">14 schede</span><div class="mut">Comprese quelle che ti mancavano nelle conversazioni</div></button>
  <button class="card" data-k="test"><b>📝 Test di livello</b><div class="mut">Non l’hai ancora fatto: ci vogliono 5 minuti</div></button></div></div>`;}
-function tabRip(){return `${hdr()}<div class="scroll"><div style="padding:0 16px 10px"><h1>Ripasso</h1><div class="card or"><h3>🎯 Ripasso mirato</h3><div class="mut" style="color:#7a5a38">Rinforza le aree più deboli ${ES}</div><button class="btn or" data-k="rip">Inizia +20 XP</button></div>
+function tabRip(){return `${hdr()}<div class="scroll"><div style="padding:0 16px 10px"><h1>Ripasso</h1><div class="card or"><h3>🎯 Ripasso mirato</h3><div class="mut" style="color:#7a5a38">${st.errs.length?st.errs.length+' errori da rivedere, mischiati ad altri esercizi':'Nessun errore da rivedere: ripassi gli esercizi delle lezioni'}</div><button class="btn or" data-k="rip">Inizia +20 XP</button></div>
  <h3 style="margin:6px 0">Conversazione</h3><button class="card" data-k="conv"><b>🎥 Videochiamata</b> <span class="es">NOVITÀ</span><div class="mut">Parla a voce con un personaggio</div></button>
  <h3 style="margin:6px 0">Ripasso delle competenze</h3>
- <button class="card" data-k="rip"><b>🔁 Errori</b> <span class="es">30+</span></button><button class="card" data-k="parole"><b>🃏 Parole</b> <span class="es">30+</span><div class="mut">Flashcard a intervalli, anche le «parole che ti mancavano»</div></button><button class="card" data-k="asc"><b>🎧 Ascolto</b></button></div></div>`;}
+ <button class="card" data-k="rip"><b>🔁 Errori</b> <span class="es">${st.errs.length}</span></button><button class="card" data-k="parole"><b>🃏 Parole</b> <span class="es">30+</span><div class="mut">Flashcard a intervalli, anche le «parole che ti mancavano»</div></button><button class="card" data-k="asc"><b>🎧 Ascolto</b></button></div></div>`;}
 function tabMis(){return `${hdr()}<div class="scroll"><div style="padding:0 16px 10px"><button class="ghost" style="text-align:left;padding-left:0" data-tab="home">← Torna alla Home</button><h1>Missioni</h1><div class="mut">Completa le missioni per guadagnare premi ${ES}</div>
  <h3 style="margin:14px 0 6px">MISSIONE GIORNALIERA</h3><div class="card"><b>Fai una lezione</b><div class="meter" style="margin:6px 0"><i style="width:0%"></i></div><span class="mut">0/1 · premio: 🎁</span></div>
  <div class="card"><b>Fai una conversazione a voce</b><div class="meter" style="margin:6px 0"><i style="width:0%"></i></div><span class="mut">0/1 · premio: 🎁</span></div>
@@ -280,13 +282,22 @@ function tabAltro(){return `${hdr()}<div class="scroll"><div style="padding:0 16
 const TABS=[['home','Home','🏠',tabHome],['perc','Percorso','🗺️',tabPerc],['rip','Ripasso','🎯',tabRip],['prog','Progressi','📊',tabProg],['altro','Altro','⚙️',tabAltro],['mis','Missioni','📦',tabMis]];
 // ---------- lezione
 const shuf=a=>{const b=[...a];for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b};
-const U1pool=n=>{const U=window.U1;const all=[...U.lez0,...U.lez1,...U.lez3].filter(x=>x.t!=='pron'&&x.t!=='coppie'&&x.t!=='gruppi');return shuf(all).slice(0,n)};
+const poolOf=(units)=>units.flatMap(U=>[...(U.lez0||[]),...(U.lez1||[]),...(U.lez3||[])]).filter(x=>x.t!=='pron'&&x.t!=='coppie'&&x.t!=='gruppi');
+const sbloccate=()=>UNITS().filter((U,ui)=>st.nodes[ui*10]&&st.nodes[ui*10].s!=='lock');
+const convItem=e=>{const o=shuf([e.correzione,e.frase]);return{t:'scelta',q:'Quale forma è giusta?',fr:'Dalle tue conversazioni',o,a:o.indexOf(e.correzione),mean:e.correzione,why:e.spiegazione||'',_eid:e.id}};
+function ripItems(U,n){const out=[],seen=new Set();
+ st.errs.filter(e=>/^u\d+\./.test(e.tipo)).forEach(e=>{const it=findItem(e.tipo);if(it&&!seen.has(e.tipo)&&out.length<6){seen.add(e.tipo);out.push(it)}});
+ let c=0;st.errs.filter(e=>e.tipo==='conversazione'&&e.frase&&e.correzione&&e.frase!==e.correzione).forEach(e=>{if(c<4){c++;out.push(convItem(e))}});
+ const nErr=out.length;
+ const ids=new Set(out.map(x=>x._k).filter(Boolean));
+ shuf(poolOf(U?[U]:sbloccate().length?sbloccate():UNITS().slice(0,1))).forEach(it=>{if(out.length<n&&!ids.has(it._k)){ids.add(it._k);out.push(it)}});
+ return{items:shuf(out).slice(0,n),nErr}}
 function startL(kind,idx){
- const U=window.U1;let items=null;
- if(U&&kind==='lez'&&idx!=null)items=U['lez'+idx];
- else if(U&&kind==='asc'&&idx!=null)items=U['asc'+idx];
- else if(U&&(kind==='rip'||kind==='fin'))items=U1pool(10);
- if(!items)items=kind==='lez2'?LEZ2:kind==='test'?TEST:kind==='asc'?ASC:kind==='rip'?[LEZ[7],LEZ[9],LEZ[1],LEZ[2]]:LEZ;
+ const U=idx!=null?unitOf(idx):null,j=idx!=null?idx%10:null;let items=null;
+ if(U&&kind==='lez')items=U['lez'+j];
+ else if(U&&kind==='asc')items=U['asc'+j];
+ else if(kind==='rip'||kind==='fin')items=ripItems(U,10).items;
+ if(!items)items=kind==='lez2'?LEZ2:kind==='test'?TEST:kind==='asc'?ASC:LEZ;
  st.L={kind,idx,items,i:0,combo:0,max:0,err:0,fin:-1,xp:0};resetItem();st.screen='lez';}
 function resetItem(){Object.assign(st,{txt:'',pp:0,sel:null,ord:[],ck:false,right:false,heard:false,vf:null,m:{a:null,done:[],flash:null},shuf:null,play:false});}
 function cur(){return st.L.items[st.L.i]}
@@ -298,13 +309,19 @@ function ready(){const it=cur();
  if(it.t==='vf')return st.vf!==null;
  if(it.t==='pron')return st.heard;
  if(it.t==='coppies')return true;return false;}
+function noteErr(it){if(!it||!it._k||!sess||st.errs.some(e=>e.tipo===it._k))return;
+ const e={tipo:it._k,frase:String(it.fr||it.au||it.it||it.q||'').slice(0,200),correzione:String(it.mean||''),spiegazione:String(it.why||''),fonte:'lezione'};st.errs.unshift(e);
+ manda('/rest/v1/errori','POST',[Object.assign({user_id:sess.user.id},e)],{Prefer:'return=minimal'})}
+function risolviErr(it){if(!it||!sess)return;
+ if(it._k&&st.errs.some(e=>e.tipo===it._k)){st.errs=st.errs.filter(e=>e.tipo!==it._k);manda('/rest/v1/errori?user_id=eq.'+sess.user.id+'&tipo=eq.'+encodeURIComponent(it._k),'DELETE',undefined,{Prefer:'return=minimal'})}
+ else if(it._eid){st.errs=st.errs.filter(e=>e.id!==it._eid);manda('/rest/v1/errori?id=eq.'+it._eid,'DELETE',undefined,{Prefer:'return=minimal'})}}
 function check(){const it=cur();let r=false;
  const nm=s=>(s||'').toLowerCase().replace(/[^a-z0-9 ]/g,'').replace(/\s+/g,' ').trim();
  if(it.t==='scelta'||it.t==='podcast'||it.t==='errore')r=st.sel===it.a;
  else if(it.t==='dettato')r=nm(st.txt)===nm(it.au);
  else if(it.t==='tessere'||it.t==='ascolta')r=st.ord.join(' ')===it.sol.join(' ');
  else if(it.t==='vf')r=st.vf===it.a;else if(it.t==='pron')r=true;
- st.ck=true;st.right=r;sfx(r?(st.L.combo>=2&&(st.L.combo+1)%3===0?'combo':'ok'):'no');{const sp=it.sol&&it.t!=='ascolta'?it.sol.join(' '):it.t==='errore'?it.fix:it.t==='scelta'&&it.q.indexOf('Rispondi')===0?it.o[it.a]:it.t==='scelta'&&it.fr&&it.q.indexOf('Completa')===0?it.fr.replace('___',it.o[it.a]):'';if(sp)setTimeout(()=>say(sp),450)}if(r){st.L.combo++;st.L.max=Math.max(st.L.max,st.L.combo);st.L.xp+=2}else{st.L.combo=0;st.L.err++}}
+ st.ck=true;st.right=r;sfx(r?(st.L.combo>=2&&(st.L.combo+1)%3===0?'combo':'ok'):'no');{const sp=it.sol&&it.t!=='ascolta'?it.sol.join(' '):it.t==='errore'?it.fix:it.t==='scelta'&&it.q.indexOf('Rispondi')===0?it.o[it.a]:it.t==='scelta'&&it.fr&&it.q.indexOf('Completa')===0?it.fr.replace('___',it.o[it.a]):'';if(sp)setTimeout(()=>say(sp),450)}if(r){st.L.combo++;st.L.max=Math.max(st.L.max,st.L.combo);st.L.xp+=2;if(st.L.kind==='rip')risolviErr(it)}else{st.L.combo=0;st.L.err++;if(st.L.kind!=='test'&&st.L.kind!=='rip'&&st.L.kind!=='fin')noteErr(it)}}
 function bodyItem(){const it=cur();let h=`<h2>${it.q}</h2>`;
  if(it.t==='dettato'){h+=`<div style="display:flex;gap:8px"><button class="snd" data-say="${it.au}">🔊 <span class="wave">ılıılıılı</span></button><button class="snd" data-slow="${it.au}">🐢</button></div><textarea id="dett" rows="3" ${st.ck?'disabled':''} placeholder="Scrivi qui in inglese…" style="width:100%;font:inherit;font-size:18px;padding:12px;border:2px solid var(--line);border-radius:16px;margin-top:6px">${st.txt||''}</textarea>`}
  else if(it.t==='errore'){h+=`<div class="card" style="font-size:20px;font-weight:700;line-height:2">${it.par.map((w,i)=>`<button class="chip ${st.ck?(i===it.a?'':''):''}" style="${st.sel===i?'border-color:var(--blue);background:#eaf2ff':''}${st.ck&&i===it.a?';background:var(--no);border-color:var(--nob)':''}" data-sel="${i}">${w}</button>`).join('')}</div><p class="mut">Tocca la parola che non va.</p>`}
@@ -373,9 +390,9 @@ function draw(){let h;const s=st.screen;if(s!=='lez')lastAu='';else autoAudio();
 function go(){st.pop=null}
 function startNode(i){const n=st.nodes[i];go();
  if(n.k==='lez'){startL('lez',i)}else if(n.k==='fin'){startL('fin',i)}else if(n.k==='rip'){startL('rip',i)}else if(n.k==='asc'){startL('asc',i)}
- else if(n.k==='conv'){st.C={step:'call',t:0,i,sc:i===2?'bar':'hotel'};st.screen='conv'}else if(n.k==='sfi'){st.G={step:'intro',i};st.screen='sfi'}else if(n.k==='scr'){st.screen='scr';st.scrI=i}
+ else if(n.k==='conv'){st.C={step:'call',t:0,i,sc:(unitOf(i).conv||{})[i%10]||'hotel'};st.screen='conv'}else if(n.k==='sfi'){st.G={step:'intro',i};st.screen='sfi'}else if(n.k==='scr'){st.screen='scr';st.scrI=i}
  draw()}
-function startG(){const pairs=window.U1?shuf(window.U1.sfi).slice(0,6):ASC[1].pairs.concat([['good','buono'],['day','giorno']]);st.G=Object.assign(st.G,{step:'play',pairs,shuf:fish(pairs.map(p=>p[1])),done:[],a:null,fl:null,left:40,max:40});
+function startG(){const pairs=window.U1?shuf(unitOf(st.G.i).sfi).slice(0,6):ASC[1].pairs.concat([['good','buono'],['day','giorno']]);st.G=Object.assign(st.G,{step:'play',pairs,shuf:fish(pairs.map(p=>p[1])),done:[],a:null,fl:null,left:40,max:40});
  clearInterval(st.timer);st.timer=setInterval(()=>{const G=st.G;if(!G||G.step!=='play'){clearInterval(st.timer);return}G.left-=.5;const b=$('tbar');if(b)b.style.width=G.left/G.max*100+'%';const n=$('tnum');if(n)n.textContent=Math.ceil(G.left)+'s';if(G.left<=0){clearInterval(st.timer);G.step='end';G.win=false;draw()}},500);draw()}
 function markDone(i,xo,mo){if(i==null)return;const n=st.nodes[i],era=n.s==='done';n.s='done';const nx=st.nodes[i+1];const ch=[i];if(nx&&nx.s==='lock'){nx.s='now';ch.push(i+1)}
  attivita(xo!=null?(era?Math.min(xo,5):xo):era?5:({conv:15,sfi:30,scr:30}[n.k]||20),mo!=null?mo:era?3:6);salvaNodi(ch)}
@@ -402,7 +419,9 @@ function attivita(xp,min){const p=st.prof,t=oggi();if(p.ultimo_giorno!==t){p.gio
  manda('/rest/v1/giorni?on_conflict=user_id,giorno','POST',[{user_id:sess.user.id,giorno:t,minuti:st.days[t],xp:xp}],{Prefer:'resolution=merge-duplicates,return=minimal'})}
 async function caricaTutto(){const uid=sess.user.id;
  const [rp,rn,rg]=await Promise.all([sb('/rest/v1/profiles?select=*&id=eq.'+uid),sb('/rest/v1/progressi?select=nodo,stato&user_id=eq.'+uid),
-  sb('/rest/v1/giorni?select=giorno,minuti&giorno=gte.'+(()=>{const d=new Date();d.setDate(d.getDate()-6);return d.toLocaleDateString('sv')})()+'&user_id=eq.'+uid)]);
+  sb('/rest/v1/giorni?select=giorno,minuti&giorno=gte.'+(()=>{const d=new Date();d.setDate(d.getDate()-27);return d.toLocaleDateString('sv')})()+'&user_id=eq.'+uid)]);
+ try{const [re,rw]=await Promise.all([sb('/rest/v1/errori?select=id,tipo,frase,correzione,spiegazione,fonte&order=creato_il.desc&limit=100&user_id=eq.'+uid),sb('/rest/v1/parole?select=*&user_id=eq.'+uid)]);
+  if(re.ok)st.errs=await re.json();if(rw.ok){st.pdb={};(await rw.json()).forEach(r=>st.pdb[r.parola]=r)}}catch(e){}
  if(!rp.ok)throw new Error('profilo '+rp.status);
  const pr=(await rp.json())[0];if(!pr)throw new Error('profilo mancante');
  st.prof=Object.assign(st.prof,pr);st.user=pr.nome||st.email.split('@')[0];
