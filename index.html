@@ -135,6 +135,9 @@ select{font:inherit;padding:6px 8px;border-radius:10px;border:2px solid var(--li
  .hdr,.topbar{padding-top:calc(env(safe-area-inset-top,0px) + 14px)}
  nav.bot{padding-bottom:calc(env(safe-area-inset-bottom,0px) + 8px)}
 }
+.exam{margin:12px 14px 4px;border:3px solid #b9a1ee;background:#f3edff;border-radius:18px;padding:12px;display:flex;justify-content:space-between;align-items:center;gap:10px}.exam b{color:#4b2a9a}.exam small{display:block;color:#6a3fc2;font-weight:700;font-size:12px}.exam.lock{opacity:.5}.exb{flex:none;background:#7a4fd6;color:#fff;border-radius:14px;padding:10px 14px;font-weight:900;font-size:13px;box-shadow:0 4px 0 #5a35a8}.exb:disabled{background:#cbbfe8;box-shadow:0 4px 0 #b3a5d6}
+.scale{display:flex;gap:6px;margin:8px 0}.scale span{flex:1;text-align:center;padding:8px 0;border-radius:12px;background:var(--line);font-weight:900;color:var(--mut)}.scale span.on{background:var(--or);color:#fff}
+.bar3{display:flex;align-items:center;gap:8px;margin:6px 0}.bar3 span{width:128px;font-size:13px;font-weight:700}.bar3 .meter{flex:1;margin:0}.bar3 b{width:42px;text-align:right}
 </style>
 </head>
 <body>
@@ -166,6 +169,11 @@ select{font:inherit;padding:6px 8px;border-radius:10px;border:2px solid var(--li
 <script src="unita15.js"></script>
 <script src="unita16.js"></script>
 <script src="glossario.js"></script>
+<script src="recupero.js"></script>
+<script src="recupero2.js"></script>
+<script src="recupero3.js"></script>
+<script src="recupero4.js"></script>
+<script src="recupero_gl.js"></script>
 <script>
 {
 const $=i=>document.getElementById(i);
@@ -246,7 +254,7 @@ const SCENE=[
  {ai:'Breakfast is from seven to ten. Is that okay?',it:'La colazione è dalle sette alle dieci. Va bene?',me:'Yes, perfect. Where is the lift?',fb:['ok','Ottimo: hai chiesto «Where is the lift?».'],ext:true},
  {ai:'The lift is on your left. Enjoy your stay!',it:'L’ascensore è a sinistra. Buon soggiorno!',me:null}];
 // ---------- stato
-let st={tab:'home',pop:null,L:null,C:null,G:null,screen:'boot',user:'',email:'',prof:{xp:0,giorni_di_fila:0,ultimo_giorno:null,obiettivo_minuti:15,nome:''},days:{},errs:[],pdb:{},err:'',nodes:NODES.map((n,i)=>({k:n[0],t:n[1],s:i===0?'now':'lock'})),w:0,flip:false,cfm:false,timer:null};
+let st={tab:'home',pop:null,L:null,C:null,G:null,screen:'boot',user:'',email:'',prof:{xp:0,giorni_di_fila:0,ultimo_giorno:null,obiettivo_minuti:15,nome:''},days:{},errs:[],exams:[],pdb:{},err:'',nodes:NODES.map((n,i)=>({k:n[0],t:n[1],s:i===0?'now':'lock'})),w:0,flip:false,cfm:false,timer:null};
 const fish=a=>a.slice().sort((x,y)=>(x.length*7+x.charCodeAt(0))%5-(y.length*7+y.charCodeAt(0))%5);
 // ---------- tab
 const AV=()=>st.user==='Claudia'?'👱‍♀️':'🧔';
@@ -257,7 +265,7 @@ const missCard=(t,n,tot)=>`<div class="card"><b>${t}</b>${n>=tot?' ✅':''}<div 
 const missHtml=()=>{const m=miss();return missCard('Fai una lezione',m.lez,1)+missCard('Fai una conversazione a voce',m.conv,1)+missCard('Ripassa 5 parole',m.par,5)};
 const ieri=()=>{const d=new Date();d.setDate(d.getDate()-1);return d.toLocaleDateString('sv')};
 const minOggi=()=>st.days[oggi()]||0;
-const hdr=()=>`<div class="hdr"><span>🇬🇧 A2</span><span>⚡ ${st.prof.xp}</span><span>🔥 ${st.prof.giorni_di_fila}</span><span>${AV()}</span></div>`;
+const hdr=()=>`<div class="hdr"><span>🇬🇧 ${st.prof.livello||'A2'}</span><span>⚡ ${st.prof.xp}</span><span>🔥 ${st.prof.giorni_di_fila}</span><span>${AV()}</span></div>`;
 function tabPerc(){
  let rows='';
  st.nodes.forEach((n,i)=>{const x=POS[i%POS.length],d=DECO[i%10];
@@ -265,6 +273,7 @@ function tabPerc(){
   const cls=n.s==='done'?'done':n.s==='now'?'now':'lock';
   rows+=`<div class="row">${d?`<span class="deco" style="${d[1]==='l'?'left':'right'}:${d[1]==='l'?(x<40?72:12):(x>60?72:12)}%">${d[0]}</span>`:''}<button class="node ${cls}" style="left:${x}%" data-node="${i}" aria-label="${n.t}">${n.s==='lock'?'🔒':n.s==='done'&&n.k==='lez'?'✓':IC[n.k]}${n.s==='now'?'<span class="start">INIZIA</span>':''}</button></div>`;
   if(st.pop===i){const nn=n;rows+=`<div class="pop" style="--ax:${x}%;margin-top:-6px"><h3>${nn.t}</h3><p>${{lez:'Lezione · 10 esercizi',conv:'Videochiamata a voce con un personaggio',rip:'Ripassa gli errori e le parole deboli',asc:'Ascolto: podcast, coppie, vero/falso',sfi:'Batti il tempo e guadagna fino a 60 XP',scr:'Premio del capitolo',fin:'Dimostra le tue competenze'}[nn.k]}</p>${nn.s==='done'?`<button class="pbtn" data-start="${i}">Ripassa +5 XP</button>`:`<button class="pbtn" data-start="${i}">Inizia +${nn.k==='conv'?15:20} XP</button>`}</div><div style="height:130px"></div>`}
+  if(i%10===9&&EX_AFTER[(i+1)/10])rows+=exCards((i+1)/10);
   if(i===st.nodes.length-1)rows+=`<div class="sep">UNITÀ ${st.nodes.length/10+1} · IN ARRIVO</div>`;
  });
  return `${hdr()}<div class="scroll" id="sc"><div class="ban"><div><small>SEZIONE 1 · UNITÀ ${Math.floor(Math.max(0,st.nodes.findIndex(n=>n.s==='now'))/10)+1}</small><b>${unitOf(Math.max(0,st.nodes.findIndex(n=>n.s==='now'))).titolo}</b></div><i>📖</i></div><div class="path">${rows}</div></div>`;}
@@ -278,10 +287,13 @@ function tabHome(){const ni=st.nodes.findIndex(n=>n.s==='now'),n=st.nodes[ni>=0?
  <button class="ghost" data-tab="mis">Vedi tutte le missioni</button>
  <h3 style="margin:8px 0">Per te oggi</h3>
  <button class="card" data-k="rip"><b>🎯 Ripasso mirato</b> <span class="es">+20 XP</span><div class="mut">${st.errs.length?st.errs.length+' errori da rivedere':'Rinforza ciò che hai già visto'}</div></button>
+ ${(()=>{const sg=sugRec();return sg?`<button class="card" data-rec="${sg.id}"><b>🩹 Scheda di recupero</b> <span class="es">+20 XP</span><div class="mut">${escH(RECM[sg.id].tema)}${sg.n?' · '+sg.n+' errori da rinforzare':' · esercizi nuovi'}</div></button>`:''})()}
+ ${(()=>{const k=Object.keys(EXAMS).find(k=>exOpen(k)&&!exLast(k));return k?`<button class="card" data-ex="${k}"><b>📝 ${EXAMS[k].n}</b> <span class="es">NUOVO</span><div class="mut">${EXAMS[k].q} domande · ${EXAMS[k].min} min · non obbligatorio</div></button>`:''})()}
  <button class="card" data-k="conv"><b>🎥 Videochiamata con Lily</b> <span class="es">+15 XP</span><div class="mut">Parla a voce: check-in in albergo</div></button>
  <button class="card" data-k="parole"><b>🃏 Parole da ripassare</b> <span class="es">${buildCards().length} schede</span><div class="mut">Comprese quelle che ti mancavano nelle conversazioni</div></button>
  <button class="card" data-k="test"><b>📝 Test di livello</b><div class="mut">Non l’hai ancora fatto: ci vogliono 5 minuti</div></button></div></div>`;}
 function tabRip(){return `${hdr()}<div class="scroll"><div style="padding:0 16px 10px"><h1>Ripasso</h1><div class="card or"><h3>🎯 Ripasso mirato</h3><div class="mut" style="color:#7a5a38">${st.errs.length?st.errs.length+' errori da rivedere, mischiati ad altri esercizi':'Nessun errore da rivedere: ripassi gli esercizi delle lezioni'}</div><button class="btn or" data-k="rip">Inizia +20 XP</button></div>
+ ${recHtml()}
  <h3 style="margin:6px 0">Conversazione</h3><button class="card" data-k="conv"><b>🎥 Videochiamata</b> <span class="es">NOVITÀ</span><div class="mut">Parla a voce con un personaggio</div></button>
  <h3 style="margin:6px 0">Ripasso delle competenze</h3>
  <button class="card" data-k="rip"><b>🔁 Errori</b> <span class="es">${st.errs.length}</span></button><button class="card" data-k="parole"><b>🃏 Parole</b> <span class="es">${buildCards().length}</span><div class="mut">Flashcard a intervalli, anche le «parole che ti mancavano»</div></button><button class="card" data-k="asc"><b>🎧 Ascolto</b></button></div></div>`;}
@@ -296,10 +308,13 @@ function tabProg(){const P=st.prof,pv=Object.values(st.pdb),imp=pv.filter(r=>r.s
  return `${hdr()}<div class="scroll"><div style="padding:0 16px 10px"><h1>Progressi</h1>
  <div class="stat"><div><b>${P.giorni_di_fila} 🔥</b>giorni di fila</div><div><b>${pv.length}</b>parole viste</div><div><b>${P.xp||0}</b>punti XP</div></div>
  <div class="card"><h3>Livello</h3><b style="font-size:22px;color:var(--or)">${P.livello||'A2'}</b> <span class="mut">${fatte} di ${st.nodes.length} tappe fatte</span><div class="meter" style="margin-top:6px"><i style="width:${Math.round(fatte/st.nodes.length*100)}%"></i></div></div>
+ <div class="card"><h3>Il tuo livello</h3><div class="scale">${['A1','A2','B1'].map(l=>`<span class="${l===(P.livello||'A2')?'on':''}">${l}</span>`).join('')}</div><div class="mut">Stima dal test e dagli esami: non è un certificato.</div>
+  ${st.exams.length?st.exams.slice(0,5).map(e=>`<div style="display:flex;justify-content:space-between;margin-top:6px"><span>${escH((EXAMS[e.tipo]||{n:e.tipo}).n)} <span class="mut">${new Date(e.creato_il).toLocaleDateString('it-IT',{day:'numeric',month:'short'})}</span></span><b>${e.punteggio}% · ${escH(e.livello||'')}</b></div>`).join(''):'<div class="mut" style="margin-top:6px">Nessun esame fatto: li trovi nel percorso dopo le unità 4, 8, 12 e 16.</div>'}</div>
  <div class="card"><h3>Minuti per settimana</h3><div class="weeks">${wk.map(v=>`<span style="height:${Math.max(4,v/mx*85)}%" title="${v} min"></span>`).join('')}</div><div class="mut" style="display:flex;justify-content:space-between"><span>3 sett. fa</span><span>questa: ${wk[3]} min</span></div></div>
  <div class="card"><h3>Parole</h3><div class="mut">${imp} ben conosciute · ${pv.length-imp} da rinforzare</div><div class="meter" style="margin-top:6px"><i style="width:${pv.length?Math.round(imp/pv.length*100):0}%"></i></div></div>
  <div class="card"><h3>Dove sbagli di più</h3>${top.length?top.map(t=>`<div style="display:flex;justify-content:space-between;margin-bottom:4px"><span>${escH(t[0])}</span><b>${t[1]}</b></div>`).join(''):'<div class="mut">Nessun errore da rivedere. Bravo!</div>'}</div>
  ${rec.length?`<div class="card"><h3>Ultimi errori</h3>${rec.map(e=>`<div style="margin-bottom:6px"><span class="mut">${escH(e.frase||'')}</span><br><b>${escH(e.correzione||'')}</b></div>`).join('')}<button class="ghost" data-k="rip">🎯 Ripassali ora</button></div>`:''}
+ ${(()=>{const w=weakTopics();return w.length&&RECM[w[0][0]]?`<button class="ghost" data-rec="${w[0][0]}">🩹 Scheda di recupero: ${escH(RECM[w[0][0]].tema)}</button>`:''})()}
  </div></div>`;}
 function tabAltro(){return `${hdr()}<div class="scroll"><div style="padding:0 16px 10px"><h1>Altro</h1>
  <div class="set">Account <span class="mut">${st.user} · ${st.email}</span></div>
@@ -324,6 +339,81 @@ function ripItems(U,n){const out=[],seen=new Set();
  const ids=new Set(out.map(x=>x._k).filter(Boolean));
  shuf(poolOf(U?[U]:sbloccate().length?sbloccate():UNITS().slice(0,1))).forEach(it=>{if(out.length<n&&!ids.has(it._k)){ids.add(it._k);out.push(it)}});
  return{items:shuf(out).slice(0,n),nErr}}
+
+// ---------- schede di recupero ed esami di livello (19-12-2026)
+const REC=window.REC||{},RECM=window.RECM||{},RECGL=window.RECGL||{};
+const PART={ascolta:'asc',vf:'asc',scelta:'gram',errore:'gram',dettato:'scrit',tessere:'scrit'};
+const PARTL={asc:'Ascolto',gram:'Grammatica e parole',scrit:'Scrittura',parl:'Parlato'};
+Object.keys(REC).forEach(k=>REC[k].forEach((it,i)=>{it._r=k+'.'+i;it._t=k;it._p=PART[it.t]||null;if(RECGL[k+'|'+i])it.gl=RECGL[k+'|'+i]}));
+const EXAMS={
+ v4:{n:'Verifica unità 1-4',u:[1,4],after:4,q:15,np:[4,7,4],min:10,xp:30},
+ v8:{n:'Verifica unità 5-8',u:[5,8],after:8,q:15,np:[4,7,4],min:10,xp:30},
+ a2:{n:'Esame A2',u:[1,8],after:8,q:30,np:[8,14,8],min:25,xp:60,lv:'a2'},
+ v12:{n:'Verifica unità 9-12',u:[9,12],after:12,q:15,np:[4,7,4],min:10,xp:30},
+ v16:{n:'Verifica unità 13-16',u:[13,16],after:16,q:15,np:[4,7,4],min:10,xp:30},
+ b1:{n:'Esame B1',u:[1,16],after:16,q:30,np:[8,14,8],min:25,xp:60,lv:'b1'}};
+const EX_AFTER={4:['v4'],8:['v8','a2'],12:['v12'],16:['v16','b1']};
+const visLoad=()=>{try{return new Set(JSON.parse(localStorage.getItem('ai_vis')||'[]'))}catch(e){return new Set()}};
+const visSave=s=>{try{localStorage.setItem('ai_vis',JSON.stringify([...s]))}catch(e){}};
+const visAdd=ids=>{const v=visLoad();ids.forEach(x=>v.add(x));visSave(v)};
+const visDel=ids=>{const v=visLoad();ids.forEach(x=>v.delete(x));visSave(v)};
+const topicOf=tipo=>{const m=/^u(\d+)\.lez([013]):/.exec(tipo||'');return m?'u'+m[1]+'abc'['013'.indexOf(m[2])]:null};
+const openTopics=()=>Object.keys(RECM).filter(k=>RECM[k].u<=Math.max(1,sbloccate().length));
+const weakTopics=()=>{const c={};st.errs.forEach(e=>{const t=topicOf(e.tipo);if(t&&REC[t])c[t]=(c[t]||0)+1});return Object.entries(c).sort((a,b)=>b[1]-a[1])};
+function sugRec(){const op=openTopics(),w=weakTopics().filter(x=>op.includes(x[0]));if(w.length)return{id:w[0][0],n:w[0][1]};
+ const vs=visLoad();let best=null,bs=99;op.forEach(k=>{const n=REC[k].filter(x=>vs.has(x._r)).length;if(n<bs){bs=n;best=k}});return best?{id:best,n:0}:null}
+function recHtml(){const sg=sugRec();if(!sg)return '';const vs=visLoad(),op=openTopics();let list='',u=0;
+ op.forEach(k=>{const m=RECM[k];if(m.u!==u){u=m.u;list+=`<div class="mut" style="font-weight:800;margin:8px 0 2px">UNITÀ ${u}</div>`}const n=REC[k].filter(x=>vs.has(x._r)).length;list+=`<button class="card" style="margin:4px 0" data-rec="${k}"><b>${escH(m.tema)}</b> <span class="es">${n}/16</span></button>`});
+ return `<div class="card or"><h3>🩹 Scheda di recupero</h3><div class="mut" style="color:#7a5a38">${escH(RECM[sg.id].tema)} · ${sg.n?sg.n+(sg.n===1?' errore':' errori')+' da rinforzare':'esercizi nuovi, mai visti'}</div><button class="btn or" data-rec="${sg.id}">Inizia +20 XP</button></div>
+ <details style="margin:4px 0 10px"><summary style="font-weight:800;cursor:pointer;padding:6px 0">Scegli un argomento</summary>${list}</details>`}
+function startRec(id){const A=REC[id];if(!A)return;const vs=visLoad(),a=A.slice(0,8).filter(x=>vs.has(x._r)).length,b=A.slice(8).filter(x=>vs.has(x._r)).length;let sc=a<=b?0:1;
+ if(a>=8&&b>=8){visDel(A.map(x=>x._r));sc=0}
+ st.L={kind:'rec',idx:null,items:A.slice(sc*8,sc*8+8),i:0,combo:0,max:0,err:0,fin:-1,xp:0,topic:id};resetItem();st.screen='lez'}
+// esami
+const exOpen=k=>{const n=st.nodes[EXAMS[k].after*10-1];return !!n&&n.s==='done'};
+const exLast=k=>st.exams.find(e=>e.tipo===k);
+function exCards(u){return (EX_AFTER[u]||[]).map(k=>{const E=EXAMS[k],op=exOpen(k),l=exLast(k);
+ return `<div class="exam ${op?'':'lock'}"><div><b>📝 ${E.n}</b><small>${E.q} domande · ${E.min} min · non obbligatorio${l?' · ultimo: '+l.punteggio+'%':''}</small></div><button class="exb" data-ex="${k}" ${op?'':'disabled'}>${op?(l?'RIFAI':'INIZIA'):'🔒'}</button></div>`}).join('')}
+function exPick(c,n,vs){const g={};shuf(c).sort((x,y)=>(vs.has(x._r)?1:0)-(vs.has(y._r)?1:0)).forEach(it=>(g[it._t]=g[it._t]||[]).push(it));
+ const ks=shuf(Object.keys(g)),out=[];let r=0;while(out.length<n&&ks.some(k=>g[k].length>r)){ks.forEach(k=>{if(out.length<n&&g[k][r])out.push(g[k][r])});r++}return out}
+function buildExam(k){const E=EXAMS[k],vs=visLoad(),pool=Object.keys(RECM).filter(t=>RECM[t].u>=E.u[0]&&RECM[t].u<=E.u[1]).flatMap(t=>REC[t]).filter(it=>it._p);
+ return ['asc','gram','scrit'].flatMap((p,i)=>exPick(pool.filter(it=>it._p===p),E.np[i],vs))}
+function startEx(k){const items=buildExam(k);if(items.length<8)return;go();
+ st.L={kind:'esame',idx:null,items,i:0,combo:0,max:0,err:0,fin:-1,xp:0,res:[],ex:{k,t0:Date.now()}};resetItem();st.screen='lez'}
+function exRec(it,r){const L=st.L;L.res.push({p:it._p,t:it._t,r});if(!r){L.err++}sfx('pop');
+ if(L.i>=L.items.length-1){L.fin=0;visAdd(L.items.map(x=>x._r));sfx('fanfare')}else{L.i++;resetItem()}}
+function exResult(L){const E=EXAMS[L.ex.k],parts={};
+ ['asc','gram','scrit'].forEach(p=>{const r=L.res.filter(x=>x.p===p);if(r.length)parts[p]=Math.round(r.filter(x=>x.r).length/r.length*100)});
+ if(L.ex.parl>=0)parts.parl=L.ex.parl;
+ const v=Object.values(parts),total=v.length?Math.round(v.reduce((a,b)=>a+b,0)/v.length):0;
+ const wt={};L.res.forEach(x=>{if(!wt[x.t])wt[x.t]=[0,0];wt[x.t][1]++;if(!x.r)wt[x.t][0]++});
+ const weak=Object.entries(wt).filter(e=>e[1][0]>0).sort((a,b)=>b[1][0]/b[1][1]-a[1][0]/a[1][1]||b[1][0]-a[1][0]).slice(0,3).map(e=>e[0]);
+ let lv='',newLv=null;
+ if(E.lv==='a2'){lv=total>=75?'A2 solido':total>=60?'A2 raggiunto':'Ancora tra A1 e A2';newLv=total>=60?'A2':'A1'}
+ else if(E.lv==='b1'){lv=total>=75?'B1 raggiunto':total>=60?'A2 alto, vicino al B1':'A2 con lacune da colmare';newLv=total>=75?'B1':'A2'}
+ else lv=total>=75?'Solido':total>=60?'Superato':'Da rafforzare';
+ return{parts,total,weak,lv,newLv}}
+function saveExam(L,r){const E=EXAMS[L.ex.k],mins=Math.max(1,Math.round((Date.now()-L.ex.t0)/60000));
+ const row={tipo:L.ex.k,punteggio:r.total,parti:r.parts,deboli:r.weak,livello:r.lv};
+ st.exams.unshift(Object.assign({creato_il:new Date().toISOString()},row));
+ if(sess)manda('/rest/v1/esami','POST',[Object.assign({user_id:sess.user.id},row)],{Prefer:'return=minimal'});
+ if(r.newLv&&sess&&st.prof.livello!==r.newLv){st.prof.livello=r.newLv;manda('/rest/v1/profiles?id=eq.'+sess.user.id,'PATCH',{livello:r.newLv},{Prefer:'return=minimal'})}
+ missInc('lez');attivita(E.xp,Math.max(mins,E.min>>1))}
+function exParlDone(pct){const L=st.L;stopConv();if(L&&L.ex)L.ex.parl=pct;st.C=null;st.screen='lez'}
+function exParl(){const L=st.L,E=EXAMS[L.ex.k],sc=[];for(let u=E.u[0];u<=E.u[1];u++){const U=window['U'+u];Object.values((U&&U.conv)||{}).forEach(x=>sc.push(x))}
+ st.C={step:'call',t:0,i:null,exam:true,sc:sc.length?sc[Math.floor(Math.random()*sc.length)]:'hotel'};st.screen='conv'}
+function endExamConv(){const C=st.C,t=C.turns||[],n=t.length,ok=t.filter(x=>!x.fix).length;missInc('conv');exParlDone(n?Math.round(ok/n*100):-1)}
+function exScreen(){const L=st.L,E=EXAMS[L.ex.k];
+ if(L.ex.parl===undefined)return `<main><div class="sp"></div><div class="big">🎙️</div><h1 style="text-align:center">Parte 4 · Parlato</h1><p class="mut" style="text-align:center">Quattro scambi con Lily. L’app conta quanti scambi vanno senza correzioni: è solo un’indicazione. Puoi anche saltarla.</p><button class="btn blue" data-eparl>Parla con Lily</button><button class="ghost" data-eskip>Salta il parlato</button><div class="sp"></div></main>`;
+ const r=exResult(L);if(!L.ex.saved){L.ex.saved=true;saveExam(L,r)}
+ const bars=Object.entries(r.parts).map(([p,v])=>`<div class="bar3"><span>${PARTL[p]}</span><div class="meter"><i style="width:${v}%"></i></div><b>${v}%</b></div>`).join('');
+ const weak=r.weak.map(t=>`<button class="card" style="margin:4px 0" data-rec="${t}"><b>🩹 ${escH(RECM[t].tema)}</b><div class="mut">Scheda di recupero con esercizi nuovi</div></button>`).join('');
+ return `<main style="padding-top:26px"><div class="big" style="text-align:center">${r.total>=60?'🎉':'💪'}</div><h1 style="text-align:center;margin:4px 0">${E.n}: ${r.total}%</h1>
+ <p style="text-align:center;font-size:18px;font-weight:800;color:var(--or2);margin:0 0 8px">${r.lv}</p>
+ <div class="card">${bars}${L.ex.parl<0?'<div class="mut">Parlato saltato: non conta nel risultato.</div>':'<div class="mut">Parlato: scambi senza correzioni, solo un’indicazione.</div>'}</div>
+ ${r.weak.length?`<h3 style="margin:8px 0 2px">Da rafforzare</h3>${weak}`:'<div class="card or"><b>Nessun punto debole evidente. Bravo!</b></div>'}
+ <p class="mut" style="margin:8px 0">Non è un certificato, ma una stima onesta. Il percorso resta aperto: se vuoi, rifai l’esame tra qualche giorno con domande diverse (soglie: da 60% superato, da 75% solido).</p>
+ <div class="sp"></div><button class="btn blue" data-exfin>Fine</button></main>`}
 function startL(kind,idx){
  const U=idx!=null?unitOf(idx):null,j=idx!=null?idx%10:null;let items=null;
  if(U&&kind==='lez')items=U['lez'+j];
@@ -353,7 +443,8 @@ function check(){const it=cur();let r=false;
  else if(it.t==='dettato')r=nm(st.txt)===nm(it.au);
  else if(it.t==='tessere'||it.t==='ascolta')r=st.ord.join(' ')===it.sol.join(' ');
  else if(it.t==='vf')r=st.vf===it.a;else if(it.t==='pron')r=true;
- st.ck=true;st.right=r;sfx(r?(st.L.combo>=2&&(st.L.combo+1)%3===0?'combo':'ok'):'no');{const sp=it.sol&&it.t!=='ascolta'?it.sol.join(' '):it.t==='errore'?it.fix:it.t==='scelta'&&it.q.indexOf('Rispondi')===0?it.o[it.a]:it.t==='scelta'&&it.fr&&it.q.indexOf('Completa')===0?it.fr.replace('___',it.o[it.a]):'';if(sp)setTimeout(()=>say(sp),450)}if(r){st.L.combo++;st.L.max=Math.max(st.L.max,st.L.combo);st.L.xp+=2;if(st.L.kind==='rip')risolviErr(it)}else{st.L.combo=0;st.L.err++;if(st.L.kind!=='test'&&st.L.kind!=='rip'&&st.L.kind!=='fin')noteErr(it)}}
+ if(st.L.kind==='esame'){exRec(it,r);return}
+ st.ck=true;st.right=r;sfx(r?(st.L.combo>=2&&(st.L.combo+1)%3===0?'combo':'ok'):'no');{const sp=it.sol&&it.t!=='ascolta'?it.sol.join(' '):it.t==='errore'?it.fix:it.t==='scelta'&&it.q.indexOf('Rispondi')===0?it.o[it.a]:it.t==='scelta'&&it.fr&&it.q.indexOf('Completa')===0?it.fr.replace('___',it.o[it.a]):'';if(sp)setTimeout(()=>say(sp),450)}if(r){st.L.combo++;st.L.max=Math.max(st.L.max,st.L.combo);st.L.xp+=2;if(st.L.kind==='rip')risolviErr(it)}else{st.L.combo=0;st.L.err++;if(!['test','rip','fin','rec','esame'].includes(st.L.kind))noteErr(it)}}
 function bodyItem(){const it=cur();let h=`<h2>${it.q}</h2>`;
  if(it.t==='dettato'){h+=`<div style="display:flex;gap:8px"><button class="snd" data-say="${it.au}">🔊 <span class="wave">ılıılıılı</span></button><button class="snd" data-slow="${it.au}">🐢</button></div><textarea id="dett" rows="3" ${st.ck?'disabled':''} placeholder="Scrivi qui in inglese…" style="width:100%;font:inherit;font-size:18px;padding:12px;border:2px solid var(--line);border-radius:16px;margin-top:6px">${st.txt||''}</textarea>`}
  else if(it.t==='errore'){h+=`<div class="card" style="font-size:20px;font-weight:700;line-height:2">${it.par.map((w,i)=>`<button class="chip ${st.ck?(i===it.a?'':''):''}" style="${st.sel===i?'border-color:var(--blue);background:#eaf2ff':''}${st.ck&&i===it.a?';background:var(--no);border-color:var(--nob)':''}" data-sel="${i}">${w}</button>`).join('')}</div><p class="mut">Tocca la parola che non va.</p>`}
@@ -376,11 +467,12 @@ function lez(){const L=st.L,it=cur(),pt=(L.i+(st.ck?1:0))/L.items.length*100;
  const solTxt=st.ck?(it.sol?it.sol.join(' '):it.t==='dettato'?it.au:it.t==='errore'?it.fix:it.t==='scelta'||it.t==='podcast'?it.o[it.a]:it.mean):'';
  const strip=st.ck?`<div class="strip ${st.right?'ok':'no'}"><b class="t">${st.right?['Perfetto!','Fantastico!','Ottimo!'][L.i%3]:'Soluzione corretta:'}</b><p>${st.right?'<b>Significato:</b> '+it.mean:solTxt}${!st.right&&it.mean&&it.mean!==solTxt&&!['coppie','gruppi','pron','pronpar'].includes(it.t)?'<br>🇮🇹 <b>In italiano:</b> '+it.mean:''}${!st.right&&it.why?'<br>📘 '+it.why:''}${it.gl?'<br><span class="gl">📖 '+it.gl.map(g=>'<b>'+g[0]+'</b> = '+g[1]).join(' · ')+'</span>':''}</p><button class="btn ${st.right?'':'red'}" data-next>Continua</button></div>`:'';
  const btn=st.ck?'':`<div class="bar"><button class="btn ${auto?'off':ready()?'':'off'}" data-check>${auto?'Abbina tutte le coppie':'Controlla'}</button></div>`;
- return `<div class="topbar"><button class="x" data-x>✕</button><div class="prog"><i style="width:${pt}%"></i></div></div><div class="combo">${L.combo>=2?'COMBO ×'+L.combo+' 🔥':''}</div><main>${bodyItem()}<div class="sp"></div>${strip}</main>${btn}${st.cfm?`<div class="modal"><div><h2>Vuoi uscire?</h2><p class="mut">Se esci perdi i progressi di questa lezione.</p><button class="btn" data-cont>Continua a imparare</button><button class="ghost" data-exit>Esci</button></div></div>`:''}`;}
+ return `<div class="topbar"><button class="x" data-x>✕</button><div class="prog"><i style="width:${pt}%"></i></div></div><div class="combo">${L.kind==='esame'?(PARTL[it._p]||'')+' · '+(L.i+1)+' di '+L.items.length:L.combo>=2?'COMBO ×'+L.combo+' 🔥':''}</div><main>${bodyItem()}<div class="sp"></div>${strip}</main>${btn}${st.cfm?`<div class="modal"><div><h2>Vuoi uscire?</h2><p class="mut">Se esci perdi i progressi di questa lezione.</p><button class="btn" data-cont>Continua a imparare</button><button class="ghost" data-exit>Esci</button></div></div>`:''}`;}
 function finL(){const L=st.L,f=L.fin,pc=Math.max(40,Math.round(100-L.err*100/L.items.length*.6));
- const doneNode=()=>{if(L.idx!=null)markDone(L.idx,L.xp+8,5);else attivita(L.xp+8,5)};
+ if(L.kind==='esame')return exScreen();
+ const doneNode=()=>{if(L.kind==='rec')missInc('lez');if(L.idx!=null)markDone(L.idx,L.xp+8,5);else attivita(L.xp+8,5)};
  if(L.kind==='test'&&f===0){const n=L.items.length,pc=Math.round((n-L.err)/n*100),lv=pc>=90?'B1':pc>=55?'A2':'A1',sug=lv==='B1'?'Unità 2: In viaggio e in salute':lv==='A2'?'Unità 1: Al bar, acquisti, albergo':'Unità 1: parti con calma dal bar';if(sess&&st.prof.livello!==lv){st.prof.livello=lv;manda('/rest/v1/profiles?id=eq.'+sess.user.id,'PATCH',{livello:lv},{Prefer:'return=minimal'})}return `<main><div class="sp"></div><div class="big">🎯</div><h1 style="text-align:center">Il tuo livello: ${lv}</h1><p class="mut" style="text-align:center">${n-L.err} risposte giuste su ${n} (${pc}%)<br>Partenza consigliata: <b>${sug}</b></p><button class="btn" data-go="home">Cominciamo</button><div class="sp"></div></main>`}
- if(f===0)return `<main><div class="sp"></div><div class="big">🦉</div><h1 style="text-align:center">${L.err===0?'0 errori!':L.err+(L.err===1?' errore':' errori')}</h1><p class="mut" style="text-align:center">${L.kind==='fin'?(L.err<=2?'Livello superato! Servivano 8 risposte giuste su 10.':'Ci sei quasi: servono almeno 8 risposte giuste su 10. Riprova!'):L.err===0?'Dovresti donare il tuo incredibile cervello alla scienza.':'Gli errori tornano nei ripassi.'}</p><div class="r2" style="justify-content:center;margin:14px 0"><div class="card" style="text-align:center;margin:0"><b style="color:var(--or);font-size:22px">⚡ ${L.max}</b><div class="mut">combo</div></div><div class="card" style="text-align:center;margin:0"><b style="color:var(--grn);font-size:22px">${pc}%</b><div class="mut">precisione</div></div></div><div class="sp"></div><button class="btn blue" data-fin>Ricevi XP +${L.xp+8}</button></main>`;
+ if(f===0)return `<main><div class="sp"></div><div class="big">🦉</div><h1 style="text-align:center">${L.err===0?'0 errori!':L.err+(L.err===1?' errore':' errori')}</h1><p class="mut" style="text-align:center">${L.kind==='rec'?'Scheda di recupero: '+((RECM[L.topic]||{}).tema||'')+'. '+(L.err?'Rifalla quando vuoi: gli esercizi cambiano.':'Nessun errore!'):L.kind==='fin'?(L.err<=2?'Livello superato! Servivano 8 risposte giuste su 10.':'Ci sei quasi: servono almeno 8 risposte giuste su 10. Riprova!'):L.err===0?'Dovresti donare il tuo incredibile cervello alla scienza.':'Gli errori tornano nei ripassi.'}</p><div class="r2" style="justify-content:center;margin:14px 0"><div class="card" style="text-align:center;margin:0"><b style="color:var(--or);font-size:22px">⚡ ${L.max}</b><div class="mut">combo</div></div><div class="card" style="text-align:center;margin:0"><b style="color:var(--grn);font-size:22px">${pc}%</b><div class="mut">precisione</div></div></div><div class="sp"></div><button class="btn blue" data-fin>Ricevi XP +${L.xp+8}</button></main>`;
  if(f===1)return `<main><div class="sp"></div><div class="flame">🔥</div><h1 style="text-align:center;color:var(--or)">${st.prof.giorni_di_fila} ${st.prof.giorni_di_fila===1?'giorno':'giorni'} di fila!</h1><div class="wk">${[6,5,4,3,2,1,0].map(k=>{const d=new Date();d.setDate(d.getDate()-k);const key=d.toLocaleDateString('sv'),on=(st.days[key]||0)>0||k===0;return `<div>${'DLMMGVS'[d.getDay()]}<i class="${on?'on':''}">${on?'✓':''}</i></div>`}).join('')}</div>${(()=>{const w=L.items.filter(x=>x.t==='coppie').flatMap(x=>x.pairs.map(p=>p[0]));return w.length?`<div class="card or" style="text-align:center"><b>Parole della lezione:</b> ${w.join(', ')}<div class="mut">Le ritrovi nelle flashcard</div></div>`:''})()}<div class="sp"></div><button class="btn" data-fin>Continua</button></main>`;
  if(L.kind==='fin'&&L.err>2){startL('fin',L.idx);return lez()}
  doneNode();st.screen=null;return tabsView();}
@@ -390,8 +482,8 @@ function conv(){const C=st.C;if(!C.sc)C.sc='hotel';const sc=scenOf(C);
  if(C.step==='talk'){const f=C.fbk;
   const fbx=f?(f[0]==='ok'?`<div class="bonus" style="background:#1f6b3a"><b>✅ Perfetto, continua così!</b></div>`:`<div class="bonus" style="background:#8a4a14"><b>✏️ Quasi!</b><div>❌ Hai detto: «${escH(f[1].said)}»<br>✅ Si dice: «<b>${escH(f[1].correct)}</b>»${f[1].why?`<br>📘 ${escH(f[1].why)}`:''}</div></div>`):'';
   const wn=C.wnew&&f?`<div class="bonus"><b>💡 Nuova parola</b><div>${escH(C.wnew)}</div></div>`:'';
-  const goal=C.uturns>=GOALT&&!C.busy&&!C.goalOff?`<div class="bonus"><b>⚡ BEL LAVORO! ${C.uturns} scambi</b><div class="r2" style="margin-top:8px"><button class="pill" style="background:#2f80ff;color:#fff;border-color:#2f80ff" data-cend>Concludi</button><button class="pill" style="background:#2a3345;color:#fff;border-color:#2a3345" data-cgo>Continua</button></div></div>`:'';
-  return `<div class="vid n"><div class="topbar" style="padding-top:30px"><button class="x" data-x style="color:#fff">✕</button><div class="prog"><i style="width:${Math.min(100,C.uturns/GOALT*100)}%"></i></div></div><div class="face">👩‍🎤</div>
+  const goal=C.uturns>=(C.exam?4:GOALT)&&!C.busy&&!C.goalOff?`<div class="bonus"><b>⚡ BEL LAVORO! ${C.uturns} scambi</b><div class="r2" style="margin-top:8px"><button class="pill" style="background:#2f80ff;color:#fff;border-color:#2f80ff" data-cend>Concludi</button><button class="pill" style="background:#2a3345;color:#fff;border-color:#2a3345" data-cgo>Continua</button></div></div>`:'';
+  return `<div class="vid n"><div class="topbar" style="padding-top:30px"><button class="x" data-x style="color:#fff">✕</button><div class="prog"><i style="width:${Math.min(100,C.uturns/(C.exam?4:GOALT)*100)}%"></i></div></div><div class="face">👩‍🎤</div>
  <div class="sub">${C.cur.reply?escH(C.cur.reply):'…'}${C.cc&&C.cur.it?`<br><small style="opacity:.7">${escH(C.cur.it)}</small>`:''}</div>
  ${C.heard&&C.uturns?`<div style="align-self:center;color:#cbd3e6;font-size:13px;margin:0 16px 6px;text-align:center">🗣 ${escH(C.heard)}</div>`:''}
  ${fbx}${wn}${goal}${C.hintTxt?`<div class="bonus"><b>💡 POTRESTI DIRE</b><div>${C.hintTxt}</div></div>`:''}
@@ -472,7 +564,8 @@ function attivita(xp,min){const p=st.prof,t=oggi();if(p.ultimo_giorno!==t){p.gio
 async function caricaTutto(){const uid=sess.user.id;
  const [rp,rn,rg]=await Promise.all([sb('/rest/v1/profiles?select=*&id=eq.'+uid),sb('/rest/v1/progressi?select=nodo,stato&user_id=eq.'+uid),
   sb('/rest/v1/giorni?select=giorno,minuti&giorno=gte.'+(()=>{const d=new Date();d.setDate(d.getDate()-27);return d.toLocaleDateString('sv')})()+'&user_id=eq.'+uid)]);
- try{const [re,rw]=await Promise.all([sb('/rest/v1/errori?select=id,tipo,frase,correzione,spiegazione,fonte&order=creato_il.desc&limit=100&user_id=eq.'+uid),sb('/rest/v1/parole?select=*&user_id=eq.'+uid)]);
+ try{const [re,rw,rx]=await Promise.all([sb('/rest/v1/errori?select=id,tipo,frase,correzione,spiegazione,fonte&order=creato_il.desc&limit=100&user_id=eq.'+uid),sb('/rest/v1/parole?select=*&user_id=eq.'+uid),sb('/rest/v1/esami?select=tipo,creato_il,punteggio,parti,deboli,livello&order=creato_il.desc&limit=30&user_id=eq.'+uid)]);
+  if(rx.ok)st.exams=await rx.json();
   if(re.ok)st.errs=await re.json();if(rw.ok){st.pdb={};(await rw.json()).forEach(r=>st.pdb[r.parola]=r)}}catch(e){}
  if(!rp.ok)throw new Error('profilo '+rp.status);
  const pr=(await rp.json())[0];if(!pr)throw new Error('profilo mancante');
@@ -496,7 +589,7 @@ async function entra(){const em=($('em').value||'').trim(),pw=$('pw').value||'';
   setSess(await r.json());sfx('pop');await avvia()}
  catch(e){st.err='Nessuna connessione. Riprova.';draw()}}
 async function esci(){try{if(sess)await raw('/auth/v1/logout',{method:'POST'})}catch(e){}setSess(null);localStorage.removeItem('ai_coda');coda=[];
- st.prof={xp:0,giorni_di_fila:0,ultimo_giorno:null,obiettivo_minuti:15,nome:''};st.days={};st.nodes.forEach((n,i)=>n.s=i===0?'now':'lock');st.user='';st.email='';st.tab='home';st.screen='acc';draw()}
+ st.prof={xp:0,giorni_di_fila:0,ultimo_giorno:null,obiettivo_minuti:15,nome:''};st.days={};st.exams=[];st.nodes.forEach((n,i)=>n.s=i===0?'now':'lock');st.user='';st.email='';st.tab='home';st.screen='acc';draw()}
 // ====== conversazione vera con Gemini (la chiave sta sul server, funzione «gemini») ======
 const escH=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const SCEN=[
@@ -638,6 +731,11 @@ document.addEventListener('click',e=>{const b=e.target.closest('button,select');
  if(d.node!==undefined){sfx('pop');const i=+d.node;st.pop=st.pop===i?null:i;draw();return}
  if(d.startnow!==undefined){const i=st.nodes.findIndex(n=>n.s==='now');startNode(i>=0?i:0);return}
  if(d.start!==undefined){startNode(+d.start);return}
+ if(d.rec!==undefined){go();sfx('pop');startRec(d.rec);draw();return}
+ if(d.ex!==undefined){go();sfx('pop');startEx(d.ex);draw();return}
+ if(d.eparl!==undefined){sfx('pop');exParl();draw();return}
+ if(d.eskip!==undefined){st.L.ex.parl=-1;draw();return}
+ if(d.exfin!==undefined){st.L=null;st.screen=null;st.tab='perc';draw();return}
  if(d.tab){sfx('tap');st.tab=d.tab;st.screen=null;st.pop=null;draw();return}
  if(d.k){go();if(d.k==='conv'){st.C={step:'call',t:0,i:null};st.screen='conv'}else if(d.k==='parole'){startP()}else if(d.k==='test'){startL('test',null)}else startL(d.k,null);draw();return}
  if(d.jump){const j=d.jump;go();st.screen=null;clearInterval(st.timer);
@@ -655,11 +753,11 @@ document.addEventListener('click',e=>{const b=e.target.closest('button,select');
  else if(d.ma!==undefined){if(!st.ck){st.m.a=d.ma;say(d.ma)}}
  else if(d.mb!==undefined){const it=cur();if(st.m.a&&!st.ck){const p=it.pairs.find(p=>p[0]===st.m.a);if(p[1]===d.mb){st.m.done.push(p[0]);sfx('pair')}else{sfx('no');st.m.flash=d.mb;st.L.err++}st.m.a=null}}
  else if(d.check!==undefined){if(ready())check()}
- else if(d.next!==undefined){const L=st.L;if(L.i>=L.items.length-1){L.fin=0;sfx('fanfare')}else{L.i++;resetItem()}}
+ else if(d.next!==undefined){const L=st.L;if(L.i>=L.items.length-1){L.fin=0;if(L.kind==='rec')visAdd(L.items.map(x=>x._r));sfx('fanfare')}else{L.i++;resetItem()}}
  else if(d.fin!==undefined){sfx('xp');st.L.fin++}
  else if(d.x!==undefined){if(st.screen==='conv')st.C.cfm=true;else st.cfm=true}
  else if(d.cont!==undefined){st.cfm=false;if(st.C)st.C.cfm=false}
- else if(d.exit!==undefined){stopConv();st.P=null;st.cfm=false;st.screen=null;clearInterval(st.timer);if(st.C)st.C.cfm=false}
+ else if(d.exit!==undefined){const ex=st.C&&st.C.exam&&st.L&&st.L.kind==='esame'&&st.L.ex.parl===undefined;stopConv();st.P=null;st.cfm=false;st.screen=null;clearInterval(st.timer);if(st.C)st.C.cfm=false;if(ex){st.L.ex.parl=-1;st.C=null;st.screen='lez'}}
  else if(d.go==='home'){st.screen=null;st.tab='perc'}
  else if(d.go==='accesso'){st.screen='acc'}
  else if(d.user2){st.user=d.user2;st.screen=null;st.tab='home';sfx('pop')}
@@ -673,7 +771,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button,select');
  else if(d.ctxt!==undefined){st.C.txtOpen=!st.C.txtOpen}
  else if(d.csend!==undefined){sendTxt();return}
  else if(d.cgo!==undefined){st.C.goalOff=true}
- else if(d.cend!==undefined){endConv();return}
+ else if(d.cend!==undefined){if(st.C&&st.C.exam){endExamConv();draw();return}endConv();return}
  else if(d.cnext!==undefined){const C=st.C;sfx(C.step==='words'?'xp':'pop');if(C.step==='review')C.step='words';else if(C.step==='words')C.step='rate';else{saveConv();st.screen=null}}
  else if(d.rate!==undefined){st.C.r=+d.rate}
  // sfida
