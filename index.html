@@ -331,7 +331,7 @@ function startL(kind,idx){
  else if(kind==='rip'||kind==='fin')items=ripItems(U,10).items;
  if(!items)items=kind==='lez2'?LEZ2:kind==='test'?TEST.concat(UNITS().flatMap(U=>shuf(poolOf([U])).slice(0,4))):kind==='asc'?ASC:LEZ;
  st.L={kind,idx,items,i:0,combo:0,max:0,err:0,fin:-1,xp:0};resetItem();st.screen='lez';}
-function resetItem(){Object.assign(st,{txt:'',pp:0,sel:null,ord:[],ck:false,right:false,heard:false,vf:null,m:{a:null,done:[],flash:null},shuf:null,tl:null,play:false});}
+function resetItem(){Object.assign(st,{txt:'',pp:0,sel:null,ord:[],oi:[],ck:false,right:false,heard:false,vf:null,m:{a:null,done:[],flash:null},shuf:null,tl:null,play:false});}
 function cur(){return st.L.items[st.L.i]}
 function ready(){const it=cur();
  if(it.t==='dettato')return !!(st.txt&&st.txt.trim());
@@ -360,7 +360,7 @@ function bodyItem(){const it=cur();let h=`<h2>${it.q}</h2>`;
  else if(it.t==='gruppi'){const n=it.words.length,k=st.pp;h+=`<div class="flash" style="min-height:140px;cursor:default;${k>=n?'background:var(--ok)':''}"><div>${k>=n?'✓':it.words[k][0]}<small>${k>=n?'Tutte al posto giusto':(k+1)+' di '+n}</small></div></div>${k<n?`<button class="snd" data-say="${it.words[k][0]}">🔊 Ascolta</button>`:''}<div class="r2">${it.cats.map((c,i)=>`<button class="opt" style="text-align:center;margin:0" data-gr="${i}">${c}</button>`).join('')}</div>`}
  else if(it.t==='scelta'){h+=(it.au?`<button class="snd" data-say="${it.au}">🔊 <span class="wave">ılıılıılı</span></button>`:'')+(it.fr?`<div class="card" style="font-size:18px;font-weight:700">${it.fr}</div>`:'')+(it.qq?`<p><b>${it.qq}</b></p>`:'')+it.o.map((o,i)=>`<button class="opt ${st.ck?(i===it.a?'ok':i===st.sel?'no':''):st.sel===i?'sel':''}" data-sel="${i}">${o}</button>`).join('')}
  else if(it.t==='tessere'||it.t==='ascolta'){h+=it.t==='ascolta'?`<button class="snd" data-say="${it.au}">🔊 <span class="wave">ılıılıılı</span> <span>🐢</span></button>`:`<div class="scene"><div class="char">🧑‍🦱</div><div class="say">${it.it}</div></div>`;
-  h+=`<div class="slot">${st.ord.map((w,i)=>`<button class="chip" data-un="${i}">${w}</button>`).join('')}</div><div>${(st.tl||(st.tl=shuf(it.par))).map((w,i)=>`<button class="chip ${st.ord.includes(w)?'used':''}" data-w="${w}">${w}</button>`).join('')}</div>`}
+  h+=`<div class="slot">${st.ord.map((w,i)=>`<button class="chip" data-un="${i}">${w}</button>`).join('')}</div><div>${(st.tl||(st.tl=shuf(it.par))).map((w,i)=>`<button class="chip ${st.oi.includes(i)?'used':''}" data-w="${w}" data-wi="${i}">${w}</button>`).join('')}</div>`}
  else if(it.t==='coppie'){if(!st.shuf)st.shuf=fish(it.pairs.map(p=>p[1]));
   h+=`<div class="pair"><div>${it.pairs.map((p,i)=>`<button class="opt ${st.m.done.includes(p[0])?'ok':st.m.a===p[0]?'sel':''}" data-ma="${p[0]}">🔊 ${p[0]}</button>`).join('')}</div><div>${st.shuf.map(w=>`<button class="opt ${st.m.done.includes(it.pairs.find(p=>p[1]===w)[0])?'ok':st.m.flash===w?'no':''}" data-mb="${w}">${w}</button>`).join('')}</div></div>`}
  else if(it.t==='pronpar'){const n=it.words.length,k=Math.min(st.pp,n-1),w=it.words[k];
@@ -644,8 +644,8 @@ document.addEventListener('click',e=>{const b=e.target.closest('button,select');
   draw();return}
  // lezione
  if(d.sel!==undefined){if(!st.ck){sfx('tap');st.sel=+d.sel}}
- else if(d.w!==undefined){if(!st.ck){sfx('tap');st.ord.push(d.w);if(/^[A-Za-z’' ,.?!]+$/.test(d.w))say(d.w)}}
- else if(d.un!==undefined){if(!st.ck){sfx('tap');st.ord.splice(+d.un,1)}}
+ else if(d.w!==undefined){if(!st.ck&&!st.oi.includes(+d.wi)){sfx('tap');st.ord.push(d.w);st.oi.push(+d.wi);if(/^[A-Za-z’' ,.?!]+$/.test(d.w))say(d.w)}}
+ else if(d.un!==undefined){if(!st.ck){sfx('tap');st.ord.splice(+d.un,1);st.oi.splice(+d.un,1)}}
  else if(d.vf!==undefined){if(!st.ck){sfx('tap');st.vf=d.vf==='1'}}
  else if(d.mic!==undefined){st.heard=true}
  else if(d.gr!==undefined){const it=cur();if(st.pp<it.words.length){if(it.words[st.pp][1]===+d.gr){sfx('pair');st.pp++}else{sfx('no');st.L.err++;st.L.combo=0}}}
