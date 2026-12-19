@@ -157,6 +157,14 @@ select{font:inherit;padding:6px 8px;border-radius:10px;border:2px solid var(--li
 <script src="unita6.js"></script>
 <script src="unita7.js"></script>
 <script src="unita8.js"></script>
+<script src="unita9.js"></script>
+<script src="unita10.js"></script>
+<script src="unita11.js"></script>
+<script src="unita12.js"></script>
+<script src="unita13.js"></script>
+<script src="unita14.js"></script>
+<script src="unita15.js"></script>
+<script src="unita16.js"></script>
 <script>
 {
 const $=i=>document.getElementById(i);
@@ -189,7 +197,7 @@ const autoAudio=()=>{if(st.screen!=='lez'||st.ck||!st.L||st.L.fin>=0)return;cons
 const ES='<span class="es">ESEMPIO</span>';
 // ---------- dati di ESEMPIO
 const IC={lez:'⭐',conv:'🎥',rip:'🔁',asc:'🎧',sfi:'🧩',scr:'🎁',fin:'🏆'};
-const UNITS=()=>[window.U1,window.U2,window.U3,window.U4,window.U5,window.U6,window.U7,window.U8].filter(Boolean);
+const UNITS=()=>[window.U1,window.U2,window.U3,window.U4,window.U5,window.U6,window.U7,window.U8,window.U9,window.U10,window.U11,window.U12,window.U13,window.U14,window.U15,window.U16].filter(Boolean);
 const NODES=UNITS().flatMap(U=>U.nodi.map(n=>[n[0],n[1],'lock']));
 UNITS().forEach((U,ui)=>['lez0','lez1','lez3','asc4'].forEach(k=>(U[k]||[]).forEach((it,i)=>{it._k='u'+(ui+1)+'.'+k+':'+i})));
 const unitOf=i=>UNITS()[Math.floor((i==null?0:i)/10)]||UNITS()[0];
@@ -505,6 +513,20 @@ const SCEN=[
  ['swap','🔄','Cambiare un acquisto','a shop assistant at the returns desk of a clothes shop','say the shoes are too small, ask for a bigger size or to exchange them, ask about the sale','di\' che le scarpe sono troppo piccole, chiedi una taglia più grande o il cambio, chiedi dei saldi','la commessa del banco resi'],
  ['airport','✈️','Al check-in','a check-in clerk at an airport in the UK','say you have already checked in online, ask where the gate is and if the flight is delayed','di\' che hai già fatto il check-in online, chiedi dov\'è il gate e se il volo è in ritardo','l\'addetta al check-in'],
  ['lost','🧳','Bagaglio smarrito','an agent at the lost luggage desk of an airport','say your suitcase has not arrived yet, describe it and give the address of your hotel','di\' che la valigia non è ancora arrivata, descrivila e dai l\'indirizzo dell\'albergo','l\'addetta dell\'ufficio bagagli smarriti'],
+ ['phone','📞','Una telefonata','a receptionist answering the phone at a language school','ask to speak to a teacher, leave a message and give your phone number','chiedi di parlare con un\'insegnante, lascia un messaggio e dai il tuo numero','la segretaria di una scuola di lingue'],
+ ['resched','🗓️','Rimandare un impegno','an organiser of a small event','say you cannot come, ask to move the appointment to another day and confirm the new time','di\' che non puoi venire, chiedi di spostare l\'appuntamento a un altro giorno e conferma l\'orario','l\'organizzatrice di un piccolo evento'],
+ ['trip','🏖️','Il tuo viaggio','a friendly English friend who asks about your last holiday','tell where you went, what you did and how you felt','racconta dove sei andato, cosa hai fatto e come ti sei sentito','una tua amica inglese'],
+ ['story','📖','Cosa è successo?','a friendly English friend who wants to know about something that happened to you','tell a short story: what you were doing when something happened','racconta una breve storia: cosa stavi facendo quando è successo qualcosa','una tua amica inglese'],
+ ['rules','📋','Le regole del lavoro','a manager explaining the rules on your first day at a new job','ask what time you have to arrive, what you must wear and what you are not allowed to do','chiedi a che ora devi arrivare, cosa devi indossare e cosa non è permesso','la responsabile del tuo primo giorno di lavoro'],
+ ['interview','💼','Il colloquio','an interviewer at a company in London','say who you are, how long you have worked in your job and why you want this job','di\' chi sei, da quanto tempo lavori e perché vuoi questo lavoro','la persona che ti fa il colloquio'],
+ ['colleague','☕','Con una collega','a friendly colleague during a coffee break','talk about your job, how long you have worked there and what you do every day','parla del tuo lavoro, da quanto tempo lavori lì e cosa fai ogni giorno','una collega'],
+ ['debate','🗣️','Una discussione','a friend who has a different opinion from yours','say what you think about a film or a restaurant, agree or disagree politely and say why','di\' cosa pensi di un film o di un ristorante, d\'accordo o no con gentilezza e spiega perché','un amico con idee diverse dalle tue'],
+ ['news','📰','Parliamo di notizie','a friendly English friend who likes reading the news','give your opinion on a piece of news and say if you agree with your friend','di\' la tua su una notizia e dì se sei d\'accordo con la tua amica','una tua amica inglese'],
+ ['dreams','🌟','I tuoi progetti','a friendly English friend who asks about your plans for the future','say what you will do if the weather is good next weekend and what you hope to do next year','di\' cosa farai se il tempo è bello il prossimo fine settimana e cosa speri di fare l\'anno prossimo','una tua amica inglese'],
+ ['complaint','😤','Un reclamo','a receptionist at a hotel in London','say politely that the heating does not work, ask for a technician or another room','di\' con gentilezza che il riscaldamento non funziona, chiedi un tecnico o un\'altra camera','la receptionist di un albergo'],
+ ['refund','💷','Un rimborso','a shop assistant at a customer service desk','say the thing you bought is broken, show the receipt and ask for a refund or a replacement','di\' che la cosa che hai comprato è rotta, mostra lo scontrino e chiedi un rimborso o una sostituzione','la commessa del servizio clienti'],
+ ['invite','💌','Un invito','a friendly English friend who invites you to a party','accept or refuse politely, ask who is coming and what you can bring','accetta o rifiuta con gentilezza, chiedi chi viene e cosa puoi portare','una tua amica inglese'],
+ ['party','🎉','Alla festa','a guest at a birthday party','introduce yourself, say you are a friend of the host and talk about the people you know','presentati, di\' che sei amico di chi festeggia e parla delle persone che conosci','un\'invitata alla festa'],
  ['free','💬','Chiacchiera','a friendly English friend','talk about your day, your work and your hobbies','parla della tua giornata, del lavoro e degli hobby','una tua amica inglese']];
 const MOD0=['gemini-3.1-flash-lite','gemini-flash-lite-latest','gemini-3.5-flash-lite','gemini-flash-latest'];
 const TTSM='gemini-3.8-flash-lite-tts';
