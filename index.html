@@ -153,6 +153,7 @@ select{font:inherit;padding:6px 8px;border-radius:10px;border:2px solid var(--li
 <script src="unita2.js"></script>
 <script src="unita3.js"></script>
 <script src="unita4.js"></script>
+<script src="unita5.js"></script>
 <script>
 {
 const $=i=>document.getElementById(i);
@@ -185,7 +186,7 @@ const autoAudio=()=>{if(st.screen!=='lez'||st.ck||!st.L||st.L.fin>=0)return;cons
 const ES='<span class="es">ESEMPIO</span>';
 // ---------- dati di ESEMPIO
 const IC={lez:'⭐',conv:'🎥',rip:'🔁',asc:'🎧',sfi:'🧩',scr:'🎁',fin:'🏆'};
-const UNITS=()=>[window.U1,window.U2,window.U3,window.U4].filter(Boolean);
+const UNITS=()=>[window.U1,window.U2,window.U3,window.U4,window.U5].filter(Boolean);
 const NODES=UNITS().flatMap(U=>U.nodi.map(n=>[n[0],n[1],'lock']));
 UNITS().forEach((U,ui)=>['lez0','lez1','lez3','asc4'].forEach(k=>(U[k]||[]).forEach((it,i)=>{it._k='u'+(ui+1)+'.'+k+':'+i})));
 const unitOf=i=>UNITS()[Math.floor((i==null?0:i)/10)]||UNITS()[0];
@@ -493,6 +494,8 @@ const SCEN=[
  ['doctor','🩺','Dal medico','a GP (family doctor) in the UK','explain you have a sore throat since 3 days and ask what to do','spiega che hai mal di gola da 3 giorni e chiedi cosa fare','la dottoressa di base'],
  ['city','🗺️','Informazioni in città','a tourist information officer in a UK town','ask where the museum and a pharmacy are, and if there is a bus to the station','chiedi dov\'è il museo e una farmacia, e se c\'è un autobus per la stazione','l\'addetta dell\'ufficio informazioni turistiche'],
  ['flat','🏠','Cercare casa','an estate agent showing a flat to rent in a UK city','ask how many bedrooms there are, how much the rent is, and if the flat is furnished','chiedi quante camere ci sono, quanto costa l\'affitto e se è arredato','l\'agente immobiliare'],
+ ['rist','🍝','Al ristorante','a waiter in a restaurant in London','book a table for two, order a starter and a main course, ask for the bill','prenota un tavolo per due, ordina un antipasto e un secondo, chiedi il conto','la cameriera di un ristorante di Londra'],
+ ['allerg','🥜','Allergie e richieste','a waiter in a restaurant in London','say you are allergic to nuts, ask if a dish is vegetarian, ask for something without cheese','di\' che sei allergico alla frutta a guscio, chiedi se un piatto è vegetariano, chiedi qualcosa senza formaggio','la cameriera'],
  ['free','💬','Chiacchiera','a friendly English friend','talk about your day, your work and your hobbies','parla della tua giornata, del lavoro e degli hobby','una tua amica inglese']];
 const MOD0=['gemini-3.1-flash-lite','gemini-flash-lite-latest','gemini-3.5-flash-lite','gemini-flash-latest'];
 const TTSM='gemini-3.8-flash-lite-tts';
