@@ -42,6 +42,8 @@ nav.bot button.on{color:var(--or2)}nav.bot button.on b{filter:none}
 .node.skip{border:4px dashed #fff}
 .k-lez{--c:#ff8a3d;--c2:#cc6a24}.k-conv{--c:#9b5de5;--c2:#7439bd}.k-asc{--c:#2f80ff;--c2:#1f5fcc}.k-sfi{--c:#ff5a7a;--c2:#cc3d5a}.k-rip{--c:#3fae49;--c2:#2d8235}.k-scr{--c:#e8b24a;--c2:#b88a2c}.k-fin{--c:#2a3a55;--c2:#151f30}
 .node .bd{position:absolute;right:-4px;bottom:-4px;width:26px;height:26px;border-radius:50%;background:#fff;border:2px solid var(--line);display:grid;place-items:center;font:900 15px/1 system-ui;font-style:normal;color:#1f8a3b}
+.sez{margin:18px 0 8px;padding:8px;border-radius:14px;background:#2a3a55;color:#fff;text-align:center;font-weight:900}
+.cap{margin:10px 0 8px;padding:12px 14px;border-radius:18px;border:2px solid var(--line);background:#fff}.cap small{display:block;color:var(--mut);font-weight:800;font-size:11px;text-transform:uppercase}.cap b{font-size:16px}
 .leg{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 10px;margin:0 0 10px;font-size:12px;font-weight:700;color:var(--mut)}.leg i{display:inline-block;width:11px;height:11px;border-radius:50%;background:var(--c);margin-right:4px;vertical-align:-1px}
 .node.now::before{content:"";position:absolute;inset:-9px;border-radius:50%;border:5px solid #ffd9b8}
 .start{position:absolute;top:-34px;left:50%;transform:translateX(-50%);background:#fff;color:var(--or2);font-weight:900;border:2px solid var(--line);border-radius:12px;padding:3px 10px;font-size:13px;box-shadow:0 3px 0 var(--line);white-space:nowrap;animation:bob 1.2s infinite}
@@ -216,12 +218,15 @@ const ES='<span class="es">ESEMPIO</span>';
 const TIPI={lez:'Lezione',conv:'Videochiamata',asc:'Ascolto',sfi:'Sfida',rip:'Ripasso',scr:'Scrigno',fin:'Livello finale'};
 const IC={lez:'📖',conv:'🎥',rip:'🔁',asc:'🎧',sfi:'🧩',scr:'🎁',fin:'🏆'};
 const UNITS=()=>[window.U1,window.U2,window.U3,window.U4,window.U5,window.U6,window.U7,window.U8,window.U9,window.U10,window.U11,window.U12,window.U13,window.U14,window.U15,window.U16].filter(Boolean);
-// Percorso: 12 tappe per unità (le 10 originali più le lezioni di extra.js). L'identificativo salvato non cambia: n0, n1… per le originali, x1a, x1b… per le aggiunte
-UNITS().forEach((U,ui)=>['a','b'].forEach(a=>{U['x'+a]=(window.XL||{})['x'+(ui+1)+a]}));
-const NODES=UNITS().flatMap((U,ui)=>[0,1,'a',2,3,4,'b',5,6,7,8,9].map((j,pos)=>typeof j==='string'
+// Percorso: 4 sezioni, un capitolo per unità, 16 tappe per capitolo. L'identificativo salvato non cambia: n0, n1… per le tappe originali, x1a… per le lezioni aggiunte, r1 e l1 per ripasso di metà e secondo ascolto
+const SEZ=['Prime necessità','Vita di tutti i giorni','Comunicare e lavorare','Verso il B1'];
+const TEMI=['Chiedi con gentilezza al bar, nei negozi e in albergo','Muoviti in viaggio e chiedi aiuto se stai male','Parla di te, delle tue abitudini e di ieri','Descrivi la casa e il quartiere','Ordina al ristorante e fai richieste','Parla dei programmi e prendi accordi','Fai acquisti e metti a confronto le cose','Cavatela in aeroporto e con gli imprevisti','Telefona e fissa appuntamenti','Racconta un\'esperienza e i tuoi ricordi','Dai consigli e parla di regole','Parla del lavoro e affronta un colloquio','Di\' cosa pensi, con garbo','Fai ipotesi e piani con «if»','Reclama e risolvi un problema','Descrivi le persone, invita e accetta'];
+const EXTRA_T={r:['rip','Ripasso di metà capitolo'],l:['asc','Ascolto: frasi del capitolo']};
+UNITS().forEach((U,ui)=>['a','b','c','d'].forEach(a=>{U['x'+a]=(window.XL||{})['x'+(ui+1)+a]}));
+const NODES=UNITS().flatMap((U,ui)=>[0,1,'a',2,3,'c',4,'b','r',5,'d',6,'l',7,8,9].map((j,pos)=>EXTRA_T[j]?{k:EXTRA_T[j][0],t:EXTRA_T[j][1],u:ui+1,pos,id:j+(ui+1),m:j}:typeof j==='string'
  ?U['x'+j]&&{k:'lez',t:(window.XT||{})[(ui+1)+j]||'Lezione',u:ui+1,pos,x:'x'+j,id:'x'+(ui+1)+j}
  :{k:U.nodi[j][0],t:U.nodi[j][1],u:ui+1,pos,j,id:'n'+(ui*10+j)}).filter(Boolean));
-UNITS().forEach((U,ui)=>['lez0','lez1','lez3','asc4','xa','xb'].forEach(k=>(U[k]||[]).forEach((it,i)=>{it._k='u'+(ui+1)+'.'+k+':'+i})));
+UNITS().forEach((U,ui)=>['lez0','lez1','lez3','asc4','xa','xb','xc','xd'].forEach(k=>(U[k]||[]).forEach((it,i)=>{it._k='u'+(ui+1)+'.'+k+':'+i})));
 const unitOf=i=>UNITS()[(NODES[i>0?i:0]||NODES[0]).u-1];
 function findItem(k){const m=/^u(\d+)\.(\w+):(\d+)$/.exec(k||'');if(!m)return null;const U=UNITS()[+m[1]-1];return U&&U[m[2]]?U[m[2]][+m[3]]:null}
 const POS=[50,34,22,34,50,66,78,66,50,34];
@@ -286,19 +291,18 @@ function tabPerc(){
  let rows=`<div class="leg">${Object.keys(TIPI).map(k=>`<span class="k-${k}"><i></i>${IC[k]} ${TIPI[k]}</span>`).join('')}</div>`;
  rows=daRecHtml()+rows;
  st.nodes.forEach((n,i)=>{const x=POS[i%POS.length],d=DECO[n.pos];
-  if(i>0&&n.pos===0)rows+=`<div class="sep">UNITÀ ${n.u} · ${unitOf(i).titolo}</div>`;
-  if(n.pos===0)rows+=grCard(n.u);
+  if(n.pos===0){if((n.u-1)%4===0)rows+=`<div class="sez">SEZIONE ${(n.u+3)/4} · ${SEZ[(n.u-1)/4]}</div>`;rows+=`<div class="cap"><small>CAPITOLO ${n.u} · ${unitOf(i).titolo}</small><b>🎯 ${TEMI[n.u-1]}</b></div>`+grCard(n.u)}
   const cls=n.s;
   rows+=`<div class="row">${d?`<span class="deco" style="${d[1]==='l'?'left':'right'}:${d[1]==='l'?(x<40?72:12):(x>60?72:12)}%">${d[0]}</span>`:''}<button class="node ${cls} k-${n.k}" style="left:${x}%" data-node="${i}" aria-label="${TIPI[n.k]}: ${n.t}">${IC[n.k]}${n.s==='done'?'<i class="bd">✓</i>':n.s==='lock'?'<i class="bd">🔒</i>':n.s==='skip'?'<i class="bd">⏭</i>':''}${n.s==='now'?'<span class="start">INIZIA</span>':''}</button></div>`;
   if(st.pop===i){const nn=n;rows+=`<div class="pop" style="--ax:${x}%;margin-top:-6px"><h3>${nn.t}</h3><p>${{lez:'Lezione · 10 esercizi',conv:'Videochiamata a voce con un personaggio',rip:'Ripassa gli errori e le parole deboli',asc:'Ascolto: podcast, coppie, vero/falso',sfi:'Batti il tempo e guadagna fino a 60 XP',scr:'Premio del capitolo',fin:'Dimostra le tue competenze'}[nn.k]}</p>${nn.s==='done'?`<button class="pbtn" data-start="${i}">Ripassa +5 XP</button>`:`<button class="pbtn" data-start="${i}">Inizia +${nn.k==='conv'?15:20} XP</button>`}${nn.k==='conv'&&nn.s==='now'?`<button class="pbtn" style="margin-top:8px;opacity:.85" data-saltan="${i}">🔇 Non posso parlare: salta</button>`:''}</div><div style="height:130px"></div>`}
   if(n.j===9&&EX_AFTER[n.u])rows+=exCards(n.u);
-  if(i===st.nodes.length-1)rows+=`<div class="sep">UNITÀ ${n.u+1} · IN ARRIVO</div>`;
+  if(i===st.nodes.length-1)rows+=`<div class="sep">ALTRI CAPITOLI IN ARRIVO</div>`;
  });
- return `${hdr()}<div class="scroll" id="sc"><div class="ban"><div><small>SEZIONE 1 · UNITÀ ${st.nodes[Math.max(0,st.nodes.findIndex(n=>n.s==='now'))].u}</small><b>${unitOf(Math.max(0,st.nodes.findIndex(n=>n.s==='now'))).titolo}</b></div><i><button data-gr="${st.nodes[Math.max(0,st.nodes.findIndex(n=>n.s==='now'))].u}" aria-label="Grammatica" style="background:none;border:0;font:inherit;color:inherit">📖</button></i></div><div class="path">${rows}</div></div>`;}
+ return `${hdr()}<div class="scroll" id="sc"><div class="ban"><div><small>SEZIONE ${Math.ceil(st.nodes[Math.max(0,st.nodes.findIndex(n=>n.s==='now'))].u/4)} · CAPITOLO ${st.nodes[Math.max(0,st.nodes.findIndex(n=>n.s==='now'))].u}</small><b>${TEMI[st.nodes[Math.max(0,st.nodes.findIndex(n=>n.s==='now'))].u-1]}</b></div><i><button data-gr="${st.nodes[Math.max(0,st.nodes.findIndex(n=>n.s==='now'))].u}" aria-label="Grammatica" style="background:none;border:0;font:inherit;color:inherit">📖</button></i></div><div class="path">${rows}</div></div>`;}
 function tabHome(){const ni=st.nodes.findIndex(n=>n.s==='now'),n=st.nodes[ni>=0?ni:0];
  return `${hdr()}<div class="scroll"><div style="padding:0 16px 14px"><h1>Ciao ${st.user}! 👋</h1><div class="mut">${(d=>d.charAt(0).toUpperCase()+d.slice(1))(new Date().toLocaleDateString('it-IT',{weekday:'long',day:'numeric',month:'long'}))}</div>
  <div class="scene" style="margin-top:10px"><div class="char">${AV()}</div><div class="say">Pronto per l’inglese di oggi? Bastano ${st.prof.obiettivo_minuti} minuti.<small>Obiettivo di oggi: ${minOggi()} su ${st.prof.obiettivo_minuti} minuti</small></div></div>
- <div class="card or"><div class="mut" style="color:#7a5a38;font-weight:800">CONTINUA DA DOVE ERI</div><h3>${n.t}</h3><div class="mut" style="color:#7a5a38">Unità ${n.u} · ${unitOf(ni>=0?ni:0).titolo}</div><button class="btn or" data-startnow>▶ Continua · +20 XP</button><button class="ghost" data-tab="perc">Apri il percorso</button></div>
+ <div class="card or"><div class="mut" style="color:#7a5a38;font-weight:800">CONTINUA DA DOVE ERI</div><h3>${n.t}</h3><div class="mut" style="color:#7a5a38">Capitolo ${n.u} · ${unitOf(ni>=0?ni:0).titolo}</div><button class="btn or" data-startnow>▶ Continua · +20 XP</button><button class="ghost" data-tab="perc">Apri il percorso</button></div>
  <div class="card"><div style="display:flex;justify-content:space-between;align-items:center"><b>🔥 ${st.prof.giorni_di_fila} ${st.prof.giorni_di_fila===1?'giorno':'giorni'} di fila</b><span class="mut">${minOggi()>0?'oggi: fatto ✓':'oggi: ancora da fare'}</span></div><div class="wk">${[6,5,4,3,2,1,0].map(k=>{const d=new Date();d.setDate(d.getDate()-k);const key=d.toLocaleDateString('sv'),on=(st.days[key]||0)>0;return `<div>${'DLMMGVS'[d.getDay()]}<i class="${on?'on':''}">${on?'✓':''}</i></div>`}).join('')}</div><div class="meter"><i style="width:${Math.min(100,Math.round(minOggi()/st.prof.obiettivo_minuti*100))}%"></i></div><div class="mut" style="margin-top:4px">${minOggi()} / ${st.prof.obiettivo_minuti} minuti</div></div>
  <h3 style="margin:8px 0">Missioni di oggi</h3>
  ${missHtml()}
@@ -346,7 +350,7 @@ function tabAltro(){return `${hdr()}<div class="scroll"><div style="padding:0 16
 const TABS=[['home','Home','🏠',tabHome],['perc','Percorso','🗺️',tabPerc],['rip','Ripasso','🎯',tabRip],['prog','Progressi','📊',tabProg],['altro','Altro','⚙️',tabAltro],['mis','Missioni','📦',tabMis]];
 // ---------- lezione
 const shuf=a=>{const b=[...a];for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b};
-const poolOf=(units)=>units.flatMap(U=>[...(U.lez0||[]),...(U.lez1||[]),...(U.lez3||[])]).filter(x=>x.t!=='pron'&&x.t!=='coppie'&&x.t!=='gruppi');
+const poolOf=(units)=>units.flatMap(U=>[...(U.lez0||[]),...(U.lez1||[]),...(U.lez3||[]),...(U.xa||[]),...(U.xb||[]),...(U.xc||[]),...(U.xd||[])]).filter(x=>x.t!=='pron'&&x.t!=='coppie'&&x.t!=='gruppi');
 const sbloccate=()=>UNITS().filter((U,ui)=>st.nodes.some(n=>n.u===ui+1&&n.s!=='lock'));
 const convItem=e=>{const o=shuf([e.correzione,e.frase]);return{t:'scelta',q:'Quale forma è giusta?',fr:'Dalle tue conversazioni',o,a:o.indexOf(e.correzione),mean:e.correzione,why:e.spiegazione||'',_eid:e.id}};
 function ripItems(U,n){const out=[],seen=new Set();
@@ -441,7 +445,8 @@ function testLiv(){const pool=(a,b)=>Object.keys(RECM).filter(t=>RECM[t].u>=a&&R
 function startL(kind,idx){
  const U=idx!=null?unitOf(idx):null,n=idx!=null?st.nodes[idx]:null,j=n?n.j:null;let items=null;
  if(U&&kind==='lez')items=U[n.x||'lez'+j];
- else if(U&&kind==='asc')items=U['asc'+j];
+ else if(U&&kind==='asc'&&n.m!=='l')items=U['asc'+j];
+ else if(U&&kind==='asc'&&n.m==='l')items=shuf(poolOf([U]).filter(x=>['ascolta','dettato','vf'].includes(x.t))).slice(0,8);
  else if(kind==='rip'||kind==='fin')items=ripItems(U,10).items;
  else if(kind==='parla')items=(imp().parlare||[]).slice(0,10).map(p=>({t:'pron',q:'Ripeti dopo Oscar',fr:p.fr,mean:p.mean}));
  if(!items)items=kind==='lez2'?LEZ2:kind==='test'?testLiv():kind==='asc'?ASC:LEZ;
@@ -609,7 +614,7 @@ function saltaTappa(i){const n=st.nodes[i];if(!n||n.s==='done')return;setImp({sa
 function parlaAgg(l){const m=new Map((imp().parlare||[]).map(p=>[p.fr,p]));l.forEach(p=>m.set(p.fr,p));setImp({parlare:[...m.values()].slice(-40)})}
 function parlaTogli(fr){const l=imp().parlare||[];if(l.some(p=>p.fr===fr))setImp({parlare:l.filter(p=>p.fr!==fr)})}
 function daRecHtml(){const tp=st.nodes.map((n,i)=>[n,i]).filter(x=>x[0].s==='skip'),fr=(imp().parlare||[]).length;if(!tp.length&&!fr)return '';
- return `<div class="card" style="margin:0 0 12px"><b>🎙 Da recuperare quando puoi parlare</b>${tp.map(([n,i])=>`<button class="ghost" style="text-align:left;padding:8px 0 0" data-rec-t="${i}">▶ ${n.t} · unità ${n.u}</button>`).join('')}${fr?`<button class="ghost" style="text-align:left;padding:8px 0 0" data-k="parla">▶ Pronuncia: ${fr} ${fr===1?'frase saltata':'frasi saltate'}</button>`:''}</div>`}
+ return `<div class="card" style="margin:0 0 12px"><b>🎙 Da recuperare quando puoi parlare</b>${tp.map(([n,i])=>`<button class="ghost" style="text-align:left;padding:8px 0 0" data-rec-t="${i}">▶ ${n.t} · capitolo ${n.u}</button>`).join('')}${fr?`<button class="ghost" style="text-align:left;padding:8px 0 0" data-k="parla">▶ Pronuncia: ${fr} ${fr===1?'frase saltata':'frasi saltate'}</button>`:''}</div>`}
 function markDone(i,xo,mo){if(i==null)return;if(st.nodes[i]&&['lez','asc','rip','fin'].includes(st.nodes[i].k))missInc('lez');const n=st.nodes[i],era=n.s==='done';n.s='done';if((imp().saltate||[]).includes(n.id))setImp({saltate:imp().saltate.filter(x=>x!==n.id)});const ora=riallinea();const ch=ora<0?[i]:[i,ora];
  attivita(xo!=null?(era?Math.min(xo,5):xo):era?5:({conv:15,sfi:30,scr:30}[n.k]||20),mo!=null?mo:era?3:6);salvaNodi(ch)}
 

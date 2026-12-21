@@ -1,4 +1,4 @@
-// Lezioni aggiunte al percorso: due per unità (1a, 1b…), 10 esercizi ciascuna. Frasi scritte da Claude il 21-12-2026 (da rileggere).
+// Lezioni aggiunte al percorso: quattro per capitolo (1a…1d), 10 esercizi ciascuna. Frasi scritte da Claude il 21-12-2026 (da rileggere).
 // Righe: s=scelta|domanda|giusta|sbagliata|sbagliata|significato|perché  t=tessere|italiano|inglese|tessere in più|perché
 // a=ascolta|inglese|tessere in più|italiano|perché  c=coppie|en=it;…  v=vero/falso|inglese|frase italiana|V o F|traduzione giusta
 // d=dettato|inglese|italiano  e=parola sbagliata|frase errata|parola|frase giusta|italiano|perché  p=pronuncia|inglese|italiano
@@ -324,6 +324,326 @@ v|The film that we saw last night was funny.|Il film di ieri sera era divertente
 t|È la città dove sono nato.|It is the town where I was born.|which am borned in|«I was born» = sono nato.
 s|Cosa vuol dire «Make yourself at home»?|Fai come se fossi a casa tua.|Fatti la casa da solo.|Torna a casa.|Fai come a casa tua.|Lo dice chi ospita.
 p|Let me introduce you to my husband.|Ti presento mio marito.`;
+X['1c']=`s|Ti ringraziano. Cosa rispondi?|You’re welcome.|Of nothing.|Please you.|Prego.|«Di niente» si dice «you’re welcome».
+c|coffee=caffè;tea=tè;milk=latte;sugar=zucchero;juice=succo
+a|Would you like anything else with that?|other of some the|Desidera altro insieme?|«Anything else» = nient’altro, altro.
+t|Potremmo pagare separatamente?|Could we pay separately?|divide separated can us|«Separately» = separatamente.
+s|Vuoi sapere se accettano la carta.|Do you take cards?|Do you get the card?|Are you taking to card?|Accettate carte?|«Take cards» = accettare carte.
+e|Can I have the bill, for favour?|for|Can I have the bill, please?|Posso avere il conto, per favore?|«Per favore» è «please».
+v|A tip is included in the bill.|Nel conto è compresa la mancia.|V|Nel conto è compresa la mancia.
+d|Keep the change.|Tenga il resto.
+t|È stato tutto ottimo, grazie.|Everything was great, thank you.|all has good of|«Everything» = tutto.
+p|Thank you very much, see you soon.|Grazie mille, a presto.`;
+X['1d']=`s|La Wi-Fi non va. Cosa chiedi?|What is the Wi-Fi password?|Which word is the Wi-Fi?|How is called the Wi-Fi?|Qual è la password del Wi-Fi?|«Password» = parola d’ordine.
+c|soap=sapone;hairdryer=asciugacapelli;iron=ferro da stiro;heating=riscaldamento;shower=doccia
+a|Can you send some clean towels to my room?|any clear at the|Può mandare degli asciugamani puliti in camera?|«Clean» = pulito.
+t|C’è un ferro da stiro in camera?|Is there an iron in the room?|it has a on|«Is there…?» = c’è…?
+s|Chiedi di essere svegliato.|Could I have a wake-up call, please?|Can you wake to me call?|I want the alarm from you.|Potrei avere la sveglia telefonica?|«Wake-up call».
+e|The air conditioning don’t work.|don’t|The air conditioning doesn’t work.|L’aria condizionata non funziona.|Con «it» si usa «doesn’t».
+v|Check-out is before eleven o’clock.|La camera va lasciata entro le undici.|V|La camera va lasciata entro le undici.
+d|May I leave my luggage here?|Posso lasciare qui i bagagli?
+t|Mi può svegliare alle sette?|Can you wake me up at seven?|awake to for the|«Wake me up» = svegliami.
+p|Could you call me a taxi, please?|Può chiamarmi un taxi?`;
+X['2c']=`s|Sul taxi: vuoi scendere qui.|You can drop me off here.|You can fall me here.|Leave me to descend.|Mi può lasciare qui.|«Drop off» = lasciare qualcuno.
+c|stop=fermata;fare=tariffa;driver=autista;return ticket=andata e ritorno;single ticket=sola andata
+a|How much is a taxi to the airport?|many for at does|Quanto costa un taxi per l’aeroporto?|«How much» per i prezzi.
+t|Mi avvisi quando devo scendere, per favore.|Please let me know when to get off.|make go down of|«Get off» = scendere.
+s|Chiedi un biglietto di andata e ritorno.|A return ticket to York, please.|A go and back to York.|A ticket with return York.|Andata e ritorno per York.|«Return ticket».
+e|This bus goes at the city centre?|at|Does this bus go to the city centre?|Questo autobus va in centro?|Domanda con «does», poi «go to».
+v|The next bus is in five minutes.|Il prossimo autobus passa fra cinque minuti.|V|Il prossimo autobus passa fra cinque minuti.
+d|Where can I buy a ticket?|Dove posso comprare un biglietto?
+t|Mi lasci all’angolo della strada.|Drop me off at the corner of the street.|leave down in to|«At the corner» = all’angolo.
+p|Is this the right bus for the museum?|È l’autobus giusto per il museo?`;
+X['2d']=`s|Hai la febbre. Cosa dici?|I have a temperature.|I have temperature high of.|I am a fever.|Ho la febbre.|«Have a temperature» = avere la febbre.
+c|throat=gola;back=schiena;stomach=stomaco;tooth=dente;knee=ginocchio
+a|I have had a sore throat since Monday.|for from of the|Ho mal di gola da lunedì.|«Since Monday» = da lunedì.
+t|Sono allergico alla penicillina.|I am allergic to penicillin.|at of have the|«Allergic to».
+s|Il dottore dice «Take a deep breath». Cosa fai?|Respiri a fondo.|Ti prendi una pausa.|Bevi un sorso.|Fai un respiro profondo.|«Breath» = respiro.
+e|My back is aching me since a week.|since|My back has been aching for a week.|Ho male alla schiena da una settimana.|Durata: «for».
+v|You need a prescription for this medicine.|Per questa medicina non serve la ricetta.|F|Per questa medicina serve la ricetta.
+d|Is it serious, doctor?|È grave, dottore?
+t|Mi serve una ricetta?|Do I need a prescription?|am want of receipt|«Receipt» è lo scontrino, «prescription» la ricetta.
+p|I feel much better than yesterday.|Mi sento molto meglio di ieri.`;
+X['3c']=`s|Ti piace leggere. Cosa dici?|I enjoy reading.|I enjoy to read.|I like me reading.|Mi piace leggere.|Dopo «enjoy» il verbo in -ing.
+c|always=sempre;usually=di solito;sometimes=a volte;rarely=raramente;never=mai
+a|My brother enjoys cooking for his friends.|her to cook of|A mio fratello piace cucinare per gli amici.|«Enjoys» con la «s».
+t|Sono bravo a nuotare.|I am good at swimming.|in to swim well|«Good at» + -ing.
+s|Chiedi con che frequenza va in palestra.|How often do you go to the gym?|How many times you go gym?|How frequent you do the gym?|Quanto spesso vai in palestra?|«How often…?»
+e|She don’t like getting up early.|don’t|She doesn’t like getting up early.|Non le piace alzarsi presto.|Con «she»: «doesn’t».
+v|I hardly ever watch television.|Guardo spessissimo la televisione.|F|Non guardo quasi mai la televisione.
+d|What do you do in your free time?|Cosa fai nel tempo libero?
+t|Non vado quasi mai al cinema.|I hardly ever go to the cinema.|never not at of|«Hardly ever» = quasi mai.
+p|I love spending time with my family.|Amo passare il tempo con la mia famiglia.`;
+X['3d']=`s|Passato di «take».|took|taked|taken|prese|Irregolare: take, took, taken.
+c|woke up=si svegliò;met=incontrò;left=partì;found=trovò;told=raccontò
+a|I woke up late and missed the bus.|wake lost the of|Mi sono svegliato tardi e ho perso l’autobus.|«Miss the bus» = perdere l’autobus.
+t|Ho incontrato una vecchia amica a pranzo.|I met an old friend for lunch.|meet at have the|«Met» è il passato di «meet».
+s|Completa: «___ you have a good day?»|Did|Were|Have been|Hai passato una buona giornata?|Domanda al passato: «did».
+e|Yesterday I goed to the market.|goed|Yesterday I went to the market.|Ieri sono andato al mercato.|«Go» fa «went».
+v|She told me the whole story.|Mi ha raccontato tutta la storia.|V|Mi ha raccontato tutta la storia.
+d|I was very tired last night.|Ieri sera ero molto stanco.
+t|Ho lasciato le chiavi a casa.|I left my keys at home.|leave the in house|«Left» è il passato di «leave».
+p|We had a lovely dinner together.|Abbiamo fatto una bella cena insieme.`;
+X['4c']=`s|Chiedi quanto è l’affitto.|How much is the rent?|How much costs the affit?|What price have the rental house?|Quant’è l’affitto?|«Rent» = affitto.
+c|rent=affitto;landlord=padrone di casa;deposit=cauzione;bills=bollette;furnished=arredato
+a|The rent is eight hundred pounds a month.|for the at in|L’affitto è di ottocento sterline al mese.|«A month» = al mese.
+t|L’appartamento è arredato?|Is the flat furnished?|has it a furniture|Domanda con «is».
+s|Vuoi sapere se le bollette sono comprese.|Are the bills included?|Is the bills inside?|The bills are comprised?|Le bollette sono comprese?|«Bills» è plurale.
+e|There is a lot of shops near here.|is|There are a lot of shops near here.|Ci sono molti negozi qui vicino.|«Shops» è plurale.
+v|You have to pay a deposit.|Si deve pagare una cauzione.|V|Si deve pagare una cauzione.
+d|When can I see the flat?|Quando posso vedere l’appartamento?
+t|La zona è molto tranquilla di notte.|The area is very quiet at night.|quite in the of|«Quiet» = tranquillo, «quite» = abbastanza.
+p|We are looking for a two-bedroom flat.|Cerchiamo un appartamento con due camere.`;
+X['4d']=`s|Il rubinetto perde. Cosa dici?|The tap is leaking.|The tap is losing water away.|The rubinet goes water.|Il rubinetto perde.|«Tap» = rubinetto, «leak» = perdere.
+c|tap=rubinetto;boiler=caldaia;window=finestra;roof=tetto;door=porta
+a|There is no light in the kitchen.|some not on the|Non c’è luce in cucina.|«No light» = niente luce.
+t|Il riscaldamento è rotto.|The heating is broken.|has warm breaked|«Broken» = rotto.
+s|Chiami un tecnico. Cosa chiedi?|Could someone come and repair it today?|Can someone to come repair today?|Send one for repair it me.|Può venire qualcuno a ripararlo oggi?|«Fix» = riparare.
+e|The window not closes properly.|not|The window doesn’t close properly.|La finestra non si chiude bene.|Si nega con «doesn’t».
+v|The plumber will come this afternoon.|L’idraulico viene domattina.|F|L’idraulico viene oggi pomeriggio.
+d|The lift is out of order.|L’ascensore è guasto.
+t|Potete ripararlo entro domani?|Can you fix it by tomorrow?|until repair to of|«By tomorrow» = entro domani.
+p|I have been without hot water since this morning.|Sono senz’acqua calda da stamattina.`;
+X['5c']=`s|Telefoni per prenotare. Cosa dici?|I’d like to book a table for tonight.|I want reserve table this night.|I would like booking a table.|Vorrei prenotare un tavolo per stasera.|«Book a table».
+c|indoors=dentro;outdoors=all’aperto;set menu=menù fisso;waiting list=lista d’attesa;cover charge=coperto
+a|Could we book a table for four at eight?|of on to the|Possiamo prenotare per quattro alle otto?|«For four» = per quattro persone.
+t|Preferiremmo sederci fuori.|We would rather sit outside.|to sitting out of|«Would rather» + verbo.
+s|Siete in ritardo. Cosa dite?|We are running a bit late.|We are in late a little.|We make delay.|Siamo un po’ in ritardo.|«Running late».
+e|I would like booking a table for two.|booking|I would like to book a table for two.|Vorrei prenotare un tavolo per due.|«Would like to» + verbo base.
+v|We have no tables left tonight.|Stasera ci sono ancora tavoli.|F|Stasera non ci sono più tavoli.
+d|What name is it, please?|A che nome, per favore?
+t|Avete un menù per bambini?|Do you have a children’s menu?|are of child the|«Children’s» con l’apostrofo.
+p|Could you keep the table for ten more minutes?|Può tenerci il tavolo altri dieci minuti?`;
+X['5d']=`s|Il piatto è freddo. Come lo dici con garbo?|I’m afraid my soup is cold.|Your soup is bad and cold.|The soup makes cold, sorry.|Temo che la mia zuppa sia fredda.|«I’m afraid» addolcisce.
+c|tasty=gustoso;bland=insipido;fresh=fresco;tough=duro;juicy=succoso
+a|This sauce tastes absolutely amazing.|taste of so the|Questa salsa è davvero fantastica.|«Tastes» = ha un sapore.
+t|La mia bistecca è troppo cotta.|My steak is overcooked.|too much cooking has|«Over-» = troppo.
+s|Chiedi la ricetta.|Could you give me the recipe?|Can you give me the receipt?|Say me the ricetta.|Mi può dare la ricetta?|«Recipe», non «receipt».
+e|The fish was too much salty.|much|The fish was too salty.|Il pesce era troppo salato.|Con un aggettivo: «too», senza «much».
+v|I’ve never tasted anything so good.|Non ho mai assaggiato niente di così buono.|V|Non ho mai assaggiato niente di così buono.
+d|Would you like to see the dessert menu?|Vuole vedere la carta dei dolci?
+t|Che profumo delizioso!|What a delicious smell!|how the that of|«What a» + nome.
+p|My compliments to the chef.|Complimenti al cuoco.`;
+X['6c']=`s|Hai deciso di visitare Londra.|I’m going to visit London.|I will to visit London.|I go visit London next.|Andrò a visitare Londra.|Intenzione: «going to».
+c|abroad=all’estero;journey=viaggio;booking=prenotazione;suitcase=valigia;sightseeing=visite turistiche
+a|We are going to spend a week abroad.|pass at go the|Passeremo una settimana all’estero.|«Spend a week» = passare una settimana.
+t|Staremo da alcuni parenti.|We are staying with some relatives.|at parents from of|«Relatives» = parenti, «parents» = genitori.
+s|Completa: «I think it ___ be fun.»|will|is going|shall to|Credo che sarà divertente.|Previsione personale: «will».
+e|What you are going to do in August?|are|What are you going to do in August?|Cosa farai ad agosto?|Nella domanda il verbo va prima del soggetto.
+v|We probably won’t go to the mountains.|Probabilmente andremo in montagna.|F|Probabilmente non andremo in montagna.
+d|Have a safe journey.|Fai buon viaggio.
+t|Non vedo l’ora di partire.|I can’t wait to leave.|see hour of leaving|«I can’t wait to» + verbo.
+p|We are leaving early on Saturday morning.|Partiamo presto sabato mattina.`;
+X['6d']=`s|Non puoi venire domani. Cosa proponi?|Can we make it another day?|Can we do it other day?|We make another time yes?|Facciamo un altro giorno?|«Make it» per fissare.
+c|postpone=rimandare;cancel=annullare;confirm=confermare;suggest=suggerire;agree=concordare
+a|Something has come up, so I can’t make it.|came to do of|È saltato fuori un imprevisto, non ce la faccio.|«Something has come up».
+t|Ti faccio sapere domani.|I will let you know tomorrow.|make to knowing am|«Let you know».
+s|Proponi le sei invece delle cinque.|How about six instead?|How is six in place?|What about to six rather?|Che ne dici delle sei invece?|«How about…?»
+e|Let’s to meet on Friday.|to|Let’s meet on Friday.|Vediamoci venerdì.|Dopo «let’s» niente «to».
+v|The match has been put off until Sunday.|La partita è stata rimandata a domenica.|V|La partita è stata rimandata a domenica.
+d|That works for me.|Per me va bene.
+t|Mi dispiace, devo annullare.|I’m sorry, I have to cancel.|must to of delete|«Cancel» = annullare.
+p|Shall we try again next week?|Ci riproviamo la settimana prossima?`;
+X['7c']=`s|La maglia è piccola. Cosa chiedi?|Have you got it in a bigger size?|Have you a size more big?|Is there bigger measure?|L’avete di una taglia più grande?|«In a bigger size».
+c|changing room=camerino;exchange=cambio;sale=saldi;label=etichetta;leather=pelle
+a|I would like to exchange this for a smaller one.|change with more the|Vorrei cambiarlo con uno più piccolo.|«Exchange for».
+t|Ho ancora lo scontrino.|I still have the receipt.|yet recipe ticket of|«Still» = ancora.
+s|Vuoi un altro colore.|Do you have it in another colour?|Is there other colour of this?|Have it you in different colour?|L’avete di un altro colore?|«In another colour».
+e|These shoes are too much small.|much|These shoes are too small.|Queste scarpe sono troppo piccole.|«Too small», senza «much».
+v|You can return it within thirty days.|Si può restituire entro trenta giorni.|V|Si può restituire entro trenta giorni.
+d|It fits me perfectly.|Mi va a pennello.
+t|Posso avere il rimborso?|Can I get a refund?|take give of money|«Get a refund».
+p|I’ll think about it and come back later.|Ci penso e torno più tardi.`;
+X['7d']=`s|Qual è giusto?|This one is less expensive.|This one is less more expensive.|This one is minus expensive.|Questo è meno caro.|«Less» + aggettivo.
+c|comfortable=comodo;smart=elegante;casual=sportivo;cheap=economico;fashionable=alla moda
+a|The red one is more comfortable than it looks.|most that look the|Quello rosso è più comodo di quanto sembri.|«Than it looks».
+t|Questo costa meno di quello.|This one costs less than that one.|minor that of little|«Less than» = meno di.
+s|Completa: «It isn’t as warm ___ I thought.»|as|than|like of|Non è caldo quanto pensavo.|«Not as… as».
+e|She is the more elegant person I know.|more|She is the most elegant person I know.|È la persona più elegante che conosco.|Superlativo: «the most».
+v|The further shop is cheaper.|Il negozio più lontano è più caro.|F|Il negozio più lontano è più economico.
+d|Which one would you choose?|Quale sceglieresti?
+t|Preferisco quello blu a quello nero.|I prefer the blue one to the black one.|than of that more|«Prefer A to B».
+p|This is by far the best choice.|Questa è di gran lunga la scelta migliore.`;
+X['8c']=`s|L’agente chiede il motivo del viaggio.|I’m here on holiday.|I am here for vacation making.|I do the holidays here.|Sono qui in vacanza.|«On holiday».
+c|border=frontiera;passport=passaporto;visa=visto;officer=agente;declare=dichiarare
+a|How long are you going to stay in the country?|much time is the|Quanto tempo si fermerà nel paese?|«How long» = quanto tempo.
+t|Il mio passaporto non è scaduto.|My passport has not expired.|is expire never of|«Has not expired».
+s|Non hai niente da dichiarare.|I have nothing to declare.|I don’t have nothing to declare.|Nothing I declare not.|Non ho niente da dichiarare.|Una sola negazione.
+e|I have been here last year.|have|I was here last year.|Sono stato qui l’anno scorso.|Con «last year» il passato semplice.
+v|Your visa has already expired.|Il visto è ancora valido.|F|Il visto è già scaduto.
+d|Please open your suitcase.|Apra la valigia, per favore.
+t|È la prima volta che vengo qui.|It is the first time I have been here.|that am come of|«The first time I have…».
+p|I am staying at a hotel in the city centre.|Alloggio in un albergo in centro.`;
+X['8d']=`s|Hai perso il portafoglio.|I’ve lost my wallet.|I have losed my wallet.|My wallet is lose.|Ho perso il portafoglio.|«Lose, lost, lost».
+c|wallet=portafoglio;backpack=zaino;umbrella=ombrello;glasses=occhiali;phone=telefono
+a|I think I have left my backpack on the train.|leave in at the|Credo di aver lasciato lo zaino sul treno.|«Leave» = lasciare in un posto.
+t|Qualcuno ha trovato un ombrello nero?|Has anyone found a black umbrella?|someone find is the|«Has anyone…?» nelle domande.
+s|Ti chiedono di descriverlo.|It’s a small brown leather wallet.|It’s a wallet small brown of leather.|It’s leather brown a small wallet.|È un piccolo portafoglio marrone di pelle.|Ordine: grandezza, colore, materiale.
+e|I haven’t found my keys already.|already|I haven’t found my keys yet.|Non ho ancora trovato le chiavi.|Nelle negative: «yet».
+v|Nobody has handed it in yet.|Qualcuno lo ha già consegnato.|F|Nessuno l’ha ancora consegnato.
+d|Have you looked everywhere?|Hai guardato dappertutto?
+t|È appena ricomparso.|It has just turned up.|turn now is of|«Turn up» = saltare fuori.
+p|Thank you for your help, I really appreciate it.|Grazie per l’aiuto, lo apprezzo davvero.`;
+X['9c']=`s|Vuoi che richiami.|Could you ask him to call me back?|Can you say him to recall me?|Ask that he calls back me please.|Può chiedergli di richiamarmi?|«Ask someone to».
+c|voicemail=segreteria;signal=campo;ringtone=suoneria;extension=interno;engaged=occupato
+a|Please tell her that Anna called about the meeting.|say for of the|Le dica che ha chiamato Anna per la riunione.|«Tell her», non «say her».
+t|La richiamo il prima possibile.|I will call you back as soon as possible.|recall before than of|«As soon as possible».
+s|La linea è disturbata.|I can’t hear you very well.|I don’t feel you good.|I am not listening you.|Non la sento bene.|«Hear» = sentire.
+e|Can you say me your number?|say|Can you tell me your number?|Mi dice il suo numero?|«Tell me», «say to me».
+v|He is on another call right now.|È libero e può parlare.|F|È su un’altra chiamata.
+d|Could you spell that for me?|Può farmi lo spelling?
+t|Ho chiamato ieri ma non ha risposto nessuno.|I called yesterday but nobody answered.|anybody has not the|«Nobody» vuole il verbo affermativo.
+p|Could you tell her I rang?|Può dirle che ho telefonato?`;
+X['9d']=`s|Chiedi un appuntamento.|I’d like to make an appointment.|I would like take an appointment.|I want do a meeting date.|Vorrei prendere un appuntamento.|«Make an appointment».
+c|diary=agenda;slot=fascia libera;reminder=promemoria;delay=ritardo;deadline=scadenza
+a|Is the doctor available on Thursday morning?|free in at the|Il dottore è disponibile giovedì mattina?|«On Thursday morning».
+t|Mercoledì le andrebbe bene?|Would Wednesday suit you?|go well for is|«Suit» = andare bene.
+s|Arriverai tardi. Come avvisi?|I’m going to be about ten minutes late.|I arrive with ten minutes of late.|I will late ten minutes.|Arriverò con circa dieci minuti di ritardo.|«Be late».
+e|I am available in Monday.|in|I am available on Monday.|Lunedì sono disponibile.|Con i giorni «on».
+v|The appointment has been confirmed.|L’appuntamento è confermato.|V|L’appuntamento è confermato.
+d|Let me check my diary.|Fammi controllare l’agenda.
+t|Possiamo spostarlo alla settimana prossima?|Can we move it to next week?|at the in of|«Move it to».
+p|I look forward to meeting you.|Non vedo l’ora di conoscerla.`;
+X['10c']=`s|Chiedi cos’è successo.|What happened?|What did happen it?|What is succeeded?|Cos’è successo?|«Happen» = succedere.
+c|accident=incidente;witness=testimone;damage=danni;injury=ferita;ambulance=ambulanza
+a|A car crashed into the wall while I was waiting.|against during am the|Un’auto è finita contro il muro mentre aspettavo.|«Crash into».
+t|Per fortuna nessuno si è fatto male.|Luckily nobody was hurt.|anybody has done bad|«Be hurt» = farsi male.
+s|Completa: «She ___ when the phone rang.»|was sleeping|slept always|has sleeping|Stava dormendo quando è squillato.|Azione in corso: passato continuo.
+e|While I drove, I was seeing a deer.|seeing|While I was driving, I saw a deer.|Mentre guidavo ho visto un cervo.|L’azione improvvisa: «saw».
+v|The ambulance arrived within minutes.|L’ambulanza è arrivata dopo ore.|F|L’ambulanza è arrivata in pochi minuti.
+d|I did not see it coming.|Non me l’aspettavo.
+t|Che cosa stava facendo la gente?|What were people doing?|was did make the|«People» è plurale: «were».
+p|Everyone was shouting and running.|Tutti gridavano e correvano.`;
+X['10d']=`s|Da bambino giocavi a calcio (ora non più).|I used to play football.|I use to playing football.|I was use play football.|Giocavo a calcio.|«Used to» + verbo base.
+c|childhood=infanzia;memory=ricordo;neighbour=vicino;toy=giocattolo;holiday=vacanza
+a|We used to visit my grandmother every summer.|use visiting all the|Andavamo a trovare la nonna ogni estate.|«Used to» = abitudine passata.
+t|Mi ricordo la mia prima scuola.|I remember my first school.|remind me of at|«Remember» = ricordare, «remind» = far ricordare.
+s|Domanda giusta con «used to».|Did you use to live here?|Did you used to live here?|Used you to living here?|Abitavi qui una volta?|Dopo «did»: «use to».
+e|I am used to smoke when I was young.|am|I used to smoke when I was young.|Da giovane fumavo.|Abitudine passata: «used to», senza «am».
+v|There were no mobile phones back then.|Allora non c’erano i cellulari.|V|Allora non c’erano i cellulari.
+d|Those were happy days.|Erano giorni felici.
+t|Vivevamo in campagna.|We used to live in the countryside.|use living on of|«In the countryside».
+p|My grandfather taught me how to fish.|Mio nonno mi ha insegnato a pescare.`;
+X['11c']=`s|Consigli di smettere di fumare.|You should give up smoking.|You should give up to smoke.|You must to leave the smoke.|Dovresti smettere di fumare.|«Give up» + -ing.
+c|give up=smettere;cut down=ridurre;take up=iniziare;work out=allenarsi;rest=riposare
+a|You ought to take more exercise.|should make most the|Dovresti fare più movimento.|«Take exercise».
+t|Faresti meglio a ridurre il caffè.|You had better cut down on coffee.|reduce of to less|«Had better» senza «to».
+s|Sconsigli qualcosa.|I wouldn’t do that if I were you.|I don’t do that if I am you.|You would not to do that.|Io non lo farei, se fossi in te.|«If I were you».
+e|You shouldn’t to eat so late.|to|You shouldn’t eat so late.|Non dovresti mangiare così tardi.|Dopo «should» niente «to».
+v|Drinking water helps you stay healthy.|Bere acqua aiuta a stare in salute.|V|Bere acqua aiuta a stare in salute.
+d|Why don’t you try yoga?|Perché non provi lo yoga?
+t|Dovresti dormire di più.|You ought to sleep more.|should of much the|«Ought to» = dovresti.
+p|It might be a good idea to see a specialist.|Forse è una buona idea vedere uno specialista.`;
+X['11d']=`s|Il capo ti lascia uscire prima.|My boss lets me leave early.|My boss lets me to leave early.|My boss leaves me to go early.|Il capo mi lascia uscire prima.|«Let someone» + verbo base.
+c|deadline=scadenza;uniform=divisa;permission=permesso;duty=dovere;break=pausa
+a|Our teacher makes us speak only English.|do to talk the|L’insegnante ci fa parlare solo in inglese.|«Make someone do».
+t|Non ci è permesso usare il telefono.|We are not allowed to use our phones.|permit for using of|«Be allowed to».
+s|Futuro di «I can».|I will be able to.|I will can.|I am going to can.|Sarò in grado di.|«Can» non ha il futuro.
+e|Do I must finish it today?|must|Do I have to finish it today?|Devo finirlo oggi?|La domanda si fa con «have to».
+v|You don’t need to wear a tie on Fridays.|Il venerdì la cravatta è obbligatoria.|F|Il venerdì la cravatta non serve.
+d|You are supposed to knock first.|Si dovrebbe bussare prima.
+t|Devo consegnare il lavoro entro venerdì.|I must hand in the work by Friday.|until to of deliver|«Hand in» = consegnare.
+p|Am I allowed to take a short break?|Posso fare una piccola pausa?`;
+X['12c']=`s|«Why do you want this job?» Rispondi.|I’d like to develop my skills.|I want grow my competences more.|For develop me the skills.|Vorrei sviluppare le mie competenze.|«Develop skills».
+c|application=domanda;CV=curriculum;reference=referenza;contract=contratto;training=formazione
+a|I have three years of experience with customers.|experiences of at since|Ho tre anni di esperienza coi clienti.|«Experience» non ha il plurale qui.
+t|Sono bravo a lavorare in squadra.|I am good at working in a team.|in to work on|«Good at» + -ing.
+s|Chiedi quando saprai l’esito.|When will I hear from you?|When do you say me the result?|When I will know from you?|Quando mi farete sapere?|«Hear from».
+e|I have finished school in 2010.|have|I finished school in 2010.|Ho finito la scuola nel 2010.|Anno preciso: passato semplice.
+v|The job offer is for a permanent position.|Il posto offerto è a tempo indeterminato.|V|Il posto offerto è a tempo indeterminato.
+d|Could you tell me about the salary?|Può parlarmi dello stipendio?
+t|Potrei iniziare il mese prossimo.|I could start next month.|can to the in|«Next month» senza articolo.
+p|Thank you for giving me this opportunity.|Grazie per avermi dato questa opportunità.`;
+X['12d']=`s|Chiedi aiuto a un collega.|Could you give me a hand with this?|Can you give me one hand on this?|Could you help to me this?|Mi dai una mano con questo?|«Give someone a hand».
+c|printer=stampante;folder=cartella;attachment=allegato;agenda=ordine del giorno;staff=personale
+a|Have you sent me the file yet?|send to did the|Mi hai già mandato il file?|«Yet» nelle domande.
+t|La riunione è stata spostata alle tre.|The meeting has been moved to three.|was move at of|«Has been moved».
+s|Completa: «I’ve been busy ___ this morning.»|since|for|from to|Sono occupato da stamattina.|«Since» + momento.
+e|I work on this report since two hours.|work|I have been working on this report for two hours.|Lavoro a questa relazione da due ore.|Present perfect continuo + «for».
+v|The attachment is missing.|L’allegato c’è.|F|L’allegato manca.
+d|I will get back to you shortly.|Le rispondo a breve.
+t|Sono stato occupato tutto il giorno.|I have been busy all day.|was occupied the in|«All day» senza articolo.
+p|Could we go through the figures together?|Possiamo rivedere insieme i numeri?`;
+X['13c']=`s|Chiedi un parere su un film.|What did you think of the film?|How did you think the film?|What you thought about film?|Che ti è sembrato il film?|«What did you think of…?»
+c|plot=trama;ending=finale;cast=attori;scene=scena;review=recensione
+a|The ending was rather disappointing, I thought.|quiet disappointed the of|Il finale è stato un po’ deludente, secondo me.|«Disappointing»: la cosa delude.
+t|Vale la pena vederlo.|It is worth seeing.|value the to see|«Worth» + -ing.
+s|Consigli un libro.|I’d really recommend it.|I really suggest to you it.|I advise you of it much.|Lo consiglio davvero.|«Recommend it».
+e|I am thinking it is a great story.|thinking|I think it is a great story.|Penso che sia una bella storia.|Opinione: presente semplice.
+v|I couldn’t put the book down.|Il libro mi ha annoiato subito.|F|Non riuscivo a smettere di leggerlo.
+d|It was not my cup of tea.|Non era il mio genere.
+t|Sono d’accordo fino a un certo punto.|I agree up to a point.|am till of one|«Up to a point».
+p|The acting was absolutely brilliant.|La recitazione era davvero eccellente.`;
+X['13d']=`s|Introduci il lato opposto.|On the other hand…|In the other hand…|For another side…|D’altra parte…|«On the other hand».
+c|advantage=vantaggio;drawback=svantaggio;reason=motivo;issue=questione;solution=soluzione
+a|The main advantage is that it saves time.|principal of spares the|Il vantaggio principale è che fa risparmiare tempo.|«Save time».
+t|Dipendiamo troppo dal telefono.|We rely too much on our phones.|depend of from very|«Rely on».
+s|Concludi il discorso.|All in all, I think it’s a good idea.|All for all, is good idea.|At last of all, good idea.|Tutto sommato è una buona idea.|«All in all».
+e|There are many informations online.|informations|There is a lot of information online.|Online ci sono molte informazioni.|«Information» non ha il plurale.
+v|Working from home has no drawbacks at all.|Lavorare da casa ha diversi svantaggi.|F|Lavorare da casa non ha alcuno svantaggio.
+d|It depends on how you look at it.|Dipende da come lo si guarda.
+t|Da un lato è comodo.|On the one hand it is convenient.|comfortable side of from|«Convenient» = comodo da usare.
+p|There are pros and cons to every choice.|Ogni scelta ha pro e contro.`;
+X['14c']=`s|Completa: «If I ___ rich, I would travel.»|were|would be|will be|Se fossi ricco, viaggerei.|Ipotesi irreale: passato dopo «if».
+c|lottery=lotteria;prize=premio;dream=sogno;saving=risparmio;goal=obiettivo
+a|If I won the lottery, I would travel the world.|will win the a|Se vincessi la lotteria girerei il mondo.|«Would» nella conseguenza.
+t|Se avessi più tempo imparerei il francese.|If I had more time I would learn French.|have will learnt of|«If I had… I would».
+s|Chiedi cosa farebbe al tuo posto.|What would you do in my place?|What will you do if you are me place?|What do you would do for me?|Cosa faresti al mio posto?|«What would you do?»
+e|If I would know, I would tell you.|would|If I knew, I would tell you.|Se lo sapessi te lo direi.|Niente «would» dopo «if».
+v|I wouldn’t accept that job if I were you.|Accetta quel lavoro.|F|Non accettare quel lavoro.
+d|I wish I could stay longer.|Vorrei poter restare di più.
+t|Dove andresti se potessi?|Where would you go if you could?|will can went to|«If you could» = se potessi.
+p|If only I spoke better English.|Se solo parlassi meglio l’inglese.`;
+X['14d']=`s|Parli di riciclo.|If we recycle more, we’ll waste less.|If we will recycle more, we waste less.|If we would recycle, we will waste less.|Se ricicliamo di più sprecheremo meno.|Dopo «if» il presente.
+c|waste=spreco;pollution=inquinamento;energy=energia;rubbish=spazzatura;climate=clima
+a|The sea might rise if the ice keeps melting.|may raise will the|Il mare potrebbe salire se il ghiaccio continua a sciogliersi.|«Keep» + -ing.
+t|A meno che agiamo ora, peggiorerà.|Unless we act now, it will get worse.|if not became more|«Unless» ha già il «non».
+s|Completa: «As long as we try, things ___ improve.»|can|could had|would to|Finché ci proviamo, le cose possono migliorare.|«As long as» = purché.
+e|If everybody will help, it will be easier.|will|If everybody helps, it will be easier.|Se tutti aiutano sarà più facile.|Niente «will» dopo «if».
+v|We should save water, not waste it.|Dovremmo risparmiare l’acqua.|V|Dovremmo risparmiare l’acqua.
+d|Turn off the lights when you leave.|Spegni le luci quando esci.
+t|Forse un giorno tutti useranno l’auto elettrica.|One day everyone might drive an electric car.|may to the all|«Might» = forse.
+p|Every small change makes a difference.|Ogni piccolo cambiamento conta.`;
+X['15c']=`s|L’ordine non è arrivato.|My order hasn’t arrived yet.|My order didn’t arrive already.|My order is not yet arrive.|Il mio ordine non è ancora arrivato.|«Hasn’t arrived yet».
+c|parcel=pacco;delivery=consegna;courier=corriere;tracking=tracciamento;warehouse=magazzino
+a|The parcel was delivered to the wrong address.|been delivery at the|Il pacco è stato consegnato all’indirizzo sbagliato.|Passivo: «was delivered».
+t|La scatola era danneggiata.|The box was damaged.|damage is has of|Participio «damaged».
+s|Chiedi di controllare lo stato.|Could you track my order, please?|Can you trace to my order?|Could you follow me the order?|Può tracciare il mio ordine?|«Track an order».
+e|I have ordered it two weeks ago.|have|I ordered it two weeks ago.|L’ho ordinato due settimane fa.|Con «ago» il passato semplice.
+v|Your money will be refunded within a week.|I soldi verranno resi entro una settimana.|V|I soldi verranno resi entro una settimana.
+d|I still haven’t received anything.|Non ho ancora ricevuto niente.
+t|Verrà spedito domani.|It will be sent tomorrow.|is send going of|Passivo futuro: «will be sent».
+p|I would appreciate a quick reply.|Gradirei una risposta rapida.`;
+X['15d']=`s|Ti hanno addebitato due volte.|I’ve been charged twice.|I have charged two times.|They charged double me.|Mi hanno addebitato due volte.|«Be charged».
+c|bill=bolletta;charge=addebito;manager=responsabile;subscription=abbonamento;contract=contratto
+a|I am very disappointed with the service.|of from disappointing the|Sono molto deluso dal servizio.|«Disappointed with».
+t|Vorrei disdire l’abbonamento.|I would like to cancel my subscription.|delete of abandon the|«Cancel a subscription».
+s|L’operatore si scusa. Cosa dice?|I’m terribly sorry about that.|I am very pity for that.|Excuse me of that much.|Mi dispiace moltissimo.|«Sorry about».
+e|The problem has not been solve.|solve|The problem has not been solved.|Il problema non è stato risolto.|Dopo «been» il participio: «solved».
+v|We will look into it straight away.|Non possiamo occuparcene.|F|Ce ne occupiamo subito.
+d|Can you sort it out today?|Potete risolverlo oggi?
+t|Ho già chiamato tre volte.|I have already called three times.|yet call since of|«Already» fra «have» e participio.
+p|I hope this will not happen again.|Spero che non succeda più.`;
+X['16c']=`s|Chiedi com’è di carattere.|What is he like?|How is he like?|What does he like?|Com’è (di carattere)?|«What is he like?»
+c|shy=timido;generous=generoso;funny=divertente;reliable=affidabile;stubborn=testardo
+a|She is the tall woman with short curly hair.|high of hairs the|È la donna alta con i capelli corti e ricci.|«Hair» singolare.
+t|Il ragazzo che porta gli occhiali è mio cugino.|The boy who wears glasses is my cousin.|which wear he of|«Who wears», senza «he».
+s|Completa: «He’s someone ___ you can trust.»|that|which of|whose|È uno di cui ti puoi fidare.|«That» per persone, come oggetto.
+e|I get on well to my neighbours.|to|I get on well with my neighbours.|Vado d’accordo con i vicini.|«Get on with».
+v|He takes after his father.|Assomiglia a suo padre.|V|Assomiglia a suo padre.
+d|We have known each other for years.|Ci conosciamo da anni.
+t|È l’amica con cui sono cresciuto.|She is the friend I grew up with.|which grown of at|La preposizione va in fondo.
+p|My best friend is kind and very patient.|Il mio migliore amico è gentile e molto paziente.`;
+X['16d']=`s|Arrivi con un regalo.|This is for you.|This is to you gift.|Here there is for you.|Questo è per te.|Semplice e naturale.
+c|invitation=invito;party=festa;gift=regalo;drink=bevanda;dance=ballare
+a|Is there anything that I can bring?|something who carry the|C’è qualcosa che posso portare?|«Bring» = portare qui.
+t|Grazie, sono stato benissimo.|Thank you, I had a lovely time.|was passed very of|«Have a lovely time».
+s|Vuoi andare via.|I’m afraid I have to get going.|I must to go away now.|I have the going, sorry.|Temo di dover andare.|«Get going».
+e|Come to see us the next week.|the|Come to see us next week.|Vieni a trovarci la prossima settimana.|«Next week» senza articolo.
+v|You’re welcome to stay the night.|Puoi restare a dormire.|V|Puoi restare a dormire.
+d|Help yourself to some cake.|Serviti pure la torta.
+t|Fai come se fossi a casa tua.|Please make yourself at home.|do you as house|«Make yourself at home».
+p|We must do this again soon.|Dobbiamo rifarlo presto.`;
 // traduzioni parola per parola, in ordine delle frasi da ascoltare/comporre di ogni lezione
 const G={
 '1a':'here=qui;take away=portare via|I would like=vorrei;cheese sandwich=panino al formaggio;orange juice=succo d’arancia',
@@ -357,7 +677,39 @@ const G={
 '15a':'window=finestra;broken=rotta;arrived=sono arrivato|speak to=parlare con;manager=direttore',
 '15b':'replacement=sostituzione;as soon as possible=il prima possibile|work=lavori;finished=finiti|anything=qualcosa;about it=al riguardo',
 '16a':'heard=abbiamo sentito;wedding=matrimonio|friend=amico;who works=che lavora',
-'16b':'the place where=il posto dove;had dinner=abbiamo cenato|thank you for=grazie per;inviting me=avermi invitato|town=città;where=dove;I was born=sono nato'};
+'16b':'the place where=il posto dove;had dinner=abbiamo cenato|thank you for=grazie per;inviting me=avermi invitato|town=città;where=dove;I was born=sono nato',
+'1c':'card=carta;cash=contanti|could we=potremmo;pay separately=pagare separatamente|you’re welcome=prego',
+'1d':'towels=asciugamani;room=camera|is there=c’è;iron=ferro da stiro|wake me up=svegliarmi;at seven=alle sette',
+'2c':'how much=quanto;airport=aeroporto|let me know=farmi sapere;get off=scendere|drop me off=lasciarmi;corner=angolo',
+'2d':'sore throat=mal di gola;since=da|allergic to=allergico a;penicillin=penicillina|prescription=ricetta;need=servire',
+'3c':'enjoy=piacere;cooking=cucinare|good at=bravo in;swimming=nuoto|hardly ever=quasi mai',
+'3d':'woke up=mi sono svegliato;late=tardi|met=ho incontrato;for lunch=a pranzo|left=ho lasciato;at home=a casa',
+'4c':'rent=affitto;per month=al mese|furnished=arredato;flat=appartamento|how long=quanto;take=ci vuole',
+'4d':'light=luce;kitchen=cucina|heating=riscaldamento;broken=rotto|fix=riparare;tomorrow=domani',
+'5c':'book=prenotare;for four=per quattro|outside=fuori;prefer=preferire|running late=in ritardo',
+'5d':'taste=sapore;amazing=fantastico|overcooked=troppo cotto|recipe=ricetta',
+'6c':'going to=andare a;abroad=all’estero|staying=stare;relatives=parenti|probably=probabilmente',
+'6d':'instead=invece;postpone=rimandare|make it=farcela|let you know=farti sapere',
+'7c':'exchange=cambiare;smaller=più piccola|receipt=scontrino|refund=rimborso',
+'7d':'rather than=piuttosto che;comfortable=comodo|less=meno|as much as=tanto quanto',
+'8c':'passport=passaporto;expire=scadere|purpose=motivo;visit=visita|anything to declare=qualcosa da dichiarare',
+'8d':'left behind=dimenticato;train=treno|describe=descrivere|turned up=ricomparso',
+'9c':'tell her=dirle;called=ho chiamato|as soon as=appena;possible=possibile|spell=fare lo spelling',
+'9d':'available=disponibile;morning=mattina|suit=andare bene|move=spostare;later=più tardi',
+'10c':'crashed=si è schiantato;while=mentre|nobody=nessuno;hurt=ferito|happened=successo',
+'10d':'used to=una volta;countryside=campagna|every summer=ogni estate|remember=ricordare',
+'11c':'give up=smettere;smoking=fumare|exercise=esercizio|cut down on=ridurre',
+'11d':'let=lasciare;leave early=uscire prima|make=costringere|be able to=riuscire a',
+'12c':'experience=esperienza;customer=cliente|strength=punto di forza|available=disponibile;start=iniziare',
+'12d':'send=mandare;file=file|meeting=riunione;has been=è stata|busy=occupato;all day=tutto il giorno',
+'13c':'think=pensare;ending=finale|worth=vale la pena|recommend=consigliare',
+'13d':'on the other hand=d’altra parte|advantage=vantaggio|rely on=dipendere da',
+'14c':'if I won=se vincessi;would travel=viaggerei|had=avessi|what would you do=cosa faresti',
+'14d':'recycle=riciclare;waste=rifiuti|unless=a meno che;act=agire|might=potrebbe',
+'15c':'order=ordine;yet=ancora|track=tracciare|damaged=danneggiato',
+'15d':'charged=addebitato;twice=due volte|sorted=risolto|disappointed=deluso',
+'16c':'tall=alto;curly=ricci|who=che;glasses=occhiali|gets on=va d’accordo',
+'16d':'host=padrone di casa|bring=portare|had a lovely time=sono stato benissimo'};
 const out={};
 const par=s=>s.replace(/[.,!?;:]/g,'').split(/\s+/).filter(Boolean);
 for(const k of Object.keys(X)){
@@ -374,5 +726,5 @@ for(const k of Object.keys(X)){
  const g=(G[k]||'').split('|');let n=0;out['x'+k].forEach(it=>{if((it.t==='tessere'||it.t==='ascolta')&&g[n])it.gl=g[n++].split(';').map(x=>x.split('='))});
 }
 window.XL=out;
-window.XT={'1a':'Al banco del bar','1b':'La camera in albergo','2a':'In treno','2b':'Sintomi e farmacia','3a':'La mia giornata','3b':'Lo scorso fine settimana','4a':'Dentro casa','4b':'In giro per il quartiere','5a':'Ordinare al tavolo','5b':'Richieste e allergie','6a':'Che tempo farà','6b':'Appuntamenti fra amici','7a':'Provare i vestiti','7b':'Fare paragoni','8a':'In aeroporto','8b':'Voli e imprevisti','9a':'Al telefono','9b':'Chiedere con gentilezza','10a':'Cosa stavi facendo','10b':'Ricordi di viaggio','11a':'Dare consigli','11b':'Regole e divieti','12a':'Il mio lavoro','12b':'Turni e candidature','13a':'La mia opinione','13b':'Non sono d’accordo','14a':'Se succede…','14b':'Piani e speranze','15a':'Reclami','15b':'Rimborsi e guasti','16a':'Parlare di persone','16b':'Inviti e feste'};
+window.XT={'1a':'Al banco del bar','1b':'La camera in albergo','2a':'In treno','2b':'Sintomi e farmacia','3a':'La mia giornata','3b':'Lo scorso fine settimana','4a':'Dentro casa','4b':'In giro per il quartiere','5a':'Ordinare al tavolo','5b':'Richieste e allergie','6a':'Che tempo farà','6b':'Appuntamenti fra amici','7a':'Provare i vestiti','7b':'Fare paragoni','8a':'In aeroporto','8b':'Voli e imprevisti','9a':'Al telefono','9b':'Chiedere con gentilezza','10a':'Cosa stavi facendo','10b':'Ricordi di viaggio','11a':'Dare consigli','11b':'Regole e divieti','12a':'Il mio lavoro','12b':'Turni e candidature','13a':'La mia opinione','13b':'Non sono d’accordo','14a':'Se succede…','14b':'Piani e speranze','15a':'Reclami','15b':'Rimborsi e guasti','16a':'Parlare di persone','16b':'Inviti e feste','1c':'Pagare e ringraziare','1d':'Chiedere cose in camera','2c':'Autobus e taxi','2d':'Dal dottore','3c':'Il tempo libero','3d':'Raccontare ieri','4c':'Affittare casa','4d':'Guasti in casa','5c':'Prenotare un tavolo','5d':'Commentare il cibo','6c':'Programmi delle vacanze','6d':'Cambiare programma','7c':'Fare un cambio','7d':'Scegliere fra due','8c':'Alla frontiera','8d':'Oggetti smarriti','9c':'Lasciare messaggi','9d':'Fissare un appuntamento','10c':'Un incidente','10d':'Ricordi d’infanzia','11c':'Salute e abitudini','11d':'A scuola e al lavoro','12c':'Il colloquio','12d':'In ufficio','13c':'Parlare di film','13d':'Vantaggi e svantaggi','14c':'Se potessi','14d':'Ambiente e futuro','15c':'Il pacco non arriva','15d':'Servizio clienti','16c':'Descrivere qualcuno','16d':'A una festa'};
 })();
