@@ -181,7 +181,7 @@ select{font:inherit;padding:6px 8px;border-radius:10px;border:2px solid var(--li
 <script src="recupero4.js"></script>
 <script src="recupero_gl.js"></script>
 <script src="gramm.js"></script>
-<script src="extra.js"></script>
+<script src="extra.js?v=31"></script>
 <script src="b1.js"></script>
 <script src="b1ui.js"></script>
 <script>
@@ -291,7 +291,7 @@ function tabPerc(){
  let rows=`<div class="leg">${Object.keys(TIPI).map(k=>`<span class="k-${k}"><i></i>${IC[k]} ${TIPI[k]}</span>`).join('')}</div>`;
  rows=daRecHtml()+rows;
  st.nodes.forEach((n,i)=>{const x=POS[i%POS.length],d=DECO[n.pos];
-  if(n.pos===0){if((n.u-1)%4===0)rows+=`<div class="sez">SEZIONE ${(n.u+3)/4} · ${SEZ[(n.u-1)/4]}</div>`;rows+=`<div class="cap"><small>CAPITOLO ${n.u} · ${unitOf(i).titolo}</small><b>🎯 ${TEMI[n.u-1]}</b></div>`+grCard(n.u)}
+  if(n.pos===0){if((n.u-1)%4===0)rows+=`<div class="sez">SEZIONE ${(n.u+3)/4} · ${SEZ[(n.u-1)/4]}</div>`;rows+=`<div class="cap"><small>CAPITOLO ${n.u} · ${unitOf(i).titolo}</small><b>🎯 ${TEMI[n.u-1]}</b><small style="margin-top:4px">${st.nodes.filter(x=>x.u===n.u).length} tappe · ${st.nodes.filter(x=>x.u===n.u&&x.s==='done').length} fatte</small></div>`+grCard(n.u)}
   const cls=n.s;
   rows+=`<div class="row">${d?`<span class="deco" style="${d[1]==='l'?'left':'right'}:${d[1]==='l'?(x<40?72:12):(x>60?72:12)}%">${d[0]}</span>`:''}<button class="node ${cls} k-${n.k}" style="left:${x}%" data-node="${i}" aria-label="${TIPI[n.k]}: ${n.t}">${IC[n.k]}${n.s==='done'?'<i class="bd">✓</i>':n.s==='lock'?'<i class="bd">🔒</i>':n.s==='skip'?'<i class="bd">⏭</i>':''}${n.s==='now'?'<span class="start">INIZIA</span>':''}</button></div>`;
   if(st.pop===i){const nn=n;rows+=`<div class="pop" style="--ax:${x}%;margin-top:-6px"><h3>${nn.t}</h3><p>${{lez:'Lezione · 10 esercizi',conv:'Videochiamata a voce con un personaggio',rip:'Ripassa gli errori e le parole deboli',asc:'Ascolto: podcast, coppie, vero/falso',sfi:'Batti il tempo e guadagna fino a 60 XP',scr:'Premio del capitolo',fin:'Dimostra le tue competenze'}[nn.k]}</p>${nn.s==='done'?`<button class="pbtn" data-start="${i}">Ripassa +5 XP</button>`:`<button class="pbtn" data-start="${i}">Inizia +${nn.k==='conv'?15:20} XP</button>`}${nn.k==='conv'&&nn.s==='now'?`<button class="pbtn" style="margin-top:8px;opacity:.85" data-saltan="${i}">🔇 Non posso parlare: salta</button>`:''}</div><div style="height:130px"></div>`}
