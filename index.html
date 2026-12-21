@@ -174,6 +174,7 @@ select{font:inherit;padding:6px 8px;border-radius:10px;border:2px solid var(--li
 <script src="recupero3.js"></script>
 <script src="recupero4.js"></script>
 <script src="recupero_gl.js"></script>
+<script src="gramm.js"></script>
 <script src="b1.js"></script>
 <script src="b1ui.js"></script>
 <script>
@@ -275,13 +276,14 @@ function tabPerc(){
  let rows='';
  st.nodes.forEach((n,i)=>{const x=POS[i%POS.length],d=DECO[i%10];
   if(i>0&&i%10===0)rows+=`<div class="sep">UNITÀ ${i/10+1} · ${unitOf(i).titolo}</div>`;
+  if(i%10===0)rows+=grCard(i/10+1);
   const cls=n.s==='done'?'done':n.s==='now'?'now':'lock';
   rows+=`<div class="row">${d?`<span class="deco" style="${d[1]==='l'?'left':'right'}:${d[1]==='l'?(x<40?72:12):(x>60?72:12)}%">${d[0]}</span>`:''}<button class="node ${cls}" style="left:${x}%" data-node="${i}" aria-label="${n.t}">${n.s==='lock'?'🔒':n.s==='done'&&n.k==='lez'?'✓':IC[n.k]}${n.s==='now'?'<span class="start">INIZIA</span>':''}</button></div>`;
   if(st.pop===i){const nn=n;rows+=`<div class="pop" style="--ax:${x}%;margin-top:-6px"><h3>${nn.t}</h3><p>${{lez:'Lezione · 10 esercizi',conv:'Videochiamata a voce con un personaggio',rip:'Ripassa gli errori e le parole deboli',asc:'Ascolto: podcast, coppie, vero/falso',sfi:'Batti il tempo e guadagna fino a 60 XP',scr:'Premio del capitolo',fin:'Dimostra le tue competenze'}[nn.k]}</p>${nn.s==='done'?`<button class="pbtn" data-start="${i}">Ripassa +5 XP</button>`:`<button class="pbtn" data-start="${i}">Inizia +${nn.k==='conv'?15:20} XP</button>`}</div><div style="height:130px"></div>`}
   if(i%10===9&&EX_AFTER[(i+1)/10])rows+=exCards((i+1)/10);
   if(i===st.nodes.length-1)rows+=`<div class="sep">UNITÀ ${st.nodes.length/10+1} · IN ARRIVO</div>`;
  });
- return `${hdr()}<div class="scroll" id="sc"><div class="ban"><div><small>SEZIONE 1 · UNITÀ ${Math.floor(Math.max(0,st.nodes.findIndex(n=>n.s==='now'))/10)+1}</small><b>${unitOf(Math.max(0,st.nodes.findIndex(n=>n.s==='now'))).titolo}</b></div><i>📖</i></div><div class="path">${rows}</div></div>`;}
+ return `${hdr()}<div class="scroll" id="sc"><div class="ban"><div><small>SEZIONE 1 · UNITÀ ${Math.floor(Math.max(0,st.nodes.findIndex(n=>n.s==='now'))/10)+1}</small><b>${unitOf(Math.max(0,st.nodes.findIndex(n=>n.s==='now'))).titolo}</b></div><i><button data-gr="${Math.floor(Math.max(0,st.nodes.findIndex(n=>n.s==='now'))/10)+1}" aria-label="Grammatica" style="background:none;border:0;font:inherit;color:inherit">📖</button></i></div><div class="path">${rows}</div></div>`;}
 function tabHome(){const ni=st.nodes.findIndex(n=>n.s==='now'),n=st.nodes[ni>=0?ni:0];
  return `${hdr()}<div class="scroll"><div style="padding:0 16px 14px"><h1>Ciao ${st.user}! 👋</h1><div class="mut">${(d=>d.charAt(0).toUpperCase()+d.slice(1))(new Date().toLocaleDateString('it-IT',{weekday:'long',day:'numeric',month:'long'}))}</div>
  <div class="scene" style="margin-top:10px"><div class="char">${AV()}</div><div class="say">Pronto per l’inglese di oggi? Bastano ${st.prof.obiettivo_minuti} minuti.<small>Obiettivo di oggi: ${minOggi()} su ${st.prof.obiettivo_minuti} minuti</small></div></div>
@@ -327,6 +329,7 @@ function tabAltro(){return `${hdr()}<div class="scroll"><div style="padding:0 16
  <div class="set">Minuti al giorno <select data-imp="min">${[5,10,15,20,30].map(m=>`<option value="${m}" ${+st.prof.obiettivo_minuti===m?'selected':''}>${m}</option>`).join('')}</select></div>
  <div class="set">Traduzione sotto la voce <select data-imp="cc"><option value="0" ${imp().cc?'':'selected'}>Solo se tocco CC</option><option value="1" ${imp().cc?'selected':''}>Sempre visibile</option></select></div>
  <button class="btn blue" data-k="test">📝 Rifai il test di livello</button>
+ <button class="card" data-gr="0"><b>📘 Schede di grammatica</b><div class="mut">Una per unità: regola, esempi, errori tipici</div></button>
  ${b1Card()}
  <button class="ghost" data-logout>Esci dall'account</button></div></div>`;}
 const TABS=[['home','Home','🏠',tabHome],['perc','Percorso','🗺️',tabPerc],['rip','Ripasso','🎯',tabRip],['prog','Progressi','📊',tabProg],['altro','Altro','⚙️',tabAltro],['mis','Missioni','📦',tabMis]];
@@ -376,6 +379,11 @@ function startRec(id){const A=REC[id];if(!A)return;const vs=visLoad(),a=A.slice(
 const exOpen=k=>{const n=st.nodes[EXAMS[k].after*10-1];return !!n&&n.s==='done'};
 const exLast=k=>st.exams.find(e=>e.tipo===k);
 const b1Card=()=>{const l=exLast('b1');return `<div class="exam"><div><b>📝 Simulazione B1</b><small>modello Cambridge · 4 prove · non obbligatorio${l?' · ultimo: '+l.punteggio+'%':''}</small></div><button class="exb" data-b1="open">APRI</button></div>`};
+const grCard=u=>{const c=((window.GRAMM||{}).cards||{})[u];return c?`<div class="exam" style="border-color:#8fc7ee;background:#eef8ff"><div><b style="color:#155a8a">📘 Grammatica</b><small>${c.t}</small></div><button class="exb" data-gr="${u}">LEGGI</button></div>`:''};
+function gram(){const C=window.GRAMM.cards,u=st.gr,c=C[u];
+ const top=t=>`<div class="topbar"><button class="x" data-exit>✕</button><b style="flex:1">${t}</b></div>`;
+ if(!c)return top('Grammatica')+`<main>${Object.keys(C).map(k=>`<button class="card" data-gr="${k}"><b>Unità ${k}</b><div class="mut">${C[k].t}</div></button>`).join('')}</main>`;
+ return top('Unità '+u+' · Grammatica')+`<main><h2>${c.t}</h2><div class="card" style="line-height:1.5">${c.cosa}</div><h3 style="margin:14px 0 6px">Come si fa</h3><div class="card">${c.forme.map(f=>`<div style="margin-bottom:8px"><div class="mut" style="font-size:12px">${f[0]}</div><b>${f[1]}</b></div>`).join('')}</div><h3 style="margin:14px 0 6px">Esempi</h3>${c.es.map(e=>`<button class="card" data-say="${escH(e[0])}"><b>🔊 ${e[0]}</b><div class="mut">${e[1]}</div></button>`).join('')}<h3 style="margin:14px 0 6px">Errori tipici di un italiano</h3>${c.err.map(e=>`<div class="card">❌ <s>${e[0]}</s><br>✅ <b>${e[1]}</b><div class="mut">${e[2]}</div></div>`).join('')}<button class="btn blue" data-gr="0">Tutte le schede</button></main>`}
 function exCards(u){return (u===16?b1Card():'')+(EX_AFTER[u]||[]).map(k=>{const E=EXAMS[k],op=exOpen(k),l=exLast(k);
  return `<div class="exam ${op?'':'lock'}"><div><b>📝 ${E.n}</b><small>${E.q} domande · ${E.min} min · non obbligatorio${l?' · ultimo: '+l.punteggio+'%':''}</small></div><button class="exb" data-ex="${k}" ${op?'':'disabled'}>${op?(l?'RIFAI':'INIZIA'):'🔒'}</button></div>`}).join('')}
 function exPick(c,n,vs){const g={};shuf(c).sort((x,y)=>(vs.has(x._r)?1:0)-(vs.has(y._r)?1:0)).forEach(it=>(g[it._t]=g[it._t]||[]).push(it));
@@ -569,7 +577,7 @@ let lastScr='';
 function draw(){let h;const s=st.screen;if(s!=='lez')lastAu='';else autoAudio();
  const sk=s==='conv'?'conv'+(st.C&&st.C.step):s==='sfi'?'sfi'+(st.G&&st.G.step)+(st.G&&st.G.win):s==='scr'?'scr':s==='lez'&&st.L&&st.L.fin===0&&st.L.kind==='test'?'test':'';
  if(sk!==lastScr){lastScr=sk;if(sk==='convcall')sfx('call');else if(sk==='scr')sfx('chest');else if(sk==='sfiendtrue')sfx('win');else if(sk==='sfiendfalse')sfx('lose')}
- h=s==='boot'?bootScr():s==='lez'?lez():s==='conv'?conv():s==='sfi'?sfi():s==='par'?parole():s==='scr'?scrigno():s==='acc'?accesso():s==='b1'?B1.view():tabsView();
+ h=s==='boot'?bootScr():s==='lez'?lez():s==='conv'?conv():s==='sfi'?sfi():s==='par'?parole():s==='scr'?scrigno():s==='acc'?accesso():s==='b1'?B1.view():s==='gram'?gram():tabsView();
  const keep=$('sc')?$('sc').scrollTop:0;$('scr').innerHTML=h;if($('sc')&&!s)$('sc').scrollTop=keep;
  const jumps=[['acc','Scelta profilo (all\'apertura)'],['home','Home (riepilogo di oggi)'],['test','Test di livello'],['perc','Percorso (zig-zag)'],['lez','Lezione a esercizi'],['lez2','Lezione varia (10 tipi di esercizio)'],['conv','Videochiamata'],['asc','Ascolto'],['sfi','Sfida a tempo'],['rip','Ripasso'],['par','Parole'],['scr','Scrigno'],['mis','Missioni'],['prog','Progressi'],['altro','Altro / impostazioni']];
  $('list').innerHTML=jumps.map(j=>`<li><button data-jump="${j[0]}">${j[1]}</button></li>`).join('');}
@@ -781,6 +789,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button,select');
  if(d.logout!==undefined){esci();return}
  if(d.retry!==undefined){avvia();return}
  if(d.say!==undefined){say(d.say);return}
+ if(d.gr!==undefined){sfx('tap');go();st.screen='gram';st.gr=+d.gr;draw();return}
  if(d.slow!==undefined){say(d.slow,.6);return}
  if(d.node!==undefined){sfx('pop');const i=+d.node;st.pop=st.pop===i?null:i;draw();return}
  if(d.startnow!==undefined){const i=st.nodes.findIndex(n=>n.s==='now');startNode(i>=0?i:0);return}
