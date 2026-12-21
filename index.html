@@ -37,8 +37,11 @@ nav.bot button.on{color:var(--or2)}nav.bot button.on b{filter:none}
 .row{position:relative;height:92px}
 .node{position:absolute;top:6px;width:72px;height:72px;margin-left:-36px;border-radius:50%;display:grid;place-items:center;font-size:30px;background:var(--or);box-shadow:0 7px 0 var(--or2);color:#fff;border:0}
 .node:active{transform:translateY(4px);box-shadow:0 3px 0 var(--or2)}
-.node.done{background:#e8b24a;box-shadow:0 7px 0 #b88a2c}
-.node.lock{background:#e6d9c6;box-shadow:0 7px 0 #cdbda3;color:#b3a28a;pointer-events:none}
+.node.done,.node.now,.node.lock,.node:active{background:var(--c);box-shadow:0 7px 0 var(--c2)}
+.node.lock{opacity:.42;pointer-events:none}
+.k-lez{--c:#ff8a3d;--c2:#cc6a24}.k-conv{--c:#9b5de5;--c2:#7439bd}.k-asc{--c:#2f80ff;--c2:#1f5fcc}.k-sfi{--c:#ff5a7a;--c2:#cc3d5a}.k-rip{--c:#3fae49;--c2:#2d8235}.k-scr{--c:#e8b24a;--c2:#b88a2c}.k-fin{--c:#2a3a55;--c2:#151f30}
+.node .bd{position:absolute;right:-4px;bottom:-4px;width:26px;height:26px;border-radius:50%;background:#fff;border:2px solid var(--line);display:grid;place-items:center;font:900 15px/1 system-ui;font-style:normal;color:#1f8a3b}
+.leg{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 10px;margin:0 0 10px;font-size:12px;font-weight:700;color:var(--mut)}.leg i{display:inline-block;width:11px;height:11px;border-radius:50%;background:var(--c);margin-right:4px;vertical-align:-1px}
 .node.now::before{content:"";position:absolute;inset:-9px;border-radius:50%;border:5px solid #ffd9b8}
 .start{position:absolute;top:-34px;left:50%;transform:translateX(-50%);background:#fff;color:var(--or2);font-weight:900;border:2px solid var(--line);border-radius:12px;padding:3px 10px;font-size:13px;box-shadow:0 3px 0 var(--line);white-space:nowrap;animation:bob 1.2s infinite}
 .start::after{content:"";position:absolute;bottom:-7px;left:50%;margin-left:-6px;border:6px solid transparent;border-top-color:#fff}
@@ -209,7 +212,8 @@ const autoAudio=()=>{if(st.screen!=='lez'||st.ck||!st.L||st.L.fin>=0)return;cons
  if(txt)setTimeout(()=>say(txt),250)};
 const ES='<span class="es">ESEMPIO</span>';
 // ---------- dati di ESEMPIO
-const IC={lez:'⭐',conv:'🎥',rip:'🔁',asc:'🎧',sfi:'🧩',scr:'🎁',fin:'🏆'};
+const TIPI={lez:'Lezione',conv:'Videochiamata',asc:'Ascolto',sfi:'Sfida',rip:'Ripasso',scr:'Scrigno',fin:'Livello finale'};
+const IC={lez:'📖',conv:'🎥',rip:'🔁',asc:'🎧',sfi:'🧩',scr:'🎁',fin:'🏆'};
 const UNITS=()=>[window.U1,window.U2,window.U3,window.U4,window.U5,window.U6,window.U7,window.U8,window.U9,window.U10,window.U11,window.U12,window.U13,window.U14,window.U15,window.U16].filter(Boolean);
 // Percorso: 12 tappe per unità (le 10 originali più le lezioni di extra.js). L'identificativo salvato non cambia: n0, n1… per le originali, x1a, x1b… per le aggiunte
 UNITS().forEach((U,ui)=>['a','b'].forEach(a=>{U['x'+a]=(window.XL||{})['x'+(ui+1)+a]}));
@@ -278,12 +282,12 @@ const livOk=()=>imp().livello_v===2;
 function setLiv(lv){st.prof.livello=lv;if(sess)manda('/rest/v1/profiles?id=eq.'+sess.user.id,'PATCH',{livello:lv},{Prefer:'return=minimal'});setImp({livello_v:2})}
 const hdr=()=>`<div class="hdr"><span>🇬🇧 ${livOk()?st.prof.livello:'?'}</span><span>⚡ ${st.prof.xp}</span><span>🔥 ${st.prof.giorni_di_fila}</span><span>${AV()}</span></div>`;
 function tabPerc(){
- let rows='';
+ let rows=`<div class="leg">${Object.keys(TIPI).map(k=>`<span class="k-${k}"><i></i>${IC[k]} ${TIPI[k]}</span>`).join('')}</div>`;
  st.nodes.forEach((n,i)=>{const x=POS[i%POS.length],d=DECO[n.pos];
   if(i>0&&n.pos===0)rows+=`<div class="sep">UNITÀ ${n.u} · ${unitOf(i).titolo}</div>`;
   if(n.pos===0)rows+=grCard(n.u);
   const cls=n.s==='done'?'done':n.s==='now'?'now':'lock';
-  rows+=`<div class="row">${d?`<span class="deco" style="${d[1]==='l'?'left':'right'}:${d[1]==='l'?(x<40?72:12):(x>60?72:12)}%">${d[0]}</span>`:''}<button class="node ${cls}" style="left:${x}%" data-node="${i}" aria-label="${n.t}">${n.s==='lock'?'🔒':n.s==='done'&&n.k==='lez'?'✓':IC[n.k]}${n.s==='now'?'<span class="start">INIZIA</span>':''}</button></div>`;
+  rows+=`<div class="row">${d?`<span class="deco" style="${d[1]==='l'?'left':'right'}:${d[1]==='l'?(x<40?72:12):(x>60?72:12)}%">${d[0]}</span>`:''}<button class="node ${cls} k-${n.k}" style="left:${x}%" data-node="${i}" aria-label="${TIPI[n.k]}: ${n.t}">${IC[n.k]}${n.s==='done'?'<i class="bd">✓</i>':n.s==='lock'?'<i class="bd">🔒</i>':''}${n.s==='now'?'<span class="start">INIZIA</span>':''}</button></div>`;
   if(st.pop===i){const nn=n;rows+=`<div class="pop" style="--ax:${x}%;margin-top:-6px"><h3>${nn.t}</h3><p>${{lez:'Lezione · 10 esercizi',conv:'Videochiamata a voce con un personaggio',rip:'Ripassa gli errori e le parole deboli',asc:'Ascolto: podcast, coppie, vero/falso',sfi:'Batti il tempo e guadagna fino a 60 XP',scr:'Premio del capitolo',fin:'Dimostra le tue competenze'}[nn.k]}</p>${nn.s==='done'?`<button class="pbtn" data-start="${i}">Ripassa +5 XP</button>`:`<button class="pbtn" data-start="${i}">Inizia +${nn.k==='conv'?15:20} XP</button>`}</div><div style="height:130px"></div>`}
   if(n.j===9&&EX_AFTER[n.u])rows+=exCards(n.u);
   if(i===st.nodes.length-1)rows+=`<div class="sep">UNITÀ ${n.u+1} · IN ARRIVO</div>`;
