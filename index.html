@@ -219,7 +219,9 @@ const TIPI={lez:'Lezione',conv:'Videochiamata',asc:'Ascolto',sfi:'Sfida',rip:'Ri
 const IC={lez:'📖',conv:'🎥',rip:'🔁',asc:'🎧',sfi:'🧩',scr:'🎁',fin:'🏆'};
 const UNITS=()=>[window.U1,window.U2,window.U3,window.U4,window.U5,window.U6,window.U7,window.U8,window.U9,window.U10,window.U11,window.U12,window.U13,window.U14,window.U15,window.U16].filter(Boolean);
 // Percorso: 4 sezioni, un capitolo per unità, 16 tappe per capitolo. L'identificativo salvato non cambia: n0, n1… per le tappe originali, x1a… per le lezioni aggiunte, r1 e l1 per ripasso di metà e secondo ascolto
-const SEZ=['Prime necessità','Vita di tutti i giorni','Comunicare e lavorare','Verso il B1'];
+// una sezione = un livello (decisione del 21-12-2026): da, a = capitoli che contiene oggi
+const SEZ=[{n:1,liv:'A1',da:1,a:4,ob:'Chiedere le cose essenziali e parlare di te'},{n:2,liv:'A2',da:5,a:11,ob:'Cavartela nelle situazioni di tutti i giorni'},{n:3,liv:'B1',da:12,a:16,ob:'Dire la tua, fare ipotesi e risolvere problemi'}];
+const sezDi=u=>SEZ.find(z=>u>=z.da&&u<=z.a)||SEZ[SEZ.length-1];
 const TEMI=['Chiedi con gentilezza al bar, nei negozi e in albergo','Muoviti in viaggio e chiedi aiuto se stai male','Parla di te, delle tue abitudini e di ieri','Descrivi la casa e il quartiere','Ordina al ristorante e fai richieste','Parla dei programmi e prendi accordi','Fai acquisti e metti a confronto le cose','Cavatela in aeroporto e con gli imprevisti','Telefona e fissa appuntamenti','Racconta un\'esperienza e i tuoi ricordi','Dai consigli e parla di regole','Parla del lavoro e affronta un colloquio','Di\' cosa pensi, con garbo','Fai ipotesi e piani con «if»','Reclama e risolvi un problema','Descrivi le persone, invita e accetta'];
 const EXTRA_T={r:['rip','Ripasso di metà capitolo'],l:['asc','Ascolto: frasi del capitolo']};
 UNITS().forEach((U,ui)=>['a','b','c','d'].forEach(a=>{U['x'+a]=(window.XL||{})['x'+(ui+1)+a]}));
@@ -291,14 +293,14 @@ function tabPerc(){
  let rows=`<div class="leg">${Object.keys(TIPI).map(k=>`<span class="k-${k}"><i></i>${IC[k]} ${TIPI[k]}</span>`).join('')}</div>`;
  rows=daRecHtml()+rows;
  st.nodes.forEach((n,i)=>{const x=POS[i%POS.length],d=DECO[n.pos];
-  if(n.pos===0){if((n.u-1)%4===0)rows+=`<div class="sez">SEZIONE ${(n.u+3)/4} · ${SEZ[(n.u-1)/4]}</div>`;rows+=`<div class="cap"><small>CAPITOLO ${n.u} · ${unitOf(i).titolo}</small><b>🎯 ${TEMI[n.u-1]}</b><small style="margin-top:4px">${st.nodes.filter(x=>x.u===n.u).length} tappe · ${st.nodes.filter(x=>x.u===n.u&&x.s==='done').length} fatte</small></div>`+grCard(n.u)}
+  if(n.pos===0){const z=sezDi(n.u);if(n.u===z.da)rows+=`<div class="sez">SEZIONE ${z.n} · ${z.liv}<small style="display:block;font-weight:700;opacity:.85">🎯 ${z.ob}</small></div>`;rows+=`<div class="cap"><small>CAPITOLO ${n.u} · ${unitOf(i).titolo}</small><b>🎯 ${TEMI[n.u-1]}</b><small style="margin-top:4px">${st.nodes.filter(x=>x.u===n.u).length} tappe · ${st.nodes.filter(x=>x.u===n.u&&x.s==='done').length} fatte</small></div>`+grCard(n.u)}
   const cls=n.s;
   rows+=`<div class="row">${d?`<span class="deco" style="${d[1]==='l'?'left':'right'}:${d[1]==='l'?(x<40?72:12):(x>60?72:12)}%">${d[0]}</span>`:''}<button class="node ${cls} k-${n.k}" style="left:${x}%" data-node="${i}" aria-label="${TIPI[n.k]}: ${n.t}">${IC[n.k]}${n.s==='done'?'<i class="bd">✓</i>':n.s==='lock'?'<i class="bd">🔒</i>':n.s==='skip'?'<i class="bd">⏭</i>':''}${n.s==='now'?'<span class="start">INIZIA</span>':''}</button></div>`;
   if(st.pop===i){const nn=n;rows+=`<div class="pop" style="--ax:${x}%;margin-top:-6px"><h3>${nn.t}</h3><p>${{lez:'Lezione · 10 esercizi',conv:'Videochiamata a voce con un personaggio',rip:'Ripassa gli errori e le parole deboli',asc:'Ascolto: podcast, coppie, vero/falso',sfi:'Batti il tempo e guadagna fino a 60 XP',scr:'Premio del capitolo',fin:'Dimostra le tue competenze'}[nn.k]}</p>${nn.s==='done'?`<button class="pbtn" data-start="${i}">Ripassa +5 XP</button>`:`<button class="pbtn" data-start="${i}">Inizia +${nn.k==='conv'?15:20} XP</button>`}${nn.k==='conv'&&nn.s==='now'?`<button class="pbtn" style="margin-top:8px;opacity:.85" data-saltan="${i}">🔇 Non posso parlare: salta</button>`:''}</div><div style="height:130px"></div>`}
   if(n.j===9&&EX_AFTER[n.u])rows+=exCards(n.u);
   if(i===st.nodes.length-1)rows+=`<div class="sep">ALTRI CAPITOLI IN ARRIVO</div>`;
  });
- return `${hdr()}<div class="scroll" id="sc"><div class="ban"><div><small>SEZIONE ${Math.ceil(st.nodes[Math.max(0,st.nodes.findIndex(n=>n.s==='now'))].u/4)} · CAPITOLO ${st.nodes[Math.max(0,st.nodes.findIndex(n=>n.s==='now'))].u}</small><b>${TEMI[st.nodes[Math.max(0,st.nodes.findIndex(n=>n.s==='now'))].u-1]}</b></div><i><button data-gr="${st.nodes[Math.max(0,st.nodes.findIndex(n=>n.s==='now'))].u}" aria-label="Grammatica" style="background:none;border:0;font:inherit;color:inherit">📖</button></i></div><div class="path">${rows}</div></div>`;}
+ return `${hdr()}<div class="scroll" id="sc"><div class="ban"><div><small>SEZIONE ${sezDi(st.nodes[Math.max(0,st.nodes.findIndex(n=>n.s==='now'))].u).n} · CAPITOLO ${st.nodes[Math.max(0,st.nodes.findIndex(n=>n.s==='now'))].u}</small><b>${TEMI[st.nodes[Math.max(0,st.nodes.findIndex(n=>n.s==='now'))].u-1]}</b></div><i><button data-gr="${st.nodes[Math.max(0,st.nodes.findIndex(n=>n.s==='now'))].u}" aria-label="Grammatica" style="background:none;border:0;font:inherit;color:inherit">📖</button></i></div><div class="path">${rows}</div></div>`;}
 function tabHome(){const ni=st.nodes.findIndex(n=>n.s==='now'),n=st.nodes[ni>=0?ni:0];
  return `${hdr()}<div class="scroll"><div style="padding:0 16px 14px"><h1>Ciao ${st.user}! 👋</h1><div class="mut">${(d=>d.charAt(0).toUpperCase()+d.slice(1))(new Date().toLocaleDateString('it-IT',{weekday:'long',day:'numeric',month:'long'}))}</div>
  <div class="scene" style="margin-top:10px"><div class="char">${AV()}</div><div class="say">Pronto per l’inglese di oggi? Bastano ${st.prof.obiettivo_minuti} minuti.<small>Obiettivo di oggi: ${minOggi()} su ${st.prof.obiettivo_minuti} minuti</small></div></div>
@@ -369,11 +371,11 @@ Object.keys(REC).forEach(k=>REC[k].forEach((it,i)=>{it._r=k+'.'+i;it._t=k;it._p=
 const EXAMS={
  v4:{n:'Verifica unità 1-4',u:[1,4],after:4,q:15,np:[4,7,4],min:10,xp:30},
  v8:{n:'Verifica unità 5-8',u:[5,8],after:8,q:15,np:[4,7,4],min:10,xp:30},
- a2:{n:'Esame A2',u:[1,8],after:8,q:30,np:[8,14,8],min:25,xp:60,lv:'a2'},
+ a2:{n:'Esame A2',u:[1,11],after:11,q:30,np:[8,14,8],min:25,xp:60,lv:'a2'},
  v12:{n:'Verifica unità 9-12',u:[9,12],after:12,q:15,np:[4,7,4],min:10,xp:30},
  v16:{n:'Verifica unità 13-16',u:[13,16],after:16,q:15,np:[4,7,4],min:10,xp:30},
  b1:{n:'Simulazione B1'}};
-const EX_AFTER={4:['v4'],8:['v8','a2'],12:['v12'],16:['v16']};
+const EX_AFTER={4:['v4'],8:['v8'],11:['a2'],12:['v12'],16:['v16']};
 const visLoad=()=>{try{return new Set(JSON.parse(localStorage.getItem('ai_vis')||'[]'))}catch(e){return new Set()}};
 const visSave=s=>{try{localStorage.setItem('ai_vis',JSON.stringify([...s]))}catch(e){}};
 const visAdd=ids=>{const v=visLoad();ids.forEach(x=>v.add(x));visSave(v)};
