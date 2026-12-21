@@ -37,8 +37,9 @@ nav.bot button.on{color:var(--or2)}nav.bot button.on b{filter:none}
 .row{position:relative;height:92px}
 .node{position:absolute;top:6px;width:72px;height:72px;margin-left:-36px;border-radius:50%;display:grid;place-items:center;font-size:30px;background:var(--or);box-shadow:0 7px 0 var(--or2);color:#fff;border:0}
 .node:active{transform:translateY(4px);box-shadow:0 3px 0 var(--or2)}
-.node.done,.node.now,.node.lock,.node:active{background:var(--c);box-shadow:0 7px 0 var(--c2)}
+.node.done,.node.now,.node.lock,.node.skip,.node:active{background:var(--c);box-shadow:0 7px 0 var(--c2)}
 .node.lock{opacity:.42;pointer-events:none}
+.node.skip{border:4px dashed #fff}
 .k-lez{--c:#ff8a3d;--c2:#cc6a24}.k-conv{--c:#9b5de5;--c2:#7439bd}.k-asc{--c:#2f80ff;--c2:#1f5fcc}.k-sfi{--c:#ff5a7a;--c2:#cc3d5a}.k-rip{--c:#3fae49;--c2:#2d8235}.k-scr{--c:#e8b24a;--c2:#b88a2c}.k-fin{--c:#2a3a55;--c2:#151f30}
 .node .bd{position:absolute;right:-4px;bottom:-4px;width:26px;height:26px;border-radius:50%;background:#fff;border:2px solid var(--line);display:grid;place-items:center;font:900 15px/1 system-ui;font-style:normal;color:#1f8a3b}
 .leg{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 10px;margin:0 0 10px;font-size:12px;font-weight:700;color:var(--mut)}.leg i{display:inline-block;width:11px;height:11px;border-radius:50%;background:var(--c);margin-right:4px;vertical-align:-1px}
@@ -283,12 +284,13 @@ function setLiv(lv){st.prof.livello=lv;if(sess)manda('/rest/v1/profiles?id=eq.'+
 const hdr=()=>`<div class="hdr"><span>🇬🇧 ${livOk()?st.prof.livello:'?'}</span><span>⚡ ${st.prof.xp}</span><span>🔥 ${st.prof.giorni_di_fila}</span><span>${AV()}</span></div>`;
 function tabPerc(){
  let rows=`<div class="leg">${Object.keys(TIPI).map(k=>`<span class="k-${k}"><i></i>${IC[k]} ${TIPI[k]}</span>`).join('')}</div>`;
+ rows=daRecHtml()+rows;
  st.nodes.forEach((n,i)=>{const x=POS[i%POS.length],d=DECO[n.pos];
   if(i>0&&n.pos===0)rows+=`<div class="sep">UNITÀ ${n.u} · ${unitOf(i).titolo}</div>`;
   if(n.pos===0)rows+=grCard(n.u);
-  const cls=n.s==='done'?'done':n.s==='now'?'now':'lock';
-  rows+=`<div class="row">${d?`<span class="deco" style="${d[1]==='l'?'left':'right'}:${d[1]==='l'?(x<40?72:12):(x>60?72:12)}%">${d[0]}</span>`:''}<button class="node ${cls} k-${n.k}" style="left:${x}%" data-node="${i}" aria-label="${TIPI[n.k]}: ${n.t}">${IC[n.k]}${n.s==='done'?'<i class="bd">✓</i>':n.s==='lock'?'<i class="bd">🔒</i>':''}${n.s==='now'?'<span class="start">INIZIA</span>':''}</button></div>`;
-  if(st.pop===i){const nn=n;rows+=`<div class="pop" style="--ax:${x}%;margin-top:-6px"><h3>${nn.t}</h3><p>${{lez:'Lezione · 10 esercizi',conv:'Videochiamata a voce con un personaggio',rip:'Ripassa gli errori e le parole deboli',asc:'Ascolto: podcast, coppie, vero/falso',sfi:'Batti il tempo e guadagna fino a 60 XP',scr:'Premio del capitolo',fin:'Dimostra le tue competenze'}[nn.k]}</p>${nn.s==='done'?`<button class="pbtn" data-start="${i}">Ripassa +5 XP</button>`:`<button class="pbtn" data-start="${i}">Inizia +${nn.k==='conv'?15:20} XP</button>`}</div><div style="height:130px"></div>`}
+  const cls=n.s;
+  rows+=`<div class="row">${d?`<span class="deco" style="${d[1]==='l'?'left':'right'}:${d[1]==='l'?(x<40?72:12):(x>60?72:12)}%">${d[0]}</span>`:''}<button class="node ${cls} k-${n.k}" style="left:${x}%" data-node="${i}" aria-label="${TIPI[n.k]}: ${n.t}">${IC[n.k]}${n.s==='done'?'<i class="bd">✓</i>':n.s==='lock'?'<i class="bd">🔒</i>':n.s==='skip'?'<i class="bd">⏭</i>':''}${n.s==='now'?'<span class="start">INIZIA</span>':''}</button></div>`;
+  if(st.pop===i){const nn=n;rows+=`<div class="pop" style="--ax:${x}%;margin-top:-6px"><h3>${nn.t}</h3><p>${{lez:'Lezione · 10 esercizi',conv:'Videochiamata a voce con un personaggio',rip:'Ripassa gli errori e le parole deboli',asc:'Ascolto: podcast, coppie, vero/falso',sfi:'Batti il tempo e guadagna fino a 60 XP',scr:'Premio del capitolo',fin:'Dimostra le tue competenze'}[nn.k]}</p>${nn.s==='done'?`<button class="pbtn" data-start="${i}">Ripassa +5 XP</button>`:`<button class="pbtn" data-start="${i}">Inizia +${nn.k==='conv'?15:20} XP</button>`}${nn.k==='conv'&&nn.s==='now'?`<button class="pbtn" style="margin-top:8px;opacity:.85" data-saltan="${i}">🔇 Non posso parlare: salta</button>`:''}</div><div style="height:130px"></div>`}
   if(n.j===9&&EX_AFTER[n.u])rows+=exCards(n.u);
   if(i===st.nodes.length-1)rows+=`<div class="sep">UNITÀ ${n.u+1} · IN ARRIVO</div>`;
  });
@@ -309,7 +311,7 @@ function tabHome(){const ni=st.nodes.findIndex(n=>n.s==='now'),n=st.nodes[ni>=0?
  <button class="card" data-k="parole"><b>🃏 Parole da ripassare</b> <span class="es">${buildCards().length} schede</span><div class="mut">Comprese quelle che ti mancavano nelle conversazioni</div></button>
  <button class="card" data-k="test"><b>📝 Test di livello</b><div class="mut">${livOk()?'Il tuo livello: '+st.prof.livello+' · puoi rifarlo':'Il livello non è ancora verificato: ci vogliono 5 minuti'}</div></button></div></div>`;}
 function tabRip(){return `${hdr()}<div class="scroll"><div style="padding:0 16px 10px"><h1>Ripasso</h1><div class="card or"><h3>🎯 Ripasso mirato</h3><div class="mut" style="color:#7a5a38">${st.errs.length?st.errs.length+' errori da rivedere, mischiati ad altri esercizi':'Nessun errore da rivedere: ripassi gli esercizi delle lezioni'}</div><button class="btn or" data-k="rip">Inizia +20 XP</button></div>
- ${recHtml()}
+ ${daRecHtml()}${recHtml()}
  <h3 style="margin:6px 0">Conversazione</h3><button class="card" data-k="conv"><b>🎥 Videochiamata</b> <span class="es">NOVITÀ</span><div class="mut">Parla a voce con un personaggio</div></button>
  <h3 style="margin:6px 0">Ripasso delle competenze</h3>
  <button class="card" data-k="rip"><b>🔁 Errori</b> <span class="es">${st.errs.length}</span></button><button class="card" data-k="parole"><b>🃏 Parole</b> <span class="es">${buildCards().length}</span><div class="mut">Flashcard a intervalli, anche le «parole che ti mancavano»</div></button><button class="card" data-k="asc"><b>🎧 Ascolto</b></button></div></div>`;}
@@ -441,6 +443,7 @@ function startL(kind,idx){
  if(U&&kind==='lez')items=U[n.x||'lez'+j];
  else if(U&&kind==='asc')items=U['asc'+j];
  else if(kind==='rip'||kind==='fin')items=ripItems(U,10).items;
+ else if(kind==='parla')items=(imp().parlare||[]).slice(0,10).map(p=>({t:'pron',q:'Ripeti dopo Oscar',fr:p.fr,mean:p.mean}));
  if(!items)items=kind==='lez2'?LEZ2:kind==='test'?testLiv():kind==='asc'?ASC:LEZ;
  st.L={kind,idx,items,i:0,combo:0,max:0,err:0,fin:-1,xp:0};resetItem();st.screen='lez';}
 // ---------- pronuncia: registra, Gemini trascrive SENZA sapere la frase attesa, il confronto lo fa l'app
@@ -475,11 +478,11 @@ async function micP(){if(st.prBusy||st.ck||(st.heard&&!(st.hint&&st.hint.length)
   catch(e){if(!vivo())return;st.prBusy=false;st.prMsg='Non riesco a controllare la pronuncia (serve la rete). Puoi saltare.';draw()}};
  mr.start();st.prRec=true;st.prMsg='';sfx('tap');draw()}
 function prEsito(it,detto){const par=it.t==='pronpar',atteso=par?it.words[Math.min(st.pp,it.words.length-1)][0]:it.fr,c=prCfr(atteso,detto),ok=c.q>=.8;
- if(ok){sfx('pair');if(par){st.pp++;st.prN=0;st.prMsg=''}else{st.heard=true;st.pr={ok:true};st.prMsg='Ho capito: «'+detto+'»'}}
+ if(ok){sfx('pair');if(par){parlaTogli(atteso);st.pp++;st.prN=0;st.prMsg=''}else{st.heard=true;st.pr={ok:true};st.prMsg='Ho capito: «'+detto+'»'}}
  else{sfx('no');st.prN++;st.prMsg=detto?'Ho capito: «'+detto+'». '+(par?'Riprova.':'Mancano: '+c.mancano.join(', ')+'.'):'Non ho sentito parole chiare. Riprova.';
   if(!par&&st.prN>=2&&!st.heard){st.heard=true;st.pr={ok:false}}}
  draw()}
-function resetItem(){Object.assign(st,{txt:'',pp:0,sel:null,ord:[],oi:[],ck:false,right:false,heard:false,vf:null,m:{a:null,done:[],flash:null},shuf:null,tl:null,oo:null,pr:null,prN:0,prRec:false,prBusy:false,prMsg:'',hint:null,play:false});}
+function resetItem(){Object.assign(st,{txt:'',pp:0,sel:null,ord:[],oi:[],ck:false,right:false,heard:false,vf:null,m:{a:null,done:[],flash:null},shuf:null,tl:null,oo:null,pr:null,prN:0,prRec:false,prBusy:false,prMsg:'',hint:null,play:false,muto:false});}
 const ordine=it=>st.oo||(st.oo=shuf(it.o.map((_,i)=>i)));
 function cur(){return st.L.items[st.L.i]}
 function ready(){const it=cur();
@@ -497,6 +500,7 @@ function risolviErr(it){if(!it||!sess)return;
  if(it._k&&st.errs.some(e=>e.tipo===it._k)){st.errs=st.errs.filter(e=>e.tipo!==it._k);manda('/rest/v1/errori?user_id=eq.'+sess.user.id+'&tipo=eq.'+encodeURIComponent(it._k),'DELETE',undefined,{Prefer:'return=minimal'})}
  else if(it._eid){st.errs=st.errs.filter(e=>e.id!==it._eid);manda('/rest/v1/errori?id=eq.'+it._eid,'DELETE',undefined,{Prefer:'return=minimal'})}}
 function check(){const it=cur();let r=false;
+ if(it.t==='pron'&&!st.muto)parlaTogli(it.fr);
  const nm=s=>(s||'').toLowerCase().replace(/[^a-z0-9 ]/g,'').replace(/\s+/g,' ').trim();
  if(it.t==='scelta'||it.t==='podcast'||it.t==='errore')r=st.sel===it.a;
  else if(it.t==='dettato')r=nm(st.txt)===nm(it.au);
@@ -514,7 +518,7 @@ function bodyItem(){const it=cur();let h=`<h2>${it.q}</h2>`;
  else if(it.t==='coppie'){if(!st.shuf)st.shuf=shuf(it.pairs.map(p=>p[1]));
   h+=`<div class="pair"><div>${it.pairs.map((p,i)=>`<button class="opt ${st.m.done.includes(p[0])?'ok':st.m.a===p[0]?'sel':''}" data-ma="${p[0]}">🔊 ${p[0]}</button>`).join('')}</div><div>${st.shuf.map(w=>`<button class="opt ${st.m.done.includes(it.pairs.find(p=>p[1]===w)[0])?'ok':st.m.flash===w?'no':''}" data-mb="${w}">${w}</button>`).join('')}</div></div>`}
  else if(it.t==='pronpar'){const n=it.words.length,k=Math.min(st.pp,n-1),w=it.words[k];
-  h+=`<div style="position:relative;margin:14px 8px 10px"><div style="position:absolute;inset:-8px 14px auto;height:30px;border:2px solid var(--line);border-radius:22px;background:#fff"></div><div class="flash" style="position:relative;min-height:190px;margin:0;${st.pp>=n?'background:var(--ok)':''}"><div>${st.pp>=n?'✓':w[0]}<small>${st.pp>=n?'Tutte le parole fatte':w[1]}</small></div></div></div><p class="mut" style="text-align:center">${Math.min(st.pp+1,n)} di ${n}</p><div class="r2"><button class="pill" data-say="${w[0]}">🔊 Ascolta</button></div>${st.pp<n?prHtml()+`<button class="ghost" data-pp>${st.prN>=2?'Vai alla parola dopo':'Adesso non posso parlare'}</button>`:''}`}
+  h+=`<div style="position:relative;margin:14px 8px 10px"><div style="position:absolute;inset:-8px 14px auto;height:30px;border:2px solid var(--line);border-radius:22px;background:#fff"></div><div class="flash" style="position:relative;min-height:190px;margin:0;${st.pp>=n?'background:var(--ok)':''}"><div>${st.pp>=n?'✓':w[0]}<small>${st.pp>=n?'Tutte le parole fatte':w[1]}</small></div></div></div><p class="mut" style="text-align:center">${Math.min(st.pp+1,n)} di ${n}</p><div class="r2"><button class="pill" data-say="${w[0]}">🔊 Ascolta</button></div>${st.pp<n?prHtml()+`<button class="ghost" ${st.prN>=2?'data-pp':'data-skip'}>${st.prN>=2?'Vai alla parola dopo':'Adesso non posso parlare'}</button>`:''}`}
  else if(it.t==='vf'){h+=`<button class="snd" data-say="${it.au}">🔊 <span class="wave">ılıılıılı</span></button><p style="font-size:18px;font-weight:700">${it.it}</p><div class="r2"><button class="opt ${st.ck?(it.a===true?'ok':st.vf===true?'no':''):st.vf===true?'sel':''}" style="text-align:center;font-size:34px;padding:22px" data-vf="1">✓</button><button class="opt ${st.ck?(it.a===false?'ok':st.vf===false?'no':''):st.vf===false?'sel':''}" style="text-align:center;font-size:34px;padding:22px" data-vf="0">✗</button></div>`}
  else if(it.t==='pron'){h+=`<div class="scene"><div class="char">👨‍🍳</div><div class="say">${it.fr}</div></div><div class="r2"><button class="pill" data-say="${it.fr}">🔊 Ascolta</button><button class="pill" data-slow="${it.fr}">🐢 Più lento</button></div><div class="sp"></div>${prHtml()}${st.ck?'':`<button class="ghost" data-skip>Adesso non posso parlare</button>`}`}
  else if(it.t==='podcast'){h+=`<div class="scene"><div class="char">🎙️</div><div class="say">${st.play?'▶ in riproduzione…':'Premi play e ascolta'}</div></div><div class="r2" style="justify-content:center;font-size:26px;margin-bottom:10px"><button class="pill" data-say="${it.au}" style="flex:none;padding:8px 18px">⏪ 5</button><button class="pill" data-say="${it.au}" style="flex:none;padding:8px 22px">▶ ⏸</button><button class="pill" data-say="${it.au}" style="flex:none;padding:8px 18px">5 ⏩</button></div><p><b>${it.q}</b></p>`+ordine(it).map(i=>`<button class="opt ${st.ck?(i===it.a?'ok':i===st.sel?'no':''):st.sel===i?'sel':''}" data-sel="${i}">${it.o[i]}</button>`).join('')}
@@ -537,7 +541,7 @@ function finL(){const L=st.L,f=L.fin,pc=Math.max(40,Math.round(100-L.err*100/L.i
  doneNode();st.screen=null;return tabsView();}
 // ---------- videochiamata
 function conv(){const C=st.C;if(!C.sc)C.sc='hotel';const sc=scenOf(C),P=persOf(C);if(C.step==='call'&&!C.rip)C.rip=C.exam?[]:ripPick();
- if(C.step==='call')return `<div class="call" style="height:100%;min-height:0;overflow-y:auto"><div style="opacity:.7;font-weight:800;margin-top:8px">Segreteria telefonica</div><h1 style="font-size:28px;margin:4px 0">${P.n}</h1><div class="face" style="width:90px;height:90px;font-size:52px;flex:none;margin:4px auto">${P.f}</div><div style="font-size:13px;font-weight:800;color:#d3b8ff">⚡ RICHIAMA +15 XP</div><p style="font-size:18px;font-weight:700;margin:6px 0 8px">Ciao! Sono ${P.n}. Scena: ${sc[1]} ${sc[2]}. Parliamo?</p><div style="font-size:14px;opacity:.85;margin:0 0 8px">🎯 ${sc[5]}</div>${C.rip.length?`<div style="font-size:12px;opacity:.85;margin:0 8px 8px">🔁 Prova a riusare: ${C.rip.map(t=>`<b>${escH(t.correct)}</b>`).join(' · ')}</div>`:''}<div style="display:flex;gap:6px;justify-content:center;margin:0 8px 8px">${Object.entries(PERS).map(([k,p])=>`<button data-who="${k}" style="padding:6px 9px;border-radius:12px;font-weight:800;font-size:12px;border:2px solid ${p===P?'#ffd98a':'rgba(255,255,255,.25)'};background:${p===P?'#6a3fc2':'rgba(255,255,255,.08)'};color:#fff">${p.f}<br>${p.n}</button>`).join('')}</div><div id="scene" style="display:flex;flex-wrap:wrap;gap:6px;justify-content:center;align-content:flex-start;margin:0 8px;flex:1;min-height:90px;overflow-y:auto">${SCEN.map(s=>`<button data-csc="${s[0]}" style="padding:7px 11px;border-radius:999px;font-weight:800;font-size:13px;border:2px solid ${s[0]===C.sc?'#fff':'rgba(255,255,255,.3)'};background:${s[0]===C.sc?'#6a3fc2':'rgba(255,255,255,.12)'};color:#fff">${s[1]} ${s[2]}</button>`).join('')}</div><div class="r2" style="gap:30px;flex:none;padding-top:10px"><button class="cbtn" style="background:#6a5f8a" data-exit>✕</button><button class="cbtn" style="background:var(--grn)" data-cstart>🎥</button></div></div>`;
+ if(C.step==='call')return `<div class="call" style="height:100%;min-height:0;overflow-y:auto"><div style="opacity:.7;font-weight:800;margin-top:8px">Segreteria telefonica</div><h1 style="font-size:28px;margin:4px 0">${P.n}</h1><div class="face" style="width:90px;height:90px;font-size:52px;flex:none;margin:4px auto">${P.f}</div><div style="font-size:13px;font-weight:800;color:#d3b8ff">⚡ RICHIAMA +15 XP</div><p style="font-size:18px;font-weight:700;margin:6px 0 8px">Ciao! Sono ${P.n}. Scena: ${sc[1]} ${sc[2]}. Parliamo?</p><div style="font-size:14px;opacity:.85;margin:0 0 8px">🎯 ${sc[5]}</div>${C.rip.length?`<div style="font-size:12px;opacity:.85;margin:0 8px 8px">🔁 Prova a riusare: ${C.rip.map(t=>`<b>${escH(t.correct)}</b>`).join(' · ')}</div>`:''}<div style="display:flex;gap:6px;justify-content:center;margin:0 8px 8px">${Object.entries(PERS).map(([k,p])=>`<button data-who="${k}" style="padding:6px 9px;border-radius:12px;font-weight:800;font-size:12px;border:2px solid ${p===P?'#ffd98a':'rgba(255,255,255,.25)'};background:${p===P?'#6a3fc2':'rgba(255,255,255,.08)'};color:#fff">${p.f}<br>${p.n}</button>`).join('')}</div><div id="scene" style="display:flex;flex-wrap:wrap;gap:6px;justify-content:center;align-content:flex-start;margin:0 8px;flex:1;min-height:90px;overflow-y:auto">${SCEN.map(s=>`<button data-csc="${s[0]}" style="padding:7px 11px;border-radius:999px;font-weight:800;font-size:13px;border:2px solid ${s[0]===C.sc?'#fff':'rgba(255,255,255,.3)'};background:${s[0]===C.sc?'#6a3fc2':'rgba(255,255,255,.12)'};color:#fff">${s[1]} ${s[2]}</button>`).join('')}</div><div class="r2" style="gap:30px;flex:none;padding-top:10px"><button class="cbtn" style="background:#6a5f8a" data-exit>✕</button><button class="cbtn" style="background:var(--grn)" data-cstart>🎥</button></div>${C.i!=null&&st.nodes[C.i].s==='now'?`<button class="ghost" style="color:#fff" data-saltan="${C.i}">🔇 Non posso parlare: salta e recupera dopo</button>`:''}</div>`;
  if(C.step==='talk'){const f=C.fbk;
   const fbx=f?(f[0]==='ok'?`<div class="bonus" style="background:#1f6b3a"><b>✅ Perfetto, continua così!</b></div>`:`<div class="bonus" style="background:#8a4a14"><b>✏️ Quasi!</b><div>❌ Hai detto: «${escH(f[1].said)}»<br>✅ Si dice: «<b>${escH(f[1].correct)}</b>»${f[1].it?`<br>🇮🇹 ${escH(f[1].it)}`:''}${f[1].why?`<br>📘 ${escH(f[1].why)}`:''}</div></div>`):'';
   const wn=C.wnew&&f?`<div class="bonus"><b>💡 Nuova parola</b><div>${escH(C.wnew)}</div></div>`:'';
@@ -599,8 +603,14 @@ function startNode(i){const n=st.nodes[i];go();
 function startG(){const pairs=window.U1?shuf(unitOf(st.G.i).sfi).slice(0,6):ASC[1].pairs.concat([['good','buono'],['day','giorno']]);st.G=Object.assign(st.G,{step:'play',pairs,shuf:shuf(pairs.map(p=>p[1])),done:[],a:null,fl:null,left:40,max:40});
  clearInterval(st.timer);st.timer=setInterval(()=>{const G=st.G;if(!G||G.step!=='play'){clearInterval(st.timer);return}G.left-=.5;const b=$('tbar');if(b)b.style.width=G.left/G.max*100+'%';const n=$('tnum');if(n)n.textContent=Math.ceil(G.left)+'s';if(G.left<=0){clearInterval(st.timer);G.step='end';G.win=false;draw()}},500);draw()}
 // «adesso» è la prima tappa non fatta: così le lezioni aggiunte nel mezzo non si saltano
-function riallinea(){let ora=-1;st.nodes.forEach((n,i)=>{if(n.s==='done')return;if(ora<0){ora=i;n.s='now'}else n.s='lock'});return ora}
-function markDone(i,xo,mo){if(i==null)return;if(st.nodes[i]&&['lez','asc','rip','fin'].includes(st.nodes[i].k))missInc('lez');const n=st.nodes[i],era=n.s==='done';n.s='done';const ora=riallinea();const ch=ora<0?[i]:[i,ora];
+function riallinea(){let ora=-1;const sk=imp().saltate||[];st.nodes.forEach((n,i)=>{if(n.s==='done')return;if(sk.includes(n.id)){n.s='skip';return}if(ora<0){ora=i;n.s='now'}else n.s='lock'});return ora}
+// non posso parlare ora: la tappa resta «da recuperare» e il percorso va avanti; le frasi di pronuncia saltate si tengono da parte
+function saltaTappa(i){const n=st.nodes[i];if(!n||n.s==='done')return;setImp({saltate:[...new Set([...(imp().saltate||[]),n.id])]});const ora=riallinea();if(ora>=0)salvaNodi([ora])}
+function parlaAgg(l){const m=new Map((imp().parlare||[]).map(p=>[p.fr,p]));l.forEach(p=>m.set(p.fr,p));setImp({parlare:[...m.values()].slice(-40)})}
+function parlaTogli(fr){const l=imp().parlare||[];if(l.some(p=>p.fr===fr))setImp({parlare:l.filter(p=>p.fr!==fr)})}
+function daRecHtml(){const tp=st.nodes.map((n,i)=>[n,i]).filter(x=>x[0].s==='skip'),fr=(imp().parlare||[]).length;if(!tp.length&&!fr)return '';
+ return `<div class="card" style="margin:0 0 12px"><b>🎙 Da recuperare quando puoi parlare</b>${tp.map(([n,i])=>`<button class="ghost" style="text-align:left;padding:8px 0 0" data-rec-t="${i}">▶ ${n.t} · unità ${n.u}</button>`).join('')}${fr?`<button class="ghost" style="text-align:left;padding:8px 0 0" data-k="parla">▶ Pronuncia: ${fr} ${fr===1?'frase saltata':'frasi saltate'}</button>`:''}</div>`}
+function markDone(i,xo,mo){if(i==null)return;if(st.nodes[i]&&['lez','asc','rip','fin'].includes(st.nodes[i].k))missInc('lez');const n=st.nodes[i],era=n.s==='done';n.s='done';if((imp().saltate||[]).includes(n.id))setImp({saltate:imp().saltate.filter(x=>x!==n.id)});const ora=riallinea();const ch=ora<0?[i]:[i,ora];
  attivita(xo!=null?(era?Math.min(xo,5):xo):era?5:({conv:15,sfi:30,scr:30}[n.k]||20),mo!=null?mo:era?3:6);salvaNodi(ch)}
 
 // ====== rete: accesso e dati su Supabase (solo fetch, nessuna libreria) ======
@@ -817,6 +827,8 @@ document.addEventListener('click',e=>{const b=e.target.closest('button,select');
  if(d.logout!==undefined){esci();return}
  if(d.retry!==undefined){avvia();return}
  if(d.say!==undefined){say(d.say);return}
+ if(d.saltan!==undefined){sfx('tap');stopConv();saltaTappa(+d.saltan);go();st.screen=null;st.tab='perc';draw();return}
+ if(d.recT!==undefined){sfx('pop');startNode(+d.recT);draw();return}
  if(d.gr!==undefined){sfx('tap');go();st.screen='gram';st.gr=+d.gr;draw();return}
  if(d.slow!==undefined){say(d.slow,.6);return}
  if(d.node!==undefined){sfx('pop');const i=+d.node;st.pop=st.pop===i?null:i;draw();return}
@@ -839,8 +851,8 @@ document.addEventListener('click',e=>{const b=e.target.closest('button,select');
  else if(d.vf!==undefined){if(!st.ck){sfx('tap');st.vf=d.vf==='1'}}
  else if(d.mic!==undefined){micP();return}
  else if(d.gr!==undefined){const it=cur();if(st.pp<it.words.length){if(it.words[st.pp][1]===+d.gr){sfx('pair');st.pp++}else{sfx('no');st.L.err++;st.L.combo=0}}}
- else if(d.pp!==undefined){const it=cur();if(st.pp<it.words.length&&!st.prBusy){stopPr();sfx('tap');st.pp++;st.prN=0;st.prMsg='';st.hint=null}}
- else if(d.skip!==undefined){stopPr();st.pr=null;st.hint=null;st.prMsg='Saltato: riproverai un’altra volta.';st.heard=true}
+ else if(d.pp!==undefined){const it=cur();if(st.pp<it.words.length&&!st.prBusy){stopPr();sfx('tap');parlaAgg([{fr:it.words[st.pp][0],mean:it.words[st.pp][1]}]);st.pp++;st.prN=0;st.prMsg='';st.hint=null}}
+ else if(d.skip!==undefined){stopPr();st.pr=null;st.hint=null;st.prMsg='Saltato: lo ritrovi in «Da recuperare».';st.heard=true;st.muto=true;const it=cur();if(it.t==='pron')parlaAgg([{fr:it.fr,mean:it.mean}]);else if(it.t==='pronpar'){parlaAgg(it.words.slice(st.pp).map(w=>({fr:w[0],mean:w[1]})));st.pp=it.words.length;st.prMsg=''}}
  else if(d.ma!==undefined){if(!st.ck){st.m.a=d.ma;say(d.ma)}}
  else if(d.mb!==undefined){const it=cur();if(st.m.a&&!st.ck){const p=it.pairs.find(p=>p[0]===st.m.a);if(p[1]===d.mb){st.m.done.push(p[0]);sfx('pair')}else{sfx('no');st.m.flash=d.mb;st.L.err++}st.m.a=null}}
  else if(d.check!==undefined){if(ready())check()}
