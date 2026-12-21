@@ -184,7 +184,8 @@ select{font:inherit;padding:6px 8px;border-radius:10px;border:2px solid var(--li
 <script src="extra.js?v=31"></script>
 <script src="capitoli_a1.js?v=33"></script>
 <script src="capitoli_a1b.js?v=33"></script>
-<script src="capitoli.js?v=33"></script>
+<script src="capitoli_a1c.js?v=36"></script>
+<script src="capitoli.js?v=36"></script>
 <script src="b1.js"></script>
 <script src="b1ui.js"></script>
 <script>
@@ -220,10 +221,10 @@ const ES='<span class="es">ESEMPIO</span>';
 // ---------- dati di ESEMPIO
 const TIPI={lez:'Lezione',conv:'Videochiamata',asc:'Ascolto',sfi:'Sfida',rip:'Ripasso',scr:'Scrigno',fin:'Livello finale'};
 const IC={lez:'📖',conv:'🎥',rip:'🔁',asc:'🎧',sfi:'🧩',scr:'🎁',fin:'🏆'};
-const UNITS=()=>[window.U1,window.U2,window.U3,window.U4,window.U5,window.U6,window.U7,window.U8,window.U9,window.U10,window.U11,window.U12,window.U13,window.U14,window.U15,window.U16,window.U17,window.U18,window.U19,window.U20,window.U21,window.U22,window.U23,window.U24,window.U25,window.U26,window.U27,window.U28,window.U29].filter(Boolean);
+const UNITS=()=>[window.U1,window.U2,window.U3,window.U4,window.U5,window.U6,window.U7,window.U8,window.U9,window.U10,window.U11,window.U12,window.U13,window.U14,window.U15,window.U16,window.U17,window.U18,window.U19,window.U20,window.U21,window.U22,window.U23,window.U24,window.U25,window.U26,window.U27,window.U28,window.U29,window.U30,window.U31,window.U32].filter(Boolean);
 // Percorso: 4 sezioni, un capitolo per unità, 16 tappe per capitolo. L'identificativo salvato non cambia: n0, n1… per le tappe originali, x1a… per le lezioni aggiunte, r1 e l1 per ripasso di metà e secondo ascolto
 // una sezione = un livello (decisione del 21-12-2026). caps = numeri di unità, nell'ordine in cui si studiano
-const SEZ=[{n:1,liv:'A1',caps:[17,18,19,21,20,24,23,22,1,2,3,4],ob:'Chiedere le cose essenziali e parlare di te'},{n:2,liv:'A2',caps:[5,6,7,8,9,10,11],ob:'Cavartela nelle situazioni di tutti i giorni'},{n:3,liv:'B1',caps:[12,13,14,15,16],ob:'Dire la tua, fare ipotesi e risolvere problemi'}];
+const SEZ=[{n:1,liv:'A1',caps:[17,18,19,21,20,24,23,22,25,26,27,28,1,2,3,4],ob:'Chiedere le cose essenziali e parlare di te'},{n:2,liv:'A2',caps:[5,6,7,8,9,10,11],ob:'Cavartela nelle situazioni di tutti i giorni'},{n:3,liv:'B1',caps:[12,13,14,15,16],ob:'Dire la tua, fare ipotesi e risolvere problemi'}];
 const sezDi=u=>SEZ.find(z=>z.caps.includes(u))||SEZ[0];
 const ORDINE=SEZ.flatMap(z=>z.caps).filter(u=>window['U'+u]);
 const numCap=u=>ORDINE.indexOf(u)+1;
