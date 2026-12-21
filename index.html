@@ -175,6 +175,7 @@ select{font:inherit;padding:6px 8px;border-radius:10px;border:2px solid var(--li
 <script src="recupero4.js"></script>
 <script src="recupero_gl.js"></script>
 <script src="gramm.js"></script>
+<script src="extra.js"></script>
 <script src="b1.js"></script>
 <script src="b1ui.js"></script>
 <script>
@@ -272,11 +273,17 @@ function setImp(o){st.prof.impostazioni=Object.assign({},imp(),o);if(sess)manda(
 const livOk=()=>imp().livello_v===2;
 function setLiv(lv){st.prof.livello=lv;if(sess)manda('/rest/v1/profiles?id=eq.'+sess.user.id,'PATCH',{livello:lv},{Prefer:'return=minimal'});setImp({livello_v:2})}
 const hdr=()=>`<div class="hdr"><span>🇬🇧 ${livOk()?st.prof.livello:'?'}</span><span>⚡ ${st.prof.xp}</span><span>🔥 ${st.prof.giorni_di_fila}</span><span>${AV()}</span></div>`;
+// lezioni in più: tappe facoltative, fuori dal conteggio del percorso (salvate come 'x1a', 'x1b'…)
+const xtFatte=()=>st.xfatte||(st.xfatte={});
+const xtCard=u=>{const ks=['a','b'].filter(k=>window.XL&&window.XL['x'+u+k]);if(!ks.length)return '';const aperta=st.nodes[(u-1)*10].s!=='lock';
+ return `<div class="card" style="margin:8px 0"><b>➕ Lezioni in più</b><div class="r2" style="margin-top:8px">${ks.map(k=>`<button class="pill" data-xl="${u}${k}" ${aperta?'':'disabled style="opacity:.45"'}>${xtFatte()['x'+u+k]?'✓':aperta?'▶':'🔒'} Lezione ${u}${k}</button>`).join('')}</div></div>`};
+function startX(k){st.L={kind:'extra',idx:null,x:'x'+k,items:window.XL['x'+k],i:0,combo:0,max:0,err:0,fin:-1,xp:0};lastAu=null;resetItem();st.screen='lez'}
+function xtFine(k){missInc('lez');xtFatte()[k]=1;if(sess)manda('/rest/v1/progressi?on_conflict=user_id,nodo','POST',[{user_id:sess.user.id,nodo:k,stato:'fatto',aggiornato_il:new Date().toISOString()}],{Prefer:'resolution=merge-duplicates,return=minimal'})}
 function tabPerc(){
  let rows='';
  st.nodes.forEach((n,i)=>{const x=POS[i%POS.length],d=DECO[i%10];
   if(i>0&&i%10===0)rows+=`<div class="sep">UNITÀ ${i/10+1} · ${unitOf(i).titolo}</div>`;
-  if(i%10===0)rows+=grCard(i/10+1);
+  if(i%10===0)rows+=grCard(i/10+1)+xtCard(i/10+1);
   const cls=n.s==='done'?'done':n.s==='now'?'now':'lock';
   rows+=`<div class="row">${d?`<span class="deco" style="${d[1]==='l'?'left':'right'}:${d[1]==='l'?(x<40?72:12):(x>60?72:12)}%">${d[0]}</span>`:''}<button class="node ${cls}" style="left:${x}%" data-node="${i}" aria-label="${n.t}">${n.s==='lock'?'🔒':n.s==='done'&&n.k==='lez'?'✓':IC[n.k]}${n.s==='now'?'<span class="start">INIZIA</span>':''}</button></div>`;
   if(st.pop===i){const nn=n;rows+=`<div class="pop" style="--ax:${x}%;margin-top:-6px"><h3>${nn.t}</h3><p>${{lez:'Lezione · 10 esercizi',conv:'Videochiamata a voce con un personaggio',rip:'Ripassa gli errori e le parole deboli',asc:'Ascolto: podcast, coppie, vero/falso',sfi:'Batti il tempo e guadagna fino a 60 XP',scr:'Premio del capitolo',fin:'Dimostra le tue competenze'}[nn.k]}</p>${nn.s==='done'?`<button class="pbtn" data-start="${i}">Ripassa +5 XP</button>`:`<button class="pbtn" data-start="${i}">Inizia +${nn.k==='conv'?15:20} XP</button>`}</div><div style="height:130px"></div>`}
@@ -520,7 +527,7 @@ function lez(){const L=st.L,it=cur(),pt=(L.i+(st.ck?1:0))/L.items.length*100;
  return `<div class="topbar"><button class="x" data-x>✕</button><div class="prog"><i style="width:${pt}%"></i></div></div><div class="combo">${L.kind==='esame'?(PARTL[it._p]||'')+' · '+(L.i+1)+' di '+L.items.length:L.combo>=2?'COMBO ×'+L.combo+' 🔥':''}</div><main>${bodyItem()}<div class="sp"></div>${strip}</main>${btn}${st.cfm?`<div class="modal"><div><h2>Vuoi uscire?</h2><p class="mut">Se esci perdi i progressi di questa lezione.</p><button class="btn" data-cont>Continua a imparare</button><button class="ghost" data-exit>Esci</button></div></div>`:''}`;}
 function finL(){const L=st.L,f=L.fin,pc=Math.max(40,Math.round(100-L.err*100/L.items.length*.6));
  if(L.kind==='esame')return exScreen();
- const doneNode=()=>{if(L.kind==='rec')missInc('lez');if(L.idx!=null)markDone(L.idx,L.xp+8,5);else attivita(L.xp+8,5)};
+ const doneNode=()=>{if(L.kind==='extra')xtFine(L.x);if(L.kind==='rec')missInc('lez');if(L.idx!=null)markDone(L.idx,L.xp+8,5);else attivita(L.xp+8,5)};
  if(L.kind==='test'&&f===0){const n=L.items.length,pc=Math.round((n-L.err)/n*100),lv=pc>=55?'A2':'A1',forte=pc>=85,sug=lv==='A2'?'Unità 1: Al bar, acquisti, albergo':'Unità 1: parti con calma dal bar';if(!L.salvato){L.salvato=true;setLiv(lv)}return `<main><div class="sp"></div><div class="big">🎯</div><h1 style="text-align:center">Il tuo livello: ${lv}</h1><p class="mut" style="text-align:center">${n-L.err} risposte giuste su ${n} (${pc}%)<br>Partenza consigliata: <b>${sug}</b>${forte?'<br>Ottimo risultato: per verificare il B1 fai la Simulazione B1 (nella pagina Altro).':''}</p><button class="btn" data-go="home">Cominciamo</button><div class="sp"></div></main>`}
  if(f===0)return `<main><div class="sp"></div><div class="big">🦉</div><h1 style="text-align:center">${L.err===0?'0 errori!':L.err+(L.err===1?' errore':' errori')}</h1><p class="mut" style="text-align:center">${L.kind==='rec'?'Scheda di recupero: '+((RECM[L.topic]||{}).tema||'')+'. '+(L.err?'Rifalla quando vuoi: gli esercizi cambiano.':'Nessun errore!'):L.kind==='fin'?(L.err<=2?'Livello superato! Servivano 8 risposte giuste su 10.':'Ci sei quasi: servono almeno 8 risposte giuste su 10. Riprova!'):L.err===0?'Dovresti donare il tuo incredibile cervello alla scienza.':'Gli errori tornano nei ripassi.'}</p><div class="r2" style="justify-content:center;margin:14px 0"><div class="card" style="text-align:center;margin:0"><b style="color:var(--or);font-size:22px">⚡ ${L.max}</b><div class="mut">combo</div></div><div class="card" style="text-align:center;margin:0"><b style="color:var(--grn);font-size:22px">${pc}%</b><div class="mut">precisione</div></div></div><div class="sp"></div><button class="btn blue" data-fin>Ricevi XP +${L.xp+8}</button></main>`;
  if(f===1)return `<main><div class="sp"></div><div class="flame">🔥</div><h1 style="text-align:center;color:var(--or)">${st.prof.giorni_di_fila} ${st.prof.giorni_di_fila===1?'giorno':'giorni'} di fila!</h1><div class="wk">${[6,5,4,3,2,1,0].map(k=>{const d=new Date();d.setDate(d.getDate()-k);const key=d.toLocaleDateString('sv'),on=(st.days[key]||0)>0||k===0;return `<div>${'DLMMGVS'[d.getDay()]}<i class="${on?'on':''}">${on?'✓':''}</i></div>`}).join('')}</div>${(()=>{const w=L.items.filter(x=>x.t==='coppie').flatMap(x=>x.pairs.map(p=>p[0]));return w.length?`<div class="card or" style="text-align:center"><b>Parole della lezione:</b> ${w.join(', ')}<div class="mut">Le ritrovi nelle flashcard</div></div>`:''})()}<div class="sp"></div><button class="btn" data-fin>Continua</button></main>`;
@@ -623,6 +630,7 @@ async function caricaTutto(){const uid=sess.user.id;
  st.prof=Object.assign(st.prof,pr);st.user=pr.nome||st.email.split('@')[0];
  if(pr.ultimo_giorno&&pr.ultimo_giorno!==oggi()&&pr.ultimo_giorno!==ieri())st.prof.giorni_di_fila=0;
  if(rn.ok){const m={};(await rn.json()).forEach(x=>m[x.nodo]=x.stato);
+  st.xfatte={};Object.keys(m).forEach(k=>{if(k[0]==='x'&&m[k]==='fatto')st.xfatte[k]=1});
   st.nodes.forEach((n,i)=>{const v=m[idNodo(i)];if(v)n.s={fatto:'done',attuale:'now',bloccato:'lock'}[v]})}
  if(rg.ok)(await rg.json()).forEach(x=>st.days[x.giorno]=x.minuti);
  await svuotaCoda()}
@@ -640,7 +648,7 @@ async function entra(){const em=($('em').value||'').trim(),pw=$('pw').value||'';
   setSess(await r.json());sfx('pop');await avvia()}
  catch(e){st.err='Nessuna connessione. Riprova.';draw()}}
 async function esci(){try{if(sess)await raw('/auth/v1/logout',{method:'POST'})}catch(e){}setSess(null);localStorage.removeItem('ai_coda');coda=[];
- st.prof={xp:0,giorni_di_fila:0,ultimo_giorno:null,obiettivo_minuti:15,nome:''};st.days={};st.exams=[];st.nodes.forEach((n,i)=>n.s=i===0?'now':'lock');st.user='';st.email='';st.tab='home';st.screen='acc';draw()}
+ st.prof={xp:0,giorni_di_fila:0,ultimo_giorno:null,obiettivo_minuti:15,nome:''};st.days={};st.exams=[];st.xfatte={};st.nodes.forEach((n,i)=>n.s=i===0?'now':'lock');st.user='';st.email='';st.tab='home';st.screen='acc';draw()}
 // ====== conversazione vera con Gemini (la chiave sta sul server, funzione «gemini») ======
 const escH=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const SCEN=[
@@ -806,6 +814,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button,select');
  if(d.logout!==undefined){esci();return}
  if(d.retry!==undefined){avvia();return}
  if(d.say!==undefined){say(d.say);return}
+ if(d.xl!==undefined){sfx('pop');go();st.pop=null;startX(d.xl);draw();return}
  if(d.gr!==undefined){sfx('tap');go();st.screen='gram';st.gr=+d.gr;draw();return}
  if(d.slow!==undefined){say(d.slow,.6);return}
  if(d.node!==undefined){sfx('pop');const i=+d.node;st.pop=st.pop===i?null:i;draw();return}
