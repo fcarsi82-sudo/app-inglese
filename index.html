@@ -429,11 +429,16 @@ function startL(kind,idx){
 // ---------- pronuncia: registra, Gemini trascrive SENZA sapere la frase attesa, il confronto lo fa l'app
 const prParole=t=>String(t||'').toLowerCase().replace(/[’‘]/g,"'").replace(/\bcan't\b/g,'cannot').replace(/\bwon't\b/g,'will not').replace(/n't\b/g,' not').replace(/'m\b/g,' am').replace(/'re\b/g,' are').replace(/'ve\b/g,' have').replace(/'ll\b/g,' will').replace(/'d\b/g,' would').replace(/'s\b/g,' is').replace(/[^a-z0-9 ]/g,' ').split(/\s+/).filter(Boolean);
 function prCfr(atteso,detto){const a=prParole(atteso),d=prParole(detto);if(!a.length)return{q:0,mancano:[]};const resto=d.slice(),mancano=[];a.forEach(w=>{const i=resto.indexOf(w);if(i<0)mancano.push(w);else resto.splice(i,1)});return{q:(a.length-mancano.length)/a.length,mancano}}
-function prHtml(){const lab=st.prBusy?'…':st.prRec?'⏹ Ti ascolto… tocca per finire':st.heard?'✓ Fatto':st.prN?'🎙 Riprova':'🎙 Tocca per parlare';
- return `${st.prMsg?`<div class="card" style="text-align:center;margin:12px 0 0">${escH(st.prMsg)}</div>`:''}<button class="btn blue" data-mic style="margin-top:14px" ${st.prBusy||st.heard?'disabled':''}>${lab}</button><p class="mut" style="text-align:center;font-size:12px;margin:6px 0">Controlla che le parole si capiscano, non giudica l’accento.</p>`}
+async function prSugg(atteso,audio){try{
+ const j=await ask({contents:[{role:'user',parts:[{inlineData:{mimeType:'audio/wav',data:audio}},{text:'You are a strict English pronunciation teacher. The student is an Italian adult who was asked to read exactly this text:\n"'+atteso+'"\nListen to the audio itself. First write what you actually hear, sound by sound, without correcting it. Then list only the words that were clearly mispronounced. Do not guess: if a word sounds acceptable, do not list it. Return ONLY JSON {"heard":"...","errors":[{"word":"word of the text"}]}'}]}],generationConfig:{responseMimeType:'application/json',temperature:0}},null);
+ const a=prParole(atteso),out=[];
+ (JSON.parse(j.candidates[0].content.parts.map(p=>p.text||'').join('')).errors||[]).forEach(e=>{const w=String(e.word||'').replace(/^[^A-Za-z0-9]+|[^A-Za-z0-9]+$/g,''),p=prParole(w);if(p.length&&p.every(x=>a.includes(x))&&!out.includes(w))out.push(w)});
+ return out.slice(0,2)}catch(e){return []}}
+function prHtml(){const lab=st.prBusy?'…':st.prRec?'⏹ Ti ascolto… tocca per finire':st.heard&&st.hint&&st.hint.length?'🎙 Ripeti':st.heard?'✓ Fatto':st.prN?'🎙 Riprova':'🎙 Tocca per parlare';
+ return `${st.prMsg?`<div class="card" style="text-align:center;margin:12px 0 0">${escH(st.prMsg)}</div>`:''}${st.hint&&st.hint.length?`<div class="card or" style="text-align:center;margin:12px 0 0"><b>💡 Prova a ripetere ${st.hint.length>1?'queste parole':'questa parola'}</b><div class="r2" style="justify-content:center;margin-top:8px">${st.hint.map(w=>`<button class="pill" data-say="${escH(w)}">🔊 ${escH(w)}</button>`).join('')}</div></div>`:''}<button class="btn blue" data-mic style="margin-top:14px" ${st.prBusy||st.ck||(st.heard&&!(st.hint&&st.hint.length))?'disabled':''}>${lab}</button><p class="mut" style="text-align:center;font-size:12px;margin:6px 0">Controlla che le parole si capiscano. Se il 💡 non compare, non vuol dire che la pronuncia sia perfetta.</p>`}
 let PR={mr:null,stream:null,tok:0};
 function stopPr(){PR.tok++;try{if(PR.mr&&PR.mr.state==='recording')PR.mr.stop()}catch(e){}try{if(PR.stream)PR.stream.getTracks().forEach(t=>t.stop())}catch(e){}PR.stream=null;PR.mr=null;st.prRec=false;st.prBusy=false}
-async function micP(){if(st.prBusy||st.heard||st.ck)return;
+async function micP(){if(st.prBusy||st.ck||(st.heard&&!(st.hint&&st.hint.length)))return;
  if(st.prRec){try{PR.mr.stop()}catch(e){}return}
  try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume()}catch(e){}
  try{AU.pause();speechSynthesis.cancel()}catch(e){}
@@ -444,20 +449,20 @@ async function micP(){if(st.prBusy||st.heard||st.ck)return;
  const mr=PR.mr=MT?new MediaRecorder(PR.stream,{mimeType:MT}):new MediaRecorder(PR.stream);
  mr.ondataavailable=e=>e.data.size&&chunks.push(e.data);
  mr.onstop=async()=>{try{PR.stream&&PR.stream.getTracks().forEach(t=>t.stop())}catch(e){}PR.stream=null;if(!vivo())return;
-  st.prRec=false;st.prBusy=true;st.prMsg='Ascolto quello che hai detto…';draw();
+  st.prRec=false;st.prBusy=true;st.hint=null;st.prMsg='Ascolto quello che hai detto…';draw();
   try{const w=await toWav16k(new Blob(chunks,{type:mr.mimeType||'audio/mp4'}));
-   let detto='';
-   if(w.sec>=.3){const j=await ask({contents:[{role:'user',parts:[{inlineData:{mimeType:'audio/wav',data:w.data}},{text:'Transcribe exactly the English words you hear, as pronounced by an Italian learner. Do not fix mistakes and do not guess words that are not clearly said. Write numbers as words. If there is no clear speech, use an empty string. Return ONLY JSON: {"heard":"..."}'}]}],generationConfig:{responseMimeType:'application/json',temperature:0}},null);
-    detto=String(JSON.parse(j.candidates[0].content.parts.map(p=>p.text||'').join('')).heard||'')}
-   if(!vivo())return;st.prBusy=false;prEsito(it,detto)}
+   let detto='',sugg=[];
+   if(w.sec>=.3){const atteso=it.t==='pronpar'?it.words[Math.min(st.pp,it.words.length-1)][0]:it.fr,dopo=prSugg(atteso,w.data);const j=await ask({contents:[{role:'user',parts:[{inlineData:{mimeType:'audio/wav',data:w.data}},{text:'Transcribe exactly the English words you hear, as pronounced by an Italian learner. Do not fix mistakes and do not guess words that are not clearly said. Write numbers as words. If there is no clear speech, use an empty string. Return ONLY JSON: {"heard":"..."}'}]}],generationConfig:{responseMimeType:'application/json',temperature:0}},null);
+    detto=String(JSON.parse(j.candidates[0].content.parts.map(p=>p.text||'').join('')).heard||'');sugg=await dopo}
+   if(!vivo())return;st.prBusy=false;st.hint=detto?sugg:[];prEsito(it,detto)}
   catch(e){if(!vivo())return;st.prBusy=false;st.prMsg='Non riesco a controllare la pronuncia (serve la rete). Puoi saltare.';draw()}};
  mr.start();st.prRec=true;st.prMsg='';sfx('tap');draw()}
 function prEsito(it,detto){const par=it.t==='pronpar',atteso=par?it.words[Math.min(st.pp,it.words.length-1)][0]:it.fr,c=prCfr(atteso,detto),ok=c.q>=.8;
  if(ok){sfx('pair');if(par){st.pp++;st.prN=0;st.prMsg=''}else{st.heard=true;st.pr={ok:true};st.prMsg='Ho capito: «'+detto+'»'}}
  else{sfx('no');st.prN++;st.prMsg=detto?'Ho capito: «'+detto+'». '+(par?'Riprova.':'Mancano: '+c.mancano.join(', ')+'.'):'Non ho sentito parole chiare. Riprova.';
-  if(!par&&st.prN>=2){st.heard=true;st.pr={ok:false}}}
+  if(!par&&st.prN>=2&&!st.heard){st.heard=true;st.pr={ok:false}}}
  draw()}
-function resetItem(){Object.assign(st,{txt:'',pp:0,sel:null,ord:[],oi:[],ck:false,right:false,heard:false,vf:null,m:{a:null,done:[],flash:null},shuf:null,tl:null,oo:null,pr:null,prN:0,prRec:false,prBusy:false,prMsg:'',play:false});}
+function resetItem(){Object.assign(st,{txt:'',pp:0,sel:null,ord:[],oi:[],ck:false,right:false,heard:false,vf:null,m:{a:null,done:[],flash:null},shuf:null,tl:null,oo:null,pr:null,prN:0,prRec:false,prBusy:false,prMsg:'',hint:null,play:false});}
 const ordine=it=>st.oo||(st.oo=shuf(it.o.map((_,i)=>i)));
 function cur(){return st.L.items[st.L.i]}
 function ready(){const it=cur();
@@ -502,7 +507,7 @@ function lez(){const L=st.L,it=cur(),pt=(L.i+(st.ck?1:0))/L.items.length*100;
  const auto=it.t==='coppie'||it.t==='pronpar'||it.t==='gruppi';const done=auto&&(it.t==='coppie'?st.m.done.length===it.pairs.length:st.pp>=it.words.length);
  if(done&&!st.ck){st.ck=true;st.right=true;L.combo++;L.xp+=2}
  const solTxt=st.ck?(it.sol?it.sol.join(' '):it.t==='dettato'?it.au:it.t==='errore'?it.fix:it.t==='scelta'||it.t==='podcast'?it.o[it.a]:it.mean):'';
- const strip=st.ck?`<div class="strip ${st.right?'ok':'no'}"><b class="t">${st.right?['Perfetto!','Fantastico!','Ottimo!'][L.i%3]:'Soluzione corretta:'}</b><p>${st.right?'<b>Significato:</b> '+it.mean:solTxt}${!st.right&&it.mean&&it.mean!==solTxt&&!['coppie','gruppi','pron','pronpar'].includes(it.t)?'<br>🇮🇹 <b>In italiano:</b> '+it.mean:''}${!st.right&&it.why?'<br>📘 '+it.why:''}${it.gl?'<br><span class="gl">📖 '+it.gl.map(g=>'<b>'+g[0]+'</b> = '+g[1]).join(' · ')+'</span>':''}</p><button class="btn ${st.right?'':'red'}" data-next>Continua</button></div>`:'';
+ const strip=st.ck?`<div class="strip ${st.right?'ok':'no'}"><b class="t">${st.right?(it.t==='pron'||it.t==='pronpar'?'Fatto!':['Perfetto!','Fantastico!','Ottimo!'][L.i%3]):'Soluzione corretta:'}</b><p>${st.right?'<b>Significato:</b> '+it.mean:solTxt}${!st.right&&it.mean&&it.mean!==solTxt&&!['coppie','gruppi','pron','pronpar'].includes(it.t)?'<br>🇮🇹 <b>In italiano:</b> '+it.mean:''}${!st.right&&it.why?'<br>📘 '+it.why:''}${it.gl?'<br><span class="gl">📖 '+it.gl.map(g=>'<b>'+g[0]+'</b> = '+g[1]).join(' · ')+'</span>':''}</p><button class="btn ${st.right?'':'red'}" data-next>Continua</button></div>`:'';
  const btn=st.ck?'':`<div class="bar"><button class="btn ${auto?'off':ready()?'':'off'}" data-check>${auto?'Abbina tutte le coppie':'Controlla'}</button></div>`;
  return `<div class="topbar"><button class="x" data-x>✕</button><div class="prog"><i style="width:${pt}%"></i></div></div><div class="combo">${L.kind==='esame'?(PARTL[it._p]||'')+' · '+(L.i+1)+' di '+L.items.length:L.combo>=2?'COMBO ×'+L.combo+' 🔥':''}</div><main>${bodyItem()}<div class="sp"></div>${strip}</main>${btn}${st.cfm?`<div class="modal"><div><h2>Vuoi uscire?</h2><p class="mut">Se esci perdi i progressi di questa lezione.</p><button class="btn" data-cont>Continua a imparare</button><button class="ghost" data-exit>Esci</button></div></div>`:''}`;}
 function finL(){const L=st.L,f=L.fin,pc=Math.max(40,Math.round(100-L.err*100/L.items.length*.6));
@@ -797,8 +802,8 @@ document.addEventListener('click',e=>{const b=e.target.closest('button,select');
  else if(d.vf!==undefined){if(!st.ck){sfx('tap');st.vf=d.vf==='1'}}
  else if(d.mic!==undefined){micP();return}
  else if(d.gr!==undefined){const it=cur();if(st.pp<it.words.length){if(it.words[st.pp][1]===+d.gr){sfx('pair');st.pp++}else{sfx('no');st.L.err++;st.L.combo=0}}}
- else if(d.pp!==undefined){const it=cur();if(st.pp<it.words.length&&!st.prBusy){stopPr();sfx('tap');st.pp++;st.prN=0;st.prMsg=''}}
- else if(d.skip!==undefined){stopPr();st.pr=null;st.prMsg='Saltato: riproverai un’altra volta.';st.heard=true}
+ else if(d.pp!==undefined){const it=cur();if(st.pp<it.words.length&&!st.prBusy){stopPr();sfx('tap');st.pp++;st.prN=0;st.prMsg='';st.hint=null}}
+ else if(d.skip!==undefined){stopPr();st.pr=null;st.hint=null;st.prMsg='Saltato: riproverai un’altra volta.';st.heard=true}
  else if(d.ma!==undefined){if(!st.ck){st.m.a=d.ma;say(d.ma)}}
  else if(d.mb!==undefined){const it=cur();if(st.m.a&&!st.ck){const p=it.pairs.find(p=>p[0]===st.m.a);if(p[1]===d.mb){st.m.done.push(p[0]);sfx('pair')}else{sfx('no');st.m.flash=d.mb;st.L.err++}st.m.a=null}}
  else if(d.check!==undefined){if(ready())check()}
