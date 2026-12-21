@@ -174,6 +174,8 @@ select{font:inherit;padding:6px 8px;border-radius:10px;border:2px solid var(--li
 <script src="recupero3.js"></script>
 <script src="recupero4.js"></script>
 <script src="recupero_gl.js"></script>
+<script src="b1.js"></script>
+<script src="b1ui.js"></script>
 <script>
 {
 const $=i=>document.getElementById(i);
@@ -313,6 +315,7 @@ function tabProg(){const P=st.prof,pv=Object.values(st.pdb),imp=pv.filter(r=>r.s
  <div class="card"><h3>Livello</h3><b style="font-size:22px;color:var(--or)">${livOk()?P.livello:'Da verificare'}</b> <span class="mut">${fatte} di ${st.nodes.length} tappe fatte</span><div class="meter" style="margin-top:6px"><i style="width:${Math.round(fatte/st.nodes.length*100)}%"></i></div></div>
  <div class="card"><h3>Il tuo livello</h3><div class="scale">${['A1','A2','B1'].map(l=>`<span class="${livOk()&&l===P.livello?'on':''}">${l}</span>`).join('')}</div><div class="mut">${livOk()?'Stima dal test e dagli esami: non è un certificato.':'Non ancora verificato: fai il test di livello o un esame.'}</div>
   ${st.exams.length?st.exams.slice(0,5).map(e=>`<div style="display:flex;justify-content:space-between;margin-top:6px"><span>${escH((EXAMS[e.tipo]||{n:e.tipo}).n)} <span class="mut">${new Date(e.creato_il).toLocaleDateString('it-IT',{day:'numeric',month:'short'})}</span></span><b>${e.punteggio}% · ${escH(e.livello||'')}</b></div>`).join(''):'<div class="mut" style="margin-top:6px">Nessun esame fatto: li trovi nel percorso dopo le unità 4, 8, 12 e 16.</div>'}</div>
+ ${b1Card()}
  <div class="card"><h3>Minuti per settimana</h3><div class="weeks">${wk.map(v=>`<span style="height:${Math.max(4,v/mx*85)}%" title="${v} min"></span>`).join('')}</div><div class="mut" style="display:flex;justify-content:space-between"><span>3 sett. fa</span><span>questa: ${wk[3]} min</span></div></div>
  <div class="card"><h3>Parole</h3><div class="mut">${imp} ben conosciute · ${pv.length-imp} da rinforzare</div><div class="meter" style="margin-top:6px"><i style="width:${pv.length?Math.round(imp/pv.length*100):0}%"></i></div></div>
  <div class="card"><h3>Dove sbagli di più</h3>${top.length?top.map(t=>`<div style="display:flex;justify-content:space-between;margin-bottom:4px"><span>${escH(t[0])}</span><b>${t[1]}</b></div>`).join(''):'<div class="mut">Nessun errore da rivedere. Bravo!</div>'}</div>
@@ -324,6 +327,7 @@ function tabAltro(){return `${hdr()}<div class="scroll"><div style="padding:0 16
  <div class="set">Minuti al giorno <select data-imp="min">${[5,10,15,20,30].map(m=>`<option value="${m}" ${+st.prof.obiettivo_minuti===m?'selected':''}>${m}</option>`).join('')}</select></div>
  <div class="set">Traduzione di Lily <select data-imp="cc"><option value="0" ${imp().cc?'':'selected'}>Solo se tocco CC</option><option value="1" ${imp().cc?'selected':''}>Sempre visibile</option></select></div>
  <button class="btn blue" data-k="test">📝 Rifai il test di livello</button>
+ ${b1Card()}
  <button class="ghost" data-logout>Esci dall'account</button></div></div>`;}
 const TABS=[['home','Home','🏠',tabHome],['perc','Percorso','🗺️',tabPerc],['rip','Ripasso','🎯',tabRip],['prog','Progressi','📊',tabProg],['altro','Altro','⚙️',tabAltro],['mis','Missioni','📦',tabMis]];
 // ---------- lezione
@@ -350,8 +354,8 @@ const EXAMS={
  a2:{n:'Esame A2',u:[1,8],after:8,q:30,np:[8,14,8],min:25,xp:60,lv:'a2'},
  v12:{n:'Verifica unità 9-12',u:[9,12],after:12,q:15,np:[4,7,4],min:10,xp:30},
  v16:{n:'Verifica unità 13-16',u:[13,16],after:16,q:15,np:[4,7,4],min:10,xp:30},
- b1:{n:'Esame B1',u:[1,16],after:16,q:30,np:[8,14,8],min:25,xp:60,lv:'b1'}};
-const EX_AFTER={4:['v4'],8:['v8','a2'],12:['v12'],16:['v16','b1']};
+ b1:{n:'Simulazione B1'}};
+const EX_AFTER={4:['v4'],8:['v8','a2'],12:['v12'],16:['v16']};
 const visLoad=()=>{try{return new Set(JSON.parse(localStorage.getItem('ai_vis')||'[]'))}catch(e){return new Set()}};
 const visSave=s=>{try{localStorage.setItem('ai_vis',JSON.stringify([...s]))}catch(e){}};
 const visAdd=ids=>{const v=visLoad();ids.forEach(x=>v.add(x));visSave(v)};
@@ -371,7 +375,8 @@ function startRec(id){const A=REC[id];if(!A)return;const vs=visLoad(),a=A.slice(
 // esami
 const exOpen=k=>{const n=st.nodes[EXAMS[k].after*10-1];return !!n&&n.s==='done'};
 const exLast=k=>st.exams.find(e=>e.tipo===k);
-function exCards(u){return (EX_AFTER[u]||[]).map(k=>{const E=EXAMS[k],op=exOpen(k),l=exLast(k);
+const b1Card=()=>{const l=exLast('b1');return `<div class="exam"><div><b>📝 Simulazione B1</b><small>modello Cambridge · 4 prove · non obbligatorio${l?' · ultimo: '+l.punteggio+'%':''}</small></div><button class="exb" data-b1="open">APRI</button></div>`};
+function exCards(u){return (u===16?b1Card():'')+(EX_AFTER[u]||[]).map(k=>{const E=EXAMS[k],op=exOpen(k),l=exLast(k);
  return `<div class="exam ${op?'':'lock'}"><div><b>📝 ${E.n}</b><small>${E.q} domande · ${E.min} min · non obbligatorio${l?' · ultimo: '+l.punteggio+'%':''}</small></div><button class="exb" data-ex="${k}" ${op?'':'disabled'}>${op?(l?'RIFAI':'INIZIA'):'🔒'}</button></div>`}).join('')}
 function exPick(c,n,vs){const g={};shuf(c).sort((x,y)=>(vs.has(x._r)?1:0)-(vs.has(y._r)?1:0)).forEach(it=>(g[it._t]=g[it._t]||[]).push(it));
  const ks=shuf(Object.keys(g)),out=[];let r=0;while(out.length<n&&ks.some(k=>g[k].length>r)){ks.forEach(k=>{if(out.length<n&&g[k][r])out.push(g[k][r])});r++}return out}
@@ -503,7 +508,7 @@ function lez(){const L=st.L,it=cur(),pt=(L.i+(st.ck?1:0))/L.items.length*100;
 function finL(){const L=st.L,f=L.fin,pc=Math.max(40,Math.round(100-L.err*100/L.items.length*.6));
  if(L.kind==='esame')return exScreen();
  const doneNode=()=>{if(L.kind==='rec')missInc('lez');if(L.idx!=null)markDone(L.idx,L.xp+8,5);else attivita(L.xp+8,5)};
- if(L.kind==='test'&&f===0){const n=L.items.length,pc=Math.round((n-L.err)/n*100),lv=pc>=85?'B1':pc>=55?'A2':'A1',sug=lv==='B1'?'Unità 2: In viaggio e in salute':lv==='A2'?'Unità 1: Al bar, acquisti, albergo':'Unità 1: parti con calma dal bar';if(!L.salvato){L.salvato=true;setLiv(lv)}return `<main><div class="sp"></div><div class="big">🎯</div><h1 style="text-align:center">Il tuo livello: ${lv}</h1><p class="mut" style="text-align:center">${n-L.err} risposte giuste su ${n} (${pc}%)<br>Partenza consigliata: <b>${sug}</b></p><button class="btn" data-go="home">Cominciamo</button><div class="sp"></div></main>`}
+ if(L.kind==='test'&&f===0){const n=L.items.length,pc=Math.round((n-L.err)/n*100),lv=pc>=55?'A2':'A1',forte=pc>=85,sug=lv==='A2'?'Unità 1: Al bar, acquisti, albergo':'Unità 1: parti con calma dal bar';if(!L.salvato){L.salvato=true;setLiv(lv)}return `<main><div class="sp"></div><div class="big">🎯</div><h1 style="text-align:center">Il tuo livello: ${lv}</h1><p class="mut" style="text-align:center">${n-L.err} risposte giuste su ${n} (${pc}%)<br>Partenza consigliata: <b>${sug}</b>${forte?'<br>Ottimo risultato: per verificare il B1 fai la Simulazione B1 (nella pagina Altro).':''}</p><button class="btn" data-go="home">Cominciamo</button><div class="sp"></div></main>`}
  if(f===0)return `<main><div class="sp"></div><div class="big">🦉</div><h1 style="text-align:center">${L.err===0?'0 errori!':L.err+(L.err===1?' errore':' errori')}</h1><p class="mut" style="text-align:center">${L.kind==='rec'?'Scheda di recupero: '+((RECM[L.topic]||{}).tema||'')+'. '+(L.err?'Rifalla quando vuoi: gli esercizi cambiano.':'Nessun errore!'):L.kind==='fin'?(L.err<=2?'Livello superato! Servivano 8 risposte giuste su 10.':'Ci sei quasi: servono almeno 8 risposte giuste su 10. Riprova!'):L.err===0?'Dovresti donare il tuo incredibile cervello alla scienza.':'Gli errori tornano nei ripassi.'}</p><div class="r2" style="justify-content:center;margin:14px 0"><div class="card" style="text-align:center;margin:0"><b style="color:var(--or);font-size:22px">⚡ ${L.max}</b><div class="mut">combo</div></div><div class="card" style="text-align:center;margin:0"><b style="color:var(--grn);font-size:22px">${pc}%</b><div class="mut">precisione</div></div></div><div class="sp"></div><button class="btn blue" data-fin>Ricevi XP +${L.xp+8}</button></main>`;
  if(f===1)return `<main><div class="sp"></div><div class="flame">🔥</div><h1 style="text-align:center;color:var(--or)">${st.prof.giorni_di_fila} ${st.prof.giorni_di_fila===1?'giorno':'giorni'} di fila!</h1><div class="wk">${[6,5,4,3,2,1,0].map(k=>{const d=new Date();d.setDate(d.getDate()-k);const key=d.toLocaleDateString('sv'),on=(st.days[key]||0)>0||k===0;return `<div>${'DLMMGVS'[d.getDay()]}<i class="${on?'on':''}">${on?'✓':''}</i></div>`}).join('')}</div>${(()=>{const w=L.items.filter(x=>x.t==='coppie').flatMap(x=>x.pairs.map(p=>p[0]));return w.length?`<div class="card or" style="text-align:center"><b>Parole della lezione:</b> ${w.join(', ')}<div class="mut">Le ritrovi nelle flashcard</div></div>`:''})()}<div class="sp"></div><button class="btn" data-fin>Continua</button></main>`;
  if(L.kind==='fin'&&L.err>2){startL('fin',L.idx);return lez()}
@@ -559,7 +564,7 @@ let lastScr='';
 function draw(){let h;const s=st.screen;if(s!=='lez')lastAu='';else autoAudio();
  const sk=s==='conv'?'conv'+(st.C&&st.C.step):s==='sfi'?'sfi'+(st.G&&st.G.step)+(st.G&&st.G.win):s==='scr'?'scr':s==='lez'&&st.L&&st.L.fin===0&&st.L.kind==='test'?'test':'';
  if(sk!==lastScr){lastScr=sk;if(sk==='convcall')sfx('call');else if(sk==='scr')sfx('chest');else if(sk==='sfiendtrue')sfx('win');else if(sk==='sfiendfalse')sfx('lose')}
- h=s==='boot'?bootScr():s==='lez'?lez():s==='conv'?conv():s==='sfi'?sfi():s==='par'?parole():s==='scr'?scrigno():s==='acc'?accesso():tabsView();
+ h=s==='boot'?bootScr():s==='lez'?lez():s==='conv'?conv():s==='sfi'?sfi():s==='par'?parole():s==='scr'?scrigno():s==='acc'?accesso():s==='b1'?B1.view():tabsView();
  const keep=$('sc')?$('sc').scrollTop:0;$('scr').innerHTML=h;if($('sc')&&!s)$('sc').scrollTop=keep;
  const jumps=[['acc','Scelta profilo (all\'apertura)'],['home','Home (riepilogo di oggi)'],['test','Test di livello'],['perc','Percorso (zig-zag)'],['lez','Lezione a esercizi'],['lez2','Lezione varia (10 tipi di esercizio)'],['conv','Videochiamata'],['asc','Ascolto'],['sfi','Sfida a tempo'],['rip','Ripasso'],['par','Parole'],['scr','Scrigno'],['mis','Missioni'],['prog','Progressi'],['altro','Altro / impostazioni']];
  $('list').innerHTML=jumps.map(j=>`<li><button data-jump="${j[0]}">${j[1]}</button></li>`).join('');}
@@ -753,8 +758,13 @@ function saveConv(){const C=st.C;missInc('conv');const mins=Math.max(1,Math.roun
   if(rows.length)manda('/rest/v1/parole?on_conflict=user_id,parola','POST',rows,{Prefer:'resolution=ignore-duplicates,return=minimal'})}
  const xp=15+C.pts;
  if(C.i!=null)markDone(C.i,xp,mins);else attivita(xp,mins)}
+B1.init({uid:()=>sess?sess.user.id:'x',esc:escH,shuf,ask,toWav:toWav16k,say,visibile:()=>st.screen==='b1',root:()=>$('scr'),
+ audioCtx:()=>{try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume()}catch(e){}},
+ esci:()=>{st.screen=null;draw()},
+ esito:o=>{const row={tipo:'b1',punteggio:o.punteggio,parti:o.parti,deboli:[],livello:o.livello};st.exams.unshift(Object.assign({creato_il:new Date().toISOString()},row));if(sess)manda('/rest/v1/esami','POST',[Object.assign({user_id:sess.user.id},row)],{Prefer:'return=minimal'});setLiv(o.newLv);missInc('lez');attivita(60,Math.max(1,o.minuti))}});
 document.addEventListener('click',e=>{const b=e.target.closest('button,select');if(!b)return;const d=b.dataset;
  if(b.tagName==='SELECT')return;
+ if(d.b1!==undefined){if(d.b1==='open'){sfx('pop');go();st.screen='b1';B1.open();draw()}else B1.click(d);return}
  if(d.login!==undefined){entra();return}
  if(d.logout!==undefined){esci();return}
  if(d.retry!==undefined){avvia();return}
@@ -823,7 +833,7 @@ document.addEventListener('change',e=>{const k=e.target.dataset&&e.target.datase
 draw();
 avvia();
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
-let _rl=0;if('serviceWorker' in navigator)navigator.serviceWorker.addEventListener('controllerchange',()=>{if(_rl||!navigator.serviceWorker.controller||(st.screen==='conv'&&st.C&&st.C.step==='talk'))return;_rl=1;location.reload()});
+let _rl=0;if('serviceWorker' in navigator)navigator.serviceWorker.addEventListener('controllerchange',()=>{if(_rl||!navigator.serviceWorker.controller||st.screen==='b1'||(st.screen==='conv'&&st.C&&st.C.step==='talk'))return;_rl=1;location.reload()});
 }
 </script>
 </body>
