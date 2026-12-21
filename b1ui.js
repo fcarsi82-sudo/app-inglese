@@ -91,7 +91,7 @@ const passi=()=>{const Q=D.speaking,out=[];Q.p1.q.forEach((q,i)=>out.push({p:1,q
 function domanda(){const P=S.p.s,st=passi()[P.i];return st?(st.q||P.next||'What do you think?'):''}
 function pgS(){const P=S.p.s,Q=D.speaking,L=passi(),st=L[P.i];
  let h='';
- if(P.done){const f=P.fb;h=(f?`<div class="card"><div class="mut">Grammatica e lessico ${f.grammar}/5 · Discorso ${f.discourse}/5 · Interazione ${f.interaction}/5</div><p>${E(f.commento)}</p>${(f.errori||[]).map(e=>`<p>❌ ${E(e.detto)}<br>✅ <b>${E(e.corretto)}</b></p>`).join('')}</div>`:'')+`<div class="card">${P.turns.map(t=>`<p><b>Lily:</b> ${E(t.q)}<br><b>Tu:</b> ${E(t.a)}</p>`).join('')}</div>`}
+ if(P.done){const f=P.fb;h=(f?`<div class="card"><div class="mut">Grammatica e lessico ${f.grammar}/5 · Discorso ${f.discourse}/5 · Interazione ${f.interaction}/5</div><p>${E(f.commento)}</p>${(f.errori||[]).map(e=>`<p>❌ ${E(e.detto)}<br>✅ <b>${E(e.corretto)}</b></p>`).join('')}</div>`:'')+`<div class="card">${P.turns.map(t=>`<p><b>${t.p===3&&t.seguito?'Lily':'David'}:</b> ${E(t.q)}<br><b>Tu:</b> ${E(t.a)}</p>`).join('')}</div>`}
  else if(!st){h=`<div class="card">Hai risposto a tutto. Ora Lily corregge il parlato.</div>`}
  else{const T=[Q.p1,Q.p2,Q.p3,Q.p4][st.p-1];h=sec('Parte '+st.p+' · '+T.t)+(st.p===2?SCENA+`<div class="mut" style="margin:6px 0">Parla per circa un minuto, poi tocca per finire.</div>`:'')+(st.p===3?`<div class="card">${Q.p3.opz.join(' &nbsp; ')}</div>`:'')+`<div class="card" style="font-size:17px;font-weight:700">${E(domanda())}</div><button class="btn" data-b1="say">🔊 Ascolta la domanda</button><button class="btn blue ${busy?'off':''}" style="margin-top:10px" data-b1="mic">${busy?'…':rec.on?'⏹ Ti ascolto… tocca per finire':'🎙 Tocca e rispondi'}</button><p class="mut" style="text-align:center">Risposta ${P.i+1} di ${L.length}</p>${msg?`<p class="mut" style="text-align:center">${E(msg)}</p>`:''}`}
  return head('Parlato','s')+`<div class="scroll" id="b1sc"><div style="padding:0 16px 16px">${h}<div style="height:10px"></div>${P.done||!st?fine('s','Fai correggere il parlato'):''}</div></div>`}
@@ -99,9 +99,9 @@ function pgS(){const P=S.p.s,Q=D.speaking,L=passi(),st=L[P.i];
 function pgMenu(){const t=tutte();
  let h=`<div class="card">Simulazione sul modello dell’esame <b>Cambridge B1 Preliminary</b>: quattro prove che valgono il 25% l’una. Puoi farne una alla volta, anche in giorni diversi. Il tempo scorre solo mentre la prova è aperta.</div>`;
  if(t)h+=`<div class="card or" style="text-align:center"><div style="font-size:30px;font-weight:900">${totale()}%</div><b>${fascia(totale())}</b><div class="mut">È una stima: soglia B1 al 70%, come indicazione. Non è un certificato.</div></div>`;
- ['r','w','l','s'].forEach(k=>{const P=S.p[k],info={r:'32 domande · 6 parti',w:'email + articolo o racconto',l:'25 domande · 4 parti',s:'4 parti con Lily'}[k];
+ ['r','w','l','s'].forEach(k=>{const P=S.p[k],info={r:'32 domande · 6 parti',w:'email + articolo o racconto',l:'25 domande · 4 parti',s:'4 parti con David e Lily'}[k];
   h+=`<button class="card" data-b1="go" data-k="${k}"><b>${NOMI[k]}</b> <span class="es">${P.done?P.score+'%':P.left<MIN[k]*60?'in corso':MIN[k]+' min'}</span><div class="mut">${info}</div></button>`});
- h+=`<p class="mut">Differenze dall’esame vero: testi scritti per l’app (non sono prove Cambridge), disegni semplici al posto delle foto, Lily al posto dell’esaminatore e del compagno, correzione di scritto e parlato fatta da un’IA, pronuncia non valutata.</p>`;
+ h+=`<p class="mut">Differenze dall’esame vero: testi scritti per l’app (non sono prove Cambridge), disegni semplici al posto delle foto, David (esaminatore) e Lily (compagna) al posto delle persone vere, correzione di scritto e parlato fatta da un’IA, pronuncia non valutata.</p>`;
  if(t)h+=`<button class="ghost" data-b1="reset">Ricomincia da capo (le domande sono le stesse)</button>`;
  return head('Simulazione B1')+`<div class="scroll" id="b1sc"><div style="padding:0 16px 16px">${h}</div></div>`}
 
@@ -146,7 +146,7 @@ async function mic(){if(busy)return;const P=S.p.s;
    const o=json(await A.ask({contents:[{role:'user',parts:[{inlineData:{mimeType:'audio/wav',data:w.data}},{text:'Transcribe exactly the English speech, keeping mistakes. If there is no speech use an empty string.'+(parte===3?' Then, as the other exam candidate, answer what was said in max 2 short B1 sentences ending with a question that moves the discussion about the present towards a decision.':'')+' Return ONLY JSON {"heard":"...","next":"..."}'}]}],generationConfig:{responseMimeType:'application/json'}},null));
    if(rec.tok!==tok)return;busy=false;const h=String(o.heard||'').trim();
    if(!h){msg='Non ho sentito parole: riprova.';render();return}
-   P.turns.push({p:parte,q,a:h});P.i=i+1;P.next=String(o.next||'');msg='';save();render()}
+   P.turns.push({p:parte,q,a:h,seguito:parte===3&&!passi()[i].a});P.i=i+1;P.next=String(o.next||'');msg='';save();render()}
   catch(e){if(rec.tok!==tok)return;busy=false;msg='Non riesco ad ascoltare (serve la rete). Riprova.';render()}};
  mr.start();rec.on=true;msg='';render();
  setTimeout(()=>{if(rec.tok===tok&&rec.on)try{mr.stop()}catch(e){}},90000)}

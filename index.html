@@ -294,7 +294,7 @@ function tabHome(){const ni=st.nodes.findIndex(n=>n.s==='now'),n=st.nodes[ni>=0?
  <button class="card" data-k="rip"><b>🎯 Ripasso mirato</b> <span class="es">+20 XP</span><div class="mut">${st.errs.length?st.errs.length+' errori da rivedere':'Rinforza ciò che hai già visto'}</div></button>
  ${(()=>{const sg=sugRec();return sg?`<button class="card" data-rec="${sg.id}"><b>🩹 Scheda di recupero</b> <span class="es">+20 XP</span><div class="mut">${escH(RECM[sg.id].tema)}${sg.n?' · '+sg.n+' errori da rinforzare':' · esercizi nuovi'}</div></button>`:''})()}
  ${(()=>{const k=Object.keys(EXAMS).find(k=>exOpen(k)&&!exLast(k));return k?`<button class="card" data-ex="${k}"><b>📝 ${EXAMS[k].n}</b> <span class="es">NUOVO</span><div class="mut">${EXAMS[k].q} domande · ${EXAMS[k].min} min · non obbligatorio</div></button>`:''})()}
- <button class="card" data-k="conv"><b>🎥 Videochiamata con Lily</b> <span class="es">+15 XP</span><div class="mut">Parla a voce: check-in in albergo</div></button>
+ <button class="card" data-k="conv"><b>🎥 Videochiamata</b> <span class="es">+15 XP</span><div class="mut">Parla a voce con Lily, Jack, Margaret o David</div></button>
  <button class="card" data-k="parole"><b>🃏 Parole da ripassare</b> <span class="es">${buildCards().length} schede</span><div class="mut">Comprese quelle che ti mancavano nelle conversazioni</div></button>
  <button class="card" data-k="test"><b>📝 Test di livello</b><div class="mut">${livOk()?'Il tuo livello: '+st.prof.livello+' · puoi rifarlo':'Il livello non è ancora verificato: ci vogliono 5 minuti'}</div></button></div></div>`;}
 function tabRip(){return `${hdr()}<div class="scroll"><div style="padding:0 16px 10px"><h1>Ripasso</h1><div class="card or"><h3>🎯 Ripasso mirato</h3><div class="mut" style="color:#7a5a38">${st.errs.length?st.errs.length+' errori da rivedere, mischiati ad altri esercizi':'Nessun errore da rivedere: ripassi gli esercizi delle lezioni'}</div><button class="btn or" data-k="rip">Inizia +20 XP</button></div>
@@ -325,7 +325,7 @@ function tabProg(){const P=st.prof,pv=Object.values(st.pdb),imp=pv.filter(r=>r.s
 function tabAltro(){return `${hdr()}<div class="scroll"><div style="padding:0 16px 10px"><h1>Altro</h1>
  <div class="set">Account <span class="mut">${st.user} · ${st.email}</span></div>
  <div class="set">Minuti al giorno <select data-imp="min">${[5,10,15,20,30].map(m=>`<option value="${m}" ${+st.prof.obiettivo_minuti===m?'selected':''}>${m}</option>`).join('')}</select></div>
- <div class="set">Traduzione di Lily <select data-imp="cc"><option value="0" ${imp().cc?'':'selected'}>Solo se tocco CC</option><option value="1" ${imp().cc?'selected':''}>Sempre visibile</option></select></div>
+ <div class="set">Traduzione sotto la voce <select data-imp="cc"><option value="0" ${imp().cc?'':'selected'}>Solo se tocco CC</option><option value="1" ${imp().cc?'selected':''}>Sempre visibile</option></select></div>
  <button class="btn blue" data-k="test">📝 Rifai il test di livello</button>
  ${b1Card()}
  <button class="ghost" data-logout>Esci dall'account</button></div></div>`;}
@@ -408,7 +408,7 @@ function exParl(){const L=st.L,E=EXAMS[L.ex.k],sc=[];for(let u=E.u[0];u<=E.u[1];
  st.C={step:'call',t:0,i:null,exam:true,sc:sc.length?sc[Math.floor(Math.random()*sc.length)]:'hotel'};st.screen='conv'}
 function endExamConv(){const C=st.C,t=C.turns||[],n=t.length,ok=t.filter(x=>!x.fix).length;missInc('conv');exParlDone(n?Math.round(ok/n*100):-1)}
 function exScreen(){const L=st.L,E=EXAMS[L.ex.k];
- if(L.ex.parl===undefined)return `<main><div class="sp"></div><div class="big">🎙️</div><h1 style="text-align:center">Parte 4 · Parlato</h1><p class="mut" style="text-align:center">Quattro scambi con Lily. L’app conta quanti scambi vanno senza correzioni: è solo un’indicazione. Puoi anche saltarla.</p><button class="btn blue" data-eparl>Parla con Lily</button><button class="ghost" data-eskip>Salta il parlato</button><div class="sp"></div></main>`;
+ if(L.ex.parl===undefined)return `<main><div class="sp"></div><div class="big">🎙️</div><h1 style="text-align:center">Parte 4 · Parlato</h1><p class="mut" style="text-align:center">Quattro scambi a voce. L’app conta quanti scambi vanno senza correzioni: è solo un’indicazione. Puoi anche saltarla.</p><button class="btn blue" data-eparl>Inizia il parlato</button><button class="ghost" data-eskip>Salta il parlato</button><div class="sp"></div></main>`;
  const r=exResult(L);if(!L.ex.saved){L.ex.saved=true;saveExam(L,r)}
  const bars=Object.entries(r.parts).map(([p,v])=>`<div class="bar3"><span>${PARTL[p]}</span><div class="meter"><i style="width:${v}%"></i></div><b>${v}%</b></div>`).join('');
  const weak=r.weak.map(t=>`<button class="card" style="margin:4px 0" data-rec="${t}"><b>🩹 ${escH(RECM[t].tema)}</b><div class="mut">Scheda di recupero con esercizi nuovi</div></button>`).join('');
@@ -514,13 +514,13 @@ function finL(){const L=st.L,f=L.fin,pc=Math.max(40,Math.round(100-L.err*100/L.i
  if(L.kind==='fin'&&L.err>2){startL('fin',L.idx);return lez()}
  doneNode();st.screen=null;return tabsView();}
 // ---------- videochiamata
-function conv(){const C=st.C;if(!C.sc)C.sc='hotel';const sc=scenOf(C);
- if(C.step==='call')return `<div class="call"><div style="opacity:.7;font-weight:800;margin-top:8px">Segreteria telefonica</div><h1 style="font-size:38px">Lily</h1><div class="face">👩‍🎤</div><div style="font-size:13px;font-weight:800;color:#d3b8ff">⚡ RICHIAMA +15 XP</div><p style="font-size:18px;font-weight:700;margin:6px 0 8px">Ciao! Sono Lily, ${sc[6]}. Parliamo?</p><div style="font-size:14px;opacity:.85;margin:0 0 8px">🎯 ${sc[5]}</div><div style="display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:0 8px">${SCEN.map(s=>`<button data-csc="${s[0]}" style="padding:7px 11px;border-radius:999px;font-weight:800;font-size:13px;border:2px solid ${s[0]===C.sc?'#fff':'rgba(255,255,255,.3)'};background:${s[0]===C.sc?'#6a3fc2':'rgba(255,255,255,.12)'};color:#fff">${s[1]} ${s[2]}</button>`).join('')}</div><div class="sp"></div><div class="r2" style="gap:30px"><button class="cbtn" style="background:#6a5f8a" data-exit>✕</button><button class="cbtn" style="background:var(--grn)" data-cstart>🎥</button></div></div>`;
+function conv(){const C=st.C;if(!C.sc)C.sc='hotel';const sc=scenOf(C),P=persOf(C);
+ if(C.step==='call')return `<div class="call" style="height:100%;min-height:0;overflow-y:auto"><div style="opacity:.7;font-weight:800;margin-top:8px">Segreteria telefonica</div><h1 style="font-size:28px;margin:4px 0">${P.n}</h1><div class="face" style="width:90px;height:90px;font-size:52px;flex:none;margin:4px auto">${P.f}</div><div style="font-size:13px;font-weight:800;color:#d3b8ff">⚡ RICHIAMA +15 XP</div><p style="font-size:18px;font-weight:700;margin:6px 0 8px">Ciao! Sono ${P.n}. Scena: ${sc[1]} ${sc[2]}. Parliamo?</p><div style="font-size:14px;opacity:.85;margin:0 0 8px">🎯 ${sc[5]}</div><div style="display:flex;gap:6px;justify-content:center;margin:0 8px 8px">${Object.entries(PERS).map(([k,p])=>`<button data-who="${k}" style="padding:6px 9px;border-radius:12px;font-weight:800;font-size:12px;border:2px solid ${p===P?'#ffd98a':'rgba(255,255,255,.25)'};background:${p===P?'#6a3fc2':'rgba(255,255,255,.08)'};color:#fff">${p.f}<br>${p.n}</button>`).join('')}</div><div id="scene" style="display:flex;flex-wrap:wrap;gap:6px;justify-content:center;align-content:flex-start;margin:0 8px;flex:1;min-height:90px;overflow-y:auto">${SCEN.map(s=>`<button data-csc="${s[0]}" style="padding:7px 11px;border-radius:999px;font-weight:800;font-size:13px;border:2px solid ${s[0]===C.sc?'#fff':'rgba(255,255,255,.3)'};background:${s[0]===C.sc?'#6a3fc2':'rgba(255,255,255,.12)'};color:#fff">${s[1]} ${s[2]}</button>`).join('')}</div><div class="r2" style="gap:30px;flex:none;padding-top:10px"><button class="cbtn" style="background:#6a5f8a" data-exit>✕</button><button class="cbtn" style="background:var(--grn)" data-cstart>🎥</button></div></div>`;
  if(C.step==='talk'){const f=C.fbk;
   const fbx=f?(f[0]==='ok'?`<div class="bonus" style="background:#1f6b3a"><b>✅ Perfetto, continua così!</b></div>`:`<div class="bonus" style="background:#8a4a14"><b>✏️ Quasi!</b><div>❌ Hai detto: «${escH(f[1].said)}»<br>✅ Si dice: «<b>${escH(f[1].correct)}</b>»${f[1].why?`<br>📘 ${escH(f[1].why)}`:''}</div></div>`):'';
   const wn=C.wnew&&f?`<div class="bonus"><b>💡 Nuova parola</b><div>${escH(C.wnew)}</div></div>`:'';
   const goal=C.uturns>=(C.exam?4:GOALT)&&!C.busy&&!C.goalOff?`<div class="bonus"><b>⚡ BEL LAVORO! ${C.uturns} scambi</b><div class="r2" style="margin-top:8px"><button class="pill" style="background:#2f80ff;color:#fff;border-color:#2f80ff" data-cend>Concludi</button><button class="pill" style="background:#2a3345;color:#fff;border-color:#2a3345" data-cgo>Continua</button></div></div>`:'';
-  return `<div class="vid n"><div class="topbar" style="padding-top:30px"><button class="x" data-x style="color:#fff">✕</button><div class="prog"><i style="width:${Math.min(100,C.uturns/(C.exam?4:GOALT)*100)}%"></i></div></div><div class="face">👩‍🎤</div>
+  return `<div class="vid n"><div class="topbar" style="padding-top:30px"><button class="x" data-x style="color:#fff">✕</button><div class="prog"><i style="width:${Math.min(100,C.uturns/(C.exam?4:GOALT)*100)}%"></i></div><b style="color:#fff">${P.n}</b></div><div class="face">${P.f}</div>
  <div class="sub">${C.cur.reply?escH(C.cur.reply):'…'}${C.cc&&C.cur.it?`<br><small style="opacity:.7">${escH(C.cur.it)}</small>`:''}</div>
  ${C.heard&&C.uturns?`<div style="align-self:center;color:#cbd3e6;font-size:13px;margin:0 16px 6px;text-align:center">🗣 ${escH(C.heard)}</div>`:''}
  ${fbx}${wn}${goal}${C.hintTxt?`<div class="bonus"><b>💡 POTRESTI DIRE</b><div>${C.hintTxt}</div></div>`:''}
@@ -639,7 +639,7 @@ const SCEN=[
  ['flat','🏠','Cercare casa','an estate agent showing a flat to rent in a UK city','ask how many bedrooms there are, how much the rent is, and if the flat is furnished','chiedi quante camere ci sono, quanto costa l\'affitto e se è arredato','l\'agente immobiliare'],
  ['rist','🍝','Al ristorante','a waiter in a restaurant in London','book a table for two, order a starter and a main course, ask for the bill','prenota un tavolo per due, ordina un antipasto e un secondo, chiedi il conto','la cameriera di un ristorante di Londra'],
  ['allerg','🥜','Allergie e richieste','a waiter in a restaurant in London','say you are allergic to nuts, ask if a dish is vegetarian, ask for something without cheese','di\' che sei allergico alla frutta a guscio, chiedi se un piatto è vegetariano, chiedi qualcosa senza formaggio','la cameriera'],
- ['plans','📅','Programmi per il weekend','a friendly English friend who asks about your plans','say what the weather will be like, what you are doing this weekend and invite your friend to join','di\' che tempo farà, cosa fai questo fine settimana e invita la tua amica','una tua amica inglese'],
+ ['plans','📅','Programmi per il weekend','a friendly English friend who asks about your plans','say what the weather will be like, what you are doing this weekend and invite your friend to join','di\' che tempo farà, cosa fai questo fine settimana e proponi di unirsi','una tua amica inglese'],
  ['appt','🗓️','Fissare un appuntamento','a receptionist at a clinic in the UK','make an appointment for next week, say which days you are available and confirm the time','fissa un appuntamento per la settimana prossima, di\' in quali giorni sei disponibile e conferma l\'orario','la receptionist di un ambulatorio'],
  ['shop','🛍️','In negozio','a shop assistant in a clothes shop in London','ask for a shirt in your size, ask the price and compare it with another one','chiedi una camicia della tua taglia, chiedi il prezzo e confrontala con un\'altra','la commessa di un negozio di abbigliamento'],
  ['swap','🔄','Cambiare un acquisto','a shop assistant at the returns desk of a clothes shop','say the shoes are too small, ask for a bigger size or to exchange them, ask about the sale','di\' che le scarpe sono troppo piccole, chiedi una taglia più grande o il cambio, chiedi dei saldi','la commessa del banco resi'],
@@ -652,14 +652,21 @@ const SCEN=[
  ['rules','📋','Le regole del lavoro','a manager explaining the rules on your first day at a new job','ask what time you have to arrive, what you must wear and what you are not allowed to do','chiedi a che ora devi arrivare, cosa devi indossare e cosa non è permesso','la responsabile del tuo primo giorno di lavoro'],
  ['interview','💼','Il colloquio','an interviewer at a company in London','say who you are, how long you have worked in your job and why you want this job','di\' chi sei, da quanto tempo lavori e perché vuoi questo lavoro','la persona che ti fa il colloquio'],
  ['colleague','☕','Con una collega','a friendly colleague during a coffee break','talk about your job, how long you have worked there and what you do every day','parla del tuo lavoro, da quanto tempo lavori lì e cosa fai ogni giorno','una collega'],
- ['debate','🗣️','Una discussione','a friend who has a different opinion from yours','say what you think about a film or a restaurant, agree or disagree politely and say why','di\' cosa pensi di un film o di un ristorante, d\'accordo o no con gentilezza e spiega perché','un amico con idee diverse dalle tue'],
- ['news','📰','Parliamo di notizie','a friendly English friend who likes reading the news','give your opinion on a piece of news and say if you agree with your friend','di\' la tua su una notizia e dì se sei d\'accordo con la tua amica','una tua amica inglese'],
+ ['debate','🗣️','Una discussione','a friend who has a different opinion from yours','say what you think about a film or a restaurant, agree or disagree politely and say why','di\' cosa pensi di un film o di un ristorante, d\'accordo o no con gentilezza e spiega perché','un\'amica con idee diverse dalle tue'],
+ ['news','📰','Parliamo di notizie','a friendly English friend who likes reading the news','give your opinion on a piece of news and say if you agree with your friend','di\' la tua su una notizia e dì se sei d\'accordo','una tua amica inglese'],
  ['dreams','🌟','I tuoi progetti','a friendly English friend who asks about your plans for the future','say what you will do if the weather is good next weekend and what you hope to do next year','di\' cosa farai se il tempo è bello il prossimo fine settimana e cosa speri di fare l\'anno prossimo','una tua amica inglese'],
  ['complaint','😤','Un reclamo','a receptionist at a hotel in London','say politely that the heating does not work, ask for a technician or another room','di\' con gentilezza che il riscaldamento non funziona, chiedi un tecnico o un\'altra camera','la receptionist di un albergo'],
  ['refund','💷','Un rimborso','a shop assistant at a customer service desk','say the thing you bought is broken, show the receipt and ask for a refund or a replacement','di\' che la cosa che hai comprato è rotta, mostra lo scontrino e chiedi un rimborso o una sostituzione','la commessa del servizio clienti'],
  ['invite','💌','Un invito','a friendly English friend who invites you to a party','accept or refuse politely, ask who is coming and what you can bring','accetta o rifiuta con gentilezza, chiedi chi viene e cosa puoi portare','una tua amica inglese'],
  ['party','🎉','Alla festa','a guest at a birthday party','introduce yourself, say you are a friend of the host and talk about the people you know','presentati, di\' che sei amico di chi festeggia e parla delle persone che conosci','un\'invitata alla festa'],
  ['free','💬','Chiacchiera','a friendly English friend','talk about your day, your work and your hobbies','parla della tua giornata, del lavoro e degli hobby','una tua amica inglese']];
+// personaggi della conversazione: voce Gemini, accento, velocità e scene di ciascuno
+const PERS={
+ lily:{n:'Lily',f:'👩‍🎤',v:'Kore',l:'en-GB',r:1,en:'British',p:'a cheerful young British woman',sc:['bar','train','city','colleague','debate','dreams','refund']},
+ jack:{n:'Jack',f:'🧑‍🦱',v:'Puck',l:'en-US',r:1.04,en:'American',p:'a cheerful young American man who loves sport, travel and music; you are casual and friendly',sc:['plans','trip','story','party','free','invite','news']},
+ margaret:{n:'Margaret',f:'👵',v:'Gacrux',l:'en-GB',r:.9,en:'British',p:'a patient, warm older British woman who likes home, cooking and gardening; use very clear and simple sentences',sc:['chem','rist','allerg','shop','swap','flat','phone']},
+ david:{n:'David',f:'👨‍💼',v:'Charon',l:'en-GB',r:1,en:'British',p:'a polite, rather formal British man',sc:['hotel','doctor','airport','lost','interview','complaint','appt','resched','rules']}};
+const persOf=C=>PERS[C.who]||Object.values(PERS).find(p=>p.sc.includes(C.sc))||PERS.lily;
 const MOD0=['gemini-3.1-flash-lite','gemini-flash-lite-latest','gemini-3.5-flash-lite','gemini-flash-latest'];
 const TTSM='gemini-3.8-flash-lite-tts';
 const GOALT=8;
@@ -679,8 +686,8 @@ async function ask(body,C){
   try{if(C){C.st='Ci penso…';draw()}const j=await gem(m,body);lss('ai_model',m);return j}
   catch(e){last=e;if(e.status===401||e.status===403||e.status===413)throw e;if(e.status!==503&&e.status!==429&&e.status!==500)break;await new Promise(r=>setTimeout(r,800))}}}
  throw last}
-function sysP(C){const s=scenOf(C),lv=st.prof.livello||'A2';
- return `You are Lily, ${s[3]}. You talk with ${st.user||'the user'}, an Italian adult learning English at CEFR level ${lv}. Stay in character, speak natural British English adapted to level ${lv}: short sentences, max 2 sentences per reply, always end with a question or prompt so the conversation continues. The user's goal: ${s[4]}.
+function sysP(C){const s=scenOf(C),P=persOf(C),lv=st.prof.livello||'A2';
+ return `You are ${P.n}, ${P.p}. In this scene you are ${P.en==='American'?s[3].replace(' English friend',' friend'):s[3]}. You talk with ${st.user||'the user'}, an Italian adult learning English at CEFR level ${lv}. Stay in character, speak natural ${P.en} English adapted to level ${lv}: short sentences, max 2 sentences per reply, always end with a question or prompt so the conversation continues. The user's goal: ${s[4]}.
 You receive the user's turn as audio (or text). Return ONLY JSON: {"heard": exact transcription of what the user said in English (keep their mistakes), "reply": your spoken reply in English, "it": Italian translation of your reply, "word": if the user used Italian words or asked how to say something (e.g. "come si dice", "how do you say"), give the English for them in the form "cerotto = plaster (UK) / band-aid (US)", several separated by "; ", otherwise an empty string, "fix": ONLY if the user made a real grammar or vocabulary mistake, an object {"said": the wrong words exactly as the user said them (only the wrong part, a few words), "correct": the same part corrected in English, "why": IN ITALIAN, 1-2 short simple sentences naming the mistake and the rule (e.g. "Con «yesterday» serve il passato (past simple). «Buy» è irregolare: il passato è «bought».")}; if there are several mistakes, focus on the most important one; otherwise an empty string. Never invent mistakes, never comment on names or accent; Italian words used because the user did not know the English word are NOT mistakes: they go in "word"}.
 The user may get stuck and mix Italian into English: understand them, never stop the scene, never lecture, reply in character in English as if they had said it in English (you may naturally use the English word in your reply).`}
 function wavB(pcm16,rate){const b=new ArrayBuffer(44+pcm16.byteLength),v=new DataView(b),w=(o,s)=>[...s].forEach((c,i)=>v.setUint8(o+i,c.charCodeAt(0)));w(0,'RIFF');v.setUint32(4,36+pcm16.byteLength,true);w(8,'WAVE');w(12,'fmt ');v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,rate,true);v.setUint32(28,rate*2,true);v.setUint16(32,2,true);v.setUint16(34,16,true);w(36,'data');v.setUint32(40,pcm16.byteLength,true);new Uint8Array(b,44).set(new Uint8Array(pcm16.buffer,pcm16.byteOffset,pcm16.byteLength));return b}
@@ -690,16 +697,16 @@ async function toWav16k(blob){
  const len=Math.ceil(dec.duration*16000),oc=new (window.OfflineAudioContext||window.webkitOfflineAudioContext)(1,len,16000),src=oc.createBufferSource();src.buffer=dec;src.connect(oc.destination);src.start();
  const out=(await oc.startRendering()).getChannelData(0),pcm=new Int16Array(out.length);for(let i=0;i<out.length;i++){const x=Math.max(-1,Math.min(1,out[i]));pcm[i]=x<0?x*0x8000:x*0x7fff}
  return{data:b64(wavB(pcm,16000)),sec:dec.duration}}
-function playUrl(u){try{AU.pause();AU.src=u;AU.playbackRate=1;AU.play().catch(()=>{})}catch(e){}}
+function playUrl(u,r){try{AU.pause();AU.src=u;AU.playbackRate=r||1;AU.play().catch(()=>{})}catch(e){}}
 async function speakC(C,t,fresh){
  if(!t)return;
- if(C.aurl&&!fresh){playUrl(C.aurl);return}
+ const P=persOf(C);if(C.aurl&&!fresh){playUrl(C.aurl,P.r);return}
  try{C.st='Preparo la voce…';draw();
-  const j=await gem(TTSM,{contents:[{parts:[{text:t}]}],generationConfig:{responseModalities:['AUDIO'],speechConfig:{languageCode:'en-GB',voiceConfig:{prebuiltVoiceConfig:{voiceName:'Kore'}}}}});
+  const j=await gem(TTSM,{contents:[{parts:[{text:t}]}],generationConfig:{responseModalities:['AUDIO'],speechConfig:{languageCode:P.l,voiceConfig:{prebuiltVoiceConfig:{voiceName:P.v}}}}});
   const p=j.candidates[0].content.parts.find(x=>x.inlineData),bin=atob(p.inlineData.data),u=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);
   const mt=p.inlineData.mimeType,rate=+((mt.match(/rate=(\d+)/)||[])[1]||24000),buf=/wav/i.test(mt)?u.buffer:wavB(new Int16Array(u.buffer),rate);
   if(C.aurl)try{URL.revokeObjectURL(C.aurl)}catch(e){}
-  C.aurl=URL.createObjectURL(new Blob([buf],{type:'audio/wav'}));C.st='';playUrl(C.aurl)}
+  C.aurl=URL.createObjectURL(new Blob([buf],{type:'audio/wav'}));C.st='';playUrl(C.aurl,P.r)}
  catch(e){C.st='Voce non disponibile: leggi il testo';say2(t,.92)}
  draw()}
 async function turnC(part,label,isUser){
@@ -804,10 +811,11 @@ document.addEventListener('click',e=>{const b=e.target.closest('button,select');
  else if(d.go==='accesso'){st.screen='acc'}
  else if(d.user2){st.user=d.user2;st.screen=null;st.tab='home';sfx('pop')}
  // conversazione
- else if(d.csc!==undefined){st.C.sc=d.csc;sfx('tap')}
+ else if(d.csc!==undefined){st.C.sc=d.csc;st.C.who=null;sfx('tap')}
+ else if(d.who!==undefined){st.C.who=d.who;sfx('tap')}
  else if(d.cstart!==undefined){sfx('pop');startConv();return}
  else if(d.talk!==undefined){micC();return}
- else if(d.rep!==undefined){const C=st.C;if(C.aurl)playUrl(C.aurl);else speakC(C,C.cur&&C.cur.reply,true);return}
+ else if(d.rep!==undefined){const C=st.C;if(C.aurl)playUrl(C.aurl,persOf(C).r);else speakC(C,C.cur&&C.cur.reply,true);return}
  else if(d.hint!==undefined){helpC();return}
  else if(d.cc!==undefined){st.C.cc=!st.C.cc}
  else if(d.ctxt!==undefined){st.C.txtOpen=!st.C.txtOpen}
