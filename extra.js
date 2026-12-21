@@ -1,4 +1,4 @@
-// Lezioni in più: due per unità (1a, 1b…), 10 esercizi ciascuna. Frasi scritte da Claude il 21-12-2026 (da rileggere).
+// Lezioni aggiunte al percorso: due per unità (1a, 1b…), 10 esercizi ciascuna. Frasi scritte da Claude il 21-12-2026 (da rileggere).
 // Righe: s=scelta|domanda|giusta|sbagliata|sbagliata|significato|perché  t=tessere|italiano|inglese|tessere in più|perché
 // a=ascolta|inglese|tessere in più|italiano|perché  c=coppie|en=it;…  v=vero/falso|inglese|frase italiana|V o F|traduzione giusta
 // d=dettato|inglese|italiano  e=parola sbagliata|frase errata|parola|frase giusta|italiano|perché  p=pronuncia|inglese|italiano
@@ -374,4 +374,5 @@ for(const k of Object.keys(X)){
  const g=(G[k]||'').split('|');let n=0;out['x'+k].forEach(it=>{if((it.t==='tessere'||it.t==='ascolta')&&g[n])it.gl=g[n++].split(';').map(x=>x.split('='))});
 }
 window.XL=out;
+window.XT={'1a':'Al banco del bar','1b':'La camera in albergo','2a':'In treno','2b':'Sintomi e farmacia','3a':'La mia giornata','3b':'Lo scorso fine settimana','4a':'Dentro casa','4b':'In giro per il quartiere','5a':'Ordinare al tavolo','5b':'Richieste e allergie','6a':'Che tempo farà','6b':'Appuntamenti fra amici','7a':'Provare i vestiti','7b':'Fare paragoni','8a':'In aeroporto','8b':'Voli e imprevisti','9a':'Al telefono','9b':'Chiedere con gentilezza','10a':'Cosa stavi facendo','10b':'Ricordi di viaggio','11a':'Dare consigli','11b':'Regole e divieti','12a':'Il mio lavoro','12b':'Turni e candidature','13a':'La mia opinione','13b':'Non sono d’accordo','14a':'Se succede…','14b':'Piani e speranze','15a':'Reclami','15b':'Rimborsi e guasti','16a':'Parlare di persone','16b':'Inviti e feste'};
 })();

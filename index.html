@@ -211,9 +211,13 @@ const ES='<span class="es">ESEMPIO</span>';
 // ---------- dati di ESEMPIO
 const IC={lez:'⭐',conv:'🎥',rip:'🔁',asc:'🎧',sfi:'🧩',scr:'🎁',fin:'🏆'};
 const UNITS=()=>[window.U1,window.U2,window.U3,window.U4,window.U5,window.U6,window.U7,window.U8,window.U9,window.U10,window.U11,window.U12,window.U13,window.U14,window.U15,window.U16].filter(Boolean);
-const NODES=UNITS().flatMap(U=>U.nodi.map(n=>[n[0],n[1],'lock']));
-UNITS().forEach((U,ui)=>['lez0','lez1','lez3','asc4'].forEach(k=>(U[k]||[]).forEach((it,i)=>{it._k='u'+(ui+1)+'.'+k+':'+i})));
-const unitOf=i=>UNITS()[Math.floor((i==null?0:i)/10)]||UNITS()[0];
+// Percorso: 12 tappe per unità (le 10 originali più le lezioni di extra.js). L'identificativo salvato non cambia: n0, n1… per le originali, x1a, x1b… per le aggiunte
+UNITS().forEach((U,ui)=>['a','b'].forEach(a=>{U['x'+a]=(window.XL||{})['x'+(ui+1)+a]}));
+const NODES=UNITS().flatMap((U,ui)=>[0,1,'a',2,3,4,'b',5,6,7,8,9].map((j,pos)=>typeof j==='string'
+ ?U['x'+j]&&{k:'lez',t:(window.XT||{})[(ui+1)+j]||'Lezione',u:ui+1,pos,x:'x'+j,id:'x'+(ui+1)+j}
+ :{k:U.nodi[j][0],t:U.nodi[j][1],u:ui+1,pos,j,id:'n'+(ui*10+j)}).filter(Boolean));
+UNITS().forEach((U,ui)=>['lez0','lez1','lez3','asc4','xa','xb'].forEach(k=>(U[k]||[]).forEach((it,i)=>{it._k='u'+(ui+1)+'.'+k+':'+i})));
+const unitOf=i=>UNITS()[(NODES[i>0?i:0]||NODES[0]).u-1];
 function findItem(k){const m=/^u(\d+)\.(\w+):(\d+)$/.exec(k||'');if(!m)return null;const U=UNITS()[+m[1]-1];return U&&U[m[2]]?U[m[2]][+m[3]]:null}
 const POS=[50,34,22,34,50,66,78,66,50,34];
 const DECO={1:['🧑‍💼','l'],3:['🐻','r'],6:['🦊','l'],8:['🎒','r']};
@@ -258,7 +262,7 @@ const SCENE=[
  {ai:'Breakfast is from seven to ten. Is that okay?',it:'La colazione è dalle sette alle dieci. Va bene?',me:'Yes, perfect. Where is the lift?',fb:['ok','Ottimo: hai chiesto «Where is the lift?».'],ext:true},
  {ai:'The lift is on your left. Enjoy your stay!',it:'L’ascensore è a sinistra. Buon soggiorno!',me:null}];
 // ---------- stato
-let st={tab:'home',pop:null,L:null,C:null,G:null,screen:'boot',user:'',email:'',prof:{xp:0,giorni_di_fila:0,ultimo_giorno:null,obiettivo_minuti:15,nome:''},days:{},errs:[],exams:[],pdb:{},err:'',nodes:NODES.map((n,i)=>({k:n[0],t:n[1],s:i===0?'now':'lock'})),w:0,flip:false,cfm:false,timer:null};
+let st={tab:'home',pop:null,L:null,C:null,G:null,screen:'boot',user:'',email:'',prof:{xp:0,giorni_di_fila:0,ultimo_giorno:null,obiettivo_minuti:15,nome:''},days:{},errs:[],exams:[],pdb:{},err:'',nodes:NODES.map((n,i)=>({...n,s:i===0?'now':'lock'})),w:0,flip:false,cfm:false,timer:null};
 // ---------- tab
 const AV=()=>st.user==='Claudia'?'👱‍♀️':'🧔';
 const oggi=()=>new Date().toLocaleDateString('sv');
@@ -273,28 +277,22 @@ function setImp(o){st.prof.impostazioni=Object.assign({},imp(),o);if(sess)manda(
 const livOk=()=>imp().livello_v===2;
 function setLiv(lv){st.prof.livello=lv;if(sess)manda('/rest/v1/profiles?id=eq.'+sess.user.id,'PATCH',{livello:lv},{Prefer:'return=minimal'});setImp({livello_v:2})}
 const hdr=()=>`<div class="hdr"><span>🇬🇧 ${livOk()?st.prof.livello:'?'}</span><span>⚡ ${st.prof.xp}</span><span>🔥 ${st.prof.giorni_di_fila}</span><span>${AV()}</span></div>`;
-// lezioni in più: tappe facoltative, fuori dal conteggio del percorso (salvate come 'x1a', 'x1b'…)
-const xtFatte=()=>st.xfatte||(st.xfatte={});
-const xtCard=u=>{const ks=['a','b'].filter(k=>window.XL&&window.XL['x'+u+k]);if(!ks.length)return '';const aperta=st.nodes[(u-1)*10].s!=='lock';
- return `<div class="card" style="margin:8px 0"><b>➕ Lezioni in più</b><div class="r2" style="margin-top:8px">${ks.map(k=>`<button class="pill" data-xl="${u}${k}" ${aperta?'':'disabled style="opacity:.45"'}>${xtFatte()['x'+u+k]?'✓':aperta?'▶':'🔒'} Lezione ${u}${k}</button>`).join('')}</div></div>`};
-function startX(k){st.L={kind:'extra',idx:null,x:'x'+k,items:window.XL['x'+k],i:0,combo:0,max:0,err:0,fin:-1,xp:0};lastAu=null;resetItem();st.screen='lez'}
-function xtFine(k){missInc('lez');xtFatte()[k]=1;if(sess)manda('/rest/v1/progressi?on_conflict=user_id,nodo','POST',[{user_id:sess.user.id,nodo:k,stato:'fatto',aggiornato_il:new Date().toISOString()}],{Prefer:'resolution=merge-duplicates,return=minimal'})}
 function tabPerc(){
  let rows='';
- st.nodes.forEach((n,i)=>{const x=POS[i%POS.length],d=DECO[i%10];
-  if(i>0&&i%10===0)rows+=`<div class="sep">UNITÀ ${i/10+1} · ${unitOf(i).titolo}</div>`;
-  if(i%10===0)rows+=grCard(i/10+1)+xtCard(i/10+1);
+ st.nodes.forEach((n,i)=>{const x=POS[i%POS.length],d=DECO[n.pos];
+  if(i>0&&n.pos===0)rows+=`<div class="sep">UNITÀ ${n.u} · ${unitOf(i).titolo}</div>`;
+  if(n.pos===0)rows+=grCard(n.u);
   const cls=n.s==='done'?'done':n.s==='now'?'now':'lock';
   rows+=`<div class="row">${d?`<span class="deco" style="${d[1]==='l'?'left':'right'}:${d[1]==='l'?(x<40?72:12):(x>60?72:12)}%">${d[0]}</span>`:''}<button class="node ${cls}" style="left:${x}%" data-node="${i}" aria-label="${n.t}">${n.s==='lock'?'🔒':n.s==='done'&&n.k==='lez'?'✓':IC[n.k]}${n.s==='now'?'<span class="start">INIZIA</span>':''}</button></div>`;
   if(st.pop===i){const nn=n;rows+=`<div class="pop" style="--ax:${x}%;margin-top:-6px"><h3>${nn.t}</h3><p>${{lez:'Lezione · 10 esercizi',conv:'Videochiamata a voce con un personaggio',rip:'Ripassa gli errori e le parole deboli',asc:'Ascolto: podcast, coppie, vero/falso',sfi:'Batti il tempo e guadagna fino a 60 XP',scr:'Premio del capitolo',fin:'Dimostra le tue competenze'}[nn.k]}</p>${nn.s==='done'?`<button class="pbtn" data-start="${i}">Ripassa +5 XP</button>`:`<button class="pbtn" data-start="${i}">Inizia +${nn.k==='conv'?15:20} XP</button>`}</div><div style="height:130px"></div>`}
-  if(i%10===9&&EX_AFTER[(i+1)/10])rows+=exCards((i+1)/10);
-  if(i===st.nodes.length-1)rows+=`<div class="sep">UNITÀ ${st.nodes.length/10+1} · IN ARRIVO</div>`;
+  if(n.j===9&&EX_AFTER[n.u])rows+=exCards(n.u);
+  if(i===st.nodes.length-1)rows+=`<div class="sep">UNITÀ ${n.u+1} · IN ARRIVO</div>`;
  });
- return `${hdr()}<div class="scroll" id="sc"><div class="ban"><div><small>SEZIONE 1 · UNITÀ ${Math.floor(Math.max(0,st.nodes.findIndex(n=>n.s==='now'))/10)+1}</small><b>${unitOf(Math.max(0,st.nodes.findIndex(n=>n.s==='now'))).titolo}</b></div><i><button data-gr="${Math.floor(Math.max(0,st.nodes.findIndex(n=>n.s==='now'))/10)+1}" aria-label="Grammatica" style="background:none;border:0;font:inherit;color:inherit">📖</button></i></div><div class="path">${rows}</div></div>`;}
+ return `${hdr()}<div class="scroll" id="sc"><div class="ban"><div><small>SEZIONE 1 · UNITÀ ${st.nodes[Math.max(0,st.nodes.findIndex(n=>n.s==='now'))].u}</small><b>${unitOf(Math.max(0,st.nodes.findIndex(n=>n.s==='now'))).titolo}</b></div><i><button data-gr="${st.nodes[Math.max(0,st.nodes.findIndex(n=>n.s==='now'))].u}" aria-label="Grammatica" style="background:none;border:0;font:inherit;color:inherit">📖</button></i></div><div class="path">${rows}</div></div>`;}
 function tabHome(){const ni=st.nodes.findIndex(n=>n.s==='now'),n=st.nodes[ni>=0?ni:0];
  return `${hdr()}<div class="scroll"><div style="padding:0 16px 14px"><h1>Ciao ${st.user}! 👋</h1><div class="mut">${(d=>d.charAt(0).toUpperCase()+d.slice(1))(new Date().toLocaleDateString('it-IT',{weekday:'long',day:'numeric',month:'long'}))}</div>
  <div class="scene" style="margin-top:10px"><div class="char">${AV()}</div><div class="say">Pronto per l’inglese di oggi? Bastano ${st.prof.obiettivo_minuti} minuti.<small>Obiettivo di oggi: ${minOggi()} su ${st.prof.obiettivo_minuti} minuti</small></div></div>
- <div class="card or"><div class="mut" style="color:#7a5a38;font-weight:800">CONTINUA DA DOVE ERI</div><h3>${n.t}</h3><div class="mut" style="color:#7a5a38">Unità ${Math.floor((ni>=0?ni:0)/10)+1} · ${unitOf(ni>=0?ni:0).titolo}</div><button class="btn or" data-startnow>▶ Continua · +20 XP</button><button class="ghost" data-tab="perc">Apri il percorso</button></div>
+ <div class="card or"><div class="mut" style="color:#7a5a38;font-weight:800">CONTINUA DA DOVE ERI</div><h3>${n.t}</h3><div class="mut" style="color:#7a5a38">Unità ${n.u} · ${unitOf(ni>=0?ni:0).titolo}</div><button class="btn or" data-startnow>▶ Continua · +20 XP</button><button class="ghost" data-tab="perc">Apri il percorso</button></div>
  <div class="card"><div style="display:flex;justify-content:space-between;align-items:center"><b>🔥 ${st.prof.giorni_di_fila} ${st.prof.giorni_di_fila===1?'giorno':'giorni'} di fila</b><span class="mut">${minOggi()>0?'oggi: fatto ✓':'oggi: ancora da fare'}</span></div><div class="wk">${[6,5,4,3,2,1,0].map(k=>{const d=new Date();d.setDate(d.getDate()-k);const key=d.toLocaleDateString('sv'),on=(st.days[key]||0)>0;return `<div>${'DLMMGVS'[d.getDay()]}<i class="${on?'on':''}">${on?'✓':''}</i></div>`}).join('')}</div><div class="meter"><i style="width:${Math.min(100,Math.round(minOggi()/st.prof.obiettivo_minuti*100))}%"></i></div><div class="mut" style="margin-top:4px">${minOggi()} / ${st.prof.obiettivo_minuti} minuti</div></div>
  <h3 style="margin:8px 0">Missioni di oggi</h3>
  ${missHtml()}
@@ -343,7 +341,7 @@ const TABS=[['home','Home','🏠',tabHome],['perc','Percorso','🗺️',tabPerc]
 // ---------- lezione
 const shuf=a=>{const b=[...a];for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b};
 const poolOf=(units)=>units.flatMap(U=>[...(U.lez0||[]),...(U.lez1||[]),...(U.lez3||[])]).filter(x=>x.t!=='pron'&&x.t!=='coppie'&&x.t!=='gruppi');
-const sbloccate=()=>UNITS().filter((U,ui)=>st.nodes[ui*10]&&st.nodes[ui*10].s!=='lock');
+const sbloccate=()=>UNITS().filter((U,ui)=>st.nodes.some(n=>n.u===ui+1&&n.s!=='lock'));
 const convItem=e=>{const o=shuf([e.correzione,e.frase]);return{t:'scelta',q:'Quale forma è giusta?',fr:'Dalle tue conversazioni',o,a:o.indexOf(e.correzione),mean:e.correzione,why:e.spiegazione||'',_eid:e.id}};
 function ripItems(U,n){const out=[],seen=new Set();
  st.errs.filter(e=>/^u\d+\./.test(e.tipo)).forEach(e=>{const it=findItem(e.tipo);if(it&&!seen.has(e.tipo)&&out.length<6){seen.add(e.tipo);out.push(it)}});
@@ -383,7 +381,7 @@ function startRec(id){const A=REC[id];if(!A)return;const vs=visLoad(),a=A.slice(
  if(a>=8&&b>=8){visDel(A.map(x=>x._r));sc=0}
  st.L={kind:'rec',idx:null,items:A.slice(sc*8,sc*8+8),i:0,combo:0,max:0,err:0,fin:-1,xp:0,topic:id};resetItem();st.screen='lez'}
 // esami
-const exOpen=k=>{const n=st.nodes[EXAMS[k].after*10-1];return !!n&&n.s==='done'};
+const exOpen=k=>{const n=st.nodes.find(n=>n.u===EXAMS[k].after&&n.j===9);return !!n&&n.s==='done'};
 const exLast=k=>st.exams.find(e=>e.tipo===k);
 const b1Card=()=>{const l=exLast('b1');return `<div class="exam"><div><b>📝 Simulazione B1</b><small>modello Cambridge · 4 prove · non obbligatorio${l?' · ultimo: '+l.punteggio+'%':''}</small></div><button class="exb" data-b1="open">APRI</button></div>`};
 const grCard=u=>{const c=((window.GRAMM||{}).cards||{})[u];return c?`<div class="exam" style="border-color:#8fc7ee;background:#eef8ff"><div><b style="color:#155a8a">📘 Grammatica</b><small>${c.t}</small></div><button class="exb" data-gr="${u}">LEGGI</button></div>`:''};
@@ -435,8 +433,8 @@ function exScreen(){const L=st.L,E=EXAMS[L.ex.k];
  <div class="sp"></div><button class="btn blue" data-exfin>Fine</button></main>`}
 function testLiv(){const pool=(a,b)=>Object.keys(RECM).filter(t=>RECM[t].u>=a&&RECM[t].u<=b).flatMap(t=>REC[t]).filter(it=>it._p);return TEST.concat(exPick(pool(1,8),6,new Set()),exPick(pool(9,16),6,new Set()))}
 function startL(kind,idx){
- const U=idx!=null?unitOf(idx):null,j=idx!=null?idx%10:null;let items=null;
- if(U&&kind==='lez')items=U['lez'+j];
+ const U=idx!=null?unitOf(idx):null,n=idx!=null?st.nodes[idx]:null,j=n?n.j:null;let items=null;
+ if(U&&kind==='lez')items=U[n.x||'lez'+j];
  else if(U&&kind==='asc')items=U['asc'+j];
  else if(kind==='rip'||kind==='fin')items=ripItems(U,10).items;
  if(!items)items=kind==='lez2'?LEZ2:kind==='test'?testLiv():kind==='asc'?ASC:LEZ;
@@ -527,7 +525,7 @@ function lez(){const L=st.L,it=cur(),pt=(L.i+(st.ck?1:0))/L.items.length*100;
  return `<div class="topbar"><button class="x" data-x>✕</button><div class="prog"><i style="width:${pt}%"></i></div></div><div class="combo">${L.kind==='esame'?(PARTL[it._p]||'')+' · '+(L.i+1)+' di '+L.items.length:L.combo>=2?'COMBO ×'+L.combo+' 🔥':''}</div><main>${bodyItem()}<div class="sp"></div>${strip}</main>${btn}${st.cfm?`<div class="modal"><div><h2>Vuoi uscire?</h2><p class="mut">Se esci perdi i progressi di questa lezione.</p><button class="btn" data-cont>Continua a imparare</button><button class="ghost" data-exit>Esci</button></div></div>`:''}`;}
 function finL(){const L=st.L,f=L.fin,pc=Math.max(40,Math.round(100-L.err*100/L.items.length*.6));
  if(L.kind==='esame')return exScreen();
- const doneNode=()=>{if(L.kind==='extra')xtFine(L.x);if(L.kind==='rec')missInc('lez');if(L.idx!=null)markDone(L.idx,L.xp+8,5);else attivita(L.xp+8,5)};
+ const doneNode=()=>{if(L.kind==='rec')missInc('lez');if(L.idx!=null)markDone(L.idx,L.xp+8,5);else attivita(L.xp+8,5)};
  if(L.kind==='test'&&f===0){const n=L.items.length,pc=Math.round((n-L.err)/n*100),lv=pc>=55?'A2':'A1',forte=pc>=85,sug=lv==='A2'?'Unità 1: Al bar, acquisti, albergo':'Unità 1: parti con calma dal bar';if(!L.salvato){L.salvato=true;setLiv(lv)}return `<main><div class="sp"></div><div class="big">🎯</div><h1 style="text-align:center">Il tuo livello: ${lv}</h1><p class="mut" style="text-align:center">${n-L.err} risposte giuste su ${n} (${pc}%)<br>Partenza consigliata: <b>${sug}</b>${forte?'<br>Ottimo risultato: per verificare il B1 fai la Simulazione B1 (nella pagina Altro).':''}</p><button class="btn" data-go="home">Cominciamo</button><div class="sp"></div></main>`}
  if(f===0)return `<main><div class="sp"></div><div class="big">🦉</div><h1 style="text-align:center">${L.err===0?'0 errori!':L.err+(L.err===1?' errore':' errori')}</h1><p class="mut" style="text-align:center">${L.kind==='rec'?'Scheda di recupero: '+((RECM[L.topic]||{}).tema||'')+'. '+(L.err?'Rifalla quando vuoi: gli esercizi cambiano.':'Nessun errore!'):L.kind==='fin'?(L.err<=2?'Livello superato! Servivano 8 risposte giuste su 10.':'Ci sei quasi: servono almeno 8 risposte giuste su 10. Riprova!'):L.err===0?'Dovresti donare il tuo incredibile cervello alla scienza.':'Gli errori tornano nei ripassi.'}</p><div class="r2" style="justify-content:center;margin:14px 0"><div class="card" style="text-align:center;margin:0"><b style="color:var(--or);font-size:22px">⚡ ${L.max}</b><div class="mut">combo</div></div><div class="card" style="text-align:center;margin:0"><b style="color:var(--grn);font-size:22px">${pc}%</b><div class="mut">precisione</div></div></div><div class="sp"></div><button class="btn blue" data-fin>Ricevi XP +${L.xp+8}</button></main>`;
  if(f===1)return `<main><div class="sp"></div><div class="flame">🔥</div><h1 style="text-align:center;color:var(--or)">${st.prof.giorni_di_fila} ${st.prof.giorni_di_fila===1?'giorno':'giorni'} di fila!</h1><div class="wk">${[6,5,4,3,2,1,0].map(k=>{const d=new Date();d.setDate(d.getDate()-k);const key=d.toLocaleDateString('sv'),on=(st.days[key]||0)>0||k===0;return `<div>${'DLMMGVS'[d.getDay()]}<i class="${on?'on':''}">${on?'✓':''}</i></div>`}).join('')}</div>${(()=>{const w=L.items.filter(x=>x.t==='coppie').flatMap(x=>x.pairs.map(p=>p[0]));return w.length?`<div class="card or" style="text-align:center"><b>Parole della lezione:</b> ${w.join(', ')}<div class="mut">Le ritrovi nelle flashcard</div></div>`:''})()}<div class="sp"></div><button class="btn" data-fin>Continua</button></main>`;
@@ -592,11 +590,13 @@ function draw(){let h;const s=st.screen;if(s!=='lez')lastAu='';else autoAudio();
 function go(){st.pop=null}
 function startNode(i){const n=st.nodes[i];go();
  if(n.k==='lez'){startL('lez',i)}else if(n.k==='fin'){startL('fin',i)}else if(n.k==='rip'){startL('rip',i)}else if(n.k==='asc'){startL('asc',i)}
- else if(n.k==='conv'){st.C={step:'call',t:0,i,sc:(unitOf(i).conv||{})[i%10]||'hotel'};st.screen='conv'}else if(n.k==='sfi'){st.G={step:'intro',i};st.screen='sfi'}else if(n.k==='scr'){st.screen='scr';st.scrI=i}
+ else if(n.k==='conv'){st.C={step:'call',t:0,i,sc:(unitOf(i).conv||{})[n.j]||'hotel'};st.screen='conv'}else if(n.k==='sfi'){st.G={step:'intro',i};st.screen='sfi'}else if(n.k==='scr'){st.screen='scr';st.scrI=i}
  draw()}
 function startG(){const pairs=window.U1?shuf(unitOf(st.G.i).sfi).slice(0,6):ASC[1].pairs.concat([['good','buono'],['day','giorno']]);st.G=Object.assign(st.G,{step:'play',pairs,shuf:shuf(pairs.map(p=>p[1])),done:[],a:null,fl:null,left:40,max:40});
  clearInterval(st.timer);st.timer=setInterval(()=>{const G=st.G;if(!G||G.step!=='play'){clearInterval(st.timer);return}G.left-=.5;const b=$('tbar');if(b)b.style.width=G.left/G.max*100+'%';const n=$('tnum');if(n)n.textContent=Math.ceil(G.left)+'s';if(G.left<=0){clearInterval(st.timer);G.step='end';G.win=false;draw()}},500);draw()}
-function markDone(i,xo,mo){if(i==null)return;if(st.nodes[i]&&['lez','asc','rip','fin'].includes(st.nodes[i].k))missInc('lez');const n=st.nodes[i],era=n.s==='done';n.s='done';const nx=st.nodes[i+1];const ch=[i];if(nx&&nx.s==='lock'){nx.s='now';ch.push(i+1)}
+// «adesso» è la prima tappa non fatta: così le lezioni aggiunte nel mezzo non si saltano
+function riallinea(){let ora=-1;st.nodes.forEach((n,i)=>{if(n.s==='done')return;if(ora<0){ora=i;n.s='now'}else n.s='lock'});return ora}
+function markDone(i,xo,mo){if(i==null)return;if(st.nodes[i]&&['lez','asc','rip','fin'].includes(st.nodes[i].k))missInc('lez');const n=st.nodes[i],era=n.s==='done';n.s='done';const ora=riallinea();const ch=ora<0?[i]:[i,ora];
  attivita(xo!=null?(era?Math.min(xo,5):xo):era?5:({conv:15,sfi:30,scr:30}[n.k]||20),mo!=null?mo:era?3:6);salvaNodi(ch)}
 
 // ====== rete: accesso e dati su Supabase (solo fetch, nessuna libreria) ======
@@ -612,7 +612,7 @@ async function sb(path,o={}){let r=await raw(path,o);if(r.status===401&&await ri
 async function manda(path,method,body,headers){const req={path,method,body,headers};try{const r=await sb(path,{method,body,headers});if(!r.ok&&r.status>=500)throw 0;if(!r.ok&&r.status!==409)console.warn('salvataggio rifiutato',r.status)}catch(e){coda.push(req);salvaCoda()}}
 async function svuotaCoda(){if(!sess||!coda.length)return;const c=coda;coda=[];salvaCoda();for(const q of c)await manda(q.path,q.method,q.body,q.headers)}
 window.addEventListener('online',svuotaCoda);
-const idNodo=i=>'n'+i;
+const idNodo=i=>st.nodes[i].id;
 function salvaNodi(ch){if(!sess)return;const rows=ch.map(i=>({user_id:sess.user.id,nodo:idNodo(i),stato:{done:'fatto',now:'attuale',lock:'bloccato'}[st.nodes[i].s],aggiornato_il:new Date().toISOString()}));
  manda('/rest/v1/progressi?on_conflict=user_id,nodo','POST',rows,{Prefer:'resolution=merge-duplicates,return=minimal'})}
 function attivita(xp,min){const p=st.prof,t=oggi();if(p.ultimo_giorno!==t){p.giorni_di_fila=p.ultimo_giorno===ieri()?p.giorni_di_fila+1:1;p.ultimo_giorno=t}
@@ -630,8 +630,7 @@ async function caricaTutto(){const uid=sess.user.id;
  st.prof=Object.assign(st.prof,pr);st.user=pr.nome||st.email.split('@')[0];
  if(pr.ultimo_giorno&&pr.ultimo_giorno!==oggi()&&pr.ultimo_giorno!==ieri())st.prof.giorni_di_fila=0;
  if(rn.ok){const m={};(await rn.json()).forEach(x=>m[x.nodo]=x.stato);
-  st.xfatte={};Object.keys(m).forEach(k=>{if(k[0]==='x'&&m[k]==='fatto')st.xfatte[k]=1});
-  st.nodes.forEach((n,i)=>{const v=m[idNodo(i)];if(v)n.s={fatto:'done',attuale:'now',bloccato:'lock'}[v]})}
+  st.nodes.forEach((n,i)=>{const v=m[idNodo(i)];if(v)n.s={fatto:'done',attuale:'now',bloccato:'lock'}[v]});riallinea()}
  if(rg.ok)(await rg.json()).forEach(x=>st.days[x.giorno]=x.minuti);
  await svuotaCoda()}
 async function avvia(){st.err='';
@@ -648,7 +647,7 @@ async function entra(){const em=($('em').value||'').trim(),pw=$('pw').value||'';
   setSess(await r.json());sfx('pop');await avvia()}
  catch(e){st.err='Nessuna connessione. Riprova.';draw()}}
 async function esci(){try{if(sess)await raw('/auth/v1/logout',{method:'POST'})}catch(e){}setSess(null);localStorage.removeItem('ai_coda');coda=[];
- st.prof={xp:0,giorni_di_fila:0,ultimo_giorno:null,obiettivo_minuti:15,nome:''};st.days={};st.exams=[];st.xfatte={};st.nodes.forEach((n,i)=>n.s=i===0?'now':'lock');st.user='';st.email='';st.tab='home';st.screen='acc';draw()}
+ st.prof={xp:0,giorni_di_fila:0,ultimo_giorno:null,obiettivo_minuti:15,nome:''};st.days={};st.exams=[];st.nodes.forEach((n,i)=>n.s=i===0?'now':'lock');st.user='';st.email='';st.tab='home';st.screen='acc';draw()}
 // ====== conversazione vera con Gemini (la chiave sta sul server, funzione «gemini») ======
 const escH=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const SCEN=[
@@ -814,7 +813,6 @@ document.addEventListener('click',e=>{const b=e.target.closest('button,select');
  if(d.logout!==undefined){esci();return}
  if(d.retry!==undefined){avvia();return}
  if(d.say!==undefined){say(d.say);return}
- if(d.xl!==undefined){sfx('pop');go();st.pop=null;startX(d.xl);draw();return}
  if(d.gr!==undefined){sfx('tap');go();st.screen='gram';st.gr=+d.gr;draw();return}
  if(d.slow!==undefined){say(d.slow,.6);return}
  if(d.node!==undefined){sfx('pop');const i=+d.node;st.pop=st.pop===i?null:i;draw();return}
