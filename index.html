@@ -92,7 +92,7 @@ h1{font-size:24px;margin:0 0 2px}h2{font-size:20px;margin:6px 0 10px}h3{font-siz
 .wave{letter-spacing:2px;opacity:.7}
 .strip{margin:0 -16px -8px;padding:14px 16px 12px;border-top:2px solid}
 .strip.ok{background:var(--ok);border-color:var(--okb);color:var(--okt)}.strip.no{background:var(--no);border-color:var(--nob);color:var(--not)}
-.strip .gl{display:block;margin-top:4px;font-size:13px;opacity:.9;line-height:1.5}.strip b.t{font-size:18px;display:block}.strip p{margin:2px 0 8px;font-size:14px}
+.wx{color:#c62828;font-weight:900;text-decoration:underline;text-decoration-color:#c62828;text-underline-offset:3px}.strip .gl{display:block;margin-top:4px;font-size:13px;opacity:.9;line-height:1.5}.strip b.t{font-size:18px;display:block}.strip p{margin:2px 0 8px;font-size:14px}
 .bar{padding:6px 16px 14px}
 .fut{border:2px dashed var(--or);border-radius:16px;padding:10px 12px;margin-bottom:12px;font-size:13.5px;background:#fff}
 .es{display:inline-block;background:#ffd84d;color:#3a2c00;font-size:10px;font-weight:800;border-radius:5px;padding:0 5px;margin-left:5px;vertical-align:middle}
@@ -204,7 +204,7 @@ const unlock=()=>{try{AU.src=SIL;AU.play().catch(()=>{});SFXN.forEach(n=>{const 
 document.addEventListener('pointerdown',unlock,{once:true});document.addEventListener('touchend',unlock,{once:true});
 const say=(t,r=.9)=>{try{if(!t)return;window.__said[nkey(t)]=String(t).replace(/<[^>]*>/g,'');
  const f=(window.AUDIO_MAP||{})[nkey(t)];
- if(f){try{speechSynthesis.cancel()}catch(e){}AU.pause();AU.src='audio/'+f;AU.playbackRate=r<.8?.7:1;AU.play().catch(()=>say2(t,r));return}
+ if(f){try{speechSynthesis.cancel()}catch(e){}AU.pause();const lento=r<.8;AU.src='audio/'+(lento?'lento/':'')+f;AU.playbackRate=1;AU.play().catch(()=>{if(lento){AU.src='audio/'+f;AU.playbackRate=.85;AU.play().catch(()=>say2(t,r))}else say2(t,r)});return}
  if(typeof sess!=='undefined'&&sess&&typeof gem==='function'&&navigator.onLine!==false)sayTTS(t,r);else say2(t,r)}catch(e){}};
 const TTSC={};
 async function sayTTS(t,r){const k=nkey(t);try{let u=TTSC[k];
@@ -212,13 +212,22 @@ async function sayTTS(t,r){const k=nkey(t);try{let u=TTSC[k];
   const p=j.candidates[0].content.parts.find(x=>x.inlineData),bin=atob(p.inlineData.data),a=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)a[i]=bin.charCodeAt(i);
   const mt=p.inlineData.mimeType,rate=+((mt.match(/rate=(\d+)/)||[])[1]||24000),buf=/wav/i.test(mt)?a.buffer:wavB(new Int16Array(a.buffer),rate);
   u=TTSC[k]=URL.createObjectURL(new Blob([buf],{type:'audio/wav'}))}
- AU.pause();AU.src=u;AU.playbackRate=r<.8?.7:1;await AU.play()}catch(e){say2(t,r)}}
+ AU.pause();AU.src=u;AU.playbackRate=r<.8?.85:1;await AU.play()}catch(e){say2(t,r)}}
 const say2=(t,r=.9)=>{try{if(!t)return;const S=window.speechSynthesis;if(!S){return}const u=new SpeechSynthesisUtterance(String(t).replace(/<[^>]*>/g,''));const vs=S.getVoices();const v=vs.find(x=>x.lang==='en-GB')||vs.find(x=>/^en[-_]/i.test(x.lang))||null;if(v){u.voice=v;u.lang=v.lang}else u.lang='en-GB';u.rate=r;S.cancel();S.resume&&S.resume();S.speak(u)}catch(e){}};
 try{speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>speechSynthesis.getVoices()}catch(e){}
 let lastAu='';
 const autoAudio=()=>{if(st.screen!=='lez'||st.ck||!st.L||st.L.fin>=0)return;const it=st.L.items[st.L.i];if(!it)return;const key=st.L.kind+st.L.i+it.t;if(key===lastAu)return;lastAu=key;
  const txt=it.t==='tessere'?'':it.au||(it.t==='pron'?it.fr:'')||(it.t==='gruppi'?'':'')||(it.t==='scelta'&&it.fr&&/^Lily:/.test(it.fr)?it.fr.replace('Lily: ',''):'');
  if(txt)setTimeout(()=>say(txt),250)};
+const nwd=s=>String(s).replace(/[’‘]/g,"'").toLowerCase().replace(/[^a-z0-9']/g,'');
+function difH(it){if(it.t!=='tessere'&&it.t!=='ascolta'&&it.t!=='dettato')return '';
+ const mine=it.t==='dettato'?String(st.txt||'').trim().split(/\s+/).filter(Boolean):st.ord.slice(),sol=it.t==='dettato'?String(it.au).trim().split(/\s+/):it.sol;
+ const n=mine.length,m=sol.length,L=Array.from({length:n+1},()=>new Array(m+1).fill(0));
+ for(let i=n-1;i>=0;i--)for(let j=m-1;j>=0;j--)L[i][j]=nwd(mine[i])===nwd(sol[j])?L[i+1][j+1]+1:Math.max(L[i+1][j],L[i][j+1]);
+ const okA=new Array(n).fill(false),okB=new Array(m).fill(false);let i=0,j=0;
+ while(i<n&&j<m){if(nwd(mine[i])===nwd(sol[j])){okA[i]=okB[j]=true;i++;j++}else if(L[i+1][j]>=L[i][j+1])i++;else j++}
+ const f=(a,ok)=>a.map((x,k)=>ok[k]?escH(x):`<span class="wx">${escH(x)}</span>`).join(' ');
+ return `<b>Hai scritto:</b> ${n?f(mine,okA):'<i>(niente)</i>'}<br><b>Giusta:</b> ${f(sol,okB)}`}
 const ES='<span class="es">ESEMPIO</span>';
 // ---------- dati di ESEMPIO
 const TIPI={lez:'Lezione',conv:'Videochiamata',asc:'Ascolto',sfi:'Sfida',rip:'Ripasso',scr:'Scrigno',fin:'Livello finale'};
@@ -548,7 +557,7 @@ function lez(){const L=st.L,it=cur(),pt=(L.i+(st.ck?1:0))/L.items.length*100;
  const auto=it.t==='coppie'||it.t==='pronpar'||it.t==='gruppi';const done=auto&&(it.t==='coppie'?st.m.done.length===it.pairs.length:st.pp>=it.words.length);
  if(done&&!st.ck){st.ck=true;st.right=true;L.combo++;L.xp+=2}
  const solTxt=st.ck?(it.sol?it.sol.join(' '):it.t==='dettato'?it.au:it.t==='errore'?it.fix:it.t==='scelta'||it.t==='podcast'?it.o[it.a]:it.mean):'';
- const strip=st.ck?`<div class="strip ${st.right?'ok':'no'}"><b class="t">${st.right?(it.t==='pron'||it.t==='pronpar'?'Fatto!':['Perfetto!','Fantastico!','Ottimo!'][L.i%3]):'Soluzione corretta:'}</b><p>${st.right?(it.t==='errore'?'<b>Frase giusta:</b> '+it.fix+'<br>':'')+'<b>Significato:</b> '+it.mean:solTxt}${!st.right&&it.mean&&it.mean!==solTxt&&!['coppie','gruppi','pron','pronpar'].includes(it.t)?'<br>🇮🇹 <b>In italiano:</b> '+it.mean:''}${!st.right&&it.why?'<br>📘 '+it.why:''}${it.gl?'<br><span class="gl">📖 '+it.gl.map(g=>'<b>'+g[0]+'</b> = '+g[1]).join(' · ')+'</span>':''}</p><button class="btn ${st.right?'':'red'}" data-next>Continua</button></div>`:'';
+ const strip=st.ck?`<div class="strip ${st.right?'ok':'no'}"><b class="t">${st.right?(it.t==='pron'||it.t==='pronpar'?'Fatto!':['Perfetto!','Fantastico!','Ottimo!'][L.i%3]):'Soluzione corretta:'}</b><p>${st.right?(it.t==='errore'?'<b>Frase giusta:</b> '+it.fix+'<br>':'')+'<b>Significato:</b> '+it.mean:(difH(it)||solTxt)}${!st.right&&it.mean&&it.mean!==solTxt&&!['coppie','gruppi','pron','pronpar'].includes(it.t)?'<br>🇮🇹 <b>In italiano:</b> '+it.mean:''}${!st.right&&it.why?'<br>📘 '+it.why:''}${it.gl?'<br><span class="gl">📖 '+it.gl.map(g=>'<b>'+g[0]+'</b> = '+g[1]).join(' · ')+'</span>':''}</p><button class="btn ${st.right?'':'red'}" data-next>Continua</button></div>`:'';
  const btn=st.ck?'':`<div class="bar"><button class="btn ${auto?'off':ready()?'':'off'}" data-check>${auto?'Abbina tutte le coppie':'Controlla'}</button></div>`;
  return `<div class="topbar"><button class="x" data-x>✕</button><div class="prog"><i style="width:${pt}%"></i></div></div><div class="combo">${L.kind==='esame'?(PARTL[it._p]||'')+' · '+(L.i+1)+' di '+L.items.length:L.combo>=2?'COMBO ×'+L.combo+' 🔥':''}</div><main>${bodyItem()}<div class="sp"></div>${strip}</main>${btn}${st.cfm?`<div class="modal"><div><h2>Vuoi uscire?</h2><p class="mut">Se esci perdi i progressi di questa lezione.</p><button class="btn" data-cont>Continua a imparare</button><button class="ghost" data-exit>Esci</button></div></div>`:''}`;}
 function finL(){const L=st.L,f=L.fin,pc=Math.max(40,Math.round(100-L.err*100/L.items.length*.6));
