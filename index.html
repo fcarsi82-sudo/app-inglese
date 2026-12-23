@@ -187,6 +187,16 @@ select{font:inherit;padding:6px 8px;border-radius:10px;border:2px solid var(--li
 <script src="capitoli_a1.js?v=33"></script>
 <script src="capitoli_a1b.js?v=33"></script>
 <script src="capitoli_a1c.js?v=36"></script>
+<script src="capitoli_a1d.js?v=41"></script>
+<script src="capitoli_a1e.js?v=42"></script>
+<script src="capitoli_a1f.js?v=43"></script>
+<script src="capitoli_a1g.js?v=44"></script>
+<script src="capitoli_a2a.js?v=45"></script>
+<script src="capitoli_a2b.js?v=46"></script>
+<script src="capitoli_a2c.js?v=47"></script>
+<script src="capitoli_a2d.js?v=48"></script>
+<script src="capitoli_a2e.js?v=49"></script>
+<script src="capitoli_a2f.js?v=50"></script>
 <script src="capitoli.js?v=36"></script>
 <script src="b1.js"></script>
 <script src="b1ui.js"></script>
@@ -236,10 +246,10 @@ const IC={lez:'<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentCo
 const FIGS=['lily','volpe','jack','gufo','margaret','orso','david','rana'];
 const fig=k=>`<img class="fig" src="img/${k}.webp" alt="">`;
 const figL=()=>fig(FIGS[(st.L.i+(st.L.idx||0))%FIGS.length]);
-const UNITS=()=>[window.U1,window.U2,window.U3,window.U4,window.U5,window.U6,window.U7,window.U8,window.U9,window.U10,window.U11,window.U12,window.U13,window.U14,window.U15,window.U16,window.U17,window.U18,window.U19,window.U20,window.U21,window.U22,window.U23,window.U24,window.U25,window.U26,window.U27,window.U28,window.U29,window.U30,window.U31,window.U32].filter(Boolean);
+const UNITS=()=>[window.U1,window.U2,window.U3,window.U4,window.U5,window.U6,window.U7,window.U8,window.U9,window.U10,window.U11,window.U12,window.U13,window.U14,window.U15,window.U16,window.U17,window.U18,window.U19,window.U20,window.U21,window.U22,window.U23,window.U24,window.U25,window.U26,window.U27,window.U28,window.U29,window.U30,window.U31,window.U32,window.U33,window.U34,window.U35,window.U36,window.U37,window.U38,window.U39,window.U40,window.U41,window.U42,window.U43,window.U44,window.U45,window.U46,window.U47,window.U48,window.U49,window.U50,window.U51,window.U52,window.U53,window.U54,window.U55,window.U56,window.U57,window.U58,window.U59,window.U60,window.U61,window.U62,window.U63,window.U64,window.U65,window.U66].filter(Boolean);
 // Percorso: 4 sezioni, un capitolo per unità, 16 tappe per capitolo. L'identificativo salvato non cambia: n0, n1… per le tappe originali, x1a… per le lezioni aggiunte, r1 e l1 per ripasso di metà e secondo ascolto
 // una sezione = un livello (decisione del 21-12-2026). caps = numeri di unità, nell'ordine in cui si studiano
-const SEZ=[{n:1,liv:'A1',caps:[17,18,19,21,20,24,23,22,25,26,27,28,1,2,3,4],ob:'Chiedere le cose essenziali e parlare di te'},{n:2,liv:'A2',caps:[5,6,7,8,9,10,11],ob:'Cavartela nelle situazioni di tutti i giorni'},{n:3,liv:'B1',caps:[12,13,14,15,16],ob:'Dire la tua, fare ipotesi e risolvere problemi'}];
+const SEZ=[{n:1,liv:'A1',caps:[17,18,19,21,20,24,23,22,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,1,2,3,4],ob:'Chiedere le cose essenziali e parlare di te'},{n:2,liv:'A2',caps:[5,6,7,8,9,10,11,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65],ob:'Cavartela nelle situazioni di tutti i giorni'},{n:3,liv:'B1',caps:[12,13,14,15,16],ob:'Dire la tua, fare ipotesi e risolvere problemi'}];
 const sezDi=u=>SEZ.find(z=>z.caps.includes(u))||SEZ[0];
 const ORDINE=SEZ.flatMap(z=>z.caps).filter(u=>window['U'+u]);
 const numCap=u=>ORDINE.indexOf(u)+1;
@@ -391,13 +401,22 @@ const PART={ascolta:'asc',vf:'asc',scelta:'gram',errore:'gram',dettato:'scrit',t
 const PARTL={asc:'Ascolto',gram:'Grammatica e parole',scrit:'Scrittura',parl:'Parlato'};
 Object.keys(REC).forEach(k=>REC[k].forEach((it,i)=>{it._r=k+'.'+i;it._t=k;it._p=PART[it.t]||null;if(RECGL[k+'|'+i])it.gl=RECGL[k+'|'+i]}));
 const EXAMS={
- v4:{n:'Verifica unità 1-4',u:[1,4],after:4,q:15,np:[4,7,4],min:10,xp:30},
- v8:{n:'Verifica unità 5-8',u:[5,8],after:8,q:15,np:[4,7,4],min:10,xp:30},
- a2:{n:'Esame A2',u:[1,11],after:11,q:30,np:[8,14,8],min:25,xp:60,lv:'a2'},
+ a1:{n:'Esame A1',us:[17,18,19,21,20,24,23,22,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,1,2,3,4],after:4,q:30,np:[8,14,8],min:25,xp:60,lv:'a1'},
+ va1a:{n:'Verifica capitoli 1-5',us:[17,18,19,21,20],after:20,q:15,np:[4,7,4],min:10,xp:30},
+ va1b:{n:'Verifica capitoli 6-10',us:[24,23,22,25,26],after:26,q:15,np:[4,7,4],min:10,xp:30},
+ va1c:{n:'Verifica capitoli 11-15',us:[27,28,29,30,31],after:31,q:15,np:[4,7,4],min:10,xp:30},
+ va1d:{n:'Verifica capitoli 16-20',us:[32,33,34,35,36],after:36,q:15,np:[4,7,4],min:10,xp:30},
+ va1e:{n:'Verifica capitoli 21-25',us:[37,38,39,40,41],after:41,q:15,np:[4,7,4],min:10,xp:30},
+ va2a:{n:'Verifica A2 capitoli 1-5',us:[5,6,7,8,9],after:9,q:15,np:[4,7,4],min:10,xp:30},
+ va2b:{n:'Verifica A2 capitoli 6-10',us:[10,11,43,44,45],after:45,q:15,np:[4,7,4],min:10,xp:30},
+ va2c:{n:'Verifica A2 capitoli 11-15',us:[46,47,48,49,50],after:50,q:15,np:[4,7,4],min:10,xp:30},
+ va2d:{n:'Verifica A2 capitoli 16-20',us:[51,52,53,54,55],after:55,q:15,np:[4,7,4],min:10,xp:30},
+ va2e:{n:'Verifica A2 capitoli 21-25',us:[56,57,58,59,60],after:60,q:15,np:[4,7,4],min:10,xp:30},
+ a2:{n:'Esame A2',us:[5,6,7,8,9,10,11,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65],after:65,q:30,np:[8,14,8],min:25,xp:60,lv:'a2'},
  v12:{n:'Verifica unità 9-12',u:[9,12],after:12,q:15,np:[4,7,4],min:10,xp:30},
  v16:{n:'Verifica unità 13-16',u:[13,16],after:16,q:15,np:[4,7,4],min:10,xp:30},
  b1:{n:'Simulazione B1'}};
-const EX_AFTER={4:['v4'],8:['v8'],11:['a2'],12:['v12'],16:['v16']};
+const EX_AFTER={4:['a1'],9:['va2a'],12:['v12'],16:['v16'],20:['va1a'],26:['va1b'],31:['va1c'],36:['va1d'],41:['va1e'],45:['va2b'],50:['va2c'],55:['va2d'],60:['va2e'],65:['a2']};
 const visLoad=()=>{try{return new Set(JSON.parse(localStorage.getItem('ai_vis')||'[]'))}catch(e){return new Set()}};
 const visSave=s=>{try{localStorage.setItem('ai_vis',JSON.stringify([...s]))}catch(e){}};
 const visAdd=ids=>{const v=visLoad();ids.forEach(x=>v.add(x));visSave(v)};
@@ -427,7 +446,14 @@ function exCards(u){return (u===16?b1Card():'')+(EX_AFTER[u]||[]).map(k=>{const 
  return `<div class="exam ${op?'':'lock'}"><div><b>📝 ${E.n}</b><small>${E.q} domande · ${E.min} min · non obbligatorio${l?' · ultimo: '+l.punteggio+'%':''}</small></div><button class="exb" data-ex="${k}" ${op?'':'disabled'}>${op?(l?'RIFAI':'INIZIA'):'🔒'}</button></div>`}).join('')}
 function exPick(c,n,vs){const g={};shuf(c).sort((x,y)=>(vs.has(x._r)?1:0)-(vs.has(y._r)?1:0)).forEach(it=>(g[it._t]=g[it._t]||[]).push(it));
  const ks=shuf(Object.keys(g)),out=[];let r=0;while(out.length<n&&ks.some(k=>g[k].length>r)){ks.forEach(k=>{if(out.length<n&&g[k][r])out.push(g[k][r])});r++}return out}
-function buildExam(k){const E=EXAMS[k],vs=visLoad(),pool=Object.keys(RECM).filter(t=>RECM[t].u>=E.u[0]&&RECM[t].u<=E.u[1]).flatMap(t=>REC[t]).filter(it=>it._p);
+const usOf=E=>E.us||Array.from({length:E.u[1]-E.u[0]+1},(_,i)=>E.u[0]+i);
+const LPOOL={};
+function lessonPool(u){if(LPOOL[u])return LPOOL[u];const U=window['U'+u],out=[];
+ if(U){const ks=[['lez0',U.lez0],['lez1',U.lez1],['lez3',U.lez3],['asc',U.asc4]];'abcd'.split('').forEach(a=>ks.push(['x'+a,(window.XL||{})['x'+u+a]]));
+  ks.forEach(([k,L])=>(L||[]).forEach((it,i)=>{if(!it||!PART[it.t])return;const c=Object.assign({},it);c._r='L'+u+k+i;c._t='u'+u;c._p=PART[it.t];out.push(c)}))}
+ return LPOOL[u]=out}
+const examPool=us=>us.flatMap(u=>{const ts=Object.keys(RECM).filter(t=>RECM[t].u===u);return ts.length?ts.flatMap(t=>REC[t]).filter(it=>it._p):lessonPool(u)});
+function buildExam(k){const E=EXAMS[k],vs=visLoad(),pool=examPool(usOf(E));
  return ['asc','gram','scrit'].flatMap((p,i)=>exPick(pool.filter(it=>it._p===p),E.np[i],vs))}
 function startEx(k){const items=buildExam(k);if(items.length<8)return;go();
  st.L={kind:'esame',idx:null,items,i:0,combo:0,max:0,err:0,fin:-1,xp:0,res:[],ex:{k,t0:Date.now()}};resetItem();st.screen='lez'}
@@ -440,7 +466,8 @@ function exResult(L){const E=EXAMS[L.ex.k],parts={};
  const wt={};L.res.forEach(x=>{if(!wt[x.t])wt[x.t]=[0,0];wt[x.t][1]++;if(!x.r)wt[x.t][0]++});
  const weak=Object.entries(wt).filter(e=>e[1][0]>0).sort((a,b)=>b[1][0]/b[1][1]-a[1][0]/a[1][1]||b[1][0]-a[1][0]).slice(0,3).map(e=>e[0]);
  let lv='',newLv=null;
- if(E.lv==='a2'){lv=total>=75?'A2 solido':total>=60?'A2 raggiunto':'Ancora tra A1 e A2';newLv=total>=60?'A2':'A1'}
+ if(E.lv==='a1'){lv=total>=75?'A1 solido':total>=60?'A1 raggiunto':'A1 da consolidare'}
+ else if(E.lv==='a2'){lv=total>=75?'A2 solido':total>=60?'A2 raggiunto':'Ancora tra A1 e A2';newLv=total>=60?'A2':'A1'}
  else if(E.lv==='b1'){lv=total>=75?'B1 raggiunto':total>=60?'A2 alto, vicino al B1':'A2 con lacune da colmare';newLv=total>=75?'B1':'A2'}
  else lv=total>=75?'Solido':total>=60?'Superato':'Da rafforzare';
  return{parts,total,weak,lv,newLv}}
@@ -451,14 +478,14 @@ function saveExam(L,r){const E=EXAMS[L.ex.k],mins=Math.max(1,Math.round((Date.no
  if(r.newLv)setLiv(r.newLv);
  missInc('lez');attivita(E.xp,Math.max(mins,E.min>>1))}
 function exParlDone(pct){const L=st.L;stopConv();if(L&&L.ex)L.ex.parl=pct;st.C=null;st.screen='lez'}
-function exParl(){const L=st.L,E=EXAMS[L.ex.k],sc=[];for(let u=E.u[0];u<=E.u[1];u++){const U=window['U'+u];Object.values((U&&U.conv)||{}).forEach(x=>sc.push(x))}
+function exParl(){const L=st.L,E=EXAMS[L.ex.k],sc=[];for(const u of usOf(E)){const U=window['U'+u];Object.values((U&&U.conv)||{}).forEach(x=>sc.push(x))}
  st.C={step:'call',t:0,i:null,exam:true,sc:sc.length?sc[Math.floor(Math.random()*sc.length)]:'hotel'};st.screen='conv'}
 function endExamConv(){const C=st.C,t=C.turns||[],n=t.length,ok=t.filter(x=>!x.fix).length;missInc('conv');exParlDone(n?Math.round(ok/n*100):-1)}
 function exScreen(){const L=st.L,E=EXAMS[L.ex.k];
  if(L.ex.parl===undefined)return `<main><div class="sp"></div><div class="big">🎙️</div><h1 style="text-align:center">Parte 4 · Parlato</h1><p class="mut" style="text-align:center">Quattro scambi a voce. L’app conta quanti scambi vanno senza correzioni: è solo un’indicazione. Puoi anche saltarla.</p><button class="btn blue" data-eparl>Inizia il parlato</button><button class="ghost" data-eskip>Salta il parlato</button><div class="sp"></div></main>`;
  const r=exResult(L);if(!L.ex.saved){L.ex.saved=true;saveExam(L,r)}
  const bars=Object.entries(r.parts).map(([p,v])=>`<div class="bar3"><span>${PARTL[p]}</span><div class="meter"><i style="width:${v}%"></i></div><b>${v}%</b></div>`).join('');
- const weak=r.weak.map(t=>`<button class="card" style="margin:4px 0" data-rec="${t}"><b>🩹 ${escH(RECM[t].tema)}</b><div class="mut">Scheda di recupero con esercizi nuovi</div></button>`).join('');
+ const weak=r.weak.map(t=>RECM[t]?`<button class="card" style="margin:4px 0" data-rec="${t}"><b>🩹 ${escH(RECM[t].tema)}</b><div class="mut">Scheda di recupero con esercizi nuovi</div></button>`:`<div class="card" style="margin:4px 0"><b>🩹 ${escH(t[0]==='u'&&window['U'+t.slice(1)]?'Capitolo: '+window['U'+t.slice(1)].titolo:'Da ripassare')}</b><div class="mut">Rifai le lezioni di questo capitolo</div></div>`).join('');
  return `<main style="padding-top:26px"><div class="big" style="text-align:center">${r.total>=60?'🎉':'💪'}</div><h1 style="text-align:center;margin:4px 0">${E.n}: ${r.total}%</h1>
  <p style="text-align:center;font-size:18px;font-weight:800;color:var(--or2);margin:0 0 8px">${r.lv}</p>
  <div class="card">${bars}${L.ex.parl<0?'<div class="mut">Parlato saltato: non conta nel risultato.</div>':'<div class="mut">Parlato: scambi senza correzioni, solo un’indicazione.</div>'}</div>

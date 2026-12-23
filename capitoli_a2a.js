@@ -1,6 +1,6 @@
 // Capitoli A2 aggiunti il 21-12-2026 (scritti da Claude, da rileggere). Formato in capitoli.js.
 (window.CAP_TESTI=window.CAP_TESTI||[]).push(`
-##CAP 29|Le vacanze passate|Racconta un viaggio che hai fatto
+##CAP 43|Le vacanze passate|Racconta un viaggio che hai fatto
 ##GRAM Il passato di be e gli irregolari|Il passato di «be» è «was / were». Molti verbi comuni sono irregolari (go → went, see → saw, buy → bought). Nelle domande e negazioni si usa «did» e il verbo torna base; con «was/were» invece «did» non serve.
 F|Be|I was / you were / she was
 F|Irregolari|went, saw, ate, bought, took
@@ -12,8 +12,8 @@ E|I saw some beautiful castles.|Ho visto castelli bellissimi.
 E|Did you take many photos?|Hai fatto molte foto?
 X|I did went to Spain.|I went to Spain.|Nell’affermativa niente «did».
 X|Did you were there?|Were you there?|Con «be» non serve «did».
-##SCENA c29a|🏖️|Come sono andate le ferie|a colleague curious about your holiday|say where you went, what you did and how it was|di’ dove sei andato, cosa hai fatto e com’è stato|un collega curioso|jack
-##SCENA c29b|🖼️|Il viaggio dei sogni|an elderly neighbour who travelled a lot|tell about a trip and ask about theirs|racconta un viaggio e chiedi dei suoi|la vicina che ha viaggiato tanto|margaret
+##SCENA c43a|🏖️|Come sono andate le ferie|a colleague curious about your holiday|say where you went, what you did and how it was|di’ dove sei andato, cosa hai fatto e com’è stato|un collega curioso|jack
+##SCENA c43b|🖼️|Il viaggio dei sogni|an elderly neighbour who travelled a lot|tell about a trip and ask about theirs|racconta un viaggio e chiedi dei suoi|la vicina che ha viaggiato tanto|margaret
 ##LEZ lez0|Dove sei stato
 s|«Dov’eri la settimana scorsa?»|Where were you last week?|Where did you be last week?|Where was you last week?|Dov’eri la settimana scorsa?|Con «you»: «were».
 c|abroad=all’estero;seaside=località di mare;countryside=campagna;island=isola;sightseeing=visite turistiche
@@ -117,7 +117,7 @@ spend|passare, spendere|We spend time together.
 postcard|cartolina|Send a postcard.
 journey|viaggio|A long journey.
 
-##CAP 30|Progetti e intenzioni|Parla di quello che hai in programma
+##CAP 44|Progetti e intenzioni|Parla di quello che hai in programma
 ##GRAM Going to e presente continuo|«Going to» dice un’intenzione già decisa (I’m going to study). Il presente continuo dice un impegno già fissato, con data o luogo (I’m meeting Anna on Friday). «Will» serve per decisioni prese sul momento e previsioni.
 F|Intenzione|I am going to learn French.
 F|Impegno fissato|We are leaving on Monday.
@@ -129,8 +129,8 @@ E|We’re having dinner with them tonight.|Stasera ceniamo con loro.
 E|The phone is ringing, I’ll answer it.|Squilla il telefono, rispondo io.
 X|I will to visit my aunt.|I am going to visit my aunt.|Dopo «will» niente «to».
 X|I go to call him tomorrow.|I am going to call him tomorrow.|Serve «am going to».
-##SCENA c30a|🗓️|Il fine settimana|a friend who wants to make plans|say what you are going to do and arrange to meet|di’ cosa hai in programma e accordatevi|un’amica che vuole organizzare|lily
-##SCENA c30b|🎯|Gli obiettivi dell’anno|a coach asking about your goals|explain two plans for next year and why|spiega due progetti per l’anno prossimo e perché|il tuo coach|david
+##SCENA c44a|🗓️|Il fine settimana|a friend who wants to make plans|say what you are going to do and arrange to meet|di’ cosa hai in programma e accordatevi|un’amica che vuole organizzare|lily
+##SCENA c44b|🎯|Gli obiettivi dell’anno|a coach asking about your goals|explain two plans for next year and why|spiega due progetti per l’anno prossimo e perché|il tuo coach|david
 ##LEZ lez0|Intenzioni
 s|«Ho intenzione di studiare»:|I am going to study.|I go to study.|I will to study.|Ho intenzione di studiare.|«Be going to».
 c|plan=progetto;goal=obiettivo;save=risparmiare;move=traslocare;give up=smettere
@@ -234,7 +234,7 @@ job|lavoro|A new job.
 course|corso|An evening course.
 idea|idea|A great idea.
 
-##CAP 31|Sport e forma fisica|Parla di allenamento e di come fai le cose
+##CAP 45|Sport e forma fisica|Parla di allenamento e di come fai le cose
 ##GRAM Avverbi di modo e frequenza|Per dire «come» si fa una cosa si usa l’avverbio, di solito aggettivo + «-ly» (slow → slowly). Irregolari: good → well, fast → fast, hard → hard. Con «play» si usano i giochi di squadra, «go» le attività in -ing, «do» le discipline.
 F|Regolari|slow → slowly, careful → carefully
 F|Irregolari|good → well, fast → fast
@@ -246,8 +246,8 @@ E|Lift the weight slowly and carefully.|Solleva il peso piano e con attenzione.
 E|I go cycling at the weekend.|Nel fine settimana vado in bici.
 X|He plays very good.|He plays very well.|Con un verbo serve l’avverbio.
 X|I do swimming.|I go swimming.|Attività in -ing: «go».
-##SCENA c31a|🏃|In palestra per la prima volta|a personal trainer at a new gym|say what sport you do, how often and what you want to achieve|di’ che sport fai, quanto spesso e cosa vuoi ottenere|il personal trainer|david
-##SCENA c31b|⚽|Dopo la partita|a teammate after a football match|comment on the match and arrange the next one|commenta la partita e organizza la prossima|un compagno di squadra|jack
+##SCENA c45a|🏃|In palestra per la prima volta|a personal trainer at a new gym|say what sport you do, how often and what you want to achieve|di’ che sport fai, quanto spesso e cosa vuoi ottenere|il personal trainer|david
+##SCENA c45b|⚽|Dopo la partita|a teammate after a football match|comment on the match and arrange the next one|commenta la partita e organizza la prossima|un compagno di squadra|jack
 ##LEZ lez0|Gli sport
 s|«Vado a correre»:|I go running.|I do running.|I play running.|Vado a correre.|«Go» + -ing.
 c|cycling=ciclismo;weights=pesi;match=partita;pitch=campo;coach=allenatore
@@ -351,7 +351,7 @@ slowly|lentamente|Walk slowly.
 well|bene|You play well.
 hard|duramente|Work hard.
 
-##CAP 32|Tecnologia e internet|Spiega problemi e dai istruzioni
+##CAP 46|Tecnologia e internet|Spiega problemi e dai istruzioni
 ##GRAM Must, have to e istruzioni|«Must» e «have to» dicono un obbligo. «Mustn’t» è un divieto, «don’t have to» vuol dire che non è necessario. Per spiegare una procedura si usano l’imperativo e le parole «first, then, after that».
 F|Obbligo|You must / have to log in.
 F|Divieto|You mustn’t share it.
@@ -363,8 +363,8 @@ E|You mustn’t open strange links.|Non devi aprire link sospetti.
 E|You don’t have to print the ticket.|Non è necessario stampare il biglietto.
 X|I must to charge my phone.|I must charge my phone.|Dopo «must» niente «to».
 X|The wifi doesn’t works.|The wifi doesn’t work.|Dopo «doesn’t» il verbo base.
-##SCENA c32a|🛠️|L’assistenza tecnica|a technical support agent|describe the problem with your connection and follow the steps|descrivi il problema di connessione e segui i passaggi|l’operatrice dell’assistenza|lily
-##SCENA c32b|📱|Aiuti un parente|an older relative who can’t use the new phone|explain step by step how to send a photo|spiega passo passo come mandare una foto|una parente alle prese col telefono|margaret
+##SCENA c46a|🛠️|L’assistenza tecnica|a technical support agent|describe the problem with your connection and follow the steps|descrivi il problema di connessione e segui i passaggi|l’operatrice dell’assistenza|lily
+##SCENA c46b|📱|Aiuti un parente|an older relative who can’t use the new phone|explain step by step how to send a photo|spiega passo passo come mandare una foto|una parente alle prese col telefono|margaret
 ##LEZ lez0|Dispositivi
 s|«Il caricabatterie»:|charger|charge|loader|Il caricabatterie.|«Charger».
 c|screen=schermo;keyboard=tastiera;charger=caricabatterie;headphones=cuffie;printer=stampante
@@ -395,7 +395,7 @@ t|Non ho ricevuto il tuo messaggio.|I didn’t get your message.|received’t do
 s|«Si sente male»:|You’re breaking up.|You’re breaking down.|You hear bad.|La linea va e viene.|«Break up».
 e|Please reply me as soon as possible.|me|Please reply as soon as possible.|Rispondi appena puoi.|«Reply» senza oggetto diretto.
 v|She deleted all the old messages.|Ha cancellato tutti i vecchi messaggi.|V|Ha cancellato tutti i vecchi messaggi.
-d|Can you hear me now?|Mi senti adesso?
+d|Can you see my screen now?|Vedi il mio schermo adesso?
 t|Ti richiamo fra cinque minuti.|I will ring you back in five minutes.|recall after of|«Ring back».|ring back=richiamare
 p|Sorry, I’ve got no signal.|Scusa, non ho campo.
 ##LEZ xa|Quando non funziona
