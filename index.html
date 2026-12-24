@@ -538,11 +538,13 @@ function prEsito(it,detto){const par=it.t==='pronpar',atteso=par?it.words[Math.m
  else{sfx('no');st.prN++;st.prMsg=detto?'Ho capito: «'+detto+'». '+(par?'Riprova.':'Mancano: '+c.mancano.join(', ')+'.'):'Non ho sentito parole chiare. Riprova.';
   if(!par&&st.prN>=2&&!st.heard){st.heard=true;st.pr={ok:false}}}
  draw()}
-function resetItem(){Object.assign(st,{txt:'',pp:0,sel:null,ord:[],oi:[],ck:false,right:false,heard:false,vf:null,m:{a:null,done:[],flash:null},shuf:null,tl:null,oo:null,pr:null,prN:0,prRec:false,prBusy:false,prMsg:'',hint:null,play:false,muto:false});}
+function resetItem(){Object.assign(st,{txt:'',pp:0,sel:null,ord:[],oi:[],ck:false,right:false,heard:false,vf:null,m:{a:null,done:[],flash:null},shuf:null,tl:null,oo:null,pr:null,prN:0,prRec:false,prBusy:false,prMsg:'',hint:null,play:false,muto:false,cz:null,wr:null});}
 const ordine=it=>st.oo||(st.oo=shuf(it.o.map((_,i)=>i)));
 function cur(){return st.L.items[st.L.i]}
 function ready(){const it=cur();
- if(it.t==='dettato')return !!(st.txt&&st.txt.trim());
+ if(it.t==='dettato'||it.t==='riscrivi')return !!(st.txt&&st.txt.trim());
+ if(it.t==='cloze')return !!(st.cz&&it.gaps.every((g,i)=>st.cz[i]!=null));
+ if(it.t==='scrivi')return !!(st.wr&&st.wr.fb&&nPar(st.txt)>=it.min);
  if(it.t==='errore')return st.sel!==null;
  if(it.t==='scelta'||it.t==='podcast')return st.sel!==null;
  if(it.t==='tessere'||it.t==='ascolta')return st.ord.length>0;
@@ -560,15 +562,34 @@ function check(){const it=cur();let r=false;
  const nm=s=>(s||'').toLowerCase().replace(/[^a-z0-9 ]/g,'').replace(/\s+/g,' ').trim();
  if(it.t==='scelta'||it.t==='podcast'||it.t==='errore')r=st.sel===it.a;
  else if(it.t==='dettato')r=nm(st.txt)===nm(it.au);
+ else if(it.t==='riscrivi')r=it.acc.some(a=>nm(a)===nm(st.txt));
+ else if(it.t==='cloze')r=it.gaps.every((g,i)=>st.cz[i]===g[0]);
+ else if(it.t==='scrivi')r=true;
  else if(it.t==='tessere'||it.t==='ascolta')r=st.ord.join(' ')===it.sol.join(' ');
  else if(it.t==='vf')r=st.vf===it.a;else if(it.t==='pron')r=!(st.pr&&!st.pr.ok);
  if(st.L.kind==='esame'){exRec(it,r);return}
  st.ck=true;st.right=r;sfx(r?(st.L.combo>=2&&(st.L.combo+1)%3===0?'combo':'ok'):'no');{const sp=it.sol&&it.t!=='ascolta'?it.sol.join(' '):it.t==='errore'?it.fix:it.t==='scelta'&&it.q.indexOf('Rispondi')===0?it.o[it.a]:it.t==='scelta'&&it.fr&&it.q.indexOf('Completa')===0?it.fr.replace('___',it.o[it.a]):'';if(sp)setTimeout(()=>say(sp),450)}if(r){st.L.combo++;st.L.max=Math.max(st.L.max,st.L.combo);st.L.xp+=2;if(st.L.kind==='rip')risolviErr(it)}else{st.L.combo=0;st.L.err++;if(it.t!=='pron'&&!['test','rip','fin','rec','esame'].includes(st.L.kind))noteErr(it)}}
+const nPar=t=>((t||'').trim().match(/\S+/g)||[]).length;
+function wrFb(f,txt){const er=(f.errors||[]).map(e=>`<li><span class="red">${escH(e.said)}</span> → <b style="color:#2f8f3a">${escH(e.correct)}</b><br><span class="mut">${escH(e.why||'')}</span></li>`).join('');
+ let tx=escH(txt||'');(f.errors||[]).forEach(e=>{if(e.said)tx=tx.split(escH(e.said)).join('<span style="color:#cc3d42;font-weight:800;text-decoration:underline">'+escH(e.said)+'</span>')});
+ return `<div class="card"><b>Il tuo testo</b><br>${tx}<hr><b>Versione corretta</b><br>${escH(f.fixed||'')}${er?`<hr><b>Errori</b><ul>${er}</ul>`:'<hr><b style="color:#2f8f3a">Nessun errore, bravo!</b>'}${(f.tips||[]).length?`<hr><b>Consigli</b><ol>${f.tips.map(t=>`<li>${escH(t)}</li>`).join('')}</ol>`:''}${(f.chk||[]).length?`<hr>${f.chk.map(c=>(c.ok?'✅ ':'⬜ ')+escH(c.t)).join('<br>')}`:''}</div>`}
+async function wrCorreggi(){const it=cur(),W=st.wr||(st.wr={});if(W.busy)return;
+ if(nPar(st.txt)<it.min){W.err='Scrivi ancora: servono almeno '+it.min+' parole.';draw();return}
+ W.busy=true;W.err='';draw();
+ const sys=`You are an English teacher correcting a text written by an Italian adult learner at CEFR level B1. Task given: "${it.task}". Return ONLY JSON: {"fixed": the corrected text, minimal changes, "errors":[{"said": exact wrong words copied from the learner's text, "correct": the right words, "why": a short explanation IN ITALIAN}] (max 8 most useful, only real errors), "tips":[up to 3 short tips IN ITALIAN], "chk":[${it.chk.map(c=>`{"t":${JSON.stringify(c)},"ok":true or false whether the text includes it}`).join(',')}]}`;
+ try{const j=await ask({systemInstruction:{parts:[{text:sys}]},contents:[{role:'user',parts:[{text:st.txt}]}],generationConfig:{responseMimeType:'application/json'}});
+  const o=JSON.parse(j.candidates[0].content.parts.map(p=>p.text||'').join(''));W.fb=o;
+  (o.errors||[]).forEach(e=>{if(e&&e.said&&e.correct)st.errs.unshift({tipo:'scrittura',frase:String(e.said),correzione:String(e.correct),spiegazione:String(e.why||''),fonte:'scrittura'})})}
+ catch(e){W.err=e.status===401?'Accesso scaduto: esci e rientra.':'Non riesco a correggere adesso: '+(e.message||'riprova')}
+ W.busy=false;draw()}
 function bodyItem(){const it=cur();let h=`<h2>${it.q}</h2>`;
  if(it.t==='dettato'){h+=`<div style="display:flex;gap:8px"><button class="snd" data-say="${it.au}">🔊 <span class="wave">ılıılıılı</span></button><button class="snd" data-slow="${it.au}">🐢</button></div><textarea id="dett" rows="3" ${st.ck?'disabled':''} placeholder="Scrivi qui in inglese…" style="width:100%;font:inherit;font-size:18px;padding:12px;border:2px solid var(--line);border-radius:16px;margin-top:6px">${st.txt||''}</textarea>`}
  else if(it.t==='errore'){h+=`<div class="card" style="font-size:20px;font-weight:700;line-height:2">${it.par.map((w,i)=>`<button class="chip ${st.ck?(i===it.a?'':''):''}" style="${st.sel===i?'border-color:var(--blue);background:#eaf2ff':''}${st.ck&&i===it.a?';background:var(--ok);border-color:var(--okb)':st.ck&&i===st.sel?';background:var(--no);border-color:var(--nob)':''}" data-sel="${i}">${w}</button>`).join('')}</div><p class="mut">Tocca la parola che non va.</p>`}
  else if(it.t==='gruppi'){const n=it.words.length,k=st.pp;h+=`<div class="flash" style="min-height:140px;cursor:default;${k>=n?'background:var(--ok)':''}"><div>${k>=n?'✓':it.words[k][0]}<small>${k>=n?'Tutte al posto giusto':(k+1)+' di '+n}</small></div></div>${k<n?`<button class="snd" data-say="${it.words[k][0]}">🔊 Ascolta</button>`:''}<div class="r2">${it.cats.map((c,i)=>`<button class="opt" style="text-align:center;margin:0" data-gr="${i}">${c}</button>`).join('')}</div>`}
- else if(it.t==='scelta'){if(!it.fr&&!it.au)h=`<h2>Scegli la risposta</h2><div class="scene"><div class="char">${figL()}</div><div class="say">${it.q}</div></div>`;h+=(it.au?`<button class="snd" data-say="${it.au}">🔊 <span class="wave">ılıılıılı</span></button>`:'')+(it.fr?`<div class="scene"><div class="char">${/^Lily:/.test(it.fr)?fig('lily'):figL()}</div><div class="say">${it.fr}</div></div>`:'')+(it.qq?`<p><b>${it.qq}</b></p>`:'')+ordine(it).map(i=>`<button class="opt ${st.ck?(i===it.a?'ok':i===st.sel?'no':''):st.sel===i?'sel':''}" data-sel="${i}">${it.o[i]}</button>`).join('')}
+ else if(it.t==='cloze'){if(!st.cz)st.cz=[];let gi=0;h+=`<div class="card" style="font-size:18px;line-height:2.1">${it.parts.map((x,i)=>{if(i%2===0)return escH(x);const k=(i-1)/2,o=st.shufG&&st.shufG[k]||(st.shufG=st.shufG||[],st.shufG[k]=shuf(it.gaps[k]));const v=st.cz[k],c=st.ck?(v===it.gaps[k][0]?'background:var(--ok);border-color:var(--okb)':'background:var(--no);border-color:var(--nob)'):'';return `<select data-cz="${k}" ${st.ck?'disabled':''} style="font:inherit;padding:3px 6px;border:2px solid var(--line);border-radius:10px;${c}"><option value=""></option>${o.map(w=>`<option ${v===w?'selected':''}>${escH(w)}</option>`).join('')}</select>`}).join('')}</div>`}
+ else if(it.t==='riscrivi'){h+=`<div class="scene"><div class="char">${figL()}</div><div class="say">${escH(it.orig)}<br><b>${escH(it.kw)}</b></div></div><p class="mut">Riscrivi la frase con la parola data, senza cambiare il senso.</p><textarea id="dett" rows="3" ${st.ck?'disabled':''} placeholder="Scrivi qui in inglese…" style="width:100%;font:inherit;font-size:18px;padding:12px;border:2px solid var(--line);border-radius:16px">${escH(st.txt||'')}</textarea>`}
+ else if(it.t==='scrivi'){const n=nPar(st.txt),ok=n>=it.min,W=st.wr||(st.wr={fb:null,busy:false,err:''});h+=`<div class="card"><b>Compito:</b> ${escH(it.task)}${it.chk.length?`<br><span class="mut">Da inserire: ${it.chk.map(escH).join(' · ')}</span>`:''}</div><textarea id="dett" rows="7" ${st.ck||W.busy?'disabled':''} placeholder="Scrivi qui in inglese…" style="width:100%;font:inherit;font-size:17px;padding:12px;border:2px solid var(--line);border-radius:16px">${escH(st.txt||'')}</textarea><div id="wcnt" style="font-weight:800;margin:4px 0;color:${ok?'#2f8f3a':'#cc3d42'}">${n} / ${it.min} parole minime</div>${W.fb?wrFb(W.fb,st.txt):W.busy?'<p class="mut">Gemini sta leggendo il tuo testo…</p>':`<button class="pill" data-wcor ${ok?'':'style="opacity:.4"'}>✏️ Fammi correggere</button>${W.err?`<p style="color:#cc3d42">${escH(W.err)}</p>`:''}`}`}
+ else if(it.t==='scelta'){if(it.pass)h=`<h2>Leggi e rispondi</h2><div class="card" style="border-left:5px solid var(--or);font-size:17px;line-height:1.5">${escH(it.pass)}</div><p><b>${escH(it.q)}</b></p>`;else if(!it.fr&&!it.au)h=`<h2>Scegli la risposta</h2><div class="scene"><div class="char">${figL()}</div><div class="say">${it.q}</div></div>`;h+=(it.au?`<button class="snd" data-say="${it.au}">🔊 <span class="wave">ılıılıılı</span></button>`:'')+(it.fr?`<div class="scene"><div class="char">${/^Lily:/.test(it.fr)?fig('lily'):figL()}</div><div class="say">${it.fr}</div></div>`:'')+(it.qq?`<p><b>${it.qq}</b></p>`:'')+ordine(it).map(i=>`<button class="opt ${st.ck?(i===it.a?'ok':i===st.sel?'no':''):st.sel===i?'sel':''}" data-sel="${i}">${it.o[i]}</button>`).join('')}
  else if(it.t==='tessere'||it.t==='ascolta'){h+=it.t==='ascolta'?`<div style="display:flex;gap:8px"><button class="snd" data-say="${it.au}">🔊 <span class="wave">ılıılıılı</span></button><button class="snd" data-slow="${it.au}" aria-label="Più lento">🐢</button></div>`:`<div class="scene"><div class="char">${figL()}</div><div class="say">${it.it}</div></div>`;
   h+=`<div class="slot">${st.ord.map((w,i)=>`<button class="chip" data-un="${i}">${w}</button>`).join('')}</div><div>${(st.tl||(st.tl=shuf(it.par))).map((w,i)=>`<button class="chip ${st.oi.includes(i)?'used':''}" data-w="${w}" data-wi="${i}">${w}</button>`).join('')}</div>`}
  else if(it.t==='coppie'){if(!st.shuf)st.shuf=shuf(it.pairs.map(p=>p[1]));
@@ -927,6 +948,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button,select');
   draw();return}
  // lezione
  if(d.sel!==undefined){if(!st.ck){sfx('tap');st.sel=+d.sel}}
+ else if(d.wcor!==undefined){wrCorreggi();return}
  else if(d.w!==undefined){if(!st.ck&&!st.oi.includes(+d.wi)){sfx('tap');st.ord.push(d.w);st.oi.push(+d.wi);if(/^[A-Za-z’' ,.?!]+$/.test(d.w))say(d.w)}}
  else if(d.un!==undefined){if(!st.ck){sfx('tap');st.ord.splice(+d.un,1);st.oi.splice(+d.un,1)}}
  else if(d.vf!==undefined){if(!st.ck){sfx('tap');st.vf=d.vf==='1'}}
@@ -970,9 +992,9 @@ document.addEventListener('click',e=>{const b=e.target.closest('button,select');
  else if(d.sc!==undefined){sfx('xp');markDone(st.scrI,30,1);st.screen=null}
  else return;
  draw()});
-document.addEventListener('input',e=>{if(e.target.id==='dett'){st.txt=e.target.value;const b=document.querySelector('[data-check]');if(b)b.classList.toggle('off',!(st.txt.trim()))}});
+document.addEventListener('input',e=>{if(e.target.id==='dett'){st.txt=e.target.value;const it=cur&&st.L?cur():null,b=document.querySelector('[data-check]');if(it&&it.t==='scrivi'){const n=nPar(st.txt),c=document.getElementById('wcnt');if(c){c.textContent=n+' / '+it.min+' parole minime';c.style.color=n>=it.min?'#2f8f3a':'#cc3d42'}if(b)b.classList.toggle('off',!(st.wr&&st.wr.fb&&n>=it.min))}else if(b)b.classList.toggle('off',!(st.txt.trim()))}});
 document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target&&(e.target.id==='pw'||e.target.id==='em'))entra();else if(e.key==='Enter'&&e.target&&e.target.id==='ctx')sendTxt()});
-document.addEventListener('change',e=>{const k=e.target.dataset&&e.target.dataset.imp;if(k==='min'){st.prof.obiettivo_minuti=+e.target.value;if(sess)manda('/rest/v1/profiles?id=eq.'+sess.user.id,'PATCH',{obiettivo_minuti:+e.target.value},{Prefer:'return=minimal'});draw();return}if(k==='cc'){setImp({cc:e.target.value==='1'});draw();return}if(e.target.dataset&&e.target.dataset.user!==undefined){st.user=e.target.value}});
+document.addEventListener('change',e=>{if(e.target.dataset&&e.target.dataset.cz!==undefined&&!st.ck){(st.cz=st.cz||[])[+e.target.dataset.cz]=e.target.value||null;const b=document.querySelector('[data-check]');if(b){const it=cur();b.classList.toggle('off',!it.gaps.every((g,i)=>st.cz[i]!=null))}return}const k=e.target.dataset&&e.target.dataset.imp;if(k==='min'){st.prof.obiettivo_minuti=+e.target.value;if(sess)manda('/rest/v1/profiles?id=eq.'+sess.user.id,'PATCH',{obiettivo_minuti:+e.target.value},{Prefer:'return=minimal'});draw();return}if(k==='cc'){setImp({cc:e.target.value==='1'});draw();return}if(e.target.dataset&&e.target.dataset.user!==undefined){st.user=e.target.value}});
 draw();
 avvia();
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});

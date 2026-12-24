@@ -12,10 +12,14 @@ const riga=r=>{const f=r.split('|');switch(f[0]){
  case 'd':return{t:'dettato',q:'Scrivi ciò che senti',au:f[1],mean:f[2]};
  case 'e':{const w=f[1].replace(/[.?!]$/,'').split(' ');return{t:'errore',q:'Tocca la parola sbagliata',par:w,a:w.indexOf(f[2]),fix:f[3],mean:f[4],why:f[5]}}
  case 'p':return{t:'pron',q:'Ripeti dopo Oscar',fr:f[1],mean:f[2]};
+ case 'r':{const tx=f[1][0]==='@'?(window.CAP_TX||{})[f[1].slice(1)]:f[1];return{t:'scelta',pass:tx||'',q:f[2],o:[f[3],f[4],f[5]],a:0,mean:f[6],why:f[7]}}
+ case 'z':{const g=[],parts=f[1].split(/\[([^\]]+)\]/);for(let i=1;i<parts.length;i+=2)g.push(parts[i].split('/'));return{t:'cloze',q:'Completa il testo',parts,gaps:g,mean:f[2],why:f[3]}}
+ case 'w':return{t:'riscrivi',q:'Riscrivi la frase',orig:f[1],kw:f[2],acc:f[3].split(';'),mean:f[4],why:f[5]}
+ case 'x':return{t:'scrivi',q:'Scrivi e fatti correggere',task:f[1],min:+f[2]||40,chk:(f[3]||'').split(';').filter(Boolean),mean:f[4]||''}
  case 'k':return{t:'podcast',q:f[1],o:[f[2],f[3],f[4]],a:0,au:f[5],mean:f[6],why:f[7]};
 }};
 window.XL=window.XL||{};window.XT=window.XT||{};window.GRAMM=window.GRAMM||{cards:{}};window.GRAU=window.GRAU||{es:[]};
-window.CAP_TEMI=window.CAP_TEMI||{};window.CAP_SCENE=window.CAP_SCENE||[];
+window.CAP_TX=window.CAP_TX||{};window.CAP_TEMI=window.CAP_TEMI||{};window.CAP_SCENE=window.CAP_SCENE||[];
 for(const testo of window.CAP_TESTI||[]){
  let U=null,n=0,sez='',G=null,scene=[];
  const chiudi=()=>{if(!U)return;
@@ -30,6 +34,7 @@ for(const testo of window.CAP_TESTI||[]){
   if(!r.trim())continue;
   if(r.startsWith('##CAP ')){chiudi();const [num,tit,tema]=r.slice(6).split('|');n=+num;U=window['U'+n]={titolo:tit,asc4:[],_p:[],_t:{}};window.CAP_TEMI[n]=tema;scene=[];sez='';continue}
   if(r.startsWith('##GRAM ')){const [t,cosa]=r.slice(7).split('|');G=window.GRAMM.cards[n]={t,cosa,forme:[],es:[],err:[]};sez='gram';continue}
+  if(r.startsWith('##TESTO ')){const i=r.indexOf('|');window.CAP_TX[r.slice(8,i)]=r.slice(i+1);continue}
   if(r.startsWith('##SCENA ')){const [id,em,nome,chi,en,it,chiIt,pers]=r.slice(8).split('|');window.CAP_SCENE.push([id,em,nome,chi,en,it,chiIt,pers]);scene.push(id);continue}
   if(r.startsWith('##LEZ ')){const [k,tit]=r.slice(6).split('|');sez=k;if(k[0]==='x'){window.XL['x'+n+k[1]]=[];window.XT[n+k[1]]=tit}else{U[k]=[];U._t[k]=tit}continue}
   if(r==='##ASC'){sez='asc4';continue}
