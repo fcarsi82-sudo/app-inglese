@@ -35,7 +35,7 @@ for(const testo of window.CAP_TESTI||[]){
   if(r.startsWith('##CAP ')){chiudi();const [num,tit,tema]=r.slice(6).split('|');n=+num;U=window['U'+n]={titolo:tit,asc4:[],_p:[],_t:{}};window.CAP_TEMI[n]=tema;scene=[];sez='';continue}
   if(r.startsWith('##GRAM ')){const [t,cosa]=r.slice(7).split('|');G=window.GRAMM.cards[n]={t,cosa,forme:[],es:[],err:[]};sez='gram';continue}
   if(r.startsWith('##TESTO ')){const i=r.indexOf('|');window.CAP_TX[r.slice(8,i)]=r.slice(i+1);continue}
-  if(r.startsWith('##SCENA ')){const [id,em,nome,chi,en,it,chiIt,pers]=r.slice(8).split('|');window.CAP_SCENE.push([id,em,nome,chi,en,it,chiIt,pers]);scene.push(id);continue}
+  if(r.startsWith('##SCENA ')){const [id,em,nome,chi,en,it,chiIt,pers,min,chk]=r.slice(8).split('|');window.CAP_SCENE.push([id,em,nome,chi,en,it,chiIt,pers,min,chk]);scene.push(id);continue}
   if(r.startsWith('##LEZ ')){const [k,tit]=r.slice(6).split('|');sez=k;if(k[0]==='x'){window.XL['x'+n+k[1]]=[];window.XT[n+k[1]]=tit}else{U[k]=[];U._t[k]=tit}continue}
   if(r==='##ASC'){sez='asc4';continue}
   if(r==='##PAROLE'){sez='par';continue}

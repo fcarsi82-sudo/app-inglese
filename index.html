@@ -197,7 +197,7 @@ select{font:inherit;padding:6px 8px;border-radius:10px;border:2px solid var(--li
 <script src="capitoli_a2d.js?v=48"></script>
 <script src="capitoli_a2e.js?v=49"></script>
 <script src="capitoli_a2f.js?v=50"></script>
-<script src="capitoli.js?v=36"></script>
+<script src="capitoli.js?v=37"></script>
 <script src="b1.js"></script>
 <script src="b1ui.js"></script>
 <script>
@@ -622,12 +622,14 @@ function conv(){const C=st.C;if(!C.sc)C.sc='hotel';const sc=scenOf(C),P=persOf(C
  if(C.step==='talk'){const f=C.fbk;
   const fbx=f?(f[0]==='ok'?`<div class="bonus" style="background:#1f6b3a"><b>✅ Perfetto, continua così!</b></div>`:`<div class="bonus" style="background:#8a4a14"><b>✏️ Quasi!</b><div>❌ Hai detto: «${escH(f[1].said)}»<br>✅ Si dice: «<b>${escH(f[1].correct)}</b>»${f[1].it?`<br>🇮🇹 ${escH(f[1].it)}`:''}${f[1].why?`<br>📘 ${escH(f[1].why)}`:''}</div></div>`):'';
   const wn=C.wnew&&f?`<div class="bonus"><b>💡 Nuova parola</b><div>${escH(C.wnew)}</div></div>`:'';
-  const goal=C.uturns>=(C.exam?4:GOALT)&&!C.busy&&!C.goalOff?`<div class="bonus"><b>⚡ BEL LAVORO! ${C.uturns} scambi</b><div class="r2" style="margin-top:8px"><button class="pill" style="background:#2f80ff;color:#fff;border-color:#2f80ff" data-cend>Concludi</button><button class="pill" style="background:#2a3345;color:#fff;border-color:#2a3345" data-cgo>Continua</button></div></div>`:'';
+  const allChk=(C.cdone||[]).length>=chkOf(C).length,need=needT(C);
+  const chkBox=chkOf(C).length?`<div class="bonus" style="background:#26324a"><b>🎯 Compito · ${C.uturns} / ${need} scambi</b><div>${chkOf(C).map((t,i)=>((C.cdone||[]).includes(i+1)?'✅ ':'⬜ ')+escH(t)).join('<br>')}</div></div>`:'';
+  const goal=C.uturns>=need&&allChk&&!C.busy&&!C.goalOff?`<div class="bonus"><b>⚡ BEL LAVORO! ${C.uturns} scambi</b><div class="r2" style="margin-top:8px"><button class="pill" style="background:#2f80ff;color:#fff;border-color:#2f80ff" data-cend>Concludi</button><button class="pill" style="background:#2a3345;color:#fff;border-color:#2a3345" data-cgo>Continua</button></div></div>`:'';
   const bravo=(C.bravo||[]).length&&f?`<div class="bonus" style="background:#1f6b3a"><b>🔁 Recuperato!</b><div>${C.bravo.map(escH).join('<br>')}</div></div>`:'';
-  return `<div class="vid n"><div class="topbar" style="padding-top:30px"><button class="x" data-x style="color:#fff">✕</button><div class="prog"><i style="width:${Math.min(100,C.uturns/(C.exam?4:GOALT)*100)}%"></i></div><b style="color:#fff">${P.n}</b></div><div class="face">${P.f}</div>
+  return `<div class="vid n"><div class="topbar" style="padding-top:30px"><button class="x" data-x style="color:#fff">✕</button><div class="prog"><i style="width:${Math.min(100,C.uturns/needT(C)*100)}%"></i></div><b style="color:#fff">${P.n}</b></div><div class="face">${P.f}</div>
  <div class="sub">${C.cur.reply?escH(C.cur.reply):'…'}${C.cc&&C.cur.it?`<br><small style="opacity:.7">${escH(C.cur.it)}</small>`:''}</div>
  ${C.heard&&C.uturns?`<div style="align-self:center;color:#cbd3e6;font-size:13px;margin:0 16px 6px;text-align:center">🗣 ${escH(C.heard)}</div>`:''}
- ${fbx}${bravo}${wn}${goal}${C.hintTxt?`<div class="bonus"><b>💡 POTRESTI DIRE</b><div>${C.hintTxt}</div></div>`:''}
+ ${fbx}${bravo}${wn}${chkBox}${goal}${C.hintTxt?`<div class="bonus"><b>💡 POTRESTI DIRE</b><div>${C.hintTxt}</div></div>`:''}
  ${C.st?`<div style="align-self:center;color:#ffd98a;font-size:13px;font-weight:700;margin:0 16px 6px;text-align:center">${escH(C.st)}</div>`:''}
  ${C.txtOpen?`<div style="display:flex;gap:6px;margin:0 14px 8px"><input id="ctx" placeholder="type in English" style="flex:1;font:inherit;padding:10px;border-radius:12px;border:0"><button class="pill" style="background:#6cb8ff;color:#08284d;border-color:#6cb8ff;flex:none" data-csend>Invia</button></div>`:''}
  <div class="mic"><button class="i" data-rep aria-label="Riascolta">↻</button><button class="m ${C.rec?'rec':''}" data-talk ${C.busy?'disabled style="opacity:.5"':''}>${C.rec?'⏹ Ti ascolto… tocca per finire':C.busy?'…':'🎙 Tocca per parlare'}</button><button class="i" data-hint aria-label="Suggerimento">💡</button><button class="i" data-ctxt aria-label="Scrivi">⌨️</button><button class="pill" data-cc style="flex:none;background:#2a3345;color:#6cb8ff;border-color:#2a3345;padding:12px 10px">CC</button></div>${C.cfm?`<div class="modal"><div><h2>Vuoi uscire?</h2><button class="btn" data-cont>Continua la chiamata</button>${C.uturns?`<button class="btn blue" data-cend>Concludi e vedi il riepilogo</button>`:''}<button class="ghost" data-exit>Esci senza salvare</button></div></div>`:''}</div>`}
@@ -802,7 +804,9 @@ const GOALT=8;
 let ac=null;
 const lsg=k=>{try{return localStorage.getItem(k)||''}catch(e){return ''}};
 const lss=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
-(window.CAP_SCENE||[]).forEach(x=>{SCEN.push(x.slice(0,7));const p=PERS[x[7]];if(p&&!p.sc.includes(x[0]))p.sc.push(x[0])});
+const SCENX={};const needT=C=>C.exam?4:((SCENX[C.sc]||{}).min||GOALT);
+const chkOf=C=>(SCENX[C.sc]||{}).chk||[];
+(window.CAP_SCENE||[]).forEach(x=>{SCEN.push(x.slice(0,7));if(x[8]||x[9])SCENX[x[0]]={min:+x[8]||0,chk:(x[9]||'').split(';').filter(Boolean)};const p=PERS[x[7]];if(p&&!p.sc.includes(x[0]))p.sc.push(x[0])});
 const scenOf=C=>SCEN.find(x=>x[0]===C.sc)||SCEN[0];
 async function gem(model,body){
  const r=await sb('/functions/v1/gemini',{method:'POST',body:{model,body}});
@@ -829,7 +833,10 @@ function ripUsata(t,heard){const h=prParole(heard),b=prParole(t.said),nuove=prPa
 function sysP(C){const s=scenOf(C),P=persOf(C),lv=st.prof.livello||'A2';
  return `You are ${P.n}, ${P.p}. In this scene you are ${P.en==='American'?s[3].replace(' English friend',' friend'):s[3]}. You talk with ${st.user||'the user'}, an Italian adult learning English at CEFR level ${lv}. Stay in character, speak natural ${P.en} English adapted to level ${lv}: short sentences, max 2 sentences per reply, always end with a question or prompt so the conversation continues. The user's goal: ${s[4]}.
 You receive the user's turn as audio (or text). Return ONLY JSON: {"heard": exact transcription of what the user said in English (keep their mistakes), "reply": your spoken reply in English, "it": Italian translation of your reply, "word": if the user used Italian words or asked how to say something (e.g. "come si dice", "how do you say"), give the English for them in the form "cerotto = plaster (UK) / band-aid (US)", several separated by "; ", otherwise an empty string, "fix": ONLY if the user made a real grammar or vocabulary mistake, an object {"said": the wrong words exactly as the user said them (only the wrong part, a few words), "correct": the same part corrected in English, "it": the Italian translation of the corrected part, "why": IN ITALIAN, 1-2 short simple sentences naming the mistake and the rule (e.g. "Con «yesterday» serve il passato (past simple). «Buy» è irregolare: il passato è «bought».")}; if there are several mistakes, focus on the most important one; otherwise an empty string. Never invent mistakes, never comment on names or accent; Italian words used because the user did not know the English word are NOT mistakes: they go in "word"}.
-The user may get stuck and mix Italian into English: understand them, never stop the scene, never lecture, reply in character in English as if they had said it in English (you may naturally use the English word in your reply).`+((C.rip||[]).length?`
+The user may get stuck and mix Italian into English: understand them, never stop the scene, never lecture, reply in character in English as if they had said it in English (you may naturally use the English word in your reply).`+(chkOf(C).length?`
+TASK CHECKLIST (the user must achieve all of these during the conversation):
+${chkOf(C).map((t,i)=>`${i+1}) ${t}`).join('\n')}
+Steer the conversation naturally so the user gets the chance to do each one, one at a time, without telling them the list. Add to the JSON a field "done": array with the numbers of the checklist items the user has achieved so far in the whole conversation (cumulative), otherwise [].`:'')+((C.rip||[]).length?`
 REVIEW: the user got these wrong in the past:
 ${C.rip.map((t,i)=>`${i+1}) correct: "${t.correct}"${t.said?` (they said: "${t.said}")`:''}`).join('\n')}
 Within the scene, and only where it sounds natural, ask questions or create small situations whose answer needs these words or structures, one at a time. Never quote them, never mention that this is a review. Add to the JSON a field "used": array with the numbers of the items above whose structure the user has just used CORRECTLY in this turn, otherwise [].`:'')}
@@ -859,7 +866,7 @@ async function turnC(part,label,isUser){
   const j=await ask(body,C);const txt=j.candidates[0].content.parts.map(p=>p.text||'').join('');let o;
   try{o=JSON.parse(txt)}catch(e){o={heard:label||'',reply:txt,it:'',fix:''}}
   C.cur={reply:o.reply||'',it:o.it||''};
-  if(isUser){const heard=o.heard||label||'';C.uturns++;C.heard=heard;
+  if(isUser){const heard=o.heard||label||'';C.uturns++;(Array.isArray(o.done)?o.done:[]).forEach(n=>{n=+n;if(n>=1&&n<=chkOf(C).length&&!(C.cdone||[]).includes(n))(C.cdone=C.cdone||[]).push(n)});C.heard=heard;
    const tn={ai:C.prevAi||'',it:C.prevIt||'',me:heard,fix:o.fix||null};C.turns.push(tn);
    C.bravo=[];(Array.isArray(o.used)?o.used:[]).forEach(n=>{const t=(C.rip||[])[n-1];if(!t||t.ok||!ripUsata(t,heard))return;t.ok=true;C.bravo.push(t.correct);C.pts+=2;
     if(t.e.tipo==='conversazione'){st.errs=st.errs.filter(x=>x!==t.e);if(sess&&t.id)manda('/rest/v1/errori?id=eq.'+t.id,'DELETE',undefined,{Prefer:'return=minimal'})}});
@@ -875,7 +882,7 @@ async function turnC(part,label,isUser){
   await speakC(C,C.cur.reply,true)}
  catch(e){C.busy=false;C.st=e.status===401?'Accesso scaduto: esci e rientra.':(e.message&&/chiave/i.test(e.message)?e.message:'Errore: '+(e.message||'riprova'));draw()}}
 function startConv(){const C=st.C;C.cc=!!imp().cc;C.bravo=[];if(!C.rip)C.rip=C.exam?[]:ripPick();C.rip.forEach(t=>t.ok=false);
- Object.assign(C,{step:'talk',hist:[],turns:[],cur:{reply:'',it:''},uturns:0,pts:0,words:[],heard:'',fbk:null,hintTxt:'',st:'',busy:false,rec:false,t0:Date.now(),sum:null,aurl:null,prevAi:'',prevIt:''});
+ Object.assign(C,{cdone:[],step:'talk',hist:[],turns:[],cur:{reply:'',it:''},uturns:0,pts:0,words:[],heard:'',fbk:null,hintTxt:'',st:'',busy:false,rec:false,t0:Date.now(),sum:null,aurl:null,prevAi:'',prevIt:''});
  try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume()}catch(e){}
  turnC({text:'(The conversation starts now. Greet me and open the scene. Put an empty string in "heard", "word" and "fix".)'},'',false)}
 async function micC(){const C=st.C;if(C.busy)return;
