@@ -160,6 +160,7 @@ select{font:inherit;padding:6px 8px;border-radius:10px;border:2px solid var(--li
  </aside>
 </div>
 <script src="audio/map.js"></script>
+<script src="audio/chap.js"></script>
 <script src="unita1.js"></script>
 <script src="unita2.js"></script>
 <script src="unita3.js"></script>
@@ -205,6 +206,21 @@ select{font:inherit;padding:6px 8px;border-radius:10px;border:2px solid var(--li
 const $=i=>document.getElementById(i);
 window.__said=window.__said||{};
 const nkey=s=>String(s||'').replace(/<[^>]*>/g,'').toLowerCase().replace(/[’]/g,"'").replace(/[^a-z0-9' ]/g,'').replace(/\s+/g,' ').trim();
+// Audio a richiesta: l'audio di un capitolo si scarica quando ci arrivi (e quello del successivo), poi resta sul telefono.
+const AUDN=i=>String(i).padStart(3,'0'),audSt={};
+let AUD_OK={};try{AUD_OK=JSON.parse(localStorage.getItem('ai_aud')||'{}')}catch(e){}
+async function audioScarica(u){u=String(u);const c=(window.AUDIO_CH||{})[u];if(!c||!window.caches||(audSt[u]&&audSt[u].run))return;
+ const urls=[...c.n.map(i=>'audio/a'+AUDN(i)+'.mp3'),...c.l.map(i=>'audio/lento/a'+AUDN(i)+'.mp3')];
+ const S=audSt[u]={tot:urls.length,done:0,run:true,err:false};
+ try{const ca=await caches.open('ai-audio'),todo=[];
+  for(const x of urls){if(await ca.match(x))S.done++;else todo.push(x)}
+  let k=0;const w=async()=>{while(k<todo.length&&!S.err){const x=todo[k++];const r=await fetch(x,{headers:{'x-pre':'1'}});if(r.status!==200)throw new Error('audio '+r.status);await ca.put(x,r);S.done++}};
+  await Promise.all([w(),w(),w(),w(),w(),w()]);
+  AUD_OK[u]=1;try{localStorage.setItem('ai_aud',JSON.stringify(AUD_OK))}catch(e){}}
+ catch(e){S.err=true}
+ S.run=false;if(st.screen==='home'&&st.tab==='perc')try{draw()}catch(e){}}
+function audioPrep(u){if(!u)return;const nx=ORDINE[ORDINE.indexOf(+u)+1];audioScarica(u).then(()=>nx&&audioScarica(nx))}
+const audTxt=u=>{const S=audSt[u];return AUD_OK[u]?'🔊 scaricato':S&&S.run?'🔊 scarico… '+Math.round(100*S.done/S.tot)+'%':(window.AUDIO_CH||{})[u]?`<button data-aud="${u}" style="all:unset;text-decoration:underline;cursor:pointer">⬇ scarica audio</button>`:''};
 const AU=new Audio();AU.preload='auto';
 const SIL='data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=';
 const SFXN=['tap','ok','no','pair','combo','fanfare','xp','chest','call','win','lose','pop'];
@@ -325,7 +341,7 @@ function tabPerc(){
  let rows=`<div class="leg">${Object.keys(TIPI).map(k=>`<span class="k-${k}"><i></i>${IC[k]} ${TIPI[k]}</span>`).join('')}</div>`;
  rows=daRecHtml()+rows;
  st.nodes.forEach((n,i)=>{const x=POS[i%POS.length],d=DECO[n.pos];
-  if(n.pos===0){const z=sezDi(n.u);if(n.u===z.caps.find(u=>window['U'+u]))rows+=`<div class="sez">SEZIONE ${z.n} · ${z.liv}<small style="display:block;font-weight:700;opacity:.85">🎯 ${z.ob}</small></div>`;rows+=`<div class="cap" id="cap${n.u}"><small>CAPITOLO ${numCap(n.u)} · ${unitOf(i).titolo}</small><b>🎯 ${temaDi(n.u)}</b><small style="margin-top:4px">${st.nodes.filter(x=>x.u===n.u).length} tappe · ${st.nodes.filter(x=>x.u===n.u&&x.s==='done').length} fatte</small></div>`+grCard(n.u)}
+  if(n.pos===0){const z=sezDi(n.u);if(n.u===z.caps.find(u=>window['U'+u]))rows+=`<div class="sez">SEZIONE ${z.n} · ${z.liv}<small style="display:block;font-weight:700;opacity:.85">🎯 ${z.ob}</small></div>`;rows+=`<div class="cap" id="cap${n.u}"><small>CAPITOLO ${numCap(n.u)} · ${unitOf(i).titolo}</small><b>🎯 ${temaDi(n.u)}</b><small style="margin-top:4px">${st.nodes.filter(x=>x.u===n.u).length} tappe · ${st.nodes.filter(x=>x.u===n.u&&x.s==='done').length} fatte${audTxt(n.u)?' · '+audTxt(n.u):''}</small></div>`+grCard(n.u)}
   const cls=n.s;
   rows+=`<div class="row">${d?`<span class="deco" style="${d[1]==='l'?'left':'right'}:${d[1]==='l'?(x<40?72:12):(x>60?72:12)}%">${fig(FIGS[(n.u*5+d[0])%FIGS.length])}</span>`:''}<button class="node ${cls} k-${n.k}" style="left:${x}%" data-node="${i}" aria-label="${TIPI[n.k]}: ${n.t}">${IC[n.k]}${n.s==='done'?'<i class="bd">✓</i>':n.s==='lock'?'<i class="bd">🔒</i>':n.s==='skip'?'<i class="bd">⏭</i>':''}${n.s==='now'?'<span class="start">INIZIA</span>':''}</button></div>`;
   if(st.pop===i){const nn=n;rows+=`<div class="pop" style="--ax:${x}%;margin-top:-6px"><h3>${nn.t}</h3><p>${{lez:'Lezione · 10 esercizi',conv:'Videochiamata a voce con un personaggio',rip:'Ripassa gli errori e le parole deboli',asc:'Ascolto: podcast, coppie, vero/falso',sfi:'Batti il tempo e guadagna fino a 60 XP',scr:'Premio del capitolo',fin:'Dimostra le tue competenze'}[nn.k]}</p>${nn.s==='done'?`<button class="pbtn" data-start="${i}">Ripassa +5 XP</button>`:`<button class="pbtn" data-start="${i}">Inizia +${nn.k==='conv'?15:20} XP</button>`}${nn.k==='conv'&&nn.s==='now'?`<button class="pbtn" style="margin-top:8px;opacity:.85" data-saltan="${i}">🔇 Non posso parlare: salta</button>`:''}</div><div style="height:130px"></div>`}
@@ -511,6 +527,7 @@ async function startIA(u){const G=(window.GRAMM&&GRAMM.cards||{})[u];if(!G||st.i
  draw()}
 function startL(kind,idx){
  const U=idx!=null?unitOf(idx):null,n=idx!=null?st.nodes[idx]:null,j=n?n.j:null;let items=null;
+ if(n&&n.u)audioPrep(n.u);
  if(U&&kind==='lez')items=U[n.x||'lez'+j];
  else if(U&&kind==='asc'&&n.m!=='l')items=U['asc'+j];
  else if(U&&kind==='asc'&&n.m==='l')items=shuf(poolOf([U]).filter(x=>['ascolta','dettato','vf'].includes(x.t))).slice(0,8);
@@ -765,7 +782,7 @@ async function avvia(){st.err='';
  st.email=(sess.user&&sess.user.email)||'';st.screen='boot';draw();
  try{await caricaTutto();st.screen=st.nuovo?'start':null;st.man=false;st.tab='home'}
  catch(e){if(!sess){st.screen='acc'}else{st.err='Non riesco a collegarmi. Controlla la rete e riprova.'}}
- draw()}
+ draw();try{const nw=st.nodes.find(x=>x.s==='now');if(nw&&nw.u)audioPrep(nw.u)}catch(e){}}
 async function entra(){const em=($('em').value||'').trim(),pw=$('pw').value||'';st.email=em;
  if(!em||!pw){st.err='Scrivi email e password.';draw();return}
  st.err='';const btn=document.querySelector('[data-login]');if(btn)btn.classList.add('off');
@@ -961,6 +978,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button,select');
  if(d.startnow!==undefined){const i=st.nodes.findIndex(n=>n.s==='now');startNode(i>=0?i:0);return}
  if(d.start!==undefined){startNode(+d.start);return}
  if(d.rec!==undefined){go();sfx('pop');startRec(d.rec);draw();return}
+ if(d.aud!==undefined){sfx('tap');audioScarica(d.aud);draw();return}
  if(d.rec2!==undefined){const u=+d.rec2,L0=st.L,w=L0&&L0.res?L0.res.filter(x=>x.t==='u'+u&&!x.r).map(x=>x.it):[];sfx('pop');if(startRec2(u,w))draw();return}
  if(d.ia!==undefined){startIA(+d.ia);return}
  if(d.recall!==undefined){const L0=st.L,r=exResult(L0),us=r.weakAll.filter(x=>x.t[0]==='u').map(x=>+x.t.slice(1));st.recW={};us.forEach(u=>st.recW[u]=L0.res.filter(x=>x.t==='u'+u&&!x.r).map(x=>x.it));st.recQ=us.slice(1);sfx('pop');if(us.length&&startRec2(us[0],st.recW[us[0]]))draw();return}
