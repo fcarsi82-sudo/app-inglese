@@ -377,7 +377,7 @@ function tabHome(){const ni=st.nodes.findIndex(n=>n.s==='now'),n=st.nodes[ni>=0?
  <h3 style="margin:8px 0">Per te oggi</h3>
  <button class="card" data-k="rip"><b>🎯 Ripasso mirato</b> <span class="es">+20 XP</span><div class="mut">${st.errs.length?st.errs.length+' errori da rivedere':'Rinforza ciò che hai già visto'}</div></button>
  ${(()=>{const sg=sugRec();return sg?`<button class="card" data-rec="${sg.id}"><b>🩹 Scheda di recupero</b> <span class="es">+20 XP</span><div class="mut">${escH(RECM[sg.id].tema)}${sg.n?' · '+sg.n+' errori da rinforzare':' · esercizi nuovi'}</div></button>`:''})()}
- ${(()=>{const k=Object.keys(EXAMS).find(k=>exOpen(k)&&!exLast(k));return k?`<button class="card" data-ex="${k}"><b>📝 ${EXAMS[k].n}</b> <span class="es">NUOVO</span><div class="mut">${EXAMS[k].q} domande · ${EXAMS[k].min} min · non obbligatorio</div></button>`:''})()}
+ ${(()=>{const k=Object.keys(EXAMS).find(k=>!EXAMS[k].mini&&exOpen(k)&&!exLast(k));return k?`<button class="card" data-ex="${k}"><b>📝 ${EXAMS[k].n}</b> <span class="es">NUOVO</span><div class="mut">${EXAMS[k].q} domande · ${EXAMS[k].min} min · non obbligatorio</div></button>`:''})()}
  <button class="card" data-k="conv"><b>🎥 Videochiamata</b> <span class="es">+15 XP</span><div class="mut">Parla a voce con Lily, Jack, Margaret o David</div></button>
  <button class="card" data-k="parole"><b>🃏 Parole da ripassare</b> <span class="es">${buildCards().length} schede</span><div class="mut">Comprese quelle che ti mancavano nelle conversazioni</div></button>
  <button class="card" data-k="test"><b>📝 Test di livello</b><div class="mut">${livOk()?'Il tuo livello: '+st.prof.livello+' · puoi rifarlo':'Il livello non è ancora verificato: ci vogliono 5 minuti'}</div></button></div></div>`;}
@@ -459,6 +459,8 @@ B1S.forEach((b,bi)=>{
   EXAMS[k]={n:'Verifica B1 · '+b.t+' · capitoli '+(g*5+1)+'-'+(g*5+5),us,after:us[4],q:15,np:[4,7,4],min:10,xp:30};(EX_AFTER[us[4]]=EX_AFTER[us[4]]||[]).push(k)}
  const k='eb'+(bi+1);EXAMS[k]={n:'Esame B1 · '+b.t,us:b.caps,after:b.caps[29],q:30,np:[8,14,8],min:25,xp:60};(EX_AFTER[b.caps[29]]=EX_AFTER[b.caps[29]]||[]).push(k)});
 EXAMS.esb1={n:'Esame B1 finale',us:B1S.flatMap(b=>b.caps),after:240,q:45,np:[12,21,12],min:40,xp:100,lv:'b1'};EX_AFTER[240].push('esb1');
+// Mini-test: 10 domande alla fine di ogni capitolo, ripescate dagli esercizi del capitolo, senza parlato.
+ORDINE.forEach(u=>{const k='mt'+u,U=window['U'+u];if(!U)return;EXAMS[k]={n:'Mini-test · '+(U.titolo||'capitolo '+u),us:[u],after:u,q:10,np:[3,4,3],min:5,xp:15,mini:true};EX_AFTER[u]=[k].concat(EX_AFTER[u]||[])});
 const visLoad=()=>{try{return new Set(JSON.parse(localStorage.getItem('ai_vis')||'[]'))}catch(e){return new Set()}};
 const visSave=s=>{try{localStorage.setItem('ai_vis',JSON.stringify([...s]))}catch(e){}};
 const visAdd=ids=>{const v=visLoad();ids.forEach(x=>v.add(x));visSave(v)};
@@ -498,7 +500,7 @@ const examPool=us=>us.flatMap(u=>{const ts=Object.keys(RECM).filter(t=>RECM[t].u
 function buildExam(k){const E=EXAMS[k],vs=visLoad(),pool=examPool(usOf(E));
  return ['asc','gram','scrit'].flatMap((p,i)=>exPick(pool.filter(it=>it._p===p),E.np[i],vs))}
 function startEx(k){const items=buildExam(k);if(items.length<8)return;go();
- st.L={kind:'esame',idx:null,items,i:0,combo:0,max:0,err:0,fin:-1,xp:0,res:[],ex:{k,t0:Date.now()}};resetItem();st.screen='lez'}
+ st.L={kind:'esame',idx:null,items,i:0,combo:0,max:0,err:0,fin:-1,xp:0,res:[],ex:{k,t0:Date.now()}};if(EXAMS[k].mini)st.L.ex.parl=-1;resetItem();st.screen='lez'}
 function exRec(it,r){const L=st.L;L.res.push({p:it._p,t:it._t,r,it});if(!r){L.err++}sfx('pop');
  if(L.i>=L.items.length-1){L.fin=0;visAdd(L.items.map(x=>x._r));sfx('fanfare')}else{L.i++;resetItem()}}
 function exResult(L){const E=EXAMS[L.ex.k],parts={};
@@ -532,7 +534,7 @@ function exScreen(){const L=st.L,E=EXAMS[L.ex.k];
  const recAll=r.weakAll.some(x=>x.t[0]==='u')&&r.total<70?`<button class="btn" data-recall>🩹 Percorso di recupero completo (${r.weakAll.filter(x=>x.t[0]==='u').length} capitoli)</button>`:'';
  return `<main style="padding-top:26px"><div class="big" style="text-align:center">${r.total>=60?'🎉':'💪'}</div><h1 style="text-align:center;margin:4px 0">${E.n}: ${r.total}%</h1>
  <p style="text-align:center;font-size:18px;font-weight:800;color:var(--or2);margin:0 0 8px">${r.lv}</p>
- <div class="card">${bars}${L.ex.parl<0?'<div class="mut">Parlato saltato: non conta nel risultato.</div>':'<div class="mut">Parlato: scambi senza correzioni, solo un’indicazione.</div>'}</div>
+ <div class="card">${bars}${E.mini?'':L.ex.parl<0?'<div class="mut">Parlato saltato: non conta nel risultato.</div>':'<div class="mut">Parlato: scambi senza correzioni, solo un’indicazione.</div>'}</div>
  ${r.weakAll.length?`<h3 style="margin:8px 0 2px">Da rafforzare (sotto il 70%)</h3>${weak}${st.iaMsg?`<p style="color:#cc3d42">${escH(st.iaMsg)}</p>`:''}<p class="mut" style="font-size:13px">«Esercizi nuovi (IA)» li crea Gemini al momento: possono contenere qualche errore, quelli dei capitoli sono controllati.</p>${recAll}`:'<div class="card or"><b>Nessun punto debole evidente. Bravo!</b></div>'}
  <p class="mut" style="margin:8px 0">Non è un certificato, ma una stima onesta. Il percorso resta aperto: se vuoi, rifai l’esame tra qualche giorno con domande diverse (soglie: da 60% superato, da 75% solido).</p>
  <div class="sp"></div><button class="btn blue" data-exfin>Fine</button></main>`}
