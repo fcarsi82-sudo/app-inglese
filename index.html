@@ -359,6 +359,7 @@ function tabPerc(){
  rows=daRecHtml()+rows;
  st.nodes.forEach((n,i)=>{const x=POS[i%POS.length],d=DECO[n.pos];
   if(n.pos===0){const z=sezDi(n.u);if(n.u===z.caps.find(u=>window['U'+u]))rows+=`<div class="sez">SEZIONE ${z.n} · ${z.liv}<small style="display:block;font-weight:700;opacity:.85">🎯 ${z.ob}</small></div>`;if(z.liv==='B1'){const bs=B1S.find(x=>x.caps.includes(n.u));if(bs&&n.u===bs.caps.find(u=>window['U'+u]))rows+=`<div class="sez" style="background:#3b5a86;margin-top:10px">SOTTOSEZIONE ${B1S.indexOf(bs)+1} di 6 · ${bs.t}<small style="display:block;font-weight:700;opacity:.85">🎯 ${bs.ob}</small></div>`}rows+=`<div class="cap" id="cap${n.u}"><small>CAPITOLO ${numCap(n.u)} · ${unitOf(i).titolo}</small><b>🎯 ${temaDi(n.u)}</b><small style="margin-top:4px">${st.nodes.filter(x=>x.u===n.u).length} tappe · ${st.nodes.filter(x=>x.u===n.u&&x.s==='done').length} fatte${audTxt(n.u)?' · '+audTxt(n.u):''}</small></div>`+grCard(n.u)}
+  if(n.pos===0&&n.s==='now'&&EXAMS['mt'+n.u])rows+=`<button class="card" data-pre="${n.u}" style="margin:4px 14px"><b>⏩ Lo so già questo capitolo?</b><div class="mut">Test d’ingresso: 10 domande. Con almeno 9 giuste salti il capitolo.</div></button>`;
   const cls=n.s;
   rows+=`<div class="row">${d?`<span class="deco" style="${d[1]==='l'?'left':'right'}:${d[1]==='l'?(x<40?72:12):(x>60?72:12)}%">${fig(FIGS[(n.u*5+d[0])%FIGS.length])}</span>`:''}<button class="node ${cls} k-${n.k}" style="left:${x}%" data-node="${i}" aria-label="${TIPI[n.k]}: ${n.t}">${IC[n.k]}${n.s==='done'?'<i class="bd">✓</i>':n.s==='lock'?'<i class="bd">🔒</i>':n.s==='skip'?'<i class="bd">⏭</i>':''}${n.s==='now'?'<span class="start">INIZIA</span>':''}</button></div>`;
   if(st.pop===i){const nn=n;rows+=`<div class="pop" style="--ax:${x}%;margin-top:-6px"><h3>${nn.t}</h3><p>${{lez:'Lezione · 10 esercizi',conv:'Videochiamata a voce con un personaggio',rip:'Ripassa gli errori e le parole deboli',asc:'Ascolto: podcast, coppie, vero/falso',sfi:'Batti il tempo e guadagna fino a 60 XP',scr:'Premio del capitolo',fin:'Dimostra le tue competenze'}[nn.k]}</p>${nn.s==='done'?`<button class="pbtn" data-start="${i}">Ripassa +5 XP</button>`:`<button class="pbtn" data-start="${i}">Inizia +${nn.k==='conv'?15:20} XP</button>`}${nn.k==='conv'&&nn.s==='now'?`<button class="pbtn" style="margin-top:8px;opacity:.85" data-saltan="${i}">🔇 Non posso parlare: salta</button>`:''}</div><div style="height:130px"></div>`}
@@ -480,6 +481,16 @@ function srsDue(){const m=srsLoad();let ch=false;
  const t=oggi();return done.filter(u=>m[u]&&m[u].d<=t).sort((a,b)=>m[a].d<m[b].d?-1:m[a].d>m[b].d?1:0)}
 function srsUpd(u,err,n){const m=srsLoad(),e=m[u]||{b:0},ok=n>0&&(n-err)/n>=.75,b=ok?Math.min((e.b||0)+1,SRS_GAP.length-1):0;m[u]={b,d:srsPlus(SRS_GAP[b])};srsSave(m)}
 function startSrs(u){if(startRec2(u,null)){st.L.srs=u;return true}return false}
+// Test d'ingresso: 10 domande del capitolo; con almeno 9 giuste il capitolo si salta.
+function startPre(u){const items=buildExam('mt'+u);if(items.length<8)return false;go();
+ st.L={kind:'esame',idx:null,items,i:0,combo:0,max:0,err:0,fin:-1,xp:0,res:[],ex:{k:'mt'+u,t0:Date.now(),parl:-1,pre:u}};resetItem();st.screen='lez';return true}
+function applyPre(u){const idx=[];st.nodes.forEach((n,i)=>{if(n.u===u&&n.s!=='done'){n.s='done';idx.push(i)}});const ora=riallinea();if(ora>=0)idx.push(ora);if(idx.length)salvaNodi(idx);try{srsAdd(u)}catch(e){}attivita(10,3)}
+function preScreen(L){const u=L.ex.pre,n=L.items.length,ok=L.res.filter(x=>x.r).length,pass=ok>=9;
+ if(pass&&!L.ex.done){L.ex.done=true;applyPre(u)}
+ return `<main style="padding-top:40px"><div class="big" style="text-align:center">${pass?'🎉':'💪'}</div><h1 style="text-align:center;margin:4px 0">${ok} su ${n}</h1>
+ <p style="text-align:center;font-size:18px;font-weight:800;color:var(--or2);margin:0 0 8px">${pass?'Capitolo saltato!':'Meglio fare il capitolo con calma'}</p>
+ <div class="card">${pass?'Conosci già questo capitolo: lo trovi segnato come fatto e tornerà nel ripasso della grammatica.':'Servivano almeno 9 risposte giuste su 10. Il capitolo resta da fare: così impari bene anche i punti che mancano.'}</div>
+ <div class="sp"></div><button class="btn blue" data-exfin>Fine</button></main>`}
 const srsCard=()=>{const d=srsDue();if(!d.length)return '';const u=d[0],U=window['U'+u]||{};return `<button class="card" data-srs="${u}"><b>🧠 Ripasso della grammatica</b> <span class="es">+15 XP</span><div class="mut">Capitolo ${numCap(u)}: ${escH(U.titolo||'')}${d.length>1?' · altri '+(d.length-1)+' da ripassare':''}</div></button>`};
 const topicOf=tipo=>{const m=/^u(\d+)\.lez([013]):/.exec(tipo||'');return m?'u'+m[1]+'abc'['013'.indexOf(m[2])]:null};
 const openTopics=()=>Object.keys(RECM).filter(k=>RECM[k].u<=Math.max(1,sbloccate().length));
@@ -542,7 +553,7 @@ function exParlDone(pct){const L=st.L;stopConv();if(L&&L.ex)L.ex.parl=pct;st.C=n
 function exParl(){const L=st.L,E=EXAMS[L.ex.k],sc=[];for(const u of usOf(E)){const U=window['U'+u];Object.values((U&&U.conv)||{}).forEach(x=>sc.push(x))}
  st.C={step:'call',t:0,i:null,exam:true,sc:sc.length?sc[Math.floor(Math.random()*sc.length)]:'hotel'};st.screen='conv'}
 function endExamConv(){const C=st.C,t=C.turns||[],n=t.length,ok=t.filter(x=>!x.fix).length;missInc('conv');exParlDone(n?Math.round(ok/n*100):-1)}
-function exScreen(){const L=st.L,E=EXAMS[L.ex.k];
+function exScreen(){const L=st.L,E=EXAMS[L.ex.k];if(L.ex.pre!==undefined)return preScreen(L);
  if(L.ex.parl===undefined)return `<main><div class="sp"></div><div class="big">🎙️</div><h1 style="text-align:center">Parte 4 · Parlato</h1><p class="mut" style="text-align:center">Quattro scambi a voce. L’app conta quanti scambi vanno senza correzioni: è solo un’indicazione. Puoi anche saltarla.</p><button class="btn blue" data-eparl>Inizia il parlato</button><button class="ghost" data-eskip>Salta il parlato</button><div class="sp"></div></main>`;
  const r=exResult(L);if(!L.ex.saved){L.ex.saved=true;saveExam(L,r)}
  const bars=Object.entries(r.parts).map(([p,v])=>`<div class="bar3"><span>${PARTL[p]}</span><div class="meter"><i style="width:${v}%"></i></div><b>${v}%</b></div>`).join('');
@@ -1022,6 +1033,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button,select');
  if(d.start!==undefined){startNode(+d.start);return}
  if(d.rec!==undefined){go();sfx('pop');startRec(d.rec);draw();return}
  if(d.aud!==undefined){sfx('tap');audioScarica(d.aud);draw();return}
+ if(d.pre!==undefined){sfx('pop');if(startPre(+d.pre))draw();return}
  if(d.srs!==undefined){sfx('pop');if(startSrs(+d.srs))draw();return}
  if(d.rec2!==undefined){const u=+d.rec2,L0=st.L,w=L0&&L0.res?L0.res.filter(x=>x.t==='u'+u&&!x.r).map(x=>x.it):[];sfx('pop');if(startRec2(u,w))draw();return}
  if(d.ia!==undefined){startIA(+d.ia);return}
