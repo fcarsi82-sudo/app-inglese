@@ -376,13 +376,14 @@ function tabHome(){const ni=st.nodes.findIndex(n=>n.s==='now'),n=st.nodes[ni>=0?
  <button class="ghost" data-tab="mis">Vedi tutte le missioni</button>
  <h3 style="margin:8px 0">Per te oggi</h3>
  <button class="card" data-k="rip"><b>🎯 Ripasso mirato</b> <span class="es">+20 XP</span><div class="mut">${st.errs.length?st.errs.length+' errori da rivedere':'Rinforza ciò che hai già visto'}</div></button>
+ ${srsCard()}
  ${(()=>{const sg=sugRec();return sg?`<button class="card" data-rec="${sg.id}"><b>🩹 Scheda di recupero</b> <span class="es">+20 XP</span><div class="mut">${escH(RECM[sg.id].tema)}${sg.n?' · '+sg.n+' errori da rinforzare':' · esercizi nuovi'}</div></button>`:''})()}
  ${(()=>{const k=Object.keys(EXAMS).find(k=>!EXAMS[k].mini&&exOpen(k)&&!exLast(k));return k?`<button class="card" data-ex="${k}"><b>📝 ${EXAMS[k].n}</b> <span class="es">NUOVO</span><div class="mut">${EXAMS[k].q} domande · ${EXAMS[k].min} min · non obbligatorio</div></button>`:''})()}
  <button class="card" data-k="conv"><b>🎥 Videochiamata</b> <span class="es">+15 XP</span><div class="mut">Parla a voce con Lily, Jack, Margaret o David</div></button>
  <button class="card" data-k="parole"><b>🃏 Parole da ripassare</b> <span class="es">${buildCards().length} schede</span><div class="mut">Comprese quelle che ti mancavano nelle conversazioni</div></button>
  <button class="card" data-k="test"><b>📝 Test di livello</b><div class="mut">${livOk()?'Il tuo livello: '+st.prof.livello+' · puoi rifarlo':'Il livello non è ancora verificato: ci vogliono 5 minuti'}</div></button></div></div>`;}
 function tabRip(){return `${hdr()}<div class="scroll"><div style="padding:0 16px 10px"><h1>Ripasso</h1><div class="card or"><h3>🎯 Ripasso mirato</h3><div class="mut" style="color:#7a5a38">${st.errs.length?st.errs.length+' errori da rivedere, mischiati ad altri esercizi':'Nessun errore da rivedere: ripassi gli esercizi delle lezioni'}</div><button class="btn or" data-k="rip">Inizia +20 XP</button></div>
- ${daRecHtml()}${recHtml()}
+ ${srsCard()}${daRecHtml()}${recHtml()}
  <h3 style="margin:6px 0">Conversazione</h3><button class="card" data-k="conv"><b>🎥 Videochiamata</b> <span class="es">NOVITÀ</span><div class="mut">Parla a voce con un personaggio</div></button>
  <h3 style="margin:6px 0">Ripasso delle competenze</h3>
  <button class="card" data-k="rip"><b>🔁 Errori</b> <span class="es">${st.errs.length}</span></button><button class="card" data-k="parole"><b>🃏 Parole</b> <span class="es">${buildCards().length}</span><div class="mut">Flashcard a intervalli, anche le «parole che ti mancavano»</div></button><button class="card" data-k="asc"><b>🎧 Ascolto</b></button></div></div>`;}
@@ -465,6 +466,21 @@ const visLoad=()=>{try{return new Set(JSON.parse(localStorage.getItem('ai_vis')|
 const visSave=s=>{try{localStorage.setItem('ai_vis',JSON.stringify([...s]))}catch(e){}};
 const visAdd=ids=>{const v=visLoad();ids.forEach(x=>v.add(x));visSave(v)};
 const visDel=ids=>{const v=visLoad();ids.forEach(x=>v.delete(x));visSave(v)};
+// Ripasso a intervalli della grammatica: ogni capitolo finito ritorna dopo 1, 3, 7, 14, 30 e 60 giorni (salvato su questo dispositivo).
+const SRS_GAP=[1,3,7,14,30,60];
+const srsKey=()=>'ai_gsr_'+(sess&&sess.user?sess.user.id:'x');
+const srsLoad=()=>{try{return JSON.parse(localStorage.getItem(srsKey())||'{}')||{}}catch(e){return {}}};
+const srsSave=m=>{try{localStorage.setItem(srsKey(),JSON.stringify(m))}catch(e){}};
+const srsPlus=g=>{const d=new Date();d.setDate(d.getDate()+g);return d.toLocaleDateString('sv')};
+function srsAdd(u){const m=srsLoad();if(!m[u]){m[u]={b:0,d:srsPlus(SRS_GAP[0])};srsSave(m)}}
+function srsDue(){const m=srsLoad();let ch=false;
+ const done=ORDINE.filter(u=>st.nodes.some(n=>n.u===u&&n.j===9&&n.s==='done'));
+ done.slice().reverse().forEach((u,k)=>{if(!m[u]){m[u]={b:0,d:srsPlus(Math.floor(k/2))};ch=true}});
+ if(ch)srsSave(m);
+ const t=oggi();return done.filter(u=>m[u]&&m[u].d<=t).sort((a,b)=>m[a].d<m[b].d?-1:m[a].d>m[b].d?1:0)}
+function srsUpd(u,err,n){const m=srsLoad(),e=m[u]||{b:0},ok=n>0&&(n-err)/n>=.75,b=ok?Math.min((e.b||0)+1,SRS_GAP.length-1):0;m[u]={b,d:srsPlus(SRS_GAP[b])};srsSave(m)}
+function startSrs(u){if(startRec2(u,null)){st.L.srs=u;return true}return false}
+const srsCard=()=>{const d=srsDue();if(!d.length)return '';const u=d[0],U=window['U'+u]||{};return `<button class="card" data-srs="${u}"><b>🧠 Ripasso della grammatica</b> <span class="es">+15 XP</span><div class="mut">Capitolo ${numCap(u)}: ${escH(U.titolo||'')}${d.length>1?' · altri '+(d.length-1)+' da ripassare':''}</div></button>`};
 const topicOf=tipo=>{const m=/^u(\d+)\.lez([013]):/.exec(tipo||'');return m?'u'+m[1]+'abc'['013'.indexOf(m[2])]:null};
 const openTopics=()=>Object.keys(RECM).filter(k=>RECM[k].u<=Math.max(1,sbloccate().length));
 const weakTopics=()=>{const c={};st.errs.forEach(e=>{const t=topicOf(e.tipo);if(t&&REC[t])c[t]=(c[t]||0)+1});return Object.entries(c).sort((a,b)=>b[1]-a[1])};
@@ -671,7 +687,7 @@ function lez(){const L=st.L,it=cur(),pt=(L.i+(st.ck?1:0))/L.items.length*100;
  return `<div class="topbar"><button class="x" data-x>✕</button><div class="prog"><i style="width:${pt}%"></i></div></div><div class="combo">${L.kind==='esame'?(PARTL[it._p]||'')+' · '+(L.i+1)+' di '+L.items.length:L.combo>=2?'COMBO ×'+L.combo+' 🔥':''}</div><main>${bodyItem()}<div class="sp"></div>${strip}</main>${btn}${st.cfm?`<div class="modal"><div><h2>Vuoi uscire?</h2><p class="mut">Se esci perdi i progressi di questa lezione.</p><button class="btn" data-cont>Continua a imparare</button><button class="ghost" data-exit>Esci</button></div></div>`:''}`;}
 function finL(){const L=st.L,f=L.fin,pc=Math.max(40,Math.round(100-L.err*100/L.items.length*.6));
  if(L.kind==='esame')return exScreen();
- const doneNode=()=>{if(L.kind==='rec'||L.kind==='rec2'||L.kind==='ia')missInc('lez');if(L.idx!=null)markDone(L.idx,L.xp+8,5);else attivita(L.xp+8,5)};
+ const doneNode=()=>{if(L.srs&&!L.srsDone){L.srsDone=true;try{srsUpd(L.srs,L.err,L.items.length)}catch(e){}}if(L.kind==='rec'||L.kind==='rec2'||L.kind==='ia')missInc('lez');if(L.idx!=null)markDone(L.idx,L.xp+8,5);else attivita(L.xp+8,5)};
  if(L.kind==='test'&&f===0){const n=L.items.length,pc=Math.round((n-L.err)/n*100),lv=pc>=55?'A2':'A1',forte=pc>=85,sug=lv==='A2'?'Unità 1: Al bar, acquisti, albergo':'Unità 1: parti con calma dal bar';if(!L.salvato){L.salvato=true;setLiv(lv)}return `<main><div class="sp"></div><div class="big">🎯</div><h1 style="text-align:center">Il tuo livello: ${lv}</h1><p class="mut" style="text-align:center">${n-L.err} risposte giuste su ${n} (${pc}%)<br>${st.daTest?`Ti propongo di partire dalla <b>Sezione ${lv}</b>`:'Il punto di partenza si cambia dalla Mappa'}${forte?'<br>Ottimo risultato: per verificare il B1 fai la Simulazione B1 (nella pagina Altro).':''}</p>${st.daTest?`<button class="btn" data-da="${lv}">Parti dalla ${lv}</button>${lv==='A1'?'':'<button class="ghost" data-da="A1">Preferisco partire dalla A1</button>'}`:'<button class="btn" data-go="home">Cominciamo</button>'}<div class="sp"></div></main>`}
  if(f===0)return `<main><div class="sp"></div><div class="big">${fig('gufo')}</div><h1 style="text-align:center">${L.err===0?'0 errori!':L.err+(L.err===1?' errore':' errori')}</h1><p class="mut" style="text-align:center">${L.kind==='rec2'||L.kind==='ia'?L.tema+'. '+(L.kind==='ia'?'Esercizi creati dall’IA: se ne trovi uno strano, fidati della grammatica del capitolo. ':'')+(L.err?'Rifalla quando vuoi.':'Nessun errore!'):L.kind==='rec'?'Scheda di recupero: '+((RECM[L.topic]||{}).tema||'')+'. '+(L.err?'Rifalla quando vuoi: gli esercizi cambiano.':'Nessun errore!'):L.kind==='fin'?(L.err<=2?'Livello superato! Servivano 8 risposte giuste su 10.':'Ci sei quasi: servono almeno 8 risposte giuste su 10. Riprova!'):L.err===0?'Dovresti donare il tuo incredibile cervello alla scienza.':'Gli errori tornano nei ripassi.'}</p><div class="r2" style="justify-content:center;margin:14px 0"><div class="card" style="text-align:center;margin:0"><b style="color:var(--or);font-size:22px">⚡ ${L.max}</b><div class="mut">combo</div></div><div class="card" style="text-align:center;margin:0"><b style="color:var(--grn);font-size:22px">${pc}%</b><div class="mut">precisione</div></div></div><div class="sp"></div><button class="btn blue" data-fin>Ricevi XP +${L.xp+8}</button></main>`;
  if(f===1)return `<main><div class="sp"></div><div class="flame">🔥</div><h1 style="text-align:center;color:var(--or)">${st.prof.giorni_di_fila} ${st.prof.giorni_di_fila===1?'giorno':'giorni'} di fila!</h1><div class="wk">${[6,5,4,3,2,1,0].map(k=>{const d=new Date();d.setDate(d.getDate()-k);const key=d.toLocaleDateString('sv'),on=(st.days[key]||0)>0||k===0;return `<div>${'DLMMGVS'[d.getDay()]}<i class="${on?'on':''}">${on?'✓':''}</i></div>`}).join('')}</div>${(()=>{const w=L.items.filter(x=>x.t==='coppie').flatMap(x=>x.pairs.map(p=>p[0]));return w.length?`<div class="card or" style="text-align:center"><b>Parole della lezione:</b> ${w.join(', ')}<div class="mut">Le ritrovi nelle flashcard</div></div>`:''})()}<div class="sp"></div><button class="btn" data-fin>Continua</button></main>`;
@@ -767,7 +783,7 @@ function parlaAgg(l){const m=new Map((imp().parlare||[]).map(p=>[p.fr,p]));l.for
 function parlaTogli(fr){const l=imp().parlare||[];if(l.some(p=>p.fr===fr))setImp({parlare:l.filter(p=>p.fr!==fr)})}
 function daRecHtml(){const tp=st.nodes.map((n,i)=>[n,i]).filter(x=>x[0].s==='skip'),fr=(imp().parlare||[]).length;if(!tp.length&&!fr)return '';
  return `<div class="card" style="margin:0 0 12px"><b>🎙 Da recuperare quando puoi parlare</b>${tp.map(([n,i])=>`<button class="ghost" style="text-align:left;padding:8px 0 0" data-rec-t="${i}">▶ ${n.t} · capitolo ${numCap(n.u)}</button>`).join('')}${fr?`<button class="ghost" style="text-align:left;padding:8px 0 0" data-k="parla">▶ Pronuncia: ${fr} ${fr===1?'frase saltata':'frasi saltate'}</button>`:''}</div>`}
-function markDone(i,xo,mo){if(i==null)return;if(st.nodes[i]&&['lez','asc','rip','fin'].includes(st.nodes[i].k))missInc('lez');const n=st.nodes[i],era=n.s==='done';n.s='done';if((imp().saltate||[]).includes(n.id))setImp({saltate:imp().saltate.filter(x=>x!==n.id)});const ora=riallinea();const ch=ora<0?[i]:[i,ora];
+function markDone(i,xo,mo){if(i==null)return;if(st.nodes[i]&&['lez','asc','rip','fin'].includes(st.nodes[i].k))missInc('lez');const n=st.nodes[i],era=n.s==='done';n.s='done';if(n.j===9&&!era){try{srsAdd(n.u)}catch(e){}}if((imp().saltate||[]).includes(n.id))setImp({saltate:imp().saltate.filter(x=>x!==n.id)});const ora=riallinea();const ch=ora<0?[i]:[i,ora];
  attivita(xo!=null?(era?Math.min(xo,5):xo):era?5:({conv:15,sfi:30,scr:30}[n.k]||20),mo!=null?mo:era?3:6);salvaNodi(ch)}
 
 // ====== rete: accesso e dati su Supabase (solo fetch, nessuna libreria) ======
@@ -1006,6 +1022,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button,select');
  if(d.start!==undefined){startNode(+d.start);return}
  if(d.rec!==undefined){go();sfx('pop');startRec(d.rec);draw();return}
  if(d.aud!==undefined){sfx('tap');audioScarica(d.aud);draw();return}
+ if(d.srs!==undefined){sfx('pop');if(startSrs(+d.srs))draw();return}
  if(d.rec2!==undefined){const u=+d.rec2,L0=st.L,w=L0&&L0.res?L0.res.filter(x=>x.t==='u'+u&&!x.r).map(x=>x.it):[];sfx('pop');if(startRec2(u,w))draw();return}
  if(d.ia!==undefined){startIA(+d.ia);return}
  if(d.recall!==undefined){const L0=st.L,r=exResult(L0),us=r.weakAll.filter(x=>x.t[0]==='u').map(x=>+x.t.slice(1));st.recW={};us.forEach(u=>st.recW[u]=L0.res.filter(x=>x.t==='u'+u&&!x.r).map(x=>x.it));st.recQ=us.slice(1);sfx('pop');if(us.length&&startRec2(us[0],st.recW[us[0]]))draw();return}
