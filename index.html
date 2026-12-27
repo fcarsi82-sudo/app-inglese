@@ -169,7 +169,7 @@ main.lez .chip{font-size:17px;padding:10px 14px}main.lez .say{font-size:17.5px}m
   <p>Le note vanno in <code>prototipo/CONTROLLO.md</code>.</p>
  </aside>
 </div>
-<script src="icone.js?v=1"></script>
+<script src="icone.js?v=2"></script>
 <script src="audio/map.js"></script>
 <script src="audio/chap.js"></script>
 <script src="unita1.js"></script>
@@ -318,6 +318,15 @@ const NODES=ORDINE.flatMap(u=>{const U=UNITS()[u-1],ui=u-1;return [0,1,'a',2,3,'
  ?U['x'+j]&&{k:'lez',t:(window.XT||{})[(ui+1)+j]||'Lezione',u:ui+1,pos,x:'x'+j,id:'x'+(ui+1)+j}
  :{k:U.nodi[j][0],t:U.nodi[j][1],u:ui+1,pos,j,id:'n'+(ui*10+j)}).filter(Boolean)});
 UNITS().forEach((U,ui)=>['lez0','lez1','lez3','asc4','xa','xb','xc','xd'].forEach(k=>(U[k]||[]).forEach((it,i)=>{it._k='u'+(ui+1)+'.'+k+':'+i})));
+// «Tocca la parola sbagliata» vale solo se basta toccare una parola (una cambiata o una di troppo).
+// Se manca una parola o va rifatto un pezzo, l'esercizio diventa «Correggi la frase» a tessere.
+function correggi(it){if(it.t!=='errore'||!it.par||!it.fix)return;
+ const n=w=>w.toLowerCase().replace(/[^a-z0-9’'-]/g,''),F=it.fix.split(/\s+/).map(w=>w.replace(/^[«“"(]+|[.,!?;:»”")]+$/g,'')).filter(Boolean),P=it.par.map(n),G=F.map(n);
+ if(G.length===P.length){const d=P.map((w,i)=>w!==G[i]?i:-1).filter(i=>i>=0);if(d.length===1&&d[0]===it.a)return}
+ else if(G.length===P.length-1&&P.filter((w,i)=>i!==it.a).join(' ')===G.join(' '))return;
+ const extra=it.par.filter(w=>!G.includes(n(w))).slice(0,3);
+ Object.assign(it,{t:'tessere',q:'Correggi la frase',it:'<small>Questa frase è sbagliata</small>'+it.par.join(' '),sol:F,par:F.concat(extra)})}
+UNITS().forEach(U=>['lez0','lez1','lez3','xa','xb','xc','xd'].forEach(k=>(U[k]||[]).forEach(correggi)));
 const unitOf=i=>UNITS()[(NODES[i>0?i:0]||NODES[0]).u-1];
 function findItem(k){const m=/^u(\d+)\.(\w+):(\d+)$/.exec(k||'');if(!m)return null;const U=UNITS()[+m[1]-1];return U&&U[m[2]]?U[m[2]][+m[3]]:null}
 const POS=[50,34,22,34,50,66,78,66,50,34];
@@ -402,10 +411,10 @@ function tabHome(){const ni=st.nodes.findIndex(n=>n.s==='now'),n=st.nodes[ni>=0?
  <h3 style="margin:8px 0">Per te oggi</h3>
  <button class="card" data-k="rip"><b>🎯 Ripasso mirato</b> <span class="es">+20 XP</span><div class="mut">${st.errs.length?st.errs.length+' errori da rivedere':'Rinforza ciò che hai già visto'}</div></button>
  ${srsCard()}
- ${(()=>{const sg=sugRec();return sg?`<button class="card" data-rec="${sg.id}"><b>🩹 Scheda di recupero</b> <span class="es">+20 XP</span><div class="mut">${escH(RECM[sg.id].tema)}${sg.n?' · '+sg.n+' errori da rinforzare':' · esercizi nuovi'}</div></button>`:''})()}
+ ${(()=>{const sg=st.nodes.some(x=>x.s==='done')?sugRec():null;return sg?`<button class="card" data-rec="${sg.id}"><b>🩹 Scheda di recupero</b> <span class="es">+20 XP</span><div class="mut">${escH(RECM[sg.id].tema)}${sg.n?' · '+sg.n+' errori da rinforzare':' · esercizi nuovi'}</div></button>`:''})()}
  ${(()=>{const k=Object.keys(EXAMS).find(k=>!EXAMS[k].mini&&exOpen(k)&&!exLast(k));return k?`<button class="card" data-ex="${k}"><b>📝 ${EXAMS[k].n}</b> <span class="es">NUOVO</span><div class="mut">${EXAMS[k].q} domande · ${EXAMS[k].min} min · non obbligatorio</div></button>`:''})()}
  <button class="card" data-k="conv"><b>🎥 Videochiamata</b> <span class="es">+15 XP</span><div class="mut">Parla a voce con Lily, Jack, Margaret o David</div></button>
- <button class="card" data-k="parole"><b>🃏 Parole da ripassare</b> <span class="es">${buildCards().length} schede</span><div class="mut">Comprese quelle che ti mancavano nelle conversazioni</div></button>
+ ${st.nodes.some(x=>x.s==='done')?`<button class="card" data-k="parole"><b>🃏 Parole da ripassare</b> <span class="es">${buildCards().length} schede</span><div class="mut">Comprese quelle che ti mancavano nelle conversazioni</div></button>`:''}
  <button class="card" data-k="test"><b>📝 Test di livello</b><div class="mut">${livOk()?'Il tuo livello: '+st.prof.livello+' · puoi rifarlo':'Il livello non è ancora verificato: ci vogliono 5 minuti'}</div></button></div></div>`;}
 function tabRip(){return `${hdr()}<div class="scroll"><div style="padding:0 16px 10px"><h1>Ripasso</h1><div class="card or"><h3>🎯 Ripasso mirato</h3><div class="mut" style="color:#7a5a38">${st.errs.length?st.errs.length+' errori da rivedere, mischiati ad altri esercizi':'Nessun errore da rivedere: ripassi gli esercizi delle lezioni'}</div><button class="btn or" data-k="rip">Inizia +20 XP</button></div>
  ${srsCard()}${daRecHtml()}${recHtml()}
@@ -424,7 +433,7 @@ function tabProg(){const P=st.prof,pv=Object.values(st.pdb),imp=pv.filter(r=>r.s
  <div class="stat"><div><b>${P.giorni_di_fila} 🔥</b>giorni di fila</div><div><b>${pv.length}</b>parole viste</div><div><b>${P.xp||0}</b>punti XP</div></div>
  <div class="card"><h3>Livello</h3><b style="font-size:22px;color:var(--or)">${livOk()?P.livello:'Da verificare'}</b> <span class="mut">${fatte} di ${st.nodes.length} tappe fatte</span><div class="meter" style="margin-top:6px"><i style="width:${Math.round(fatte/st.nodes.length*100)}%"></i></div></div>
  <div class="card"><h3>Il tuo livello</h3><div class="scale">${['A1','A2','B1'].map(l=>`<span class="${livOk()&&l===P.livello?'on':''}">${l}</span>`).join('')}</div><div class="mut">${livOk()?'Stima dal test e dagli esami: non è un certificato.':'Non ancora verificato: fai il test di livello o un esame.'}</div>
-  ${st.exams.length?st.exams.slice(0,5).map(e=>`<div style="display:flex;justify-content:space-between;margin-top:6px"><span>${escH((EXAMS[e.tipo]||{n:e.tipo}).n)} <span class="mut">${new Date(e.creato_il).toLocaleDateString('it-IT',{day:'numeric',month:'short'})}</span></span><b>${e.punteggio}% · ${escH(e.livello||'')}</b></div>`).join(''):'<div class="mut" style="margin-top:6px">Nessun esame fatto: li trovi nel percorso dopo le unità 4, 8, 12 e 16.</div>'}</div>
+  ${st.exams.length?st.exams.slice(0,5).map(e=>`<div style="display:flex;justify-content:space-between;margin-top:6px"><span>${escH((EXAMS[e.tipo]||{n:e.tipo}).n)} <span class="mut">${new Date(e.creato_il).toLocaleDateString('it-IT',{day:'numeric',month:'short'})}</span></span><b>${e.punteggio}% · ${escH(e.livello||'')}</b></div>`).join(''):'<div class="mut" style="margin-top:6px">Nessun esame fatto: nel percorso c’è una verifica ogni 5 capitoli e un esame a fine sezione.</div>'}</div>
  ${b1Card()}
  <div class="card"><h3>Minuti per settimana</h3><div class="weeks">${wk.map(v=>`<span style="height:${Math.max(4,v/mx*85)}%" title="${v} min"></span>`).join('')}</div><div class="mut" style="display:flex;justify-content:space-between"><span>3 sett. fa</span><span>questa: ${wk[3]} min</span></div></div>
  <div class="card"><h3>Parole</h3><div class="mut">${imp} ben conosciute · ${pv.length-imp} da rinforzare</div><div class="meter" style="margin-top:6px"><i style="width:${pv.length?Math.round(imp/pv.length*100):0}%"></i></div></div>
@@ -437,7 +446,7 @@ function tabAltro(){return `${hdr()}<div class="scroll"><div style="padding:0 16
  <div class="set">Minuti al giorno <select data-imp="min">${[5,10,15,20,30].map(m=>`<option value="${m}" ${+st.prof.obiettivo_minuti===m?'selected':''}>${m}</option>`).join('')}</select></div>
  <div class="set">Traduzione sotto la voce <select data-imp="cc"><option value="0" ${imp().cc?'':'selected'}>Solo se tocco CC</option><option value="1" ${imp().cc?'selected':''}>Sempre visibile</option></select></div>
  <button class="btn blue" data-k="test">📝 Rifai il test di livello</button>
- <button class="card" data-gr="0"><b>📘 Schede di grammatica</b><div class="mut">Una per unità: regola, esempi, errori tipici</div></button>
+ <button class="card" data-gr="0"><b>📘 Schede di grammatica</b><div class="mut">Regola, esempi ed errori tipici</div></button>
  ${b1Card()}
  <button class="ghost" data-logout>Esci dall'account</button></div></div>`;}
 const TABS=[['home','Home','🏠',tabHome],['perc','Percorso','🗺️',tabPerc],['rip','Ripasso','🎯',tabRip],['prog','Progressi','📊',tabProg],['altro','Altro','⚙️',tabAltro],['mis','Missioni','📦',tabMis]];

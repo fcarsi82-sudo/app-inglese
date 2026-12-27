@@ -66,7 +66,7 @@ const svg=(c,d,cls)=>'<svg class="ic ei'+(cls||'')+'" viewBox="0 0 24 24" fill="
 const BAND={gb:'<svg class="ic flag" viewBox="0 0 24 16" aria-label="Inglese"><rect width="24" height="16" rx="3" fill="#1f3c88"/><path d="M0 0l24 16M24 0L0 16" stroke="#fff" stroke-width="3"/><path d="M0 0l24 16M24 0L0 16" stroke="#d62839" stroke-width="1.2"/><path d="M12 0v16M0 8h24" stroke="#fff" stroke-width="5"/><path d="M12 0v16M0 8h24" stroke="#d62839" stroke-width="3"/></svg>',
 it:'<svg class="ic flag" viewBox="0 0 24 16" aria-label="Italiano"><rect width="24" height="16" rx="3" fill="#fff"/><path d="M0 3a3 3 0 0 1 3-3h5v16H3a3 3 0 0 1-3-3z" fill="#2f9e44"/><path d="M16 0h5a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3h-5z" fill="#e5484d"/></svg>'};
 const av=(l,c)=>'<svg class="ic av" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="'+c+'"/><text x="12" y="17" text-anchor="middle" font-size="14" font-weight="800" fill="#fff" font-family="system-ui,sans-serif">'+l+'</text></svg>';
-const RE=/(\uD83C[\uDDE6-\uDDFF]){2}|(?:\p{Extended_Pictographic}|[▶⏩⏪⏭⏸⏹⏱⬇⬜✦])(?:\uFE0F|\uD83C[\uDFFB-\uDFFF])?(?:\u200D\p{Extended_Pictographic}\uFE0F?)*/gu;
+const RE=/[\u{1F1E6}-\u{1F1FF}]{2}|(?:\p{Extended_Pictographic}|[▶⏩⏪⏭⏸⏹⏱⬇⬜✦])(?:\uFE0F|[\u{1F3FB}-\u{1F3FF}])?(?:\u200D\p{Extended_Pictographic}\uFE0F?)*/gu;
 function uno(e){
  if(e==='🇬🇧')return BAND.gb;if(e==='🇮🇹')return BAND.it;
  if(e.startsWith('🧔'))return av('F','#cc6a24');if(e.startsWith('👱'))return av('C','#8a5fd6');
