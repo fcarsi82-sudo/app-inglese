@@ -17,9 +17,9 @@ X|We need buying some bread.|We need to buy some bread.|Per le persone: «need t
 ##TESTO t127a|Welcome note. Welcome to Rose Cottage. The key to the back door hangs behind the kitchen door. Hot water is heated by electricity, so please do not leave two showers running one after the other. Sheets are provided, but you need to bring your own towels. The fireplace looks lovely but it has not been checked this year, so you are not supposed to use it. Rubbish is collected on Mondays. Before you leave, please empty the fridge and wash the dishes. Enjoy your stay.
 ##TESTO t127b|Story. We had never camped before, and it showed. It took us two hours to put up the tent, while a family of five next to us did theirs in ten minutes. On the first night it rained, and we discovered that the roof needed sealing. The father from next door came round with a large plastic sheet and a flask of soup. By the end of the week our children were playing together and we were already planning to meet again. I have rarely slept so badly or enjoyed myself so much.
 ##LEZ lez0|Il biglietto di benvenuto
-r|@t127a|Dov’è la chiave della porta sul retro?|Behind the kitchen door|Under the mat|In the fireplace|Dietro la porta della cucina.|«Behind the kitchen door».
-r|@t127a|Cosa bisogna portare da casa?|Towels|Sheets|Plates|Gli asciugamani.|«Bring your own towels».
-r|@t127a|Perché non usare il camino?|It has not been checked|There is no wood|It is too small|Non è stato controllato.|«Has not been checked this year».
+r|@t127a|Dov’è la chiave della porta sul retro?|Hidden at the back of the kitchen door|Under the mat|In the fireplace|Dietro la porta della cucina.|Nel testo c’è «Behind the kitchen door».
+r|@t127a|Cosa bisogna portare da casa?|Something to dry yourself with|Sheets|Plates|Gli asciugamani.|Nel testo c’è «Towels».
+r|@t127a|Perché non usare il camino?|Nobody has made sure that it is safe|There is no wood|It is too small|Non è stato controllato.|Nel testo c’è «It has not been checked».
 c|cottage=casetta;fireplace=camino;rubbish=spazzatura;dishes=piatti;fridge=frigorifero
 s|«Il frigorifero va pulito»:|The fridge needs cleaning.|The fridge needs to cleaning.|The fridge need clean.|Il frigorifero va pulito.|«Need» + -ing.
 a|The owners provide clean sheets, but everybody has to bring their own towels.|at on is do|I proprietari forniscono lenzuola pulite ma ognuno porta i suoi asciugamani.|«Provide» = fornire.|provide=forniscono
@@ -39,7 +39,7 @@ v|«The car needs washing» means the same as «The car needs to be washed».|«
 d|None of the chairs on the terrace was safe to sit on, so we rang the agency at once.|Nessuna sedia in terrazza era sicura, quindi chiamammo subito l’agenzia.
 p|It is wise to take photos of any damage as soon as you arrive.|È saggio fotografare gli eventuali danni appena arrivati.
 ##LEZ lez3|La prima volta in tenda
-r|@t127b|Quanto ci hanno messo a montare la tenda?|Two hours|Ten minutes|The whole night|Due ore.|«It took us two hours».
+r|@t127b|Quanto ci hanno messo a montare la tenda?|A couple of hours|Ten minutes|The whole night|Due ore.|Nel testo c’è «Two hours».
 r|@t127b|Chi li ha aiutati quando pioveva?|The father from the next tent|The owner of the campsite|Nobody|Il papà della tenda accanto.|«The father from next door».
 s|«Non avevamo mai fatto campeggio prima»:|We had never camped before.|We never had camped before.|We had never camping before.|Non avevamo mai campeggiato.|«Had never» + participio.
 z|It [took/was taking/did take] us hours [to put up/putting up/put up] the tent.|Ci abbiamo messo ore a montare la tenda.|«It takes … to».
@@ -135,8 +135,8 @@ X|How about to order dessert?|How about ordering dessert?|Dopo «how about» si 
 ##TESTO t128a|Menu. Today’s specials at The Old Mill. To start: pumpkin soup with fresh bread, or a plate of local cheese. Main courses: river trout with lemon potatoes, or a mushroom pie for our vegetarian guests. Desserts: apple cake with cream, or three flavours of ice cream. Our bread contains nuts and seeds; please tell your waiter about any allergies. A service charge is not included. Tables by the window can be reserved for groups of no more than four people.
 ##TESTO t128b|Blog. In Kyoto I learnt that pointing is perfectly acceptable if you smile. The little restaurant had no menu in any language I could read, only plastic models in the window. I took the owner outside and pointed at a bowl of noodles. She nodded, laughed and brought me something completely different. It was delicious. When I tried to leave a tip, she ran after me into the street to give the coins back. Since then I always check the local custom before I pay.
 ##LEZ lez0|Il menù del mulino
-r|@t128a|Cosa c’è per i vegetariani come secondo?|A mushroom pie|River trout|A plate of cheese|Una torta di funghi.|«A mushroom pie for our vegetarian guests».
-r|@t128a|Cosa contiene il pane?|Nuts and seeds|Lemon and potatoes|Cream and apple|Frutta a guscio e semi.|«Contains nuts and seeds».
+r|@t128a|Cosa c’è per i vegetariani come secondo?|A dish with mushrooms in pastry|River trout|A plate of cheese|Una torta di funghi.|Nel testo c’è «A mushroom pie».
+r|@t128a|Cosa contiene il pane?|Different kinds of nuts, and seeds|Lemon and potatoes|Cream and apple|Frutta a guscio e semi.|Nel testo c’è «Nuts and seeds».
 r|@t128a|Il servizio è compreso?|No, it is not included|Yes, it is included|Only for groups|No.|«A service charge is not included».
 c|starter=antipasto;trout=trota;mushroom=fungo;cream=panna;seeds=semi
 s|«Prendo la torta di funghi»:|I’ll have the mushroom pie.|I take the mushroom pie.|I’ll to have the mushroom pie.|Prendo la torta di funghi.|«I’ll have».
@@ -254,7 +254,7 @@ X|Unless you don’t sign, it is not valid.|Unless you sign, it is not valid.|«
 ##TESTO t129b|Email. Dear Customer, we have noticed two payments on your card from a shop in another country yesterday evening. For your protection, the card has been temporarily blocked. If these payments were yours, please call the number on the back of the card and we will unblock it at once. If you do not recognise them, you will not have to pay anything. We will never ask you for your PIN or your password, by phone or by email. Yours sincerely, Card Security Team
 ##LEZ lez0|Consigli sui contanti
 r|@t129a|Dove si paga di solito meno?|At a bank’s cash machine|At the airport desk|In a souvenir shop|Al bancomat di una banca.|«A machine that belongs to a bank».
-r|@t129a|Cosa fare se lo schermo propone la tua valuta?|Say no|Say yes|Change card|Rifiutare.|«Say no: the price looks familiar».
+r|@t129a|Cosa fare se lo schermo propone la tua valuta?|Refuse|Say yes|Change card|Rifiutare.|Nel testo c’è «Say no».
 r|@t129a|Perché tenere contanti a parte?|In case the wallet disappears|To get a better rate|To pay the bank|Nel caso sparisca il portafoglio.|«In case your wallet disappears».
 c|currency=valuta;rate=tasso;withdraw=prelevare;wallet=portafoglio;stolen=rubato
 s|«In aeroporto il cambio di solito è cattivo»:|The rate at the airport is usually poor.|The rate at the airport is usual poor.|The rate to the airport is usually bad of.|Il cambio in aeroporto di solito è scarso.|«Usually» avverbio.
@@ -372,7 +372,7 @@ X|I have been having a cold since a week.|I have had a cold for a week.|Con un p
 ##TESTO t130b|Story. On the third day of our walking holiday my husband began to feel dizzy. He had been complaining about the heat since breakfast, but he would not stop. Near a farm he sat down on a wall and said that the fields were going round. The farmer’s wife saw us from her window. She brought him into the shade, gave him water with a little salt and sugar, and telephoned the village doctor. An hour later he was well enough to be embarrassed.
 ##LEZ lez0|Il numero unico
 r|@t130a|Quanto costa chiamare il 112?|Nothing|A small fee|It depends on the country|È gratuito.|«Free of charge».
-r|@t130a|Cosa dire per prima cosa?|What has happened|Your address at home|Your age|Cosa è successo.|«First say what has happened».
+r|@t130a|Cosa dire per prima cosa?|Explain what the problem is|Your address at home|Your age|Cosa è successo.|Nel testo c’è «What has happened».
 r|@t130a|Quando si può riattaccare?|When they tell you to|As soon as possible|Before giving the address|Quando te lo dicono.|«Do not hang up until you are told to».
 c|emergency=emergenza;dial=comporre;landmark=punto di riferimento;breathe=respirare;hang up=riattaccare
 s|«Parla lentamente e resta calmo»:|Speak slowly and stay calm.|Speak slow and stay calmly.|Speak slowly and stay in calm.|Parla piano e resta calmo.|Avverbio; aggettivo dopo «stay».
@@ -393,8 +393,8 @@ v|With «since» we give the moment when something started.|Con «since» si ind
 d|The rash, which has been spreading since last night, does not itch very much.|Lo sfogo, che si allarga da ieri sera, non prude molto.
 p|Writing down when each symptom began will help the doctor a great deal.|Segnare quando è iniziato ogni sintomo aiuterà molto il medico.
 ##LEZ lez3|Un malore in cammino
-r|@t130b|Di che cosa si lamentava dalla colazione?|The heat|His shoes|The food|Del caldo.|«Complaining about the heat».
-r|@t130b|Chi lo ha soccorso?|The farmer’s wife|A passing driver|The village priest|La moglie del contadino.|«The farmer’s wife saw us».
+r|@t130b|Di che cosa si lamentava dalla colazione?|How hot it was|His shoes|The food|Del caldo.|Nel testo c’è «The heat».
+r|@t130b|Chi lo ha soccorso?|The woman married to the farmer|A passing driver|The village priest|La moglie del contadino.|Nel testo c’è «The farmer’s wife».
 s|«Si era lamentato del caldo tutta la mattina»:|He had been complaining about the heat all morning.|He had been complain about the heat all morning.|He was been complaining of about heat all morning.|Si lamentava del caldo da stamattina.|Past perfect continuous.
 z|She gave him water with salt and [telephoned/telephone/has telephoned] the doctor, [who/which/what] came soon.|Gli diede acqua e sale e chiamò il dottore, che arrivò presto.|Past simple; «who».
 w|He was not too ill to feel ashamed.|ENOUGH|He was well enough to feel ashamed|Stava abbastanza bene da vergognarsi.|Aggettivo + «enough to».

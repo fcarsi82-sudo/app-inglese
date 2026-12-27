@@ -17,9 +17,9 @@ X|You mustn’t to smoke in the warehouse.|You mustn’t smoke in the warehouse.
 ##TESTO t86a|Safety rules in the warehouse. All workers must wear a helmet and safety shoes in order to protect their heads and feet. Do not run, because the floor can be wet and you could slip. Be careful not to stand under heavy boxes. Keep the emergency exits free so that everybody can leave quickly in case of fire. If you see a problem, tell your supervisor at once. Remember: it is dangerous to lift heavy things alone, so ask a colleague to help you.
 ##TESTO t86b|Accident report. On Tuesday morning, a worker cut his hand while he was cleaning a machine. He had not switched it off first. A colleague called the first-aid team, and they cleaned the wound and put a bandage on it. The worker went to hospital as a precaution, but he came back to work the next day. To avoid similar accidents, the company has decided to give every worker a short safety course.
 ##LEZ lez0|Regole in magazzino
-r|@t86a|Cosa devono portare tutti i lavoratori?|A helmet and safety shoes|A uniform|Gloves only|Un casco e scarpe antinfortunistiche.|«Must wear a helmet and safety shoes».
-r|@t86a|Perché le uscite di emergenza devono restare libere?|So that everybody can leave quickly|So that boxes are safe|So that the floor is dry|Perché tutti possano uscire in fretta.|«So that everybody can leave quickly».
-r|@t86a|Cosa si fa per sollevare cose pesanti?|Ask a colleague to help|Lift them alone|Run|Si chiede aiuto a un collega.|«Ask a colleague to help you».
+r|@t86a|Cosa devono portare tutti i lavoratori?|Protection for the head and feet|A uniform|Gloves only|Un casco e scarpe antinfortunistiche.|Nel testo c’è «A helmet and safety shoes».
+r|@t86a|Perché le uscite di emergenza devono restare libere?|To let people get out fast in an emergency|So that boxes are safe|So that the floor is dry|Perché tutti possano uscire in fretta.|Nel testo c’è «So that everybody can leave quickly».
+r|@t86a|Cosa si fa per sollevare cose pesanti?|You get another person to lift with you|Lift them alone|Run|Si chiede aiuto a un collega.|Nel testo c’è «Ask a colleague to help».
 c|helmet=casco;floor=pavimento;slip=scivolare;exit=uscita;supervisor=capo reparto
 s|«Uso la scala per arrivare al soffitto»:|I use a ladder to reach the ceiling.|I use a ladder for reach the ceiling.|I use a ladder for to reach the ceiling.|Uso la scala per arrivare al soffitto.|«To + verbo».
 a|Do not run, because the floor can be wet and you could slip.|are at on is|Non correre, perché il pavimento può essere bagnato e potresti scivolare.|«You could slip».|slip=scivolare
@@ -39,7 +39,7 @@ v|«So that» introduces the reason or the purpose of an action.|«So that» int
 d|In order to be safe, you must read the instructions before you use the machine.|Per essere al sicuro devi leggere le istruzioni prima di usare la macchina.
 p|We keep the first-aid box near the entrance so that everybody can find it quickly.|Teniamo la cassetta del pronto soccorso vicino all’ingresso in modo che tutti la trovino in fretta.
 ##LEZ lez3|Un rapporto sull’incidente
-r|@t86b|Cosa è successo martedì mattina?|A worker cut his hand|A machine broke|A fire started|Un operaio si è tagliato la mano.|«Cut his hand».
+r|@t86b|Cosa è successo martedì mattina?|An employee injured himself while using something sharp|A machine broke|A fire started|Un operaio si è tagliato la mano.|Nel testo c’è «A worker cut his hand».
 r|@t86b|Perché si è tagliato?|He had not switched the machine off|He was running|He had no gloves|Non aveva spento la macchina.|«He had not switched it off first».
 s|«Sono andato in ospedale per precauzione»:|I went to hospital as a precaution.|I went to hospital for precaution.|I went at hospital as a precaution.|Sono andato in ospedale per precauzione.|«As a precaution».
 z|The company has decided [to/for/of] give every worker a safety course, [in order/for order/by order] to avoid similar accidents.|L’azienda ha deciso di dare a ogni lavoratore un corso di sicurezza, per evitare incidenti simili.|«Decide to»; «in order to».
@@ -135,9 +135,9 @@ X|The shop closed early due to it was late.|The shop closed early because it was
 ##TESTO t87a|Report on March sales. Sales fell by ten per cent in March. This was mainly due to the bad weather: because of the snow, fewer customers came to the shop in the first two weeks. In addition, one of our two assistants was ill for ten days, so we had to close earlier. As a result, we sold about 3,000 euros less than in February. However, the last week was much better, and therefore we expect April to be a good month. I suggest that we put an advert in the local paper.
 ##TESTO t87b|Internal note. The website project is two weeks late. The main reason is that the supplier delivered the software later than promised. Because of this, the testing could not start on time. In addition, two programmers were absent because of illness. We have asked the supplier for a discount, and we have hired a temporary worker. Therefore, we expect to finish by the end of the month.
 ##LEZ lez0|Le vendite di marzo
-r|@t87a|Di quanto sono scese le vendite in marzo?|Ten per cent|Twenty per cent|Three per cent|Del dieci per cento.|«Fell by ten per cent».
-r|@t87a|Perché sono venuti meno clienti nelle prime due settimane?|Because of the snow|Because of the strike|Because of the holiday|A causa della neve.|«Because of the snow».
-r|@t87a|Cosa propone l’autore?|An advert in the local paper|A new shop|A lower price|Un annuncio sul giornale locale.|«Put an advert in the local paper».
+r|@t87a|Di quanto sono scese le vendite in marzo?|By a tenth|Twenty per cent|Three per cent|Del dieci per cento.|Nel testo c’è «Ten per cent».
+r|@t87a|Perché sono venuti meno clienti nelle prime due settimane?|The bad winter weather kept them at home|Because of the strike|Because of the holiday|A causa della neve.|Nel testo c’è «Because of the snow».
+r|@t87a|Cosa propone l’autore?|Publishing an advertisement in a newspaper from the area|A new shop|A lower price|Un annuncio sul giornale locale.|Nel testo c’è «An advert in the local paper».
 c|sales=vendite;fall=calare;customer=cliente;expect=aspettarsi;advert=annuncio
 s|«Siamo rimasti a casa a causa della pioggia»:|We stayed at home because of the rain.|We stayed at home because the rain.|We stayed at home because of it rained.|Siamo rimasti a casa a causa della pioggia.|«Because of» + nome.
 a|Sales were down ten per cent, mainly due to the bad weather during the first two weeks.|are at on is|Le vendite sono calate del dieci per cento, soprattutto a causa del maltempo delle prime due settimane.|«Due to».|mainly=soprattutto
@@ -157,8 +157,8 @@ v|«Therefore» means «for that reason» and it is more formal than «so».|«T
 d|The company had financial problems, and therefore it decided not to hire anybody this year.|L’azienda aveva problemi finanziari e perciò ha deciso di non assumere nessuno quest’anno.
 p|Because of the strike, many trains were cancelled, so thousands of people could not get to work.|A causa dello sciopero molti treni sono stati cancellati, perciò migliaia di persone non hanno potuto andare al lavoro.
 ##LEZ lez3|Una nota interna
-r|@t87b|Di quanto è in ritardo il progetto?|Two weeks|Two days|Two months|Di due settimane.|«Two weeks late».
-r|@t87b|Qual è il motivo principale?|The supplier delivered the software late|The client changed his mind|The office was closed|Il fornitore ha consegnato il software in ritardo.|«The supplier delivered the software later than promised».
+r|@t87b|Di quanto è in ritardo il progetto?|A fortnight|Two days|Two months|Di due settimane.|Nel testo c’è «Two weeks».
+r|@t87b|Qual è il motivo principale?|A program the team needed did not arrive on time|The client changed his mind|The office was closed|Il fornitore ha consegnato il software in ritardo.|Nel testo c’è «The supplier delivered the software late».
 s|«Per questo, i test non sono iniziati in tempo»:|Because of this, the testing could not start on time.|Because this, the testing could not start on time.|Because of that the testing couldn’t to start on time.|Per questo i test non sono potuti cominciare in tempo.|«Because of this».
 z|Two programmers were absent [because of/because/due] illness, [so/because/due to] we hired a temporary worker.|Due programmatori erano assenti a causa di una malattia, perciò abbiamo assunto un lavoratore temporaneo.|«Because of» + nome; «so».
 w|The supplier was late, so the testing could not begin.|RESULT|The supplier was late. As a result, the testing could not begin|Il fornitore era in ritardo; di conseguenza i test non potevano cominciare.|«As a result».
@@ -254,8 +254,8 @@ X|Do you know what time does the shop close?|Do you know what time the shop clos
 ##TESTO t88b|Email to the office manager. Dear Ms Green, I am writing to ask a few questions about the new office. Could you tell me when the move will take place? I would also like to know whether each employee will have their own desk. I wonder if it is possible to bring my own chair. Finally, could you let me know how I can get a parking space? I look forward to your reply.
 ##LEZ lez0|Informazioni per i visitatori
 r|@t88a|Cosa vuole sapere la reception?|Who you are visiting and the time of the appointment|Your age|Your address|Chi si va a trovare e l’ora dell’appuntamento.|«Who you are visiting and what time your appointment is».
-r|@t88a|Dove sono i bagni?|On the first floor|In the hall|Outside|Al primo piano.|«On the first floor».
-r|@t88a|Cosa non si sa oggi?|Whether the lift is working|Where the car is|Who the manager is|Se l’ascensore funziona.|«I don’t know whether the lift is working today».
+r|@t88a|Dove sono i bagni?|One floor above the ground|In the hall|Outside|Al primo piano.|Nel testo c’è «On the first floor».
+r|@t88a|Cosa non si sa oggi?|If people will be able to use the lift|Where the car is|Who the manager is|Se l’ascensore funziona.|Nel testo c’è «Whether the lift is working».
 c|visit=fare visita;appointment=appuntamento;hall=atrio;permit=permesso;reception=reception
 s|«Può dirmi dove si trova l’ufficio?»|Could you tell me where the office is?|Could you tell me where is the office?|Could you tell me where does the office is?|Può dirmi dove si trova l’ufficio?|Ordine: soggetto + verbo.
 a|I would like to know who you are visiting and what time your appointment is.|are at on is|Vorrei sapere chi sta andando a trovare e a che ora è il suo appuntamento.|«I would like to know».|appointment=appuntamento
@@ -275,7 +275,7 @@ v|In an indirect question we use «if» or «whether» for yes/no questions.|In 
 d|Could you let me know when the next flight to Paris leaves, please?|Potrebbe farmi sapere quando parte il prossimo volo per Parigi, per favore?
 p|Do you remember where you put the keys of the storeroom last night?|Si ricorda dove ha messo ieri sera le chiavi del magazzino?
 ##LEZ lez3|Una mail al responsabile
-r|@t88b|Cosa vuole sapere l’autore del trasloco?|When the move will take place|The price|The colour|Quando avverrà il trasloco.|«When the move will take place».
+r|@t88b|Cosa vuole sapere l’autore del trasloco?|The date of the office move|The price|The colour|Quando avverrà il trasloco.|Nel testo c’è «When the move will take place».
 r|@t88b|Cosa chiede della sedia?|If he can bring his own chair|If the chair is red|Who bought it|Se può portare la sua sedia.|«If it is possible to bring my own chair».
 s|«Mi chiedo se ognuno avrà una scrivania»:|I wonder whether everybody will have a desk.|I wonder whether will everybody have a desk.|I wonder whether does everybody have a desk.|Mi chiedo se ognuno avrà una scrivania.|Ordine diretto.
 z|Could you tell me [when/when will/when is] the move will take place, and whether I [can/do/am] park nearby?|Può dirmi quando avverrà il trasloco e se posso parcheggiare lì vicino?|«When the move will take place».
@@ -372,8 +372,8 @@ X|We ran out paper.|We ran out of paper.|«Run out of» vuole «of».
 ##TESTO t89b|Email from a client. Dear Sir or Madam, I ordered two printers three weeks ago, but they have not arrived yet. I phoned your office twice, but nobody called me back. I would like you to look into the matter and find out where the parcel is. If the problem is not solved by Friday, I will have to cancel the order and ask for my money back. I hope you can sort it out soon.
 ##LEZ lez0|Novità in ufficio
 r|@t89a|Perché è stata annullata la riunione di venerdì?|The director was ill|It rained|There was no room|Il direttore era malato.|«Called off… because he was ill».
-r|@t89a|Quando è stata rimandata?|Until next Tuesday|Until Monday|For ever|A martedì prossimo.|«Put it off until next Tuesday».
-r|@t89a|Cosa è finito mercoledì?|Paper|Coffee|Time|La carta.|«We ran out of paper».
+r|@t89a|Quando è stata rimandata?|It will now happen early next week|Until Monday|For ever|A martedì prossimo.|Nel testo c’è «Until next Tuesday».
+r|@t89a|Cosa è finito mercoledì?|There was nothing left to print on|Coffee|Time|La carta.|Nel testo c’è «Paper».
 c|call off=annullare;put off=rimandare;set up=organizzare;run out of=finire;hand in=consegnare
 s|«Dobbiamo rimandare l’incontro»:|We must put off the meeting.|We must put the meeting of.|We must put out the meeting.|Dobbiamo rimandare l’incontro.|«Put off».
 a|A new colleague has taken over my old project, and I am setting up a new team.|are at on is|Un nuovo collega ha preso in carico il mio vecchio progetto e io sto organizzando una nuova squadra.|«Take over»; «set up».|colleague=collega
@@ -393,8 +393,8 @@ v|«Turn down» means «refuse» an offer, a job or a request.|«Turn down» sig
 d|We have to find out who is responsible for the delay before we call the client.|Dobbiamo scoprire chi è responsabile del ritardo prima di chiamare il cliente.
 p|Can you look into this problem for me and let me know what you find out?|Puoi esaminare questo problema per me e farmi sapere cosa scopri?
 ##LEZ lez3|Un reclamo
-r|@t89b|Cosa ha ordinato il cliente?|Two printers|Two phones|Ten chairs|Due stampanti.|«I ordered two printers».
-r|@t89b|Cosa chiede?|To look into the matter|To lower the price|To change the colour|Di esaminare la questione.|«Look into the matter».
+r|@t89b|Cosa ha ordinato il cliente?|A couple of machines for printing|Two phones|Ten chairs|Due stampanti.|Nel testo c’è «Two printers».
+r|@t89b|Cosa chiede?|That someone investigates the problem|To lower the price|To change the colour|Di esaminare la questione.|Nel testo c’è «To look into the matter».
 s|«Se il problema non si risolve, annullerò l’ordine»:|If the problem is not solved, I will cancel the order.|If the problem will not be solved, I cancel the order.|If the problem not solved, I will cancelling the order.|Se il problema non si risolve annullerò l’ordine.|Dopo «if» il presente.
 z|I hope you can [sort/set/put] it out soon, [or/but/so] I will ask for my money back.|Spero che possiate risolverlo presto, altrimenti chiederò indietro i soldi.|«Sort out».
 w|I would like you to find the reason for the delay.|OUT|I would like you to find out the reason for the delay|Vorrei che scopriste il motivo del ritardo.|«Find out».

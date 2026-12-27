@@ -18,8 +18,8 @@ X|I was robbed my bag.|I had my bag stolen.|Si «ruba» un oggetto, si «rapina�
 ##TESTO t131b|Message. Dear Nina, you will not believe what happened. I left my camera on the night train to Vienna! I only realised when I was unpacking at the hostel, and I felt sick. All our photos from the lake were on it. I rang the railway company, expecting nothing. Two days later a woman called to say that a cleaner had handed it in. I had to show my ticket and describe the scratch on the side. I have never been so happy to see a scratch.
 ##LEZ lez0|La borsa sparita
 r|@t131a|Dov’era la borsa?|Between her feet under a table|On a chair inside|In a bus shelter|Tra i piedi, sotto il tavolo.|«Between her feet».
-r|@t131a|Chi ha visto un sospetto?|A waiter|A police officer|The owner|Un cameriere.|«A waiter noticed a young man».
-r|@t131a|Cosa mancava quando fu ritrovata?|The tablet|The notebook|The glasses|Il tablet.|«Without the tablet».
+r|@t131a|Chi ha visto un sospetto?|A person who serves in the restaurant|A police officer|The owner|Un cameriere.|Nel testo c’è «A waiter».
+r|@t131a|Cosa mancava quando fu ritrovata?|One electronic device with a screen|The notebook|The glasses|Il tablet.|Nel testo c’è «The tablet».
 c|canvas=tela;shelter=pensilina;notice=notare;contain=contenere;square=piazza
 s|«La borsa è stata ritrovata il mattino dopo»:|The bag was found the next morning.|The bag was find the next morning.|The bag has found the next morning.|La borsa fu ritrovata il mattino dopo.|Passivo al passato.
 a|She had put it on the ground while she was trying to decide what to eat.|at on is do|L’aveva messa a terra mentre cercava di decidere cosa mangiare.|«Had put» prima di un altro passato.|ground=terra
@@ -40,7 +40,7 @@ d|The only thing they left behind was an old map with our hotel marked on it.|L�
 p|Write down the serial number of your camera before you set off.|Segna il numero di serie della macchina fotografica prima di partire.
 ##LEZ lez3|La macchina in treno
 r|@t131b|Quando si è accorto di averla persa?|While unpacking at the hostel|On the train|Two days later|Mentre disfaceva lo zaino.|«When I was unpacking».
-r|@t131b|Chi ha consegnato la macchina?|A cleaner|A passenger|The driver|Un addetto alle pulizie.|«A cleaner had handed it in».
+r|@t131b|Chi ha consegnato la macchina?|A person whose job is cleaning|A passenger|The driver|Un addetto alle pulizie.|Nel testo c’è «A cleaner».
 s|«Ho dovuto mostrare il biglietto»:|I had to show my ticket.|I must to show my ticket yesterday.|I had show my ticket.|Ho dovuto mostrare il biglietto.|«Had to» al passato.
 z|I [had never/have never been/never was] so happy [to see/seeing of/for see] a scratch.|Non ero mai stato così felice di vedere un graffio.|«Had never»; «happy to».
 w|I did not expect them to find anything.|EXPECTING|I rang them expecting nothing|Li chiamai senza aspettarmi nulla.|-ing per lo stato d’animo.
@@ -136,8 +136,8 @@ X|I don’t must pay duty.|I don’t have to pay duty.|«Must» non si combina c
 ##TESTO t132b|Story. My grandmother never travels without food. Last spring she flew to see my brother with a whole salami wrapped in a jumper. At the border a young officer asked politely whether she had anything to declare. She said no, only a present. The dog disagreed. The salami was taken away, and my grandmother gave the officer a long lecture about waste. He listened patiently, nodding. In the end he wrote down the name of the village where it was made.
 ##LEZ lez0|L’avviso in dogana
 r|@t132a|Quanto contante va dichiarato?|More than ten thousand euros|Any amount|More than one thousand euros|Oltre diecimila euro.|«Above ten thousand euros».
-r|@t132a|Si possono portare formaggi in regalo?|No|Yes, a little|Only if declared|No.|«May not be brought in, even as presents».
-r|@t132a|Cosa fare se hai un dubbio?|Use the red channel and ask|Walk through quickly|Hide the goods|Canale rosso e chiedi.|«If in doubt».
+r|@t132a|Si possono portare formaggi in regalo?|It is not allowed|Yes, a little|Only if declared|No.|Nel testo c’è «No».
+r|@t132a|Cosa fare se hai un dubbio?|Take the exit for goods to declare and check|Walk through quickly|Hide the goods|Canale rosso e chiedi.|Nel testo c’è «Use the red channel and ask».
 c|cash=contanti;duty=dazio;goods=merci;channel=corsia;quantity=quantità
 s|«Deve dichiarare il denaro»:|You must declare the money.|You must to declare the money.|You must declaring the money.|Deve dichiarare il denaro.|«Must» + base.
 a|You are allowed to bring some medicine as long as it is for your own use.|at on is do|Puoi portare un po’ di medicine purché siano per uso personale.|«As long as».|use=uso
@@ -157,7 +157,7 @@ v|«Mustn’t» means that something is forbidden.|«Mustn’t» significa che �
 d|We needn’t have queued for so long, since there was an automatic gate next door.|Non serviva fare tanta coda, c’era un varco automatico accanto.
 p|Make sure that your document will still be valid for some months after you return.|Assicurati che il documento valga ancora qualche mese dopo il ritorno.
 ##LEZ lez3|Il salame della nonna
-r|@t132b|Dove aveva nascosto il salame?|Wrapped in a jumper|In her shoe|In the dog’s basket|Avvolto in un maglione.|«Wrapped in a jumper».
+r|@t132b|Dove aveva nascosto il salame?|Inside a piece of warm clothing|In her shoe|In the dog’s basket|Avvolto in un maglione.|Nel testo c’è «Wrapped in a jumper».
 r|@t132b|Chi ha scoperto il salame?|A dog|The brother|The pilot|Un cane.|«The dog disagreed».
 s|«Ha chiesto se avesse qualcosa da dichiarare»:|He asked whether she had anything to declare.|He asked did she have anything to declare.|He asked whether had she something to declaring.|Chiese se avesse qualcosa da dichiarare.|Ordine affermativo.
 z|The salami [was taken/took/was take] away and she [gave/give/was given] him a lecture.|Il salame fu sequestrato e lei gli fece la predica.|Passivo; «give a lecture».
@@ -253,8 +253,8 @@ X|They must have go home.|They must have gone home.|Dopo «must have» il partic
 ##TESTO t133a|Diary. Our new neighbours in the guest house are a mystery. They go out at five every morning, so they can’t be ordinary tourists. He carries a long, heavy bag; she always has mud on her boots. My husband says they must be treasure hunters. I think they might be photographers, waiting for the birds on the marsh. Yesterday I heard them whispering about a nest. They could be either. Tonight at dinner I am going to ask them, although that will spoil the fun.
 ##TESTO t133b|Puzzle. A man arrives at a mountain hut at midnight. His shoes are perfectly dry, yet it has been raining since noon. He carries no rucksack and asks what day it is. He can’t have walked up the path, or his shoes would be soaked. He might have been sheltering nearby. He must have left in a hurry, because he has nothing with him. The warden’s answer is the simplest: the man lives in the little house behind the hut and has had a very long nap.
 ##LEZ lez0|I vicini misteriosi
-r|@t133a|Perché non possono essere turisti comuni?|They go out at five every morning|They speak no English|They have no bags|Escono alle cinque ogni mattina.|«So they can’t be ordinary tourists».
-r|@t133a|Cosa pensa il marito?|They must be treasure hunters|They are police officers|They are on honeymoon|Che siano cercatori di tesori.|«Treasure hunters».
+r|@t133a|Perché non possono essere turisti comuni?|Because they leave very early each day|They speak no English|They have no bags|Escono alle cinque ogni mattina.|Nel testo c’è «They go out at five every morning».
+r|@t133a|Cosa pensa il marito?|They are probably looking for something valuable and hidden|They are police officers|They are on honeymoon|Che siano cercatori di tesori.|Nel testo c’è «They must be treasure hunters».
 r|@t133a|Cosa li ha sentiti dire?|Something about a nest|A secret map|A phone number|Qualcosa su un nido.|«Whispering about a nest».
 c|mud=fango;marsh=palude;nest=nido;whisper=sussurrare;treasure=tesoro
 s|«Potrebbero essere fotografi»:|They might be photographers.|They might to be photographers.|They might being photographers.|Potrebbero essere fotografi.|«Might» + base.
@@ -372,8 +372,8 @@ X|Do you know what time does it close?|Do you know what time it closes?|Niente �
 ##TESTO t134b|Article. Why do polite questions work so well abroad? When you stop somebody and shout «Where station?», they may point and walk on. When you say «Excuse me, I wonder if you know where the station is», they stop. The words themselves give no more information. What they give is time: time for the listener to turn towards you, to notice your map and to decide that you are worth helping. Nobody has ever been sent the wrong way for being too polite.
 ##LEZ lez0|I bagagli in città
 r|@t134a|Dove si possono lasciare le valigie?|In lockers at the station|At the town hall|In the museum|Negli armadietti in stazione.|«There are lockers at the station».
-r|@t134a|Quanto costano più o meno?|About six euros a day|Two euros an hour|They are free|Circa sei euro al giorno.|«About six euros a day».
-r|@t134a|Quale alternativa suggeriscono?|The café opposite|A taxi driver|The police station|Il bar di fronte.|«The café opposite».
+r|@t134a|Quanto costano più o meno?|Around six euros for each day|Two euros an hour|They are free|Circa sei euro al giorno.|Nel testo c’è «About six euros a day».
+r|@t134a|Quale alternativa suggeriscono?|A place across the road that serves coffee|A taxi driver|The police station|Il bar di fronte.|Nel testo c’è «The café opposite».
 c|locker=armadietto;opposite=di fronte;midnight=mezzanotte;look after=custodire;shut=chiudere
 s|«Può dirmi dove possiamo lasciare le valigie?»:|Could you tell us where we can leave our cases?|Could you tell us where can we leave our cases?|Could you tell us where we can to leave our cases?|Dove possiamo lasciare le valigie?|Ordine affermativo.
 a|I am not sure whether the lockers on the second platform are working.|at on is do|Non so se gli armadietti al binario due funzionino.|«Whether».|lockers=armadietti

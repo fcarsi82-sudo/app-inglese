@@ -17,8 +17,8 @@ X|I have worked in this company from 2019.|I have worked in this company since 2
 ##TESTO t74a|Experienced office assistant with six years’ experience in a busy travel agency. Responsible for answering the phone, organising appointments and writing emails in English and Italian. Good at solving problems and working under pressure. In my last job I trained three new colleagues and introduced a new filing system, which saved the team about two hours a week. Reliable, organised and always ready to learn.
 ##TESTO t74b|Dear Mr Walker, I am writing to apply for the position of receptionist advertised on your website. I have worked in a hotel for four years, and I am good at dealing with guests and solving small problems. I speak English and French, and I am interested in working for a larger hotel where I can learn more. I enclose my CV and I would welcome the opportunity to meet you. Yours sincerely, Giulia Bruni
 ##LEZ lez0|Leggere un CV
-r|@t74a|Quanti anni di esperienza ha la persona?|Six years|Two years|Ten years|Sei anni.|«Six years’ experience».
-r|@t74a|Cosa ha introdotto nell’ultimo lavoro?|A new filing system|A new telephone|A new uniform|Un nuovo sistema di archiviazione.|«Introduced a new filing system».
+r|@t74a|Quanti anni di esperienza ha la persona?|Over half a decade|Two years|Ten years|Sei anni.|Nel testo c’è «Six years».
+r|@t74a|Cosa ha introdotto nell’ultimo lavoro?|A better way of organising documents|A new telephone|A new uniform|Un nuovo sistema di archiviazione.|Nel testo c’è «A new filing system».
 r|@t74a|Quali qualità cita?|Reliable and organised|Funny and lazy|Strict and silent|Affidabile e organizzata.|«Reliable, organised».
 c|experience=esperienza;skill=competenza;reliable=affidabile;organised=organizzato;responsible=responsabile
 s|«Ho sei anni di esperienza»:|I have six years’ experience.|I have six years of experiences.|I am six years of experience.|Ho sei anni di esperienza.|«Experience» è non numerabile.
@@ -39,9 +39,9 @@ v|In a CV we usually use short sentences and avoid long explanations.|In un CV d
 d|I have been responsible for the accounts of three important clients.|Sono stato responsabile della contabilità di tre clienti importanti.
 p|I have a degree in economics and I speak fluent English and basic French.|Ho una laurea in economia e parlo inglese correntemente e un po’ di francese.
 ##LEZ lez3|Leggere una lettera di presentazione
-r|@t74b|Per quale posto si candida Giulia?|Receptionist|Manager|Cook|Receptionist.|«The position of receptionist».
-r|@t74b|Da quanto lavora in albergo?|Four years|One year|Ten years|Da quattro anni.|«I have worked in a hotel for four years».
-r|@t74b|Quali lingue parla?|English and French|English and German|Spanish and Italian|Inglese e francese.|«English and French».
+r|@t74b|Per quale posto si candida Giulia?|A job at the front desk|Manager|Cook|Receptionist.|Nel testo c’è «Receptionist».
+r|@t74b|Da quanto lavora in albergo?|For the last four years|One year|Ten years|Da quattro anni.|Nel testo c’è «Four years».
+r|@t74b|Quali lingue parla?|Two: her hotel guests can use English or French with her|English and German|Spanish and Italian|Inglese e francese.|Nel testo c’è «English and French».
 s|«Allego il mio CV»:|I enclose my CV.|I attach in this my CV.|I put with this the CV.|Allego il mio CV.|«Enclose».
 z|I would [welcome/welcoming/to welcome] the opportunity to [meet/meeting/met] you.|Sarei lieta di avere l’opportunità di incontrarla.|«Would welcome the opportunity to + verbo base».
 w|I started working in a hotel four years ago, and I still work there.|FOR|I have worked in a hotel for four years|Lavoro in un albergo da quattro anni.|«Have worked… for».
@@ -135,7 +135,7 @@ X|I have been knowing her for years.|I have known her for years.|«Know» è un 
 ##TESTO t75a|Interviewer: How long have you been working at the bank? Mark: I have been working there for five years. Before that, I worked in a small shop. Interviewer: And what have you been doing recently? Mark: I have been training the new employees, and I have also been learning a new computer system. It has been a busy year, but I have learned a lot.
 ##TESTO t75b|Hi Sofia, how are you? I haven’t written for a long time because I have been very busy. I have been living in Manchester since March, and I have been working in a language school for three months. I have been teaching Italian to adults, and I have been studying English in the evenings. I miss you all! Let me know how you have been. Love, Elisa
 ##LEZ lez0|Un colloquio
-r|@t75a|Da quanto tempo lavora Mark in banca?|For five years|For five months|Since last week|Da cinque anni.|«Working there for five years».
+r|@t75a|Da quanto tempo lavora Mark in banca?|Since half a decade ago|For five months|Since last week|Da cinque anni.|Nel testo c’è «For five years».
 r|@t75a|Che cosa ha fatto Mark di recente?|Trained new employees and learned a computer system|Opened a new bank|Looked for a new job|Ha formato i nuovi assunti e imparato un sistema informatico.|«Training… learning».
 r|@t75a|Come descrive Mark l’anno?|Busy but useful|Quiet and boring|Short and easy|Intenso ma utile.|«Busy year, but I have learned a lot».
 c|recently=di recente;for=per (durata);since=da (momento);train=formare;system=sistema
@@ -157,7 +157,7 @@ v|We use «since» with a point in time and «for» with a period of time.|Usiam
 d|They have been building the new bridge for more than two years.|Stanno costruendo il nuovo ponte da più di due anni.
 p|My eyes are tired because I have been looking at the computer screen all day.|Ho gli occhi stanchi perché ho guardato lo schermo del computer tutto il giorno.
 ##LEZ lez3|Una lettera a un’amica
-r|@t75b|Da quando vive a Manchester Elisa?|Since March|Since June|For ten years|Da marzo.|«Living in Manchester since March».
+r|@t75b|Da quando vive a Manchester Elisa?|She moved there in early spring|Since June|For ten years|Da marzo.|Nel testo c’è «Since March».
 r|@t75b|Cosa ha fatto di recente?|Taught Italian and studied English|Opened a restaurant|Travelled around Europe|Ha insegnato italiano e studiato inglese.|«Teaching Italian… studying English».
 s|«Non ti scrivo da molto tempo»:|I haven’t written to you for a long time.|I don’t write to you from long time.|I wasn’t writing to you since long.|Non ti scrivo da molto tempo.|Present perfect negativo + «for».
 z|I have been [teaching/taught/teach] Italian to adults [for/since/ago] three months.|Insegno italiano agli adulti da tre mesi.|Present perfect continuous + «for».
@@ -254,7 +254,7 @@ X|I would like to become a team leader in five years.|In five years I would like
 ##TESTO t76b|Interviewer: What is your biggest weakness? Candidate: I sometimes find it difficult to say no when colleagues ask for help, and then I have too much work. So I have started to plan my week more carefully, and I now tell people when I am too busy. Interviewer: And where do you see yourself in five years? Candidate: I would like to be a team leader, and I hope I will still be learning every day.
 ##LEZ lez0|Leggere un colloquio
 r|@t76a|Cosa chiede il selezionatore?|A time when the candidate solved a problem|The candidate’s salary|Why the candidate is late|Una volta in cui il candidato ha risolto un problema.|«Tell me about a time when you solved a problem».
-r|@t76a|Perché il cliente era arrabbiato?|His order was late|The price was too high|The shop was closed|Il suo ordine era in ritardo.|«His order was late».
+r|@t76a|Perché il cliente era arrabbiato?|What he had bought arrived after the expected date|The price was too high|The shop was closed|Il suo ordine era in ritardo.|Nel testo c’è «His order was late».
 r|@t76a|Come è finita la storia?|The customer wrote a positive review|The customer cancelled|The candidate lost the job|Il cliente ha scritto una recensione positiva.|«Wrote a positive review».
 c|strength=punto di forza;weakness=punto debole;example=esempio;review=recensione;responsibility=responsabilità
 s|«Uno dei miei punti di forza è l’ascolto»:|One of my strengths is listening.|One of my strengths are listening.|One my strength is the listen.|Uno dei miei punti di forza è l’ascolto.|«One of my strengths is».
@@ -371,8 +371,8 @@ X|If I will win the lottery, I would stop working.|If I won the lottery, I would
 ##TESTO t77a|If I could choose any job in the world, I would be a travel writer. I would visit a new country every month and I would write about the people and the food. If I had enough money, I would also publish a book. Of course, my life would be less stable, and I would miss my family. But I think I would never be bored.
 ##TESTO t77b|From: Helen. To: Mark. Subject: Your career plans. Hi Mark, I have been thinking about your career. If I were you, I would apply for the new manager’s job, because you have plenty of experience. If you got the job, you would have to travel more, but you would also earn more. Why don’t you talk to Mr Clark? I am sure he would give you good advice. Helen
 ##LEZ lez0|Se potessi scegliere
-r|@t77a|Che lavoro farebbe l’autore?|A travel writer|A cook|A teacher|Lo scrittore di viaggi.|«I would be a travel writer».
-r|@t77a|Cosa farebbe ogni mese?|Visit a new country|Move house|Change job|Visitare un nuovo paese.|«Visit a new country every month».
+r|@t77a|Che lavoro farebbe l’autore?|A job writing about different places|A cook|A teacher|Lo scrittore di viaggi.|Nel testo c’è «A travel writer».
+r|@t77a|Cosa farebbe ogni mese?|Go abroad to a place never seen before|Move house|Change job|Visitare un nuovo paese.|Nel testo c’è «Visit a new country».
 r|@t77a|Cosa gli mancherebbe?|His family|His office|His car|La famiglia.|«I would miss my family».
 c|writer=scrittore;publish=pubblicare;stable=stabile;bored=annoiato;enough=abbastanza
 s|«Se potessi, viaggerei ogni mese»:|If I could, I would travel every month.|If I can, I would travel every month.|If I could, I will travel every month.|Se potessi, viaggerei ogni mese.|Ipotesi irreale: could + would.

@@ -17,7 +17,7 @@ X|I will take an umbrella in case it will rain.|I will take an umbrella in case 
 ##TESTO t82a|Dear Mr Rossi, thank you for your offer of 4,000 euros for the new printers. Unfortunately we cannot go below 4,300 euros unless you order at least ten machines. If you buy ten, we can offer a discount of eight per cent, provided that you pay within fourteen days. We can also deliver the machines free of charge as long as the address is in the city. Please let us know in case you need more time to decide. Best regards, Laura Bell
 ##TESTO t82b|Notes from the meeting. The warehouse manager wants three more workers for the busy season, but the director says that the budget is tight. After a long talk, they agree on a compromise: the company will hire two workers now and a third one in December, in case sales keep growing. In exchange for this, the manager promises to reduce overtime. Everybody is happy as long as the plan is written down and signed by Friday.
 ##LEZ lez0|Una mail di trattativa
-r|@t82a|Quanto offre il signor Rossi?|4,000 euros|4,300 euros|Ten machines|4.000 euro.|«Your offer of 4,000 euros».
+r|@t82a|Quanto offre il signor Rossi?|Four thousand in European money|4,300 euros|Ten machines|4.000 euro.|Nel testo c’è «4,000 euros».
 r|@t82a|Quando il fornitore non può scendere sotto 4.300 euro?|Unless Rossi orders ten machines|Always|Only on Fridays|A meno che Rossi ordini dieci macchine.|«Unless you order at least ten machines».
 r|@t82a|A quale condizione c’è lo sconto dell’otto per cento?|Paying within fourteen days|Paying in cash|Collecting the machines|Pagando entro quattordici giorni.|«Provided that you pay within fourteen days».
 c|offer=offerta;discount=sconto;deliver=consegnare;decide=decidere;price=prezzo
@@ -39,7 +39,7 @@ v|«Provided that» means «only if»: it introduces a condition.|«Provided tha
 d|I can give you a ten per cent discount as long as you pay in advance.|Posso farti uno sconto del dieci per cento purché tu paghi in anticipo.
 p|You can borrow my car this weekend provided that you bring it back clean.|Puoi prendere in prestito la mia macchina questo fine settimana a condizione che me la riporti pulita.
 ##LEZ lez3|Un compromesso in riunione
-r|@t82b|Quanti lavoratori in più vuole il direttore del magazzino?|Three|Ten|None|Tre.|«Three more workers».
+r|@t82b|Quanti lavoratori in più vuole il direttore del magazzino?|A trio of new employees|Ten|None|Tre.|Nel testo c’è «Three».
 r|@t82b|Come si risolve la questione?|Two now and one in December|None at all|Three now|Due adesso e uno a dicembre.|«Two workers now and a third one in December».
 s|«In cambio, ridurrà gli straordinari»:|In exchange, he will reduce overtime.|In exchange of, he reduces overtime.|On exchange, he will to reduce overtime.|In cambio ridurrà gli straordinari.|«In exchange».
 z|Everybody is happy [as long as/unless/in case] the plan is [written/write/writing] down and signed.|Tutti sono contenti purché il piano sia scritto e firmato.|«As long as»; participio passato.
@@ -135,7 +135,7 @@ X|I prefer work from home than go to the office.|I prefer working from home to g
 ##TESTO t83a|Two years ago my company asked us to work from home three days a week. At first I was not happy: I like talking to my colleagues, and I would rather have stayed in the office. Now I prefer working at home to commuting every day. I save two hours a day, and I can concentrate better. The only problem is that sometimes I feel lonely, so I meet a friend for lunch twice a week instead of eating alone.
 ##TESTO t83b|Tips for video calls. First, test your microphone and your camera before the meeting starts. Second, mute yourself when you are not speaking, because background noise is annoying. Third, if you want to show a document, share your screen rather than describe it. Finally, if the connection is bad, switch off your camera rather than lose the sound.
 ##LEZ lez0|Lavorare da casa
-r|@t83a|Quanti giorni a settimana l’autore lavora da casa?|Three|Five|Two|Tre.|«Three days a week».
+r|@t83a|Quanti giorni a settimana l’autore lavora da casa?|More than half of the working week|Five|Two|Tre.|Nel testo c’è «Three».
 r|@t83a|Perché all’inizio l’autore non era contento?|The writer likes talking to colleagues|The writer hates computers|The writer had no desk|Gli piace parlare con i colleghi.|«I like talking to my colleagues».
 r|@t83a|Cosa fa l’autore per non sentirsi solo?|Meets a friend for lunch|Calls the manager|Goes to the gym|Incontra un amico a pranzo.|«I meet a friend for lunch».
 c|commute=fare il pendolare;concentrate=concentrarsi;lonely=solo;save=risparmiare;prefer=preferire
@@ -158,7 +158,7 @@ d|I would prefer to receive the documents by email rather than by post.|Preferir
 p|He prefers working from a café to working at home, because he does not like being alone.|Preferisce lavorare da un bar che da casa, perché non gli piace stare da solo.
 ##LEZ lez3|Consigli per le videochiamate
 r|@t83b|Cosa si fa prima della riunione?|Test the microphone and the camera|Buy a new computer|Send a letter|Si prova il microfono e la telecamera.|«Test your microphone and your camera».
-r|@t83b|Perché si disattiva il microfono?|Background noise is annoying|The computer is slow|The meeting is secret|Il rumore di fondo dà fastidio.|«Mute yourself… background noise».
+r|@t83b|Perché si disattiva il microfono?|To stop other people hearing sounds around you|The computer is slow|The meeting is secret|Il rumore di fondo dà fastidio.|Nel testo c’è «Background noise is annoying».
 s|«Condividi lo schermo invece di descriverlo»:|Share your screen rather than describe it.|Share your screen than describe it.|Share your screen instead describe it.|Condividi lo schermo piuttosto che descriverlo.|«Rather than» + verbo base.
 z|If the connection is [bad/badly/worse], switch off your camera [rather than/than/instead] lose the sound.|Se la connessione è cattiva, spegni la telecamera piuttosto che perdere l’audio.|«Bad» dopo be; «rather than».
 w|Please do not speak while somebody else is speaking.|MUTE|Mute yourself when somebody else is speaking|Silenzia il microfono quando parla un altro.|«Mute yourself».
@@ -253,9 +253,9 @@ X|Most of customers pay by card.|Most customers pay by card.|Senza articolo: «m
 ##TESTO t84a|Welcome to Central Bank. Our branch is open every day from nine to five, and on Saturday morning. Most customers use the cash machines outside, but several prefer to talk to a clerk. Each clerk is responsible for a different service: accounts, loans or foreign money. There is no charge for opening a current account, and you will find plenty of information in our leaflets. None of our services needs an appointment, except for loans.
 ##TESTO t84b|Shop notice. Returns: all items can be returned within fourteen days, provided that you keep the receipt. Every item must be unused and in its original packaging. Most of our products have a two-year guarantee, but there is no guarantee on sale items. Each customer will receive a refund or a gift card. Please note that the whole process may take up to five working days.
 ##LEZ lez0|In banca
-r|@t84a|Quando è aperta la filiale?|Every day from nine to five and on Saturday morning|Only on Saturday|Only in the evening|Ogni giorno dalle nove alle cinque e il sabato mattina.|«Every day from nine to five, and on Saturday morning».
-r|@t84a|Cosa usa la maggior parte dei clienti?|The cash machines outside|A clerk|Letters|I bancomat all’esterno.|«Most customers use the cash machines outside».
-r|@t84a|Per cosa serve un appuntamento?|Loans|Accounts|Foreign money|Per i prestiti.|«None… needs an appointment, except for loans».
+r|@t84a|Quando è aperta la filiale?|On weekdays all day and also on Saturday before lunch|Only on Saturday|Only in the evening|Ogni giorno dalle nove alle cinque e il sabato mattina.|Nel testo c’è «Every day from nine to five and on Saturday morning».
+r|@t84a|Cosa usa la maggior parte dei clienti?|The ATMs in front of the building|A clerk|Letters|I bancomat all’esterno.|Nel testo c’è «The cash machines outside».
+r|@t84a|Per cosa serve un appuntamento?|If you want to borrow money|Accounts|Foreign money|Per i prestiti.|Nel testo c’è «Loans».
 c|branch=filiale;clerk=impiegato;loan=prestito;account=conto;charge=spesa
 s|«Ogni cliente riceve una ricevuta»:|Every customer receives a receipt.|All customer receives a receipt.|Each customers receives a receipt.|Ogni cliente riceve una ricevuta.|«Every» + singolare.
 a|There is no charge for opening a current account at this branch.|are at on is|Non ci sono spese per aprire un conto corrente in questa filiale.|«No charge».|charge=spesa
@@ -275,8 +275,8 @@ v|We use «whole» after the article, for example «the whole day».|Usiamo «wh
 d|It rained the whole weekend, so we stayed at the office to finish the work.|È piovuto tutto il fine settimana, così siamo rimasti in ufficio a finire il lavoro.
 p|Every employee has to wear a badge, and all visitors must sign the book at the entrance.|Ogni dipendente deve portare il cartellino e tutti i visitatori devono firmare il registro all’ingresso.
 ##LEZ lez3|Rendere un articolo
-r|@t84b|Entro quanti giorni si può restituire un articolo?|Fourteen|Thirty|Two|Quattordici.|«Within fourteen days».
-r|@t84b|Cosa serve per il reso?|The receipt|A letter from the bank|A phone call|La ricevuta.|«Provided that you keep the receipt».
+r|@t84b|Entro quanti giorni si può restituire un articolo?|Within two weeks|Thirty|Two|Quattordici.|Nel testo c’è «Fourteen».
+r|@t84b|Cosa serve per il reso?|Proof of purchase|A letter from the bank|A phone call|La ricevuta.|Nel testo c’è «The receipt».
 s|«Non c’è garanzia sugli articoli in saldo»:|There is no guarantee on sale items.|There isn’t no guarantee on sale items.|None guarantee is on sale items.|Non c’è garanzia sugli articoli in saldo.|«No» + nome.
 z|[Most/Each/None] of our products have a guarantee, but [none/all/every] of the sale items has one.|La maggior parte dei nostri prodotti ha una garanzia, ma nessuno degli articoli in saldo ce l’ha.|«Most of»; «none of».
 w|Customers can get either their money back or a gift card.|EACH|Each customer will receive a refund or a gift card|Ogni cliente riceverà un rimborso o un buono.|«Each customer».
@@ -371,9 +371,9 @@ X|As soon as the engine will be cold, open it.|As soon as the engine is cold, op
 ##TESTO t85a|How to change a bicycle tyre. First, turn the bike upside down and take off the wheel. Next, let the air out of the tyre and use two small tools to remove it. Before putting the new tube in, check that there is nothing sharp inside the tyre. Once the tube is in, put a little air in it and make sure that it is not twisted. As soon as the tyre is back on the wheel, pump it up and fit the wheel on the bike. Finally, ride slowly for a few minutes to check that everything is fine.
 ##TESTO t85b|Plumber’s note. Job: kitchen tap. The tap was leaking under the sink. I turned off the water, checked the pipe and replaced the old rubber ring. After fixing it, I tested the tap for ten minutes and nothing leaked. Please make sure that nobody turns on the dishwasher until tomorrow morning, so that the glue can dry. If you notice any water on the floor, call me as soon as possible. Total cost: 85 euros, including the parts.
 ##LEZ lez0|Cambiare una gomma
-r|@t85a|Qual è il primo passo?|Turn the bike upside down and take off the wheel|Pump the tyre|Ride slowly|Girare la bici e togliere la ruota.|«First, turn the bike upside down».
+r|@t85a|Qual è il primo passo?|Put it on its saddle and remove one wheel|Pump the tyre|Ride slowly|Girare la bici e togliere la ruota.|Nel testo c’è «Turn the bike upside down and take off the wheel».
 r|@t85a|Cosa si controlla prima di mettere la camera d’aria nuova?|That nothing sharp is inside the tyre|That the wheel is red|That it is raining|Che dentro il pneumatico non ci sia niente di appuntito.|«Check that there is nothing sharp».
-r|@t85a|Cosa si fa alla fine?|Ride slowly for a few minutes|Buy a new bike|Wash the wheel|Si va piano per qualche minuto.|«Finally, ride slowly».
+r|@t85a|Cosa si fa alla fine?|Take it for a short, gentle test|Buy a new bike|Wash the wheel|Si va piano per qualche minuto.|Nel testo c’è «Ride slowly for a few minutes».
 c|tyre=pneumatico;wheel=ruota;tube=camera d’aria;pump=pompare;sharp=appuntito
 s|«Prima di uscire, spegni la luce»:|Before leaving, switch off the light.|Before to leave, switch off the light.|Before leave, switch off the light.|Prima di uscire, spegni la luce.|«Before» + -ing.
 a|Once the tube is in, put a little air in it and make sure that it is not twisted.|are at on is|Una volta messa la camera d’aria, mettici un po’ d’aria e assicurati che non sia attorcigliata.|«Make sure that».|twisted=attorcigliato
@@ -393,8 +393,8 @@ v|«Make sure» means «check» or «be certain» that something is true.|«Make
 d|Next, take the old part out and clean the hole carefully with a dry cloth.|Poi togli il pezzo vecchio e pulisci il foro con cura con un panno asciutto.
 p|Once the new part is in place, turn the power back on and test the machine.|Una volta messo a posto il pezzo nuovo, riaccendi la corrente e prova la macchina.
 ##LEZ lez3|Una riparazione
-r|@t85b|Dove perdeva il rubinetto?|Under the sink|In the garden|In the bathroom|Sotto il lavello.|«Leaking under the sink».
-r|@t85b|Cosa non si deve accendere fino a domani mattina?|The dishwasher|The light|The oven|La lavastoviglie.|«Nobody turns on the dishwasher».
+r|@t85b|Dove perdeva il rubinetto?|Below the place where you wash the dishes|In the garden|In the bathroom|Sotto il lavello.|Nel testo c’è «Under the sink».
+r|@t85b|Cosa non si deve accendere fino a domani mattina?|The machine that washes the plates|The light|The oven|La lavastoviglie.|Nel testo c’è «The dishwasher».
 s|«Dopo averlo riparato, l’ho provato»:|After fixing it, I tested it.|After to fix it, I tested it.|After fixed it, I tested it.|Dopo averlo riparato l’ho provato.|«After» + -ing.
 z|Please make [sure/right/true] that nobody turns on the water [until/while/since] tomorrow morning.|Per favore assicurati che nessuno apra l’acqua fino a domani mattina.|«Make sure»; «until».
 w|After I repaired the pipe, I tested the tap.|FIXING|After fixing the pipe, I tested the tap|Dopo aver riparato il tubo ho provato il rubinetto.|«After fixing».

@@ -18,8 +18,8 @@ X|The house where we stayed in was old.|The house where we stayed was old.|Con �
 ##TESTO t139b|Notice. The walking group with which you have booked will meet at the old bridge. The person to whom payment should be made is our secretary, Mrs Hale. Please bring the form you were sent and a pair of boots in which you feel comfortable. The farm at which we stop for lunch does not take cards. Members whose dogs are coming along should keep them on a lead near the sheep. The leader you will be walking with has done this route for twenty years.
 ##LEZ lez0|Il paese del nonno
 r|@t139a|Da dove veniva il nonno?|From the village she keeps mentioning|From a big city|From another country|Dal paese di cui parla sempre.|«The one my grandfather came from».
-r|@t139a|Di che colore è ora la casa?|Blue|White|Red|Blu.|«Have painted it blue».
-r|@t139a|Cosa c’è sulla panchina?|His initials|A photograph|A little plaque|Le sue iniziali.|«He carved his initials».
+r|@t139a|Di che colore è ora la casa?|The colour of the sky|White|Red|Blu.|Nel testo c’è «Blue».
+r|@t139a|Cosa c’è sulla panchina?|The first letters of his name|A photograph|A little plaque|Le sue iniziali.|Nel testo c’è «His initials».
 c|bench=panchina;carve=incidere;fountain=fontana;mention=menzionare;belong to=appartenere a
 s|«La casa in cui nacque è ancora in piedi»:|The house he was born in is still standing.|The house in he was born is still standing.|The house where he was born in is still standing.|La casa dove nacque è ancora in piedi.|Preposizione in fondo.
 a|The woman who took us round the village had a mother who knew my grandfather.|at on is do|La donna che ci guidò aveva una madre che conosceva mio nonno.|«Take somebody round».|round=in giro
@@ -40,7 +40,7 @@ d|The man from whom I hired the bicycle assured me that the brakes had just been
 p|In conversation almost nobody puts the preposition first, except for effect.|Parlando quasi nessuno mette prima la preposizione, se non per fare effetto.
 ##LEZ lez3|Il gruppo di cammino
 r|@t139b|A chi si paga?|To Mrs Hale|To the leader|To the farmer|Alla signora Hale.|«The person to whom payment should be made».
-r|@t139b|Cosa non accetta la fattoria?|Cards|Dogs|Cash|Le carte.|«Does not take cards».
+r|@t139b|Cosa non accetta la fattoria?|Payment by bank card|Dogs|Cash|Le carte.|Nel testo c’è «Cards».
 s|«Il modulo che vi è stato mandato»:|The form you were sent.|The form you were send.|The form to you was sent which.|Il modulo che vi è stato mandato.|Relativo sottinteso + passivo.
 z|Wear boots [in which/in that/which in] you feel comfortable, and keep dogs [on/in/at] a lead.|Porta scarponi comodi e tieni i cani al guinzaglio.|«In which»; «on a lead».
 w|You have booked with a walking group and it meets at the bridge.|WHICH|The group with which you have booked meets at the bridge|Il gruppo con cui hai prenotato si trova al ponte.|«With which».
@@ -135,9 +135,9 @@ X|The tower is worth to climb.|The tower is worth climbing.|Dopo «worth» il ge
 ##TESTO t140a|Guide. Most visitors to Porto head straight for the riverside, and they are not wrong. It is easily the prettiest part of the city. But the hill above it is well worth the climb. The narrow lanes there are quieter, the washing hangs between the windows, and the best cheap lunch I have ever eaten was served on a doorstep. Cross the upper level of the iron bridge at dusk. It is one of the most beautiful walks in Europe, though not one for people who dislike heights.
 ##TESTO t140b|Email. You asked whether to choose Bologna or Verona. If you want my honest opinion, Bologna. Verona is lovely and far more famous, but in summer it can be the most crowded place on earth. Bologna is livelier in the evening and much cheaper to eat in. It has more covered walkways than any other city, so you will stay dry. The only thing against it is that you will put on weight. If I were you, I would stay three nights.
 ##LEZ lez0|Porto
-r|@t140a|Qual è la parte più bella?|The riverside|The airport road|The new district|Il lungofiume.|«Easily the prettiest part».
+r|@t140a|Qual è la parte più bella?|The path along the water|The airport road|The new district|Il lungofiume.|Nel testo c’è «The riverside».
 r|@t140a|Cosa c’è sulla collina?|Quieter narrow lanes|A shopping centre|A large park|Vicoli più tranquilli.|«The narrow lanes there are quieter».
-r|@t140a|Chi dovrebbe evitare il ponte?|People who dislike heights|Children|Cyclists|Chi soffre l’altezza.|«Not one for people who dislike heights».
+r|@t140a|Chi dovrebbe evitare il ponte?|Anyone who is afraid of high places|Children|Cyclists|Chi soffre l’altezza.|Nel testo c’è «People who dislike heights».
 c|riverside=lungofiume;lane=vicolo;doorstep=soglia;dusk=crepuscolo;heights=altezze
 s|«La salita vale la pena»:|The climb is well worth it.|The climb worths it well.|It is worth well to climb.|La salita vale la pena.|«Be worth it».
 a|The best lunch that I have ever eaten cost me less than a bus ticket.|at of is do|Il miglior pranzo della mia vita mi è costato meno di un biglietto del bus.|«Ever» con superlativo.|cost=costato
@@ -157,7 +157,7 @@ v|After «one of the» and a superlative we use a plural noun.|Dopo «one of the
 d|The nearer you get to the cathedral, the dearer the coffee becomes.|Più ti avvicini alla cattedrale, più il caffè diventa caro.
 p|The most famous sight is not necessarily the one that will move you most.|Il monumento più famoso non è per forza quello che ti commuoverà di più.
 ##LEZ lez3|Bologna o Verona
-r|@t140b|Quale consiglia?|Bologna|Verona|Neither|Bologna.|«If you want my honest opinion, Bologna».
+r|@t140b|Quale consiglia?|The city of Bologna|Verona|Neither|Bologna.|Nel testo c’è «Bologna».
 r|@t140b|Qual è il difetto di Verona in estate?|It can be very crowded|It is too cold|The food is bad|Può essere affollatissima.|«The most crowded place on earth».
 s|«È molto meno cara per mangiare»:|It is much cheaper to eat in.|It is much more cheaper to eat.|It is very cheaper for eating in.|È molto più economica per mangiare.|«Much» + comparativo.
 z|If I [were/am/would be] you, I [would stay/will stay/stayed] three nights.|Fossi in te, resterei tre notti.|Secondo condizionale.
@@ -253,9 +253,9 @@ X|We decided climbing the hill.|We decided to climb the hill.|«Decide» vuole �
 ##TESTO t141a|Leaflet. The Raven Valley path takes about four hours and is suitable for anyone who does not mind climbing. Start early to avoid walking in the heat. After the old mill you will hear the waterfall before you see it. Stop to admire it, but please do not try to swim: the rocks are slippery and the water is colder than it looks. Keep dogs on a lead because of the sheep. Above all, remember to take your rubbish home with you.
 ##TESTO t141b|Diary. I had not expected to like the desert. I had imagined it flat, yellow and dull. Instead I spent three days watching it change colour from hour to hour. We stopped to sleep where the guide chose, lit a small fire and stopped talking without deciding to. I have never managed to describe that silence to anybody. My brother, who was there, has given up trying. We simply look at each other when somebody says the word, and change the subject.
 ##LEZ lez0|La valle del Corvo
-r|@t141a|Quanto dura il sentiero?|About four hours|Half an hour|A whole day|Circa quattro ore.|«Takes about four hours».
-r|@t141a|Perché non nuotare?|The rocks are slippery and the water is cold|It is private|There are boats|Rocce scivolose e acqua fredda.|«The rocks are slippery».
-r|@t141a|Perché i cani al guinzaglio?|Because of the sheep|Because of the snakes|Because of the mill|Per le pecore.|«Because of the sheep».
+r|@t141a|Quanto dura il sentiero?|Around four hours’ walking|Half an hour|A whole day|Circa quattro ore.|Nel testo c’è «About four hours».
+r|@t141a|Perché non nuotare?|You could fall, and it is very chilly|It is private|There are boats|Rocce scivolose e acqua fredda.|Nel testo c’è «The rocks are slippery and the water is cold».
+r|@t141a|Perché i cani al guinzaglio?|To protect the farm animals|Because of the snakes|Because of the mill|Per le pecore.|Nel testo c’è «Because of the sheep».
 c|path=sentiero;waterfall=cascata;mill=mulino;slippery=scivoloso;rubbish=rifiuti
 s|«Non mi dispiace salire»:|I don’t mind climbing.|I don’t mind to climb.|I am not minding climb.|Non mi dispiace salire.|«Mind» + -ing.
 a|Set out early if you want to avoid doing the steep part in the heat.|at of is do|Parti presto se vuoi evitare la parte ripida col caldo.|«Avoid» + -ing.|steep=ripida
@@ -275,7 +275,7 @@ v|«Stop to smoke» and «stop smoking» do not mean the same thing.|«Stop to s
 d|Nobody can afford to ignore the weather once they are above the last trees.|Oltre gli ultimi alberi nessuno può permettersi di ignorare il tempo.
 p|Learning to read a map is worth far more than buying an expensive pair of boots.|Imparare a leggere una carta vale molto più che comprare scarponi costosi.
 ##LEZ lez3|Il deserto
-r|@t141b|Come immaginava il deserto?|Flat, yellow and dull|Full of colours|Cold and green|Piatto, giallo e noioso.|«Flat, yellow and dull».
+r|@t141b|Come immaginava il deserto?|As a boring, level, yellow place|Full of colours|Cold and green|Piatto, giallo e noioso.|Nel testo c’è «Flat, yellow and dull».
 r|@t141b|Cosa fa il fratello quando se ne parla?|He looks and changes the subject|He describes it at length|He shows photos|Guarda e cambia discorso.|«We simply look at each other».
 s|«Non sono mai riuscito a descriverlo»:|I have never managed to describe it.|I have never managed describing it.|I never managed have to describe it.|Non sono mai riuscito a descriverlo.|«Manage to».
 z|We [stopped to/stopped for/stop to] sleep, and then we [stopped talking/stopped to talking/stop talk].|Ci fermammo a dormire e poi smettemmo di parlare.|Due usi di «stop».
@@ -371,9 +371,9 @@ X|If it will snow, we will stay here.|If it snows, we will stay here.|Dopo «if�
 ##TESTO t142a|Forecast. Good evening. A band of heavy rain is moving in from the west and is likely to reach the hills by midnight. There is a risk of flooding near the lower bridge. Winds will be strong on the coast, gusting up to ninety kilometres an hour, so ferry services may be cancelled. Tomorrow afternoon should be brighter, with sunny spells, although it will feel cold. If you live beside the river, move your car to higher ground tonight.
 ##TESTO t142b|Account. The earthquake came a little after four in the morning. I woke because the bed was walking across the floor. My wife was already shouting for the children. We had been told a hundred times what to do, and for a few seconds I could remember none of it. Then we got under the big kitchen table and held on. It lasted twenty seconds. When we went outside, the whole street was standing there in pyjamas, and a stranger handed my daughter a blanket.
 ##LEZ lez0|Il bollettino
-r|@t142a|Da dove arriva la pioggia?|From the west|From the north|From the sea to the south|Da ovest.|«Moving in from the west».
-r|@t142a|Cosa potrebbe essere annullato?|Ferry services|School buses|Flights to the capital|I traghetti.|«Ferry services may be cancelled».
-r|@t142a|Cosa fare se abiti vicino al fiume?|Move your car to higher ground|Stay in the car|Open the windows|Spostare l’auto in alto.|«Move your car to higher ground».
+r|@t142a|Da dove arriva la pioggia?|It comes in from the Atlantic side|From the north|From the sea to the south|Da ovest.|Nel testo c’è «From the west».
+r|@t142a|Cosa potrebbe essere annullato?|Some boats|School buses|Flights to the capital|I traghetti.|Nel testo c’è «Ferry services».
+r|@t142a|Cosa fare se abiti vicino al fiume?|Park your vehicle somewhere higher|Stay in the car|Open the windows|Spostare l’auto in alto.|Nel testo c’è «Move your car to higher ground».
 c|forecast=previsione;flooding=allagamento;gust=raffica;spell=intervallo;ground=terreno
 s|«È probabile che piova entro mezzanotte»:|It is likely to rain by midnight.|It is likely raining by midnight.|It is likely that rain by midnight will.|Probabile pioggia entro mezzanotte.|«Be likely to».
 a|Winds on the coast could reach ninety kilometres an hour during the night.|at of is do|Sulla costa il vento potrebbe toccare i novanta all’ora nella notte.|«An hour» = all’ora.|reach=raggiungere
@@ -393,7 +393,7 @@ v|«It may well rain» means that rain is quite possible.|«It may well rain» v
 d|Unless the wind drops, there is no prospect of any boat leaving the harbour today.|Se il vento non cala, oggi nessuna barca lascerà il porto.
 p|Clouds that pile up over the hills after lunch usually mean an early return.|Nuvole che si ammassano sui monti dopo pranzo di solito vogliono dire rientro.
 ##LEZ lez3|La notte del terremoto
-r|@t142b|A che ora è successo?|A little after four in the morning|At midnight|In the afternoon|Poco dopo le quattro.|«A little after four».
+r|@t142b|A che ora è successo?|Just after 4 a.m.|At midnight|In the afternoon|Poco dopo le quattro.|Nel testo c’è «A little after four in the morning».
 r|@t142b|Dove si sono riparati?|Under the kitchen table|In the car|In the cellar|Sotto il tavolo di cucina.|«Under the big kitchen table».
 s|«Mi sono svegliato perché il letto si muoveva»:|I woke because the bed was moving.|I woke up because the bed has moved.|I was wake because the bed was moving.|Mi svegliai perché il letto si muoveva.|Past continuous per l’azione in corso.
 z|We [had been told/have told/were telling] what to do, but I [could remember/can remember/remembered can] nothing.|Ci avevano detto cosa fare ma non ricordavo nulla.|Past perfect passivo; «could».

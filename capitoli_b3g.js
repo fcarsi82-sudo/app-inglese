@@ -18,8 +18,8 @@ X|Mum made me to wear a coat.|Mum made me wear a coat.|Dopo «make» niente «to
 ##TESTO t147b|Message. Survived the ferry! Ollie was sick twice and then ate a whole plate of chips. Molly made friends with a retired couple who let her help with their crossword, although she cannot yet read. The staff would not allow us to stay in the car, so we were made to carry three bags and a sleeping child up four flights of stairs. Worth it, though. You should have seen their faces when the cliffs appeared.
 ##LEZ lez0|Consigli per genitori
 r|@t147a|Quando conviene volare?|Around the children’s naps|Always at night|Only at weekends|Intorno ai pisolini.|«Book flights around their naps».
-r|@t147a|Cosa mettere nel bagaglio a mano?|A change of clothes for everyone|Only toys|Heavy books|Un cambio per tutti.|«A change of clothes for everyone».
-r|@t147a|Quanti monumenti al giorno?|Two|Five|As many as possible|Due bastano.|«Two sights a day are plenty».
+r|@t147a|Cosa mettere nel bagaglio a mano?|Spare clothes for the whole family|Only toys|Heavy books|Un cambio per tutti.|Nel testo c’è «A change of clothes for everyone».
+r|@t147a|Quanti monumenti al giorno?|A couple|Five|As many as possible|Due bastano.|Nel testo c’è «Two».
 c|nap=pisolino;hand luggage=bagaglio a mano;plenty=più che abbastanza;stranger=estraneo;manage=cavarsela
 s|«Lasciateli portare uno zainetto»:|Let them carry a little bag.|Let them to carry a little bag.|Make them to carry little bag.|Lasciateli portare uno zainetto.|«Let» + base.
 a|If you book the early train, the little ones may doze most of the way.|at has is do|Col treno presto i piccoli potrebbero dormicchiare quasi tutto il viaggio.|«May» = possibilità.|doze=dormicchiare
@@ -40,7 +40,7 @@ d|No amount of pleading would make her put her sandals back on.|Nessuna supplica
 p|Letting children help to plan the day makes them far less likely to complain.|Farli partecipare al programma li rende molto meno lamentosi.
 ##LEZ lez3|Il traghetto
 r|@t147b|Cosa è successo a Ollie?|He was sick twice|He got lost|He fell asleep at once|Ha vomitato due volte.|«Ollie was sick twice».
-r|@t147b|Con chi ha fatto amicizia Molly?|A retired couple|A sailor|Another little girl|Una coppia di pensionati.|«Made friends with a retired couple».
+r|@t147b|Con chi ha fatto amicizia Molly?|Two older people who had stopped working|A sailor|Another little girl|Una coppia di pensionati.|Nel testo c’è «A retired couple».
 s|«Ci hanno lasciato aiutare col cruciverba»:|They let her help with the crossword.|They let her to help with the crossword.|They allowed her help at crossword.|La fecero aiutare.|«Let her help».
 z|The staff would not [allow/let/make] us to stay, so we [were made to/made to/were made] carry the bags upstairs.|Non ci lasciarono restare e dovemmo portare i bagagli.|«Allow … to».
 w|The sight of the cliffs made the children very happy.|LOVED|The children loved seeing the cliffs|I bimbi adorarono vedere le scogliere.|«Love» + -ing.
@@ -135,9 +135,9 @@ X|I’m not used to sleep on the floor.|I’m not used to sleeping on the floor.
 ##TESTO t148a|Briefing. Welcome, everyone. Before we get on the water, a few things. Wear your helmet and lifejacket at all times. If you fall out of the kayak, do not try to stand up where the river is fast; lie on your back with your feet pointing downstream. Stay behind me and in front of Kirsty. Whatever you do, do not paddle under the fallen tree. And if you are frightened, say so. There is no prize for suffering in silence.
 ##TESTO t148b|Journal. I am not an outdoor person. I agreed to come because my friends were so keen and I did not dare admit that I hate being cold. On the first day I was bad at everything. By the third, something had changed. I still wasn’t good at it, but I had stopped being afraid of looking foolish. At the top of the gorge I looked down, shook like a leaf and abseiled anyway. I have never been so proud of anything so badly done.
 ##LEZ lez0|Il briefing sul fiume
-r|@t148a|Cosa indossare sempre?|Helmet and lifejacket|Boots and gloves|A harness only|Casco e giubbotto.|«At all times».
+r|@t148a|Cosa indossare sempre?|Something to protect your head and help you float|Boots and gloves|A harness only|Casco e giubbotto.|Nel testo c’è «Helmet and lifejacket».
 r|@t148a|Cosa fare se si cade nella corrente?|Lie on your back with feet downstream|Stand up quickly|Swim upstream|Schiena e piedi a valle.|«Feet pointing downstream».
-r|@t148a|Dove non pagaiare?|Under the fallen tree|Near Kirsty|Behind the guide|Sotto l’albero caduto.|«Under the fallen tree».
+r|@t148a|Dove non pagaiare?|Beneath the tree that has come down|Near Kirsty|Behind the guide|Sotto l’albero caduto.|Nel testo c’è «Under the fallen tree».
 c|helmet=casco;paddle=pagaiare;downstream=a valle;prize=premio;frightened=spaventato
 s|«Se hai paura, dillo»:|If you are frightened, say so.|If you have fear, tell it.|If you are frighten, say that so.|Se hai paura, dillo.|«Say so».
 a|Keep your weight low and your eyes on the water ahead of you.|at has is do|Tieni il peso basso e gli occhi sull’acqua davanti.|Istruzioni con imperativo.|weight=peso
@@ -158,7 +158,7 @@ d|I was so pleased with myself for reaching the hut that I forgot my blisters.|E
 p|Being bad at something new is the price of ever becoming good at it.|Essere scarsi all’inizio è il prezzo per diventare bravi.
 ##LEZ lez3|Il diario
 r|@t148b|Perché ha accettato di venire?|Didn’t dare say they hate the cold|Loves the outdoors|Won a free holiday|Non osava ammettere di odiare il freddo.|«Did not dare admit».
-r|@t148b|Cosa è cambiato al terzo giorno?|Stopped being afraid of looking foolish|Became an expert|Went home|Non temeva più la figuraccia.|«Stopped being afraid».
+r|@t148b|Cosa è cambiato al terzo giorno?|She no longer minded seeming silly|Became an expert|Went home|Non temeva più la figuraccia.|Nel testo c’è «Stopped being afraid of looking foolish».
 s|«Tremavo come una foglia»:|I was shaking like a leaf.|I was shaking as leaf one.|I shaked like a leaf was.|Tremavo come una foglia.|«Like a leaf».
 z|I still [wasn’t/didn’t/haven’t] good at it, but I had stopped [being/to be/be] afraid.|Non ero ancora bravo ma non avevo più paura.|«Stop» + -ing.
 w|My friends really wanted to do the trip.|KEEN|My friends were keen on the trip|Gli amici tenevano al viaggio.|«Keen on».
@@ -253,8 +253,8 @@ X|It would be better if people would walk.|It would be better if people walked.|
 ##TESTO t149a|Article. The village of Saltmarsh has four hundred residents and, on a warm Saturday, six thousand visitors. Cars are abandoned on the verges and the footpath to the beach is being worn into a trench. Yet the café owners say that without summer crowds they could not survive the winter. The council now proposes a parking charge, a shuttle bus and a limit on new holiday homes. Nobody is entirely happy with the plan, which may be a sign that it is fair.
 ##TESTO t149b|Letter. Sir, your article treats visitors as a kind of weather, something that simply happens to us. It does not. For thirty years this council has spent money attracting people and none looking after them. There are two lavatories for the whole beach. Before residents are asked to accept charges, the money already raised from tourism should be accounted for. I am not against visitors; I married one. I am against being surprised by them every July. M. Hale
 ##LEZ lez0|Saltmarsh
-r|@t149a|Quanti visitatori in un sabato caldo?|Six thousand|Four hundred|Sixty|Seimila.|«Six thousand visitors».
-r|@t149a|Cosa dicono i baristi?|Without summer crowds they could not survive|There are too many buses|The beach is closed|Senza estate non reggono l’inverno.|«Could not survive the winter».
+r|@t149a|Quanti visitatori in un sabato caldo?|About six thousand people|Four hundred|Sixty|Seimila.|Nel testo c’è «Six thousand».
+r|@t149a|Cosa dicono i baristi?|The business would fail without the tourists in July and August|There are too many buses|The beach is closed|Senza estate non reggono l’inverno.|Nel testo c’è «Without summer crowds they could not survive».
 r|@t149a|Cosa propone il comune?|A parking charge and a shuttle bus|Closing the beach|Building hotels|Parcheggio a pagamento e navetta.|«Parking charge, a shuttle bus».
 c|verge=ciglio;trench=solco;council=comune;charge=tariffa;shuttle=navetta
 s|«Il sentiero si sta consumando»:|The path is being worn away.|The path is wearing away being.|The path is been worn away.|Il sentiero si consuma.|Passivo continuo.
@@ -276,7 +276,7 @@ d|Once a meadow has been turned into a car park, it is rarely turned back.|Un pr
 p|Rules that are explained politely are far more likely to be obeyed.|Le regole spiegate con garbo si rispettano molto di più.
 ##LEZ lez3|La lettera
 r|@t149b|Cosa critica chi scrive?|Money spent attracting people but none looking after them|The weather|The café prices|Soldi per attirare, niente per gestire.|«None looking after them».
-r|@t149b|Quanti bagni ci sono in spiaggia?|Two|Twenty|None|Due.|«Two lavatories».
+r|@t149b|Quanti bagni ci sono in spiaggia?|Only a pair|Twenty|None|Due.|Nel testo c’è «Two».
 s|«Non sono contro i visitatori»:|I am not against visitors.|I am not contrary to the visitors.|I don’t be against visitors.|Non sono contro i turisti.|«Be against».
 z|Before residents [are asked/ask/are asking] to pay, the money [should be accounted/should account/should be accounting] for.|Prima di far pagare si renda conto dei soldi.|Due passivi.
 w|People have attracted visitors here for thirty years.|BEEN|Visitors have been attracted here for thirty years|Da trent’anni si attirano turisti.|Present perfect passivo.
@@ -394,7 +394,7 @@ d|He repeated the whole sentence at exactly the same speed, only considerably lo
 p|Admitting that you are lost in a conversation takes less courage than pretending.|Ammettere di essersi persi costa meno che fingere.
 ##LEZ lez3|La guida
 r|@t150b|Cosa rischi se annuisci soltanto?|A second portion of something you didn’t like|A fine|A lost ticket|Il bis di ciò che non ti piace.|«A second portion».
-r|@t150b|Dove l’app è poco utile?|At a dinner table|With menus|With medicines|A tavola.|«A poor companion at a dinner table».
+r|@t150b|Dove l’app è poco utile?|When people are eating together|With menus|With medicines|A tavola.|Nel testo c’è «At a dinner table».
 s|«Chiedi di rallentare, non di urlare»:|Ask them to slow down, not to shout.|Ask them slowing down, not shouting to.|Ask to them to slow, no shout.|Chiedi di rallentare.|«Ask somebody to».
 z|When a word [escapes/leaves to/goes from] you, go [round/over to/from] it by describing it.|Quando ti sfugge una parola, aggirala.|«Go round».
 w|You should repeat the times so that you are sure.|BACK|Repeat the times back to them to be sure|Ripeti gli orari per conferma.|«Repeat back».
@@ -489,7 +489,7 @@ X|Could you tell me where is the exit?|Could you tell me where the exit is?|Nell
 ##TESTO t151a|Email. Dear Sir, I am writing about our stay from the second to the ninth of August. We had booked a quiet room overlooking the garden. On arrival we were told that it had been given to another family and were offered one above the kitchen, which was hot and noisy until midnight. Your staff were kind, and breakfast was excellent. However, we paid for something we did not receive, and I would be grateful if part of the charge could be refunded.
 ##TESTO t151b|Blog. People ask what I have learnt from a year of travelling. Less than they hope. I can sleep on anything that does not move too much. I know that the second bus is usually the right one. I have been lost in six countries and found in all of them, generally by somebody’s grandmother. Would I do it again? Tomorrow. But I would take one pair of shoes, not three, and I would ring my mother more often.
 ##LEZ lez0|Il reclamo
-r|@t151a|Cosa avevano prenotato?|A quiet room overlooking the garden|A room near the kitchen|Two family suites|Una camera tranquilla sul giardino.|«A quiet room overlooking the garden».
+r|@t151a|Cosa avevano prenotato?|A peaceful room with a view of the garden|A room near the kitchen|Two family suites|Una camera tranquilla sul giardino.|Nel testo c’è «A quiet room overlooking the garden».
 r|@t151a|Cosa è stato apprezzato?|The staff and breakfast|The noise|The room|Personale e colazione.|«Your staff were kind».
 r|@t151a|Cosa chiede?|A partial refund|A free dinner|Another holiday|Un rimborso parziale.|«Part of the charge could be refunded».
 c|overlooking=con vista su;on arrival=all’arrivo;refund=rimborso;charge=addebito;grateful=grato
@@ -511,7 +511,7 @@ v|After «as soon as» we use a present tense to talk about the future.|Dopo «a
 d|Travellers must have been crossing this pass for at least two thousand years.|Da almeno duemila anni i viaggiatori devono attraversare questo passo.
 p|Plans are made to be changed, preferably before the money has been paid.|I programmi si cambiano, meglio prima di aver pagato.
 ##LEZ lez3|Un anno in viaggio
-r|@t151b|Da chi viene ritrovato di solito?|Somebody’s grandmother|The police|A guide|Dalla nonna di qualcuno.|«By somebody’s grandmother».
+r|@t151b|Da chi viene ritrovato di solito?|An elderly relative of one of the players|The police|A guide|Dalla nonna di qualcuno.|Nel testo c’è «Somebody’s grandmother».
 r|@t151b|Cosa cambierebbe?|Take one pair of shoes and ring home more|Travel less far|Sleep in hotels|Meno scarpe e più telefonate.|«One pair of shoes».
 s|«Lo rifarei domani»:|I would do it again tomorrow.|I would make it again tomorrow.|I will have done it again tomorrow.|Lo rifarei subito.|«Do it again».
 z|I have [been lost/lost been/being lost] in six countries and [found/find/finding] in all of them.|Perso in sei paesi e ritrovato in tutti.|Passivo.

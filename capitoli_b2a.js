@@ -17,9 +17,9 @@ X|According at the report, prices have risen.|According to the report, prices ha
 ##TESTO t95a|Local news. A fire broke out in a shopping centre in the north of the city yesterday afternoon. The fire brigade has put out the flames, and nobody has been hurt, according to the police. About two hundred people were taken out of the building safely. The mayor has promised that the centre will be rebuilt as soon as possible. Last year a similar fire destroyed a warehouse near the station.
 ##TESTO t95b|Letters to the editor. Dear Editor, I have been reading your newspaper for twenty years, and I think that the quality of the articles has fallen. Last week you published a headline that was wrong, and the correction appeared on page twelve, where nobody saw it. Many journalists seem to write in a hurry, without checking the facts. I would like to see more local news and fewer stories about famous people. Yours faithfully, Mr Hill
 ##LEZ lez0|Una notizia locale
-r|@t95a|Dove è scoppiato l’incendio?|In a shopping centre|In a school|In a hospital|In un centro commerciale.|«In a shopping centre in the north of the city».
-r|@t95a|Quante persone sono state portate fuori?|About two hundred|About twenty|Nobody|Circa duecento.|«About two hundred people».
-r|@t95a|Cosa ha promesso il sindaco?|That the centre will be rebuilt|That the centre will close|That nobody will pay|Che il centro sarà ricostruito.|«Will be rebuilt».
+r|@t95a|Dove è scoppiato l’incendio?|At a place full of shops|In a school|In a hospital|In un centro commerciale.|Nel testo c’è «In a shopping centre».
+r|@t95a|Quante persone sono state portate fuori?|Roughly a couple of hundred|About twenty|Nobody|Circa duecento.|Nel testo c’è «About two hundred».
+r|@t95a|Cosa ha promesso il sindaco?|That the building will be put up again|That the centre will close|That nobody will pay|Che il centro sarà ricostruito.|Nel testo c’è «That the centre will be rebuilt».
 c|fire=incendio;fire brigade=vigili del fuoco;flames=fiamme;mayor=sindaco;safely=in sicurezza
 s|«L’incendio è scoppiato ieri»:|A fire broke out yesterday.|A fire has broken out yesterday.|A fire breaks out yesterday.|L’incendio è scoppiato ieri.|Con «yesterday» si usa il past simple.
 a|Nobody has been hurt, according to the police.|are at on is|Nessuno è rimasto ferito, secondo la polizia.|«According to».|hurt=ferito
@@ -40,7 +40,7 @@ d|The government has announced new rules, and they will start next month.|Il gov
 p|Yesterday the minister resigned, and this morning the newspapers are full of the story.|Ieri il ministro si è dimesso e questa mattina i giornali sono pieni della notizia.
 ##LEZ lez3|Una lettera al direttore
 r|@t95b|Perché scrive il signor Hill?|To complain about the quality of the articles|To praise the newspaper|To sell something|Per lamentarsi della qualità degli articoli.|«The quality… has fallen».
-r|@t95b|Dove è apparsa la correzione?|On page twelve|On the front page|Nowhere|A pagina dodici.|«On page twelve».
+r|@t95b|Dove è apparsa la correzione?|Several pages inside the paper|On the front page|Nowhere|A pagina dodici.|Nel testo c’è «On page twelve».
 s|«Leggo questo giornale da vent’anni»:|I have been reading this newspaper for twenty years.|I read this newspaper since twenty years.|I am reading this newspaper for twenty years.|Leggo questo giornale da vent’anni.|«Have been reading… for».
 z|Last week you [published/have published/publish] a headline that [was/is/has been] wrong.|La settimana scorsa avete pubblicato un titolo che era sbagliato.|Past simple.
 w|Many journalists write in a hurry, and they do not check the facts.|SEEM|Many journalists seem to write in a hurry|Molti giornalisti sembrano scrivere di fretta.|«Seem to».
@@ -135,7 +135,7 @@ X|My phone is more cheap than yours.|My phone is cheaper than yours.|Con gli agg
 ##TESTO t96a|Social media and news. Today more people get their news from social media than from newspapers. The more people share a post, the faster it spreads, and in a few hours millions of people can read the same story. However, news on social media is not as reliable as news in a good newspaper. A post can be written by anybody, and the author often does not give the source. Young people spend far more time online than their parents, but many of them say that they would like to find out the truth more easily.
 ##TESTO t96b|Message from a friend. Hi Luca, did you see that post about the new law? It has been shared more than ten thousand times, but I think it is fake. The headline is very strong, but the article does not say who wrote it. The sooner we check the source, the better. I looked on the website of a big newspaper, and there is nothing about it there. It is not as important as the post says. Please do not share it until we know the facts.
 ##LEZ lez0|Social media e notizie
-r|@t96a|Dove prendono le notizie oggi più persone?|From social media|From newspapers|From the radio|Dai social.|«More people get their news from social media».
+r|@t96a|Dove prendono le notizie oggi più persone?|On sites and apps where people share posts|From newspapers|From the radio|Dai social.|Nel testo c’è «From social media».
 r|@t96a|Cosa succede quando un post viene condiviso molto?|It spreads faster|It disappears|It becomes true|Si diffonde più in fretta.|«The faster it spreads».
 r|@t96a|Perché le notizie sui social sono meno affidabili?|Anybody can write a post|They are always short|They have photos|Perché chiunque può scrivere un post.|«A post can be written by anybody».
 c|post=messaggio;share=condividere;spread=diffondersi;reliable=affidabile;truth=verità
@@ -157,7 +157,7 @@ v|«Fake» news is false information that looks like real news.|Le notizie «fak
 d|The older I get, the less I trust everything that I read online.|Più divento grande, meno mi fido di tutto ciò che leggo online.
 p|The more people talk about a story, the harder it is to know what really happened.|Più la gente parla di una storia, più è difficile sapere cosa è successo davvero.
 ##LEZ lez3|Un messaggio su una notizia falsa
-r|@t96b|Quante volte è stato condiviso il post?|More than ten thousand times|Twice|Never|Più di diecimila volte.|«Shared more than ten thousand times».
+r|@t96b|Quante volte è stato condiviso il post?|Over 10,000 shares|Twice|Never|Più di diecimila volte.|Nel testo c’è «More than ten thousand times».
 r|@t96b|Cosa manca nell’articolo?|The name of the author|The date|The photo|Il nome dell’autore.|«Does not say who wrote it».
 s|«Penso che sia falso»:|I think it is fake.|I think that is fake it.|I think it fake is.|Penso che sia falso.|«It is fake».
 z|The [sooner/soon/more soon] we check, the [better/best/more good], and it is [not as/not so/less] important [as/than/that] the post says.|Prima controlliamo, meglio è, e non è importante come dice il post.|«The sooner… the better»; «not as… as».
@@ -254,7 +254,7 @@ X|The disadvantage of live in a city is the noise.|The disadvantage of living in
 ##TESTO t97b|Forum post. Hi everybody, I am thinking about studying abroad next year. The advantage is that I would learn a new language quickly, and meeting people from different countries is interesting. However, there are some problems. The first is the cost, because renting a room is expensive. Another is that being far from my family could be difficult. I would like to hear your opinions. What are the pros and cons for you? Thanks, Elena
 ##LEZ lez0|Un saggio sui giovani e la casa
 r|@t97a|Qual è il primo vantaggio del vivere a casa?|It is cheaper|It is bigger|It is closer|È più economico.|«Living at home is cheaper».
-r|@t97a|Qual è uno svantaggio?|Young people do not learn to be independent|Rent is cheap|Parents are strict|I giovani non imparano a essere indipendenti.|«Do not learn to be independent».
+r|@t97a|Qual è uno svantaggio?|They keep needing other people to do things for them|Rent is cheap|Parents are strict|I giovani non imparano a essere indipendenti.|Nel testo c’è «Young people do not learn to be independent».
 r|@t97a|Qual è la conclusione?|Live at home for a short time, then move out|Never move out|Leave at once|Vivere a casa per poco e poi andarsene.|«A short period and then to move out».
 c|advantage=vantaggio;disadvantage=svantaggio;rent=affitto;independent=indipendente;argument=discussione
 s|«Vivere a casa costa meno»:|Living at home is cheaper.|Live at home is cheaper.|To living at home is cheaper.|Vivere a casa costa meno.|Gerundio soggetto.
@@ -276,7 +276,7 @@ d|Firstly, I would like to talk about the advantages, and secondly I will explai
 p|Being independent is one of the most important things for young people, but it is not always easy.|Essere indipendenti è una delle cose più importanti per i giovani, ma non è sempre facile.
 ##LEZ lez3|Un messaggio sul forum
 r|@t97b|Cosa vuole fare Elena l’anno prossimo?|Study abroad|Change job|Buy a flat|Studiare all’estero.|«Studying abroad next year».
-r|@t97b|Qual è il primo problema?|The cost|The language|The weather|Il costo.|«The first is the cost».
+r|@t97b|Qual è il primo problema?|How expensive it is|The language|The weather|Il costo.|Nel testo c’è «The cost».
 s|«Imparerei una nuova lingua in fretta»:|I would learn a new language quickly.|I will learn a new language quickly.|I would learned a new language quick.|Imparerei una nuova lingua in fretta.|«Would learn».
 z|Meeting people from different countries [is/are/be] interesting, but being far from my family [could/can/will] be difficult.|Incontrare persone di paesi diversi è interessante, ma stare lontano dalla famiglia potrebbe essere difficile.|Gerundio soggetto.
 w|My family is far away, and that could be a problem for me.|BEING|Being far from my family could be difficult|Stare lontano dalla mia famiglia potrebbe essere difficile.|«Being far».
@@ -371,7 +371,7 @@ X|Although it was cold, but we went out.|Although it was cold, we went out.|Con 
 ##TESTO t98a|Opinion article. Electric cars are becoming more and more popular. Although they are expensive, many people think that they are a good investment, because they are cheaper to run. Despite the progress, there are still some problems. Charging points are not available everywhere, and a long journey can take a lot of time. In spite of these difficulties, sales are growing. However, some experts say that electric cars are not as clean as people think, whereas others believe that they will save the planet.
 ##TESTO t98b|Email to a manager. Dear Ms Green, thank you for your message about the new office. I agree that the location is perfect. However, I have some doubts about the cost. Although the rent is lower than in the centre, we would have to pay for a bigger space. Despite these problems, I believe that we should visit it. Some of my colleagues would like to move there, whereas others prefer to stay where they are. Nevertheless, I think that a visit is a good idea. Best regards, Tom
 ##LEZ lez0|Un articolo sulle auto elettriche
-r|@t98a|Perché molti pensano che siano un buon investimento?|They are cheaper to run|They are small|They are fast|Perché costano meno da usare.|«Cheaper to run».
+r|@t98a|Perché molti pensano che siano un buon investimento?|Because you spend less money using them|They are small|They are fast|Perché costano meno da usare.|Nel testo c’è «They are cheaper to run».
 r|@t98a|Quale problema c’è ancora?|Charging points are not everywhere|Nobody likes them|They are too loud|I punti di ricarica non sono ovunque.|«Charging points are not available everywhere».
 r|@t98a|Cosa fanno le vendite?|They are growing|They are falling|They are stopped|Stanno crescendo.|«Sales are growing».
 c|investment=investimento;charging point=punto di ricarica;progress=progresso;expert=esperto;planet=pianeta
@@ -394,7 +394,7 @@ d|The film was long. Nevertheless, we enjoyed every minute of it.|Il film era lu
 p|Although the weather was bad, the match was not cancelled, and the stadium was full of people.|Anche se il tempo era brutto la partita non è stata annullata e lo stadio era pieno di gente.
 ##LEZ lez3|Un’e-mail per il nuovo ufficio
 r|@t98b|Cosa pensa Tom del luogo del nuovo ufficio?|It is perfect|It is too far|It is too noisy|Pensa che sia perfetto.|«The location is perfect».
-r|@t98b|Di cosa ha dubbi?|The cost|The people|The colour|Del costo.|«Doubts about the cost».
+r|@t98b|Di cosa ha dubbi?|How much money it will take|The people|The colour|Del costo.|Nel testo c’è «The cost».
 s|«Anche se l’affitto è più basso, lo spazio è più grande»:|Although the rent is lower, the space is bigger.|Although the rent is lower, but the space is bigger.|Despite the rent is lower, the space is bigger.|Anche se l’affitto è più basso, lo spazio è più grande.|«Although».
 z|I agree that the place is perfect. [However/Although/Despite], I have some doubts about the cost. [Although/However/Despite] it is cheaper, we would pay for more space.|Sono d’accordo che il posto sia perfetto. Tuttavia ho dei dubbi sul costo. Anche se costa meno, pagheremmo per più spazio.|«However,»; «although».
 w|Some colleagues want to move there. Others want to stay where they are.|WHEREAS|Some colleagues would like to move there, whereas others prefer to stay|Alcuni colleghi vorrebbero trasferirsi, mentre altri preferiscono restare.|«Whereas».

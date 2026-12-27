@@ -17,9 +17,9 @@ X|While I read, the lights were going out.|While I was reading, the lights went 
 ##TESTO t115a|Story. It was snowing hard when Peter reached the small station. The last train had already left, and the waiting room was locked. He was standing under the roof, wondering what to do, when an old woman came out of a house across the road. She had seen him from her window. She offered him soup and a bed for the night. While they were eating, she told him that her son had once been left at the same station, and that a stranger had helped him.
 ##TESTO t115b|Post. For years I did not read anything longer than a message on my phone. Then my daughter gave me a detective novel for my birthday. I left it on the shelf for two months. One evening the electricity went off, and there was nothing else to do, so I lit a candle and opened it. By the time the lights came back, I had read ninety pages. Since then I have joined the library. I do not read quickly, but I read every night, and I sleep much better.
 ##LEZ lez0|La stazione sotto la neve
-r|@t115a|Che tempo faceva quando Peter arrivò?|It was snowing hard|It was very hot|It was windy but dry|Nevicava forte.|«It was snowing hard».
-r|@t115a|Perché non poteva aspettare al caldo?|The waiting room was locked|There was no waiting room|He did not want to|La sala d’attesa era chiusa.|«The waiting room was locked».
-r|@t115a|Come aveva fatto la donna a vederlo?|From her window|From the train|From the station|Dalla finestra.|«From her window».
+r|@t115a|Che tempo faceva quando Peter arrivò?|A heavy snowfall|It was very hot|It was windy but dry|Nevicava forte.|Nel testo c’è «It was snowing hard».
+r|@t115a|Perché non poteva aspettare al caldo?|He could not get into the room for waiting passengers|There was no waiting room|He did not want to|La sala d’attesa era chiusa.|Nel testo c’è «The waiting room was locked».
+r|@t115a|Come aveva fatto la donna a vederlo?|By looking out of her own home|From the train|From the station|Dalla finestra.|Nel testo c’è «From her window».
 c|station=stazione;locked=chiuso a chiave;stranger=sconosciuto;shelf=scaffale;candle=candela
 s|«L’ultimo treno era già partito»:|The last train had already left.|The last train has already leaved.|The last train was already leave.|L’ultimo treno era già partito.|Past perfect: «had left».
 a|He was standing under the roof when an old woman came out of her house.|at on is do|Stava sotto la tettoia quando una vecchia uscì di casa.|Continuous + past simple.|roof=tettoia
@@ -39,7 +39,7 @@ v|We use the past perfect for something that happened before another past event.
 d|She was looking for her glasses, although she had been wearing them all the time.|Cercava gli occhiali, anche se li aveva avuti addosso tutto il tempo.
 p|Suddenly all the lights went out and we could not see the page any more.|All’improvviso si spensero tutte le luci e non vedemmo più la pagina.
 ##LEZ lez3|Tornare a leggere
-r|@t115b|Che libro gli ha regalato la figlia?|A detective novel|A cookbook|A book of poems|Un romanzo giallo.|«A detective novel».
+r|@t115b|Che libro gli ha regalato la figlia?|A story about solving a crime|A cookbook|A book of poems|Un romanzo giallo.|Nel testo c’è «A detective novel».
 r|@t115b|Quando ha cominciato a leggerlo?|When the electricity went off|On the day of the birthday|During a train journey|Quando è mancata la corrente.|«The electricity went off».
 s|«Lo lasciò sullo scaffale per due mesi»:|He left it on the shelf for two months.|He leaved it on the shelf for two months.|He left it on the shelf since two months.|Lo lasciò sullo scaffale per due mesi.|«Leave, left, left»; «for» + durata.
 z|Since then he [has joined/joins/had join] the library and he [sleeps/sleep/is sleep] much better.|Da allora si è iscritto in biblioteca e dorme molto meglio.|«Since then» + present perfect.
@@ -135,8 +135,8 @@ X|The music made me to dance.|The music made me dance.|Dopo «make» si usa il v
 ##TESTO t116a|Article. Every Thursday evening, in the back room of a bakery, you can hear a small choir singing. Nobody there is a professional. There is a retired driver, two nurses and a student who joined because her flatmate made her try. The leader, Mr Osei, does not let anybody say that they cannot sing. He says that he has never heard a voice that could not improve. In June the choir performs in the square, and people who are passing often stop to listen until the end.
 ##TESTO t116b|Message. Hi Dad, you will not believe this. Yesterday I was waiting for the metro when I heard someone playing that song you used to sing in the car. I turned round and saw a girl of about twelve with a violin. I watched her play it from beginning to end. It made me think of our trips to the sea, and I nearly cried in front of everybody. I let two trains go past. Then I gave her all the coins I had. Call me on Sunday. Love, Tom
 ##LEZ lez0|Il coro del giovedì
-r|@t116a|Dove prova il coro?|In the back room of a bakery|In a school hall|In the town square|Nel retro di una panetteria.|«The back room of a bakery».
-r|@t116a|Perché la studentessa è entrata?|Her flatmate made her try|She is a professional singer|She works at the bakery|La coinquilina l’ha spinta a provare.|«Her flatmate made her try».
+r|@t116a|Dove prova il coro?|Behind a shop that sells bread|In a school hall|In the town square|Nel retro di una panetteria.|Nel testo c’è «In the back room of a bakery».
+r|@t116a|Perché la studentessa è entrata?|The girl she shared a flat with pushed her to|She is a professional singer|She works at the bakery|La coinquilina l’ha spinta a provare.|Nel testo c’è «Her flatmate made her try».
 r|@t116a|Cosa fanno i passanti a giugno?|They often stop to listen|They join the choir|They complain|Spesso si fermano ad ascoltare.|«Stop to listen».
 c|choir=coro;voice=voce;retired=in pensione;perform=esibirsi;square=piazza
 s|«Si sente un piccolo coro che canta»:|You can hear a small choir singing.|You can hear a small choir to sing.|You can listen a small choir sing to.|Si sente cantare un piccolo coro.|«Hear somebody doing».
@@ -255,7 +255,7 @@ X|They could have win the final.|They could have won the final.|Dopo «have» se
 ##LEZ lez0|La corsa di Nadia
 r|@t117a|Cosa l’ha convinta a fare la madre?|To finish school|To sign the contract|To move away|Finire la scuola.|«Persuaded her to finish».
 r|@t117a|Che errore dice di aver fatto?|Returning too soon after the injury|Leaving school|Changing club|Tornare troppo presto dopo l’infortunio.|«Should have rested longer».
-r|@t117a|Che lavoro fa oggi?|She teaches physical education|She coaches a football team|She is a doctor|Insegna educazione fisica.|«Teaches physical education».
+r|@t117a|Che lavoro fa oggi?|She gives sport lessons at a school|She coaches a football team|She is a doctor|Insegna educazione fisica.|Nel testo c’è «She teaches physical education».
 c|runner=corridore;contract=contratto;persuade=convincere;injure=infortunare;diploma=diploma
 s|«Avrebbe potuto firmare un contratto»:|She could have signed a contract.|She could have sign a contract.|She could had signed a contract.|Avrebbe potuto firmare un contratto.|«Could have» + participio.
 a|Looking back, she thinks that she ought to have waited a few more weeks.|at on is do|Ripensandoci, crede che avrebbe dovuto aspettare qualche settimana in più.|«Ought to have».|looking back=ripensandoci
@@ -275,7 +275,7 @@ v|«You should have called» means that you did not call.|«You should have call
 d|I would have come to watch the race, but nobody had told me the time.|Sarei venuto a vedere la gara, ma nessuno mi aveva detto l’ora.
 p|It is easy to say what an athlete should have done when you already know the result.|È facile dire cosa avrebbe dovuto fare un atleta quando si sa già il risultato.
 ##LEZ lez3|Guadagni dei calciatori
-r|@t117b|Quanti giocatori arrivano in cima?|Very few|Almost all|About half|Pochissimi.|«Very few players reach the top».
+r|@t117b|Quanti giocatori arrivano in cima?|Hardly any|Almost all|About half|Pochissimi.|Nel testo c’è «Very few».
 r|@t117b|Cosa avrebbero dovuto fare le società?|Prepare players for another job|Pay them more|Close the schools|Preparare a un altro mestiere.|«Prepared them for another job».
 s|«Una carriera nello sport è breve»:|A career in sport is short.|A career in the sport are short.|The career in sport is shortly.|Una carriera sportiva è breve.|«In sport» senza articolo.
 z|Thousands of boys [leave/leaves/leaving] school for a dream and [end up/ends up/ending] with nothing.|Migliaia di ragazzi lasciano la scuola per un sogno e finiscono senza niente.|«Thousands» è plurale.
@@ -371,8 +371,8 @@ X|She is likely that she will come.|She is likely to come.|«Be likely to» + ve
 ##TESTO t118a|Letter. Dear editor, your article says that teenagers no longer read. I am not sure that this is entirely fair. It is true that they seem to buy fewer magazines, and they probably spend more time on their phones. However, as far as I can see, many of them read long stories online. My own sons tend to read late at night, when nobody is watching. It may be that they read differently rather than less. Perhaps we should ask them before drawing conclusions.
 ##TESTO t118b|Meeting notes. The team discussed why fewer customers visit the shop on Saturdays. Ana suggested that the new car park charges might be part of the reason. Ben was not convinced: according to him, sales had already started to fall before the charges. He added that the weather had apparently been unusually bad. Everyone agreed that it was too early to be certain. It seems likely that there is more than one cause. They decided to count visitors for another month and then look again.
 ##LEZ lez0|Una lettera al direttore
-r|@t118a|Cosa diceva l’articolo?|That teenagers no longer read|That magazines are too expensive|That phones are dangerous|Che gli adolescenti non leggono più.|«Teenagers no longer read».
-r|@t118a|Quando tendono a leggere i figli?|Late at night|Early in the morning|At school|La sera tardi.|«Read late at night».
+r|@t118a|Cosa diceva l’articolo?|That young people have given up books|That magazines are too expensive|That phones are dangerous|Che gli adolescenti non leggono più.|Nel testo c’è «That teenagers no longer read».
+r|@t118a|Quando tendono a leggere i figli?|When everyone else is asleep|Early in the morning|At school|La sera tardi.|Nel testo c’è «Late at night».
 r|@t118a|Cosa propone chi scrive?|Asking teenagers first|Banning phones|Closing the magazine|Chiedere prima ai ragazzi.|«Ask them before drawing conclusions».
 c|editor=direttore;entirely=del tutto;fair=giusto;conclusion=conclusione;teenager=adolescente
 s|«Non sono sicuro che sia del tutto giusto»:|I am not sure that this is entirely fair.|I am not sure that this is entire fair.|I do not sure that this is entirely fair.|Non sono certo che sia del tutto giusto.|«Entirely» è un avverbio.
@@ -394,7 +394,7 @@ d|I could be mistaken, but I have the impression that the buses are less frequen
 p|A careful speaker leaves the other person some room to think differently.|Chi parla con cautela lascia all’altro spazio per pensarla diversamente.
 ##LEZ lez3|Il verbale della riunione
 r|@t118b|Di che cosa ha discusso la squadra?|Fewer Saturday customers|A new opening time|The weather forecast|Del calo di clienti il sabato.|«Fewer customers visit the shop».
-r|@t118b|Cosa hanno deciso?|To count visitors for another month|To close on Saturdays|To remove the charges|Contare i visitatori per un altro mese.|«Count visitors for another month».
+r|@t118b|Cosa hanno deciso?|To keep counting people for four more weeks|To close on Saturdays|To remove the charges|Contare i visitatori per un altro mese.|Nel testo c’è «To count visitors for another month».
 s|«Era troppo presto per esserne certi»:|It was too early to be certain.|It was too much early for be certain.|It was early enough to being certain.|Era troppo presto per esserne sicuri.|«Too … to».
 z|Ana suggested that the charges [might be/might to be/may being] a reason, but Ben was not [convinced/convincing/convince].|Ana ipotizzò che le tariffe fossero un motivo, ma Ben non era convinto.|«Might» + base; «-ed».
 w|There is probably more than one cause.|LIKELY|There is likely to be more than one cause|È probabile che ci sia più di una causa.|«Be likely to be».

@@ -17,9 +17,9 @@ X|We arrived to the station early.|We arrived at the station early.|«Arrive at�
 ##TESTO t135a|Email. Dear Jo, we have finally arrived in Marrakech after a very long day. At the airport we waited for our bags for nearly an hour, and then we looked for a taxi. The driver apologised for the traffic, which was not his fault. When we arrived at the little hotel, the owner asked for our passports and offered us mint tea. Tomorrow we are thinking about visiting the gardens, but it depends on the heat. Love, Bea
 ##TESTO t135b|Advice. Good travellers rely on a few simple habits. They ask for help before they are completely lost, and they listen to the whole answer. They do not complain about everything that is different from home. If somebody invites them into a house, they thank them for the welcome and do not insist on paying for it. Above all, they apologise for their mistakes. Most people will forgive a visitor who is trying.
 ##LEZ lez0|Arrivo a Marrakech
-r|@t135a|Quanto hanno aspettato i bagagli?|Nearly an hour|A few minutes|All night|Quasi un’ora.|«For nearly an hour».
-r|@t135a|Per cosa si è scusato l’autista?|The traffic|The price|His English|Per il traffico.|«Apologised for the traffic».
-r|@t135a|Da cosa dipende la visita ai giardini?|The heat|The money|The owner|Dal caldo.|«Depends on the heat».
+r|@t135a|Quanto hanno aspettato i bagagli?|Almost sixty minutes|A few minutes|All night|Quasi un’ora.|Nel testo c’è «Nearly an hour».
+r|@t135a|Per cosa si è scusato l’autista?|The heavy traffic on the road|The price|His English|Per il traffico.|Nel testo c’è «The traffic».
+r|@t135a|Da cosa dipende la visita ai giardini?|How warm it is|The money|The owner|Dal caldo.|Nel testo c’è «The heat».
 c|apologise for=scusarsi per;wait for=aspettare;look for=cercare;ask for=chiedere;depend on=dipendere da
 s|«Dipende dal caldo»:|It depends on the heat.|It depends of the heat.|It is depend from the heat.|Dipende dal caldo.|«Depend on».
 a|We spent almost an hour waiting for our suitcases at the small airport.|at on is do|Passammo quasi un’ora ad aspettare le valigie nel piccolo aeroporto.|«Wait for».|suitcases=valigie
@@ -40,7 +40,7 @@ d|Nobody had warned us about the steps, and my knees have not forgiven me yet.|N
 p|If you borrow something from your host, remember to give it back before you go.|Se prendi in prestito qualcosa da chi ti ospita, ricordati di restituirlo.
 ##LEZ lez3|Le abitudini del buon viaggiatore
 r|@t135b|Quando chiede aiuto un buon viaggiatore?|Before being completely lost|Only at night|Never|Prima di essersi perso del tutto.|«Before they are completely lost».
-r|@t135b|Cosa non fa se è ospite?|Insist on paying|Say thank you|Listen to the answer|Non insiste per pagare.|«Do not insist on paying».
+r|@t135b|Cosa non fa se è ospite?|Fight to pay the bill|Say thank you|Listen to the answer|Non insiste per pagare.|Nel testo c’è «Insist on paying».
 s|«Non si lamentano di tutto»:|They do not complain about everything.|They do not complain of about everything.|They do not complain for everything.|Non si lamentano di tutto.|«Complain about».
 z|A good guest [thanks them for/thanks to them for/thanks them of] the welcome and does not [insist on/insist to/insist in] paying.|Un buon ospite ringrazia dell’accoglienza e non insiste per pagare.|«Thank somebody for»; «insist on».
 w|Travellers need these habits.|RELY|Good travellers rely on these habits|I buoni viaggiatori contano su queste abitudini.|«Rely on».
@@ -135,7 +135,7 @@ X|It is customary take off your shoes.|It is customary to take off your shoes.|D
 ##TESTO t136a|Guide. Visitors to a Japanese home should know a few customs. Shoes are left at the entrance, and slippers are usually offered. It is customary to bring a small present, ideally something that can be eaten, and to hand it over with both hands. Your host may refuse it politely once or twice before accepting. At the table, never leave your chopsticks standing in a bowl of rice. Nobody will expect a foreigner to get everything right, but an effort is always noticed.
 ##TESTO t136b|Memory. When I first moved to Spain, I could not get used to the timetable. Dinner at ten! I used to eat at seven and be in bed by eleven. My neighbours used to laugh when they saw me cooking in the afternoon light. After a year something changed. I began to enjoy the long evenings, the children playing in the square at midnight, the slow walk before supper. Now, when I go home, seven o’clock feels like a time for tea and nothing more.
 ##LEZ lez0|A casa in Giappone
-r|@t136a|Dove si lasciano le scarpe?|At the entrance|Under the table|In the garden|All’ingresso.|«Left at the entrance».
+r|@t136a|Dove si lasciano le scarpe?|By the door|Under the table|In the garden|All’ingresso.|Nel testo c’è «At the entrance».
 r|@t136a|Che regalo è ideale?|Something to eat|Money|A knife|Qualcosa da mangiare.|«Something that can be eaten».
 r|@t136a|Cosa non fare con le bacchette?|Leave them standing in rice|Use them for soup|Hold them in the right hand|Lasciarle piantate nel riso.|«Never leave your chopsticks standing».
 c|custom=usanza;slippers=pantofole;host=padrone di casa;chopsticks=bacchette;effort=sforzo
@@ -157,8 +157,8 @@ v|«I am used to it» means that it is no longer strange to me.|«I am used to i
 d|You are not supposed to open the present while the person who gave it is watching.|Non si dovrebbe aprire il regalo davanti a chi l’ha fatto.
 p|What seems odd during the first week often seems perfectly sensible by the fourth.|Ciò che pare strano la prima settimana spesso alla quarta sembra sensatissimo.
 ##LEZ lez3|Gli orari spagnoli
-r|@t136b|A che ora cenava prima?|At seven|At ten|At midnight|Alle sette.|«I used to eat at seven».
-r|@t136b|Cosa ha imparato ad apprezzare?|The long evenings|The cold mornings|The empty squares|Le lunghe serate.|«To enjoy the long evenings».
+r|@t136b|A che ora cenava prima?|Early in the evening, around seven|At ten|At midnight|Alle sette.|Nel testo c’è «At seven».
+r|@t136b|Cosa ha imparato ad apprezzare?|Staying out late on light evenings|The cold mornings|The empty squares|Le lunghe serate.|Nel testo c’è «The long evenings».
 s|«Non riuscivo ad abituarmi agli orari»:|I could not get used to the timetable.|I could not be use to the timetable.|I did not could get used to the timetable.|Non mi abituavo agli orari.|«Could not get used to».
 z|My neighbours [used to laugh/were used to laugh/use to laughing] when they [saw/see/have seen] me cooking.|I vicini ridevano vedendomi cucinare.|«Used to» + base; past simple.
 w|Eating so late is no longer strange to me.|USED|I am used to eating so late now|Ormai sono abituato a cenare tardi.|«Be used to» + -ing.
@@ -253,7 +253,7 @@ X|The festival takes the place in May.|The festival takes place in May.|«Take p
 ##TESTO t137a|Article. Every November, in many towns in Mexico, families prepare for the Day of the Dead. Altars are built at home and decorated with orange flowers, candles and photographs. Favourite dishes of those who have died are cooked and placed beside them. In the evening the cemeteries are filled with light and music. Visitors are often surprised that the mood is not gloomy. People talk, laugh and remember. The festival is held to welcome the dead home, not to mourn them.
 ##TESTO t137b|Postcard. Greetings from Siena! We arrived the night before the horse race, without knowing anything about it. The square was covered in sand and the whole town was wearing coloured scarves. We stood for four hours in the sun, and the race itself lasted little more than a minute. When it ended, grown men were crying, some from joy and some from despair. A woman explained that her family had been waiting for this victory for twenty years. I shall never laugh at football fans again.
 ##LEZ lez0|Il giorno dei morti
-r|@t137a|Con cosa si decorano gli altari?|Orange flowers, candles and photographs|Paper flags|Christmas lights|Fiori arancioni, candele e foto.|«Decorated with orange flowers».
+r|@t137a|Con cosa si decorano gli altari?|Flowers, candles and pictures|Paper flags|Christmas lights|Fiori arancioni, candele e foto.|Nel testo c’è «Orange flowers, candles and photographs».
 r|@t137a|Cosa si cucina?|The favourite dishes of the dead|Only sweets|Nothing at all|I piatti preferiti dei defunti.|«Favourite dishes of those who have died».
 r|@t137a|Che atmosfera c’è?|Not gloomy at all|Very sad and silent|Frightening|Per niente cupa.|«The mood is not gloomy».
 c|altar=altare;candle=candela;cemetery=cimitero;gloomy=cupo;mourn=piangere i morti
@@ -275,8 +275,8 @@ v|The passive is useful when we do not need to say who does something.|Il passiv
 d|No cars are allowed into the centre while the floats are being moved into position.|Nessuna auto entra in centro mentre si posizionano i carri.
 p|Everything that looks effortless on the day has been prepared for most of the year.|Tutto ciò che quel giorno sembra facile è stato preparato quasi tutto l’anno.
 ##LEZ lez3|Il Palio
-r|@t137b|Quanto è durata la corsa?|Little more than a minute|Four hours|A whole day|Poco più di un minuto.|«Lasted little more than a minute».
-r|@t137b|Da quanto aspettava la famiglia?|Twenty years|Two weeks|One summer|Vent’anni.|«For twenty years».
+r|@t137b|Quanto è durata la corsa?|Just over sixty seconds|Four hours|A whole day|Poco più di un minuto.|Nel testo c’è «Little more than a minute».
+r|@t137b|Da quanto aspettava la famiglia?|Two decades|Two weeks|One summer|Vent’anni.|Nel testo c’è «Twenty years».
 s|«La piazza era coperta di sabbia»:|The square was covered in sand.|The square was cover of sand.|The square has covered with the sand.|La piazza era coperta di sabbia.|«Covered in».
 z|We stood [for/since/during] four hours, and some men [were crying/cried were/was crying] at the end.|Stemmo in piedi quattro ore e alla fine alcuni uomini piangevano.|«For» durata; past continuous.
 w|We did not know anything about the race when we arrived.|WITHOUT|We arrived without knowing anything about the race|Arrivammo senza saper nulla della corsa.|«Without» + -ing.
@@ -373,7 +373,7 @@ X|It was so a good meal.|It was such a good meal.|Con un nome si usa «such».
 ##LEZ lez0|La bancarella senza nome
 r|@t138a|Cosa hanno fatto prima di mangiare?|Queued for twenty minutes|Booked a table|Paid online|Fatto la coda venti minuti.|«We waited twenty minutes».
 r|@t138a|Come arriva il manzo?|Raw, and it cooks in the broth|Fried|Cold and grilled|Crudo, e cuoce nel brodo.|«Raw when they arrive».
-r|@t138a|Quanto costa?|Less than a coffee at home|More than a restaurant|The same as a hotel|Meno di un caffè a casa.|«Less than a coffee».
+r|@t138a|Quanto costa?|Not as much as making coffee yourself|More than a restaurant|The same as a hotel|Meno di un caffè a casa.|Nel testo c’è «Less than a coffee at home».
 c|broth=brodo;noodles=spaghetti asiatici;simmer=sobbollire;slice=fetta;dawn=alba
 s|«Il brodo sobbolle dall’alba»:|The broth has been simmering since dawn.|The broth is simmering since dawn.|The broth has been simmer since dawn.|Il brodo sobbolle dall’alba.|Present perfect continuous.
 a|You add as much chilli as you think you can stand, and then a little less.|at on is do|Metti il peperoncino che pensi di reggere, e poi un po’ meno.|«Stand» = sopportare.|stand=sopportare
@@ -393,7 +393,7 @@ v|We say «tastes like» before a noun and «tastes» before an adjective.|Si di
 d|The pastry is crisp outside and soft within, and it leaves sugar all over your coat.|La pasta è croccante fuori e morbida dentro e ti riempie il cappotto di zucchero.
 p|The smell of frying onions can make almost anybody feel at home.|L’odore di cipolla soffritta fa sentire a casa quasi chiunque.
 ##LEZ lez3|Lettera alla nonna
-r|@t138b|Com’è la colazione?|Salty|Very sweet|Cold fruit only|Salata.|«Breakfast is salty».
+r|@t138b|Com’è la colazione?|It has a lot of salt|Very sweet|Cold fruit only|Salata.|Nel testo c’è «Salty».
 r|@t138b|Cosa gli ricorda la zuppa?|The nonna’s kitchen in winter|The sea|A bakery|La cucina della nonna d’inverno.|«Smells like your kitchen».
 s|«Mi manca il tuo sugo»:|I miss your sauce.|I am missing of your sauce.|I miss to your sauce.|Mi manca il tuo sugo.|«Miss» + oggetto.
 z|The bread comes [straight/strait/right of] from a clay oven and the sweets are [so/such/too much] sweet that one is enough.|Il pane esce dal forno d’argilla e i dolci sono così dolci che ne basta uno.|«Straight from»; «so».

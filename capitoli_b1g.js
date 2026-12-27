@@ -17,8 +17,8 @@ X|By Friday I will be finishing the report.|By Friday I will have finished the r
 ##TESTO t90a|Conference programme. Day one: 9.00 Registration. 10.00 Opening speech by the director. At 11.30 Anna will be giving a talk about new software. By lunchtime, everybody will have received a badge and a folder. In the afternoon, the delegates will be working in small groups. By six o’clock the groups will have finished their work, and dinner will be served in the hotel restaurant. On the second day we will be visiting two companies in the city.
 ##TESTO t90b|Email from a colleague. Hi Marco, your trip to Madrid is now booked. This time next Monday you will be flying over the Alps! Your flight leaves at 7.15, so you will be getting up very early. By the time you arrive at the hotel, the first meeting will have started, so I suggest that you go straight to the conference centre. I will be waiting for you at the entrance with your badge. Don’t forget your passport and your charger!
 ##LEZ lez0|Il programma della conferenza
-r|@t90a|Chi terrà un intervento alle 11.30?|Anna|The director|Marco|Anna.|«Anna will be giving a talk».
-r|@t90a|Cosa avranno ricevuto tutti entro pranzo?|A badge and a folder|A prize|A phone|Un cartellino e una cartellina.|«Will have received a badge and a folder».
+r|@t90a|Chi terrà un intervento alle 11.30?|A woman on the team, late in the morning|The director|Marco|Anna.|Nel testo c’è «Anna».
+r|@t90a|Cosa avranno ricevuto tutti entro pranzo?|Something with their name and some documents|A prize|A phone|Un cartellino e una cartellina.|Nel testo c’è «A badge and a folder».
 r|@t90a|Cosa faranno il secondo giorno?|Visit two companies in the city|Stay in the hotel|Fly home|Visiteranno due aziende in città.|«We will be visiting two companies».
 c|programme=programma;registration=registrazione;speech=discorso;delegate=partecipante;folder=cartellina
 s|«Alle undici sarò in riunione»:|At eleven I will be sitting in a meeting.|At eleven I will sitting in a meeting.|At eleven I will be sit in a meeting.|Alle undici sarò in riunione.|«Will be + -ing».
@@ -39,8 +39,8 @@ v|«By the time» introduces a moment in the future before which something will 
 d|This time next year I will have worked at this company for ten years.|Quest’anno prossimo a quest’ora lavorerò da dieci anni in quest’azienda.
 p|Don’t phone me at eight tomorrow morning, because I will be flying to Madrid.|Non chiamarmi domani mattina alle otto, perché sarò in volo per Madrid.
 ##LEZ lez3|Una mail sul viaggio
-r|@t90b|Dove va Marco?|To Madrid|To Paris|To Rome|A Madrid.|«Your trip to Madrid».
-r|@t90b|Cosa si suggerisce di fare all’arrivo?|Go straight to the conference centre|Go to the hotel|Call the office|Andare subito al centro congressi.|«I suggest that you go straight to the conference centre».
+r|@t90b|Dove va Marco?|To the capital of Spain|To Paris|To Rome|A Madrid.|Nel testo c’è «To Madrid».
+r|@t90b|Cosa si suggerisce di fare all’arrivo?|Head directly to where the event takes place|Go to the hotel|Call the office|Andare subito al centro congressi.|Nel testo c’è «Go straight to the conference centre».
 s|«Il mio volo parte alle sette e un quarto»:|My flight leaves at a quarter past seven.|My flight leave at seven and quarter.|My flight is leaving in seven quarter.|Il mio volo parte alle sette e un quarto.|«Leaves».
 z|By the time you [arrive/will arrive/arrived] at the hotel, the meeting [will have/will be/has] started.|Quando arriverai in albergo la riunione sarà già cominciata.|«By the time» + presente; «will have started».
 w|I will be at the entrance when you arrive, and I will have your badge.|WAITING|I will be waiting for you at the entrance|Ti aspetterò all’ingresso.|«Will be waiting».
@@ -136,8 +136,8 @@ X|He is good in explain things.|He is good at explaining things.|«Good at» + -
 ##TESTO t91b|Message from a student. Hi Tom, I am sorry that I could not come to the lesson yesterday. I tried to get there on time, but I missed the bus. Fortunately, I managed to read all the notes online, and I was able to do the homework in the evening. I am not very good at listening, so I am going to practise with podcasts. If I succeed in passing the test, I will be able to go to the next level in March.
 ##LEZ lez0|Un corso di inglese
 r|@t91a|Cosa si saprà fare dopo il corso?|Write emails and talk to clients|Fly a plane|Cook|Scrivere e-mail e parlare con i clienti.|«You will be able to write emails».
-r|@t91a|Quante persone hanno superato l’esame l’anno scorso?|Ten|Three|Thirty|Dieci.|«Ten people managed to pass».
-r|@t91a|In cosa sono bravi gli insegnanti?|Explaining difficult points|Singing|Writing code|Nello spiegare i punti difficili.|«Good at explaining difficult points».
+r|@t91a|Quante persone hanno superato l’esame l’anno scorso?|Fewer than a dozen|Three|Thirty|Dieci.|Nel testo c’è «Ten».
+r|@t91a|In cosa sono bravi gli insegnanti?|Making hard things clear|Singing|Writing code|Nello spiegare i punti difficili.|Nel testo c’è «Explaining difficult points».
 c|course=corso;employee=dipendente;improve=migliorare;exam=esame;skill=competenza
 s|«So scrivere e-mail in inglese»:|I can write emails in English.|I can to write emails in English.|I can writing emails in English.|So scrivere e-mail in inglese.|«Can» + verbo base.
 a|After the course, you will be able to take part in meetings and talk to clients.|are at on is|Dopo il corso sarete in grado di partecipare alle riunioni e parlare con i clienti.|«Will be able to».|clients=clienti
@@ -253,9 +253,9 @@ X|They made me to work late.|They made me work late.|Dopo «make» e «let» il 
 ##TESTO t92a|Letter of resignation. Dear Mr Smith, I am writing to tell you that I have decided to leave the company on 31 March. My manager asked me to think about it for a week, and my family advised me to accept a new offer. The new company expects me to start on 1 April, so I would like you to allow me to finish my notice period earlier. I will remind my colleagues to send me their contact details. I promise to help the new person who will take my place. Yours sincerely, Laura Bianchi
 ##TESTO t92b|Advice from a friend. When I changed job last year, my wife persuaded me to take a few days off between the two jobs. My old boss let me leave early on my last day, and my new boss told me not to worry about the first week. They did not expect me to know everything, and they invited me to have lunch with the team. I advise you to ask a lot of questions and to say what you would like your boss to do.
 ##LEZ lez0|La lettera di dimissioni
-r|@t92a|Quando vuole lasciare l’azienda?|On 31 March|On 1 April|At Christmas|Il 31 marzo.|«Leave the company on 31 March».
-r|@t92a|Cosa le ha chiesto il capo?|To think about it for a week|To stay for a year|To work more|Di pensarci per una settimana.|«My manager asked me to think about it for a week».
-r|@t92a|Cosa le ha consigliato la famiglia?|To accept a new offer|To stay|To move abroad|Di accettare una nuova offerta.|«My family advised me to accept a new offer».
+r|@t92a|Quando vuole lasciare l’azienda?|At the end of March|On 1 April|At Christmas|Il 31 marzo.|Nel testo c’è «On 31 March».
+r|@t92a|Cosa le ha chiesto il capo?|To take seven days before deciding|To stay for a year|To work more|Di pensarci per una settimana.|Nel testo c’è «To think about it for a week».
+r|@t92a|Cosa le ha consigliato la famiglia?|To say yes to the other company|To stay|To move abroad|Di accettare una nuova offerta.|Nel testo c’è «To accept a new offer».
 c|resignation=dimissioni;notice=preavviso;offer=offerta;contact=contatto;sincerely=cordialmente
 s|«Mia madre vuole che io lavori meno»:|My mother wants me to work less.|My mother wants that I work less.|My mother wants me work less.|Mia madre vuole che io lavori meno.|«Want» + persona + to.
 a|The new company expects me to start on 1 April, so I need to finish my notice period early.|are at on is|La nuova azienda si aspetta che io cominci il primo aprile, quindi devo finire il preavviso prima.|«Expect somebody to».|notice=preavviso
@@ -276,7 +276,7 @@ d|My colleagues advised me to take a few days off between the two jobs.|I miei c
 p|Please remind me to send the contract to the lawyer before the end of the day.|Per favore ricordami di mandare il contratto all’avvocato prima della fine della giornata.
 ##LEZ lez3|Consigli di un amico
 r|@t92b|Chi ha convinto l’autore a prendere qualche giorno libero?|His wife|His boss|His brother|Sua moglie.|«My wife persuaded me».
-r|@t92b|Cosa gli ha detto il nuovo capo?|Not to worry about the first week|To work more|To stay at home|Di non preoccuparsi della prima settimana.|«Told me not to worry».
+r|@t92b|Cosa gli ha detto il nuovo capo?|That he should relax during his first days|To work more|To stay at home|Di non preoccuparsi della prima settimana.|Nel testo c’è «Not to worry about the first week».
 s|«Mi hanno invitato a pranzo»:|They invited me to have lunch.|They invited me have lunch.|They invited to me to have lunch.|Mi hanno invitato a pranzo.|«Invite somebody to».
 z|I advise you [to/for/that] ask a lot of questions and [to/for/not] say what you would like your boss to do.|Ti consiglio di fare molte domande e di dire cosa vorresti che il tuo capo facesse.|«Advise somebody to».
 w|My old boss said that I could leave early on my last day.|LET|My old boss let me leave early on my last day|Il mio vecchio capo mi ha lasciato uscire presto l’ultimo giorno.|«Let me leave».
@@ -371,9 +371,9 @@ X|My father, that is sixty-five, retired last year.|My father, who is sixty-five
 ##TESTO t93a|Retirement speech. Today we say goodbye to Mr Rossi, who has worked in our company for thirty years. He is the man who knows every client by name. His desk, which is next to the window, will be taken by a new colleague. Mr Rossi, whose wife is also retiring this year, has decided to move to a village by the sea where they have a small house. We hope that the people who visit him will bring good weather! Thank you, Mr Rossi, for everything.
 ##TESTO t93b|Volunteer information. We are a charity that helps old people who live alone. Our volunteers, who are mostly students and retired workers, visit them twice a week. The volunteers whose cars are big enough take the old people to the doctor. We are looking for a person who can cook, because our canteen, where we serve lunch on Sundays, needs help. Every volunteer gets a free training day.
 ##LEZ lez0|Il discorso di pensionamento
-r|@t93a|Da quanti anni lavora il signor Rossi in azienda?|Thirty|Ten|Three|Da trenta.|«Has worked… for thirty years».
-r|@t93a|Dove si trasferirà?|To a village by the sea|To a big city|Abroad|In un paese sul mare.|«Move to a village by the sea».
-r|@t93a|Chi prenderà la sua scrivania?|A new colleague|His wife|Nobody|Un nuovo collega.|«Will be taken by a new colleague».
+r|@t93a|Da quanti anni lavora il signor Rossi in azienda?|Three decades|Ten|Three|Da trenta.|Nel testo c’è «Thirty».
+r|@t93a|Dove si trasferirà?|To a small place on the coast|To a big city|Abroad|In un paese sul mare.|Nel testo c’è «To a village by the sea».
+r|@t93a|Chi prenderà la sua scrivania?|Someone who has just joined the company|His wife|Nobody|Un nuovo collega.|Nel testo c’è «A new colleague».
 c|retire=andare in pensione;pension=pensione;client=cliente;village=paese;speech=discorso
 s|«L’uomo che lavora qui è in pensione»:|The man who works here is retired.|The man which works here is retired.|The man whose works here is retired.|L’uomo che lavora qui è in pensione.|«Who» per le persone.
 a|His desk, which is next to the window, will be taken by a new colleague.|are at on is|La sua scrivania, che è accanto alla finestra, sarà presa da un nuovo collega.|«Which» tra virgole.|window=finestra
@@ -393,8 +393,8 @@ v|We use «whose» to show that something belongs to a person: «the woman whose
 d|My neighbour, whose daughter lives in Canada, is retiring next month.|La mia vicina, la cui figlia vive in Canada, va in pensione il mese prossimo.
 p|The shop where I bought my first computer closed last year, but the man who owned it is still my friend.|Il negozio dove ho comprato il mio primo computer ha chiuso l’anno scorso, ma l’uomo che ne era il proprietario è ancora mio amico.
 ##LEZ lez3|Un’associazione di volontari
-r|@t93b|Chi aiuta l’associazione?|Old people who live alone|Children at school|Animals|Gli anziani che vivono soli.|«Helps old people who live alone».
-r|@t93b|Quante volte a settimana i volontari visitano?|Twice|Seven times|Never|Due volte.|«Visit them twice a week».
+r|@t93b|Chi aiuta l’associazione?|Elderly people without company|Children at school|Animals|Gli anziani che vivono soli.|Nel testo c’è «Old people who live alone».
+r|@t93b|Quante volte a settimana i volontari visitano?|Two times|Seven times|Never|Due volte.|Nel testo c’è «Twice».
 s|«Cerchiamo una persona che sappia cucinare»:|We are looking for a person who can cook.|We are looking for a person which can cook.|We are looking for a person whose can cook.|Cerchiamo una persona che sappia cucinare.|«Who» + can.
 z|The volunteers [whose/who/which] cars are big enough take old people to the doctor, and the canteen, [where/which/who] we serve lunch, needs help.|I volontari le cui macchine sono abbastanza grandi portano gli anziani dal medico e la mensa, dove serviamo il pranzo, ha bisogno di aiuto.|«Whose cars»; «where».
 w|The canteen is a place. We serve lunch there on Sundays.|WHERE|The canteen is a place where we serve lunch on Sundays|La mensa è un posto dove serviamo il pranzo la domenica.|«Where».
@@ -489,8 +489,8 @@ X|My boss made me to stay late.|My boss made me stay late.|Dopo «make» il verb
 ##TESTO t94a|Company newsletter. Last year was a very busy one for our company. Three new offices were opened in Spain, and more than two hundred employees have been trained. Our director, whose first job was in a small shop, has been leading the company for twelve years. She asked every manager to write a short report, which was then sent to the board. If the results continue to improve, the company will open a fifth office next year, and by December we will have hired fifty new people.
 ##TESTO t94b|Message from a colleague. Hi Sara, I have been trying to call you for two hours! The client who visited us yesterday asked me to send you the contract. Unfortunately, it was damaged when it was printed, so I will print it again. You don’t have to come to the office tomorrow, because the meeting has been moved online. This time on Friday I will be sitting on a plane, but I will be able to read my emails. If you had time, could you call the client and thank him for the visit?
 ##LEZ lez0|La newsletter dell’azienda
-r|@t94a|Quanti nuovi uffici sono stati aperti in Spagna?|Three|Two|Five|Tre.|«Three new offices were opened».
-r|@t94a|Da quanto tempo la direttrice guida l’azienda?|Twelve years|Two years|Forty years|Da dodici anni.|«Has been leading the company for twelve years».
+r|@t94a|Quanti nuovi uffici sono stati aperti in Spagna?|A trio|Two|Five|Tre.|Nel testo c’è «Three».
+r|@t94a|Da quanto tempo la direttrice guida l’azienda?|For over a decade|Two years|Forty years|Da dodici anni.|Nel testo c’è «Twelve years».
 r|@t94a|Cosa succederà se i risultati continuano a migliorare?|A fifth office will open|The company will close|Nothing|Aprirà un quinto ufficio.|«Will open a fifth office next year».
 c|newsletter=bollettino;employee=dipendente;board=consiglio;result=risultato;hire=assumere
 s|«Sono stati formati duecento dipendenti»:|Two hundred employees have been trained.|Two hundred employees have trained.|Two hundred employees were train.|Sono stati formati duecento dipendenti.|Passivo: «have been trained».
@@ -511,7 +511,7 @@ v|After «since» we say when something began; after «for» we say how long it 
 d|I have been waiting for the answer since Monday, but nobody has replied.|Aspetto la risposta da lunedì, ma nessuno ha risposto.
 p|The new rules were explained to us last week, and we must follow them from now on.|Le nuove regole ci sono state spiegate la settimana scorsa e dobbiamo seguirle d’ora in poi.
 ##LEZ lez3|Un messaggio di un collega
-r|@t94b|Da quanto tempo lo scrivente cerca di telefonare?|Two hours|Two days|Ten minutes|Da due ore.|«For two hours».
+r|@t94b|Da quanto tempo lo scrivente cerca di telefonare?|For a couple of hours|Two days|Ten minutes|Da due ore.|Nel testo c’è «Two hours».
 r|@t94b|Perché Sara non deve venire in ufficio?|The meeting is online|The office is closed|It is a holiday|Perché la riunione è online.|«Has been moved online».
 s|«Il contratto è stato rovinato durante la stampa»:|The contract was damaged when it was printed.|The contract damaged when it printed.|The contract has damage when it is print.|Il contratto è stato rovinato durante la stampa.|Passivo.
 z|If you [had/have/will have] time, could you call the client who [visited/visits/visit] us yesterday?|Se avessi tempo, potresti chiamare il cliente che è venuto da noi ieri?|Secondo condizionale; relativa.

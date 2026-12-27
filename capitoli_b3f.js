@@ -39,7 +39,7 @@ v|«Eventually» in English does not mean «possibly».|«Eventually» vuol dire
 d|Hardly anyone had warned us that the museums would be shut on a Monday.|Quasi nessuno ci aveva avvertito che il lunedì i musei erano chiusi.
 p|Telling a story well depends on making clear what happened before what.|Raccontare bene dipende dal rendere chiaro cosa è successo prima di cosa.
 ##LEZ lez3|L’ultimo giorno
-r|@t143b|Che tempo aveva fatto in settimana?|It had rained all week|It had been sunny|It had snowed|Aveva piovuto tutta la settimana.|«It had rained all week».
+r|@t143b|Che tempo aveva fatto in settimana?|Every day of the week had been wet|It had been sunny|It had snowed|Aveva piovuto tutta la settimana.|Nel testo c’è «It had rained all week».
 r|@t143b|Quanti piatti aveva cucinato il proprietario?|One only|Three|A whole menu|Uno solo.|«One dish only».
 s|«Passavamo davanti senza accorgercene»:|We had walked past without noticing.|We had walked past without to notice.|We were walked past without noticed.|Ci passavamo senza notarlo.|«Without» + -ing.
 z|We climbed up [before/after/until] the crowds [had arrived/have arrived/arriving], and sat [without speaking/without speak/not speaking us].|Salimmo prima della folla e restammo seduti senza parlare.|Sequenza.
@@ -135,9 +135,9 @@ X|The hotel was absolutely good.|The hotel was really good.|«Absolutely» solo 
 ##TESTO t144a|Blog. Three days in Ghent on a shoestring. I nearly skipped this city, and I am so glad I didn’t. The old harbour at night is absolutely magical. My hostel was tiny and rather noisy, but the staff were brilliant. Eat at the Friday market, where a huge bowl of soup costs next to nothing. Don’t bother with the boat tour: you can see the same things on foot. Trust me on this one, and take good shoes.
 ##TESTO t144b|Comment. Great post, but I have to disagree about the boat. My father can’t walk far, and for him the tour was the highlight of the whole trip. The captain was hilarious and we were the only passengers. Also, a warning to anyone going in July: the city holds a big festival and every bed is taken months ahead. We ended up sleeping twenty kilometres away, which was not quite the magical experience described above.
 ##LEZ lez0|Gand
-r|@t144a|Com’era l’ostello?|Tiny and rather noisy|Huge and quiet|Expensive|Piccolissimo e rumoroso.|«Tiny and rather noisy».
-r|@t144a|Dove mangiare spendendo poco?|At the Friday market|At the harbour restaurant|On the boat|Al mercato del venerdì.|«Eat at the Friday market».
-r|@t144a|Cosa sconsiglia?|The boat tour|The old harbour|The market|Il giro in battello.|«Don’t bother with the boat tour».
+r|@t144a|Com’era l’ostello?|Small and not very quiet|Huge and quiet|Expensive|Piccolissimo e rumoroso.|Nel testo c’è «Tiny and rather noisy».
+r|@t144a|Dove mangiare spendendo poco?|The stalls that are open one day a week near the end of the week|At the harbour restaurant|On the boat|Al mercato del venerdì.|Nel testo c’è «At the Friday market».
+r|@t144a|Cosa sconsiglia?|Going on the trip by boat|The old harbour|The market|Il giro in battello.|Nel testo c’è «The boat tour».
 c|on a shoestring=con pochi soldi;hostel=ostello;staff=personale;bowl=scodella;highlight=momento migliore
 s|«Il porto è semplicemente magico»:|The harbour is absolutely magical.|The harbour is very magical absolutely.|The harbour is absolutely very magic.|Il porto è magico.|«Absolutely» + aggettivo forte.
 a|I almost left this town out of my plan, which would have been a great pity.|at has is do|Quasi lasciavo fuori la città, sarebbe stato un peccato.|«Leave out».|pity=peccato
@@ -254,8 +254,8 @@ X|Looking forward to see you.|Looking forward to seeing you.|«Look forward to»
 ##TESTO t145b|Messages. Morning! Just to say the plants are fine and the cat is fatter. One thing: a parcel came for you, rather a big one, and it’s making a ticking noise. I expect it’s a clock? Hope so. Also, your kitchen tap was dripping, so I got my nephew to fix it. No charge, but he won’t say no to chocolate. Are you still back on Friday? I could leave some milk and bread in the fridge. Jo
 ##LEZ lez0|La cartolina da Skye
 r|@t145a|Che tempo c’è a Skye?|No sun since Monday|Hot and sunny|Snow every day|Sole mai visto.|«Haven’t seen the sun once».
-r|@t145a|Cosa è entrato in macchina?|A sheep|A dog|A seagull|Una pecora.|«A sheep got into the car».
-r|@t145a|Quando torna Megan?|On the ninth|On Monday|Next month|Il nove.|«Home on the ninth».
+r|@t145a|Cosa è entrato in macchina?|A farm animal|A dog|A seagull|Una pecora.|Nel testo c’è «A sheep».
+r|@t145a|Quando torna Megan?|The ninth day of the month|On Monday|Next month|Il nove.|Nel testo c’è «On the ninth».
 c|greetings=saluti;kettle=bollitore;scarf=sciarpa;bargain=contrattare;biscuit=biscotto
 s|«Ci stiamo divertendo un mondo»:|We’re having a brilliant time.|We’re passing a brilliant time.|We make a brilliant time.|Ci divertiamo un sacco.|«Have a good time».
 a|You would have laughed to see my father trying to reason with a sheep.|at has is do|Avresti riso a vedere mio padre ragionare con una pecora.|«Reason with».|sheep=pecora
@@ -371,7 +371,7 @@ X|We have a puncture tyre.|We have a flat tyre.|«Flat tyre» o «puncture».
 ##TESTO t146a|Terms. Drivers must be over twenty-one and have held a full licence for at least a year. A deposit is taken from your card when you collect the vehicle and returned within ten days. The basic insurance does not cover tyres, windscreen or keys. The car is supplied with a full tank and should be returned full. You may drive abroad only if you tell us beforehand. Smoking is not allowed. Any parking fines will be passed on to the driver, together with a charge.
 ##TESTO t146b|Account. We had been driving for two hours when the little orange light came on. My husband said it was nothing. Ten minutes later there was a loud bang and we were on the grass with a flat tyre. The spare was in the boot, under all our luggage. Neither of us had changed a wheel since our twenties. A man on a tractor stopped, did it in six minutes and refused any money. He did, however, mention that we had been driving with the handbrake partly on.
 ##LEZ lez0|Le condizioni
-r|@t146a|Che età minima serve?|Over twenty-one|Over eighteen|Over twenty-five|Più di ventun anni.|«Must be over twenty-one».
+r|@t146a|Che età minima serve?|At least twenty-two|Over eighteen|Over twenty-five|Più di ventun anni.|Nel testo c’è «Over twenty-one».
 r|@t146a|Cosa non copre l’assicurazione base?|Tyres, windscreen and keys|The engine only|Nothing at all|Gomme, parabrezza e chiavi.|«Does not cover tyres, windscreen or keys».
 r|@t146a|Si può andare all’estero?|Only if you tell them beforehand|Never|Always|Solo avvisando prima.|«Only if you tell us beforehand».
 c|licence=patente;deposit=cauzione;windscreen=parabrezza;beforehand=in anticipo;fine=multa
@@ -394,7 +394,7 @@ d|The sign was half hidden by a hedge, which did nothing to reduce the fine.|Il 
 p|Local drivers know exactly which rules are enforced and which are merely hoped for.|Gli automobilisti del posto sanno quali regole si fanno rispettare davvero.
 ##LEZ lez3|La gomma a terra
 r|@t146b|Cosa si accese?|A little orange light|The radio|The headlights|Una spia arancione.|«The little orange light came on».
-r|@t146b|Chi cambiò la ruota?|A man on a tractor|The husband|The breakdown service|Un uomo col trattore.|«A man on a tractor stopped».
+r|@t146b|Chi cambiò la ruota?|A farmer driving his farm vehicle|The husband|The breakdown service|Un uomo col trattore.|Nel testo c’è «A man on a tractor».
 s|«Guidavamo da due ore»:|We had been driving for two hours.|We were driving since two hours.|We have driven from two hours then.|Guidavamo da due ore.|Past perfect continuous.
 z|[Neither/Either/None] of us [had changed/has change/were changing] a wheel [since/for/from] our twenties.|Nessuno dei due cambiava una ruota dai vent’anni.|«Neither of us».
 w|He would not accept any money.|REFUSED|He refused to take any money|Rifiutò i soldi.|«Refuse to».

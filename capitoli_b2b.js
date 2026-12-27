@@ -18,7 +18,7 @@ X|Take a coat in case it will rain.|Take a coat in case it rains.|Dopo «in case
 ##TESTO t99b|Email. Dear Paolo, thank you for your message about the village. We have decided to install solar panels on the school roof. The project will go ahead as long as we find enough money, so we are organising a market on Saturday. Unless the weather is bad, the market will be in the main square. In case it rains, we will use the sports hall. Please bring some homemade cakes if you can. See you soon, Anna.
 ##LEZ lez0|Un articolo sul caldo
 r|@t99a|Cosa dicono gli scienziati?|There will be more floods and droughts|There will be less rain|The weather will stay the same|Ci saranno più alluvioni e siccità.|«More floods in winter and more droughts in summer».
-r|@t99a|Perché le città piantano alberi?|Trees keep the streets cooler|Trees are cheap|Trees make noise|Gli alberi tengono le strade più fresche.|«Keep the streets cooler».
+r|@t99a|Perché le città piantano alberi?|Because they lower the temperature outside|Trees are cheap|Trees make noise|Gli alberi tengono le strade più fresche.|Nel testo c’è «Trees keep the streets cooler».
 r|@t99a|Quando il sindaco costruirà le piste ciclabili?|If the council approves the budget|Next week|Never|Se il consiglio approva il bilancio.|«As long as the council approves».
 c|climate=clima;flood=alluvione;drought=siccità;emissions=emissioni;renewable=rinnovabile
 s|«A meno che non ci sia più verde, le città saranno calde»:|Unless there is more green space, cities will be hot.|Unless there will be more green space, cities will be hot.|Unless there is not more green space, cities will be hot.|A meno che non ci sia più verde, le città saranno calde.|«Unless» + presente, senza «will» e senza negazione.
@@ -39,8 +39,8 @@ v|«Unless» means «if not».|«Unless» significa «se non».|V|«Unless» mea
 d|Leave the windows open in case the room gets too hot during the afternoon.|Lascia le finestre aperte nel caso la stanza diventi troppo calda nel pomeriggio.
 p|We will win the fight against global warming as long as everybody helps.|Vinceremo la battaglia contro il riscaldamento globale purché tutti aiutino.
 ##LEZ lez3|Una mail dal villaggio
-r|@t99b|Cosa installeranno sul tetto della scuola?|Solar panels|A garden|A new window|Pannelli solari.|«Solar panels on the school roof».
-r|@t99b|Dove sarà il mercato, se il tempo non è brutto?|In the main square|In the sports hall|At the school|Nella piazza principale.|«Unless the weather is bad, the market will be in the main square».
+r|@t99b|Cosa installeranno sul tetto della scuola?|Devices that make electricity from the sun|A garden|A new window|Pannelli solari.|Nel testo c’è «Solar panels».
+r|@t99b|Dove sarà il mercato, se il tempo non è brutto?|In the big square in the centre|In the sports hall|At the school|Nella piazza principale.|Nel testo c’è «In the main square».
 s|«Il progetto andrà avanti purché troviamo i soldi»:|The project will go ahead as long as we find the money.|The project will go ahead unless we find the money.|The project will go ahead in case we will find the money.|Il progetto andrà avanti purché troviamo i soldi.|«As long as» = purché.
 z|We will hold the market [in the main square/in the sports hall/at the school] unless it rains.|Faremo il mercato nella piazza principale a meno che piova.|«Unless it rains».
 w|Bring some cakes because maybe there will not be enough food.|CASE|Bring some cakes in case there is not enough food|Porta dei dolci nel caso non ci sia abbastanza cibo.|«In case» + presente.
@@ -136,7 +136,7 @@ X|I prefer travelling than driving.|I prefer travelling to driving.|Con «prefer
 ##TESTO t100b|Notice. Recycling centre. Opening hours: Monday to Saturday, 8 a.m. to 6 p.m. Please separate your rubbish before you arrive. Paper and cardboard go in the blue containers, glass in the green ones and plastic in the yellow ones. Batteries and old phones are not accepted in the normal containers: please give them to the staff. Please do not leave bags outside the gate. Instead of throwing away big objects, you can ask for the collection service.
 ##LEZ lez0|Un blog su meno rifiuti
 r|@t100a|Cosa fa l’autore con i jeans vecchi?|He takes them to a repair shop|He sells them|He throws them away|Li porta da chi li ripara.|«Instead of throwing away old jeans, I take them to a repair shop».
-r|@t100a|Cosa preferisce indossare?|Second-hand shirts|New shirts|Cheap shirts|Camicie di seconda mano.|«Prefer wearing second-hand shirts».
+r|@t100a|Cosa preferisce indossare?|Tops that someone else has worn before|New shirts|Cheap shirts|Camicie di seconda mano.|Nel testo c’è «Second-hand shirts».
 r|@t100a|Qual è stato il risultato?|They fill one bin every two weeks|They have no bins|They fill more bins|Riempiono un bidone ogni due settimane.|«One bin every two weeks».
 c|rubbish=rifiuti;packaging=imballaggio;second-hand=di seconda mano;repair=riparare;bin=bidone
 s|«Preferisco camminare a guidare»:|I prefer walking to driving.|I prefer walking than driving.|I prefer to walking to drive.|Preferisco camminare a guidare.|«Prefer … to».
@@ -253,9 +253,9 @@ X|There is no point to wait for the bus.|There is no point in waiting for the bu
 ##TESTO t101a|Local news. Traffic in the city centre is a big problem. Every morning thousands of people drive to work, and it takes drivers about an hour to cross the city during the rush hour. Last week the council announced a new plan. It will build two new cycle lanes and it will make the bus service more frequent. Drivers who leave their cars outside the centre will be able to take a free shuttle bus. Some shopkeepers are worried because they think that customers will not come, but the mayor says that there is no point in keeping the centre full of cars. He believes that it is worth trying the new system for six months.
 ##TESTO t101b|Message. Hi Marco, I am sorry, I am going to be late for dinner. There was a delay on the metro because of a technical problem, and I have been waiting on the platform for twenty minutes. The next train should arrive in ten minutes, and then it takes about fifteen minutes to get to your street. I could take a taxi, but there is no point in doing it now, because the traffic is terrible. Please start without me. I will be there by eight thirty. Anna
 ##LEZ lez0|Il nuovo piano per il traffico
-r|@t101a|Quanto ci mettono gli automobilisti ad attraversare la città?|About an hour|About ten minutes|About three hours|Circa un’ora.|«About an hour».
-r|@t101a|Cosa costruirà il comune?|Two new cycle lanes|A new motorway|A big car park|Due nuove piste ciclabili.|«Two new cycle lanes».
-r|@t101a|Cosa pensa il sindaco?|It is worth trying the new system|The new system will fail|Nothing will change|Vale la pena provare il nuovo sistema.|«Worth trying the new system».
+r|@t101a|Quanto ci mettono gli automobilisti ad attraversare la città?|Nearly sixty minutes|About ten minutes|About three hours|Circa un’ora.|Nel testo c’è «About an hour».
+r|@t101a|Cosa costruirà il comune?|A pair of new paths for bikes|A new motorway|A big car park|Due nuove piste ciclabili.|Nel testo c’è «Two new cycle lanes».
+r|@t101a|Cosa pensa il sindaco?|That people should give the new idea a chance|The new system will fail|Nothing will change|Vale la pena provare il nuovo sistema.|Nel testo c’è «It is worth trying the new system».
 c|traffic jam=ingorgo;rush hour=ora di punta;cycle lane=pista ciclabile;shuttle bus=navetta;shopkeeper=negoziante
 s|«Ci vogliono venti minuti per arrivare in centro»:|It takes twenty minutes to get to the centre.|It takes twenty minutes for get to the centre.|It takes twenty minutes getting to the centre.|Ci vogliono venti minuti per arrivare in centro.|«It takes + tempo + to».
 a|It takes more than an hour to cross the city when there is a traffic jam.|are at on is|Ci vuole più di un’ora per attraversare la città quando c’è un ingorgo.|«It takes».|cross=attraversare
@@ -276,7 +276,7 @@ d|We had trouble finding a hotel in the city centre because there was a big conf
 p|It takes about twenty minutes to cycle from my house to the university campus.|Ci vogliono circa venti minuti per andare in bici da casa mia al campus universitario.
 ##LEZ lez3|Un messaggio dalla metro
 r|@t101b|Perché Anna farà tardi?|The metro was delayed|She lost her keys|She is ill|La metro era in ritardo.|«A delay on the metro».
-r|@t101b|Da quanto aspetta Anna sul binario?|Twenty minutes|Ten minutes|One hour|Venti minuti.|«Twenty minutes».
+r|@t101b|Da quanto aspetta Anna sul binario?|For a third of an hour|Ten minutes|One hour|Venti minuti.|Nel testo c’è «Twenty minutes».
 s|«Ci vogliono quindici minuti per arrivare da te»:|It takes fifteen minutes to get to your house.|It takes fifteen minutes for getting to your house.|It takes fifteen minutes to getting to your house.|Ci vogliono quindici minuti per arrivare da te.|«It takes + tempo + to».
 z|There is no point [in/on/of] taking a taxi now, because [the traffic is/the traffic are/traffics is] terrible.|Non ha senso prendere un taxi ora, perché il traffico è terribile.|«No point in» + gerundio; «traffic» è singolare.
 w|I could take a taxi, but it is useless now because of the traffic.|POINT|I could take a taxi but there is no point because of the traffic|Potrei prendere un taxi ma non ha senso a causa del traffico.|«No point».
@@ -372,8 +372,8 @@ X|Be careful to not catch a cold.|Be careful not to catch a cold.|Si dice «be c
 ##TESTO t102b|Interview. A nutritionist answers readers’ questions. Q: How can I eat in a healthy way? A: Avoid eating too many sweet snacks and try to have five portions of fruit and vegetables a day. It is important not to skip meals, because you may eat too much in the evening. Make sure that you drink about two litres of water a day, and be careful not to add too much salt. Q: Is it necessary to follow a strict diet? A: No, a balanced diet is enough, together with regular exercise.
 ##LEZ lez0|Una campagna contro l’influenza
 r|@t102a|Chi dovrebbe vaccinarsi prima dell’inverno?|People over sixty-five or with a long-term illness|Only children|Nobody|Le persone sopra i sessantacinque anni o con una malattia cronica.|«Over sixty-five or… long-term illness».
-r|@t102a|Cosa bisogna evitare con la febbre alta?|Going to work or school|Staying in bed|Drinking water|Andare al lavoro o a scuola.|«Avoid going to work or school».
-r|@t102a|Fino a quando si può prenotare il vaccino?|Until the end of December|Until next summer|Only this week|Fino alla fine di dicembre.|«Until the end of December».
+r|@t102a|Cosa bisogna evitare con la febbre alta?|Leaving home to work or study|Staying in bed|Drinking water|Andare al lavoro o a scuola.|Nel testo c’è «Going to work or school».
+r|@t102a|Fino a quando si può prenotare il vaccino?|Any time before the year finishes|Until next summer|Only this week|Fino alla fine di dicembre.|Nel testo c’è «Until the end of December».
 c|flu=influenza;vaccine=vaccino;pharmacy=farmacia;temperature=febbre;elderly=anziani
 s|«Assicurati di lavarti le mani»:|Make sure that you wash your hands.|Make sure that you washing your hands.|Make sure that you to wash your hands.|Assicurati di lavarti le mani.|«Make sure that you» + verbo base.
 a|It is important to stay at home if you have a high temperature and a cough.|are at on is|È importante restare a casa se hai la febbre alta e la tosse.|«It is important to».|cough=tosse
@@ -393,8 +393,8 @@ v|A «symptom» is a sign that you are ill.|Un «symptom» è un segno che sei m
 d|It is important to see a doctor immediately if the pain continues for more than three days.|È importante vedere subito un medico se il dolore continua per più di tre giorni.
 p|Be careful not to take too much of this medicine, because it can be dangerous.|Fa’ attenzione a non prendere troppa di questa medicina, perché può essere pericolosa.
 ##LEZ lez3|Una rubrica sull’alimentazione
-r|@t102b|Cosa bisogna evitare di mangiare troppo?|Sweet snacks|Fruit|Vegetables|Gli snack dolci.|«Avoid eating too many sweet snacks».
-r|@t102b|Quanta acqua bisogna bere al giorno?|About two litres|One glass|Five litres|Circa due litri.|«About two litres».
+r|@t102b|Cosa bisogna evitare di mangiare troppo?|Too many sugary things between meals|Fruit|Vegetables|Gli snack dolci.|Nel testo c’è «Sweet snacks».
+r|@t102b|Quanta acqua bisogna bere al giorno?|Roughly eight glasses, or a couple of litres|One glass|Five litres|Circa due litri.|Nel testo c’è «About two litres».
 s|«Cerca di mangiare cinque porzioni di frutta e verdura»:|Try to eat five portions of fruit and vegetables.|Try eating five portion of fruit and vegetables.|Try to eating five portions of fruit and vegetables.|Cerca di mangiare cinque porzioni di frutta e verdura.|«Try to» + verbo base.
 z|It is important [not to/to not/no to] skip meals, because you may eat [too much/too many/much too] in the evening.|È importante non saltare i pasti, perché la sera potresti mangiare troppo.|«Not to»; «too much».
 w|You should not add too much salt to your food.|CAREFUL|Be careful not to add too much salt to your food|Stai attento a non aggiungere troppo sale al cibo.|«Be careful not to».

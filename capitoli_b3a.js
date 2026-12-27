@@ -17,9 +17,9 @@ X|The train is leave at six.|The train leaves at six.|Gli orari ufficiali voglio
 ##TESTO t123a|Message. Hi Elena, good news: I have booked the flights! We are leaving on the twelfth of May at seven in the morning, so we are going to sleep near the airport the night before. My cousin is picking us up in Porto and we are staying with her for two nights. After that we need a place in the Douro valley. Could you look for one? I still have to buy travel insurance. I’ll do it this weekend and send you the details. Love, Nadia
 ##TESTO t123b|Tips. Good planning makes a journey much calmer. Start by checking that your passport or identity card will still be valid on the day you come back. Compare prices early, but read the conditions before paying a deposit, because some bookings cannot be cancelled. Keep a copy of every document on your phone and another one on paper. Do not fill every hour of your itinerary: leave some free time for surprises. Finally, tell a relative where you are going to sleep.
 ##LEZ lez0|I voli sono prenotati
-r|@t123a|Quando partono?|On the twelfth of May|At the end of June|Next Saturday|Il dodici maggio.|«On the twelfth of May».
+r|@t123a|Quando partono?|In the middle of May|At the end of June|Next Saturday|Il dodici maggio.|Nel testo c’è «On the twelfth of May».
 r|@t123a|Dove dormono a Porto?|With Nadia’s cousin|In a hotel near the airport|In a tent|Dalla cugina di Nadia.|«Staying with her».
-r|@t123a|Cosa deve ancora comprare Nadia?|Travel insurance|The flight tickets|A new suitcase|L’assicurazione di viaggio.|«I still have to buy travel insurance».
+r|@t123a|Cosa deve ancora comprare Nadia?|Cover in case something goes wrong on the trip|The flight tickets|A new suitcase|L’assicurazione di viaggio.|Nel testo c’è «Travel insurance».
 c|book=prenotare;flight=volo;cousin=cugina;valley=valle;insurance=assicurazione
 s|«Venerdì prendiamo l’aereo, è tutto prenotato»:|We are flying on Friday, it is all booked.|We fly on Friday last, it is all booked.|We are fly on Friday, it is all booked.|Venerdì voliamo, è tutto prenotato.|Impegno fissato: present continuous.
 a|My cousin is picking us up at the airport and taking us to her house.|at on is do|Mia cugina ci viene a prendere all’aeroporto e ci porta a casa sua.|«Pick somebody up».|pick up=andare a prendere
@@ -40,7 +40,7 @@ d|I am not going to carry a heavy suitcase around for a whole week, so I will ta
 p|Are you coming with us, or have you made other plans for the summer?|Vieni con noi o hai altri programmi per l’estate?
 ##LEZ lez3|Consigli prima di partire
 r|@t123b|Cosa bisogna controllare per prima cosa?|That the document will still be valid|That the weather is good|That the hotel has a pool|Che il documento sia ancora valido.|«Still be valid».
-r|@t123b|Perché leggere le condizioni?|Some bookings cannot be cancelled|Prices go down later|The deposit is free|Alcune prenotazioni non si annullano.|«Cannot be cancelled».
+r|@t123b|Perché leggere le condizioni?|Because you may not get your money back|Prices go down later|The deposit is free|Alcune prenotazioni non si annullano.|Nel testo c’è «Some bookings cannot be cancelled».
 s|«Lascia un po’ di tempo libero per le sorprese»:|Leave some free time for surprises.|Let some free time for surprises to.|Leave some time free of the surprise.|Lascia del tempo libero per le sorprese.|«Leave time for».
 z|Start by [checking/to check/check] your passport and keep a copy [of/to/about] every document.|Comincia controllando il passaporto e tieni copia di ogni documento.|«By» + -ing; «copy of».
 w|It is possible that the company will not give your money back.|MIGHT|The company might not give your money back|La compagnia potrebbe non ridarti i soldi.|«Might not».
@@ -158,7 +158,7 @@ d|Unless the fog clears in the next hour, they will probably send us to another 
 p|Once you have checked in online, all you need to do is drop off your bag.|Una volta fatto il check-in online, devi solo lasciare la valigia.
 ##LEZ lez3|L’annuncio del comandante
 r|@t124b|Perché il volo è partito tardi?|Because of strong winds|Because of a sick passenger|Because of the luggage|Per il vento forte.|«Caused by strong winds».
-r|@t124b|Dove vanno le borse piccole?|Under the seat in front|In the overhead lockers|On your knees|Sotto il sedile davanti.|«Under the seat in front of you».
+r|@t124b|Dove vanno le borse piccole?|Below the seat ahead of you|In the overhead lockers|On your knees|Sotto il sedile davanti.|Nel testo c’è «Under the seat in front».
 s|«Tenete la cintura allacciata»:|Keep your seat belt fastened.|Keep your seat belt fasten.|Keep the your seat belt to fasten.|Tenete la cintura allacciata.|«Keep something» + participio.
 z|The crew [will serve/serve will/are serve] drinks as soon as we [reach/will reach/reaching] cruising height.|L’equipaggio servirà da bere appena in quota.|Principale con «will»; dopo «as soon as» il presente.
 w|We think we will land at quarter past five.|EXPECT|We expect to land at quarter past five|Prevediamo di atterrare alle cinque e un quarto.|«Expect to».
@@ -253,9 +253,9 @@ X|We went there by the foot.|We went there on foot.|Si dice «on foot».
 ##TESTO t125a|Notice. Because of engineering work, there will be no trains between Ashford and Dover this weekend. A replacement bus will leave from the station car park every thirty minutes. Passengers should allow an extra hour for their journey. Tickets already bought for these days are valid on the bus, and no extra fare is payable. Bicycles cannot be carried on the replacement service. Those who prefer to travel on another day may ask for a full refund at the ticket office.
 ##TESTO t125b|Diary. My first evening in Lisbon began with a mistake. I got on the number twenty eight tram going the wrong way and did not notice for half an hour. When I finally asked the driver, he laughed and told me to stay where I was: the tram would turn round at the last stop. So I saw the whole city for the price of one ticket. An old lady pointed out her favourite bakery, and I got off there. It was the best wrong turn of my life.
 ##LEZ lez0|L’avviso del fine settimana
-r|@t125a|Perché non ci sono treni?|Because of engineering work|Because of a strike|Because of the weather|Per lavori sulla linea.|«Engineering work».
-r|@t125a|Da dove parte l’autobus sostitutivo?|From the station car park|From the town square|From the ticket office|Dal parcheggio della stazione.|«The station car park».
-r|@t125a|Cosa non si può portare?|Bicycles|Suitcases|Dogs|Le biciclette.|«Bicycles cannot be carried».
+r|@t125a|Perché non ci sono treni?|Because the line is being repaired|Because of a strike|Because of the weather|Per lavori sulla linea.|Nel testo c’è «Because of engineering work».
+r|@t125a|Da dove parte l’autobus sostitutivo?|Outside the station, where people leave their cars|From the town square|From the ticket office|Dal parcheggio della stazione.|Nel testo c’è «From the station car park».
+r|@t125a|Cosa non si può portare?|Your bike|Suitcases|Dogs|Le biciclette.|Nel testo c’è «Bicycles».
 c|fare=tariffa;replacement=sostitutivo;car park=parcheggio;office=ufficio;weekend=fine settimana
 s|«Dovete prevedere un’ora in più»:|You should allow an extra hour.|You should permit an hour more of.|You should allow for to an extra hour.|Dovete prevedere un’ora in più.|«Allow» + tempo.
 a|Tickets that you have already bought can be used on the replacement bus.|at on is do|I biglietti già comprati valgono sull’autobus sostitutivo.|Passivo: «can be used».|replacement=sostitutivo
@@ -371,9 +371,9 @@ X|I’d like booking a room.|I’d like to book a room.|Dopo «would like» serv
 ##TESTO t126a|Email. Dear Sir or Madam, I would like to book a twin room for four nights, from the third to the seventh of August. I was wondering if you had a room on the ground floor, since my mother finds stairs difficult. Would it be possible to arrive late, at around eleven at night? We will be travelling by car, so could you also tell me whether there is parking nearby? I look forward to hearing from you. Yours faithfully, Giulia Sala
 ##TESTO t126b|Review. We stayed at the Harbour House for two nights. The position could not be better, five minutes from the sea, and the owners were extremely kind. Our room was small but spotless. The only problem was the noise from the bar below, which went on until one in the morning. When we mentioned it, they immediately offered to move us to the back of the building, where we slept perfectly. Breakfast was excellent, with home made jam. We would certainly go again.
 ##LEZ lez0|Una richiesta per agosto
-r|@t126a|Per quante notti è la prenotazione?|Four|Seven|Three|Quattro.|«For four nights».
+r|@t126a|Per quante notti è la prenotazione?|Two pairs of nights|Seven|Three|Quattro.|Nel testo c’è «Four».
 r|@t126a|Perché serve il piano terra?|Her mother finds stairs difficult|She has heavy bags|She likes the garden|La madre fatica con le scale.|«My mother finds stairs difficult».
-r|@t126a|Come viaggiano?|By car|By train|By plane|In auto.|«Travelling by car».
+r|@t126a|Come viaggiano?|They drive there|By train|By plane|In auto.|Nel testo c’è «By car».
 c|twin room=camera doppia;ground floor=piano terra;stairs=scale;parking=parcheggio;nearby=nelle vicinanze
 s|«Vorrei prenotare una camera tripla»:|I would like to book a triple room.|I would like booking a triple room.|I would to like book a triple room.|Vorrei prenotare una tripla.|«Would like to».
 a|I was wondering if you had a room that did not face the main road.|at on is do|Mi chiedevo se aveste una camera che non dia sulla strada principale.|«Face» = dare su.|face=dare su
@@ -393,7 +393,7 @@ v|«I was wondering if» is a polite way of asking for something.|«I was wonder
 d|Would you be so kind as to call a taxi for us at half past eight tomorrow?|Sarebbe così gentile da chiamarci un taxi domani alle otto e mezza?
 p|A request sounds much friendlier when you begin by saying sorry for the trouble.|Una richiesta suona molto più cordiale se cominci scusandoti per il disturbo.
 ##LEZ lez3|La recensione
-r|@t126b|Qual era l’unico problema?|Noise from the bar|A dirty room|Rude owners|Il rumore del bar.|«The noise from the bar below».
+r|@t126b|Qual era l’unico problema?|The loud sounds coming from the bar|A dirty room|Rude owners|Il rumore del bar.|Nel testo c’è «Noise from the bar».
 r|@t126b|Come hanno risolto?|They moved the guests to the back|They closed the bar|They gave the money back|Li hanno spostati sul retro.|«Move us to the back».
 s|«La posizione non potrebbe essere migliore»:|The position could not be better.|The position could not be more good.|The position cannot to be better.|La posizione non potrebbe essere migliore.|«Could not be better».
 z|The bar, [which/who/what] was below our room, stayed open [until/by/since] one.|Il bar sotto la camera restava aperto fino all’una.|«Which» per cose; «until».

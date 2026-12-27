@@ -17,9 +17,9 @@ X|I have too many money.|I have too much money.|«Money» è non numerabile: «t
 ##TESTO t78a|Employment contract. Position: sales assistant. Place of work: Leeds. Start date: 1 April. Salary: £1,800 per month before tax, paid on the last working day of the month. Working hours: 37 hours a week, Monday to Friday. Holiday: 25 days a year plus bank holidays. Notice period: one month. The first three months are a trial period. After that, the salary will be reviewed every year.
 ##TESTO t78b|Hi Mr Hughes, thank you for meeting me yesterday. I would like to explain why I think I deserve a pay rise. In the last year I have trained two new colleagues, I have brought in three important clients, and I have never been late. At the moment my salary is not high enough to cover my rent and the cost of living in the city. I would be grateful if we could talk about it again next week. Best wishes, Laura
 ##LEZ lez0|Leggere un contratto
-r|@t78a|Quanto guadagna al mese il commesso, prima delle tasse?|£1,800|£1,300|£2,800|1.800 sterline.|«£1,800 per month before tax».
+r|@t78a|Quanto guadagna al mese il commesso, prima delle tasse?|Just under two thousand pounds|£1,300|£2,800|1.800 sterline.|Nel testo c’è «£1,800».
 r|@t78a|Quante ferie ha ogni anno?|25 days plus bank holidays|10 days|40 days|25 giorni più le festività.|«25 days a year plus bank holidays».
-r|@t78a|Quanto dura il periodo di prova?|Three months|One month|One year|Tre mesi.|«The first three months are a trial period».
+r|@t78a|Quanto dura il periodo di prova?|A quarter of a year|One month|One year|Tre mesi.|Nel testo c’è «Three months».
 c|salary=stipendio;contract=contratto;holiday=ferie;notice=preavviso;trial=prova
 s|«Lo stipendio è abbastanza alto»:|The salary is high enough.|The salary is enough high.|The salary is too high enough.|Lo stipendio è abbastanza alto.|«Enough» dopo l’aggettivo.
 a|My salary is paid on the last working day of every month.|are at on is|Il mio stipendio è pagato l’ultimo giorno lavorativo di ogni mese.|«Is paid».|working=lavorativo
@@ -137,7 +137,7 @@ X|I will wait here by six o’clock.|I will wait here until six o’clock.|«Unt
 ##LEZ lez0|La settimana di Anna
 r|@t79a|Cosa fa Anna lunedì alle 9.30?|A team meeting|A phone call|An interview|Una riunione di squadra.|«9.30 team meeting».
 r|@t79a|Cosa fa mercoledì?|Interviews all day|A presentation|A visit to the warehouse|Colloqui tutto il giorno.|«Interviews… all day».
-r|@t79a|Cosa deve finire entro le tre di venerdì?|The sales report|The monthly figures|The warehouse visit|Il rapporto sulle vendite.|«Finish the sales report by 3.00».
+r|@t79a|Cosa deve finire entro le tre di venerdì?|A document about how much was sold|The monthly figures|The warehouse visit|Il rapporto sulle vendite.|Nel testo c’è «The sales report».
 c|meeting=riunione;warehouse=magazzino;interview=colloquio;figures=cifre;airport=aeroporto
 s|«Mercoledì ho dei colloqui»:|I am having interviews on Wednesday.|I have interviews at Wednesday.|I am have interviews Wednesday.|Mercoledì ho dei colloqui.|Present continuous per piani fissati.
 a|I am working from home until twelve, and then I am going to the warehouse.|are at on is|Lavoro da casa fino a mezzogiorno e poi vado al magazzino.|«Until twelve».|warehouse=magazzino
@@ -253,9 +253,9 @@ X|They look at themselves in the eyes.|They look each other in the eyes.|Recipro
 ##TESTO t80a|Our team has six members. Anna and Carlo are in charge of customer service, and they help each other when the phone calls are many. Luca and Sara work on the website, and both of them have been with the company for ten years. Mark is our manager, and he does a lot of the paperwork by himself. When someone is on holiday, either Anna or Sara takes their place. We often meet and ask ourselves how we can improve.
 ##TESTO t80b|From: Helen. To: the project team. Subject: Thank you. Hi everyone, I would like to thank all of you for the great work on the new project. We finished it two days early, and the client was very happy. Neither of us expected such a good result! Please take a few days off to enjoy yourselves. Carlo and Anna, you looked after each other all week, and that was really important for the team. Thanks again, Helen
 ##LEZ lez0|Presentare la squadra
-r|@t80a|Quanti membri ha la squadra?|Six|Four|Ten|Sei.|«The team has six members».
-r|@t80a|Chi si prende cura del sito web?|Luca and Sara|Anna and Carlo|Mark|Luca e Sara.|«Luca and Sara work on the website».
-r|@t80a|Cosa fa Mark da solo?|A lot of the paperwork|The customer service|The website|Gran parte del lavoro d’ufficio.|«Does a lot of the paperwork by himself».
+r|@t80a|Quanti membri ha la squadra?|Half a dozen|Four|Ten|Sei.|Nel testo c’è «Six».
+r|@t80a|Chi si prende cura del sito web?|Two colleagues, a man and a woman|Anna and Carlo|Mark|Luca e Sara.|Nel testo c’è «Luca and Sara».
+r|@t80a|Cosa fa Mark da solo?|Much of the form filling|The customer service|The website|Gran parte del lavoro d’ufficio.|Nel testo c’è «A lot of the paperwork».
 c|team=squadra;member=membro;paperwork=lavoro d’ufficio;manager=direttore;website=sito web
 s|«Si aiutano a vicenda»:|They help each other.|They help themselves each.|They help one to another each.|Si aiutano a vicenda.|«Each other».
 a|Both of them have been with the company for ten years.|are at on is|Tutti e due lavorano per l’azienda da dieci anni.|«Both of them».|years=anni
@@ -372,7 +372,7 @@ X|You had better to hurry.|You had better hurry.|«Had better» + verbo base, se
 ##TESTO t81b|Hi Marta, thank you for your message. I think the problem is probably the small sensor inside the printer. First, I suggest cleaning it gently with a dry cloth. If that does not help, you had better not use the printer, because it might damage the paper. In the meantime, you could use the machine on the first floor. I will come to look at it tomorrow morning at nine. Best regards, Dan
 ##LEZ lez0|Un problema alla stampante
 r|@t81a|Qual è il problema?|The printer keeps stopping|The computer is slow|The phone is broken|La stampante continua a fermarsi.|«The printer… keeps stopping».
-r|@t81a|Cosa dice il messaggio sullo schermo?|Paper jam|No ink|Out of order|Carta inceppata.|«Paper jam».
+r|@t81a|Cosa dice il messaggio sullo schermo?|A sheet is stuck inside the machine|No ink|Out of order|Carta inceppata.|Nel testo c’è «Paper jam».
 r|@t81a|Cosa ha già provato Marta?|Switched it off and on and changed the paper|Called the supplier|Bought a new machine|Ha spento e riacceso e cambiato la carta.|«Switched it off and on twice… changed the paper».
 c|printer=stampante;jam=inceppamento;sensor=sensore;technician=tecnico;ticket=segnalazione
 s|«La stampante continua a fermarsi»:|The printer keeps stopping.|The printer continues stop.|The printer is keeping to stop.|La stampante continua a fermarsi.|«Keeps + -ing».

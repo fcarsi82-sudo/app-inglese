@@ -19,7 +19,7 @@ X|The sales increased of ten per cent.|The sales increased by ten per cent.|Con 
 ##LEZ lez0|Ascoltare un’apertura
 r|@t70a|Di cosa parlerà Laura?|Of a new mobile app|Of a new office|Of a holiday|Di una nuova app per cellulari.|«About our new mobile app».
 r|@t70a|Con cosa comincia la presentazione?|With the main problem of the customers|With the results|With the questions|Con il problema principale dei clienti.|«I will start with the main problem».
-r|@t70a|Quando ci sarà tempo per le domande?|At the end|At the beginning|In the middle|Alla fine.|«At the end, there will be time for questions».
+r|@t70a|Quando ci sarà tempo per le domande?|After the talk has finished|At the beginning|In the middle|Alla fine.|Nel testo c’è «At the end».
 c|slide=diapositiva;chart=grafico;results=risultati;main=principale;improve=migliorare
 s|«Oggi parlerò della nostra nuova app»:|Today I am going to talk about our new app.|Today I speak about our new app.|Today I will talk of our new app to you.|Oggi parlerò della nostra nuova app.|«I am going to talk about».
 a|Good morning, everyone, and thank you all for being here today.|are at on is|Buongiorno a tutti e grazie di essere qui oggi.|«Thank you for being here».|everyone=tutti
@@ -39,8 +39,8 @@ v|At the end of a presentation, it is usual to ask the audience if they have any
 d|If you look at this slide, you can see the figures for each month.|Se guardate questa diapositiva, potete vedere le cifre di ogni mese.
 p|Before I finish, let me remind you of the three main points of my talk.|Prima di finire, vi ricordo i tre punti principali del mio intervento.
 ##LEZ lez3|Descrivere un grafico
-r|@t70b|Di quanto sono aumentati gli utenti nei primi tre mesi?|By twenty per cent|By two per cent|By thirty per cent|Del venti per cento.|«Rose by twenty per cent».
-r|@t70b|Quanti utenti c’erano a fine giugno?|Nearly three thousand|About two thousand|Almost five thousand|Quasi tremila.|«Nearly three thousand».
+r|@t70b|Di quanto sono aumentati gli utenti nei primi tre mesi?|By a fifth|By two per cent|By thirty per cent|Del venti per cento.|Nel testo c’è «By twenty per cent».
+r|@t70b|Quanti utenti c’erano a fine giugno?|A bit fewer than 3,000|About two thousand|Almost five thousand|Quasi tremila.|Nel testo c’è «Nearly three thousand».
 s|«Le vendite sono scese del cinque per cento»:|Sales fell by five per cent.|Sales fell of five per cent.|Sales were fallen by five per cent.|Le vendite sono scese del cinque per cento.|«Fall» è irregolare: fell.
 z|The number of customers [rose/raised/rised] [by/of/for] ten per cent.|Il numero di clienti è aumentato del dieci per cento.|«Rose» (passato di rise, senza oggetto); «by».
 w|Profits went up by three per cent.|INCREASED|Profits increased by three per cent|Gli utili sono aumentati del tre per cento.|«Increase by».
@@ -135,7 +135,7 @@ X|I must to leave early today.|I must leave early today.|Dopo «must» il verbo 
 ##TESTO t71a|Welcome to Brightway Ltd. Here are some important rules. All employees must wear a badge in the building and visitors must report to reception. You have to start work at nine, but you do not have to stay after five if you have finished your tasks. You must not use your personal phone in the laboratory. You are allowed to work from home on Fridays, but you need to tell your manager the day before.
 ##TESTO t71b|Dear Mr Davis, I would like to ask if I could take next Thursday off. My daughter has a school event in the morning, and I would like to be there. I will finish the report before I go, so you do not need to worry about the deadline. If it is not possible, I could work on Saturday instead. Best regards, Elena
 ##LEZ lez0|Leggere le regole
-r|@t71a|Cosa devono fare i visitatori?|Report to reception|Wear a uniform|Work from home|Presentarsi alla reception.|«Visitors must report to reception».
+r|@t71a|Cosa devono fare i visitatori?|Go to the front desk and say they have arrived|Wear a uniform|Work from home|Presentarsi alla reception.|Nel testo c’è «Report to reception».
 r|@t71a|Alle cinque bisogna per forza restare?|No, not if the tasks are finished|Yes, always|Only on Fridays|No, se i compiti sono finiti.|«You do not have to stay after five if you have finished».
 r|@t71a|Cosa è vietato nel laboratorio?|Using a personal phone|Drinking water|Wearing a badge|Usare il telefono personale.|«You must not use your personal phone in the laboratory».
 c|badge=tesserino;visitor=visitatore;task=compito;laboratory=laboratorio;rule=regola
@@ -253,7 +253,7 @@ X|My order didn’t arrived yesterday.|My order didn’t arrive yesterday.|Dopo 
 ##TESTO t72a|Dear Sir or Madam, I am writing to complain about an order I placed on 3 March. The parcel arrived five days late, and two of the six cups were broken. I phoned your customer service twice, but nobody called me back. I would like a replacement for the broken cups or a refund. I look forward to hearing from you. Yours faithfully, Helen Moore
 ##TESTO t72b|Dear Ms Moore, Thank you for your email, and please accept our apologies for the problems with your order. We understand how disappointing this must be. We have already sent you two new cups by express delivery, and they will arrive tomorrow. We have also refunded the delivery charge. If there is anything else we can do, please let us know. Yours sincerely, Customer Service
 ##LEZ lez0|Leggere un reclamo
-r|@t72a|Perché scrive Helen Moore?|To complain about an order|To ask for a job|To thank a company|Per fare un reclamo su un ordine.|«I am writing to complain».
+r|@t72a|Perché scrive Helen Moore?|Because she is unhappy with something she bought|To ask for a job|To thank a company|Per fare un reclamo su un ordine.|Nel testo c’è «To complain about an order».
 r|@t72a|Cosa non è andato bene?|The parcel was late and some cups were broken|The price was too high|The colour was wrong|Il pacco era in ritardo e alcune tazze rotte.|«Five days late… two cups broken».
 r|@t72a|Cosa chiede Helen?|A replacement or a refund|A discount on the next order|A phone call from the manager|Una sostituzione o un rimborso.|«A replacement… or a refund».
 c|complaint=reclamo;replacement=sostituzione;refund=rimborso;damaged=danneggiato;apology=scuse
@@ -276,7 +276,7 @@ d|We apologise for the delay and we will refund the delivery charge.|Ci scusiamo
 p|Thank you for letting us know about the problem, and please accept our apologies.|Grazie per averci informato del problema e accetti le nostre scuse.
 ##LEZ lez3|Rispondere a un reclamo
 r|@t72b|Cosa hanno già fatto per Helen?|Sent two new cups by express delivery|Called her at home|Changed the price|Hanno spedito due tazze nuove con corriere espresso.|«Sent you two new cups by express delivery».
-r|@t72b|Quando arriveranno le nuove tazze?|Tomorrow|Next week|In an hour|Domani.|«They will arrive tomorrow».
+r|@t72b|Quando arriveranno le nuove tazze?|The day after the message|Next week|In an hour|Domani.|Nel testo c’è «Tomorrow».
 s|«Abbiamo già rimborsato le spese di spedizione»:|We have already refunded the delivery charge.|We already refunded the delivery charge since.|We are already refund the delivery charge.|Abbiamo già rimborsato le spese di spedizione.|Present perfect con «already».
 z|We [apologise/apologised of/regret for] the problems, and we have [already/yet/ever] sent a new parcel.|Ci scusiamo per i problemi e abbiamo già spedito un nuovo pacco.|«Apologise for» / «already» nelle frasi affermative.
 w|Please tell us if you need anything else.|LET|Please let us know if you need anything else|Se avete bisogno di altro, fatecelo sapere.|«Let us know».
@@ -371,9 +371,9 @@ X|The parcels is sent every day.|The parcels are sent every day.|Il soggetto è 
 ##TESTO t73a|Our company was founded in 1985 and it is now one of the largest producers of furniture in the region. Most of our chairs are made from wood that comes from local forests. Every piece is checked by hand before it is packed. The furniture is then sent all over Europe by lorry, and orders are usually delivered within a week. Last year a new factory was opened in the north, and two hundred new workers were hired.
 ##TESTO t73b|Incident report. On Tuesday morning a water pipe was damaged in the storeroom. The water was turned off immediately and the maintenance team was called. The floor was cleaned by two employees, and the boxes that had got wet were moved to another room. The pipe has been repaired, but some goods have been lost. A full list of the damaged items will be sent to the insurance company by the end of the week.
 ##LEZ lez0|Come funziona l’azienda
-r|@t73a|Quando è stata fondata l’azienda?|In 1985|In 2005|In 1958|Nel 1985.|«Was founded in 1985».
+r|@t73a|Quando è stata fondata l’azienda?|In the mid-eighties|In 2005|In 1958|Nel 1985.|Nel testo c’è «In 1985».
 r|@t73a|Come vengono controllate le sedie?|By hand, one by one|By a machine|By the customers|A mano, una per una.|«Every piece is checked by hand».
-r|@t73a|Cosa è stato fatto l’anno scorso?|A new factory was opened|The company was sold|The prices were changed|È stata aperta una nuova fabbrica.|«A new factory was opened».
+r|@t73a|Cosa è stato fatto l’anno scorso?|The company built a new production site|The company was sold|The prices were changed|È stata aperta una nuova fabbrica.|Nel testo c’è «A new factory was opened».
 c|founded=fondata;producer=produttore;lorry=camion;hired=assunti;packed=imballato
 s|«Le sedie sono fatte con legno locale»:|The chairs are made from local wood.|The chairs make from local wood.|The chairs are making from local wood.|Le sedie sono fatte con legno locale.|Passivo presente.
 a|Every piece of furniture is checked by hand before it is packed.|are at on is|Ogni mobile viene controllato a mano prima di essere imballato.|«Is checked».|furniture=mobili
@@ -393,8 +393,8 @@ v|In a passive sentence, the person who does the action is not always mentioned.
 d|The meeting room is cleaned every morning before nine o’clock.|La sala riunioni è pulita ogni mattina prima delle nove.
 p|All the invoices are checked twice before they are sent to the customers.|Tutte le fatture sono controllate due volte prima di essere inviate ai clienti.
 ##LEZ lez3|Un rapporto su un incidente
-r|@t73b|Cosa è successo martedì mattina?|A water pipe was damaged|The shop was robbed|A machine was stolen|Un tubo dell’acqua si è danneggiato.|«A water pipe was damaged».
-r|@t73b|Cosa è stato fatto subito?|The water was turned off|The boxes were sold|The workers were sent home|L’acqua è stata chiusa.|«The water was turned off immediately».
+r|@t73b|Cosa è successo martedì mattina?|A pipe broke|The shop was robbed|A machine was stolen|Un tubo dell’acqua si è danneggiato.|Nel testo c’è «A water pipe was damaged».
+r|@t73b|Cosa è stato fatto subito?|Someone stopped the water supply|The boxes were sold|The workers were sent home|L’acqua è stata chiusa.|Nel testo c’è «The water was turned off».
 s|«Il tubo è stato riparato»:|The pipe has been repaired.|The pipe has repaired.|The pipe is been repaired.|Il tubo è stato riparato.|Present perfect passivo.
 z|Some goods [have/has/is] been lost, and a list [will/would/has] be sent to the insurance company.|Alcune merci sono andate perse e un elenco sarà inviato all’assicurazione.|«Have been lost»; «will be sent».
 w|Two employees cleaned the floor.|BY|The floor was cleaned by two employees|Il pavimento è stato pulito da due dipendenti.|Passivo + «by».

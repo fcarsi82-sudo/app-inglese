@@ -17,9 +17,9 @@ X|He said me that he was busy.|He told me that he was busy.|Con la persona si us
 ##TESTO t107a|Story. When Marta arrived at the hotel, the receptionist told her that her room was not ready yet. He said that the cleaners were still working and that she could leave her bags behind the desk. Marta asked how long she would have to wait. He answered that it would take about half an hour and asked if she would like a cup of coffee. She said that she had been travelling since six in the morning, so she accepted with pleasure. Before she sat down, he told her not to worry about the bags.
 ##TESTO t107b|Email. Hi Simone, you asked me what happened at the meeting. The manager said that the company had had a good year and that she was very pleased with the team. She announced that we would move to a new office the following spring. Luca asked whether we would still be able to work from home, and she replied that nothing would change. Finally she asked us to send our ideas for the new space before Friday. Speak soon, Carla
 ##LEZ lez0|In albergo
-r|@t107a|Perché Marta deve aspettare?|Her room was not ready|The hotel was closed|She had lost her key|La camera non era pronta.|«Her room was not ready yet».
-r|@t107a|Quanto ci vorrà?|About half an hour|About two hours|Until the evening|Circa mezz’ora.|«About half an hour».
-r|@t107a|Da che ora è in viaggio?|Since six in the morning|Since midnight|Since lunchtime|Dalle sei del mattino.|«Since six in the morning».
+r|@t107a|Perché Marta deve aspettare?|Because nobody had prepared her room yet|The hotel was closed|She had lost her key|La camera non era pronta.|Nel testo c’è «Her room was not ready».
+r|@t107a|Quanto ci vorrà?|Roughly thirty minutes|About two hours|Until the evening|Circa mezz’ora.|Nel testo c’è «About half an hour».
+r|@t107a|Da che ora è in viaggio?|Ever since early morning, at six|Since midnight|Since lunchtime|Dalle sei del mattino.|Nel testo c’è «Since six in the morning».
 c|receptionist=addetto alla reception;bags=bagagli;cleaners=addetti alle pulizie;pleasure=piacere;behind=dietro
 s|«Disse che la stanza non era pronta»:|He said that the room was not ready.|He told that the room was not ready.|He said that the room is not be ready.|Disse che la stanza non era pronta.|«Said that» senza persona.
 a|She asked how long she would have to wait before she could go upstairs.|at on is do|Chiese quanto avrebbe dovuto aspettare prima di poter salire.|«Would have to».|upstairs=di sopra
@@ -40,7 +40,7 @@ d|My neighbour asked me whether I could water her plants while she was away.|La 
 p|He explained that he could not come because his car had broken down.|Spiegò che non poteva venire perché la macchina si era rotta.
 ##LEZ lez3|La riunione
 r|@t107b|Come è andato l’anno per l’azienda?|It had been a good year|It had been a bad year|Nothing happened|È stato un buon anno.|«The company had had a good year».
-r|@t107b|Quando si trasferiranno?|The following spring|Next week|In the autumn|La primavera seguente.|«The following spring».
+r|@t107b|Quando si trasferiranno?|In spring of the next year|Next week|In the autumn|La primavera seguente.|Nel testo c’è «The following spring».
 s|«Luca chiese se potevamo ancora lavorare da casa»:|Luca asked whether we could still work from home.|Luca asked whether could we still work from home.|Luca asked that we could still work from home.|Luca chiese se potevamo ancora lavorare da casa.|Ordine soggetto + verbo dopo «whether».
 z|The manager [asked us/asked to us/said us] to send our ideas [before/until to/since] Friday.|La responsabile ci chiese di mandare le idee prima di venerdì.|«Ask somebody to»; «before».
 w|“Nothing will change,” she replied.|WOULD|She replied that nothing would change|Rispose che non sarebbe cambiato niente.|«Will» diventa «would».
@@ -135,9 +135,9 @@ X|She denied to take the keys.|She denied taking the keys.|Dopo «deny» si usa 
 ##TESTO t108a|News. A man was arrested yesterday outside a supermarket. A guard accused him of taking goods without paying. At first the man denied doing anything wrong and refused to open his bag. After the police arrived, he admitted putting two bottles of wine inside it. He apologised for causing trouble and offered to pay for them. The manager agreed not to make a complaint, but warned him not to come back to the shop. A customer who saw everything suggested giving him a second chance.
 ##TESTO t108b|Email. Dear Anna, thank you for inviting me to your wedding! I promise to be there on time. Marco has offered to drive, so we will not need a taxi. He suggested leaving early to avoid the traffic, and I agreed. He also reminded me to buy a present, because I always forget. I must apologise for not answering sooner: I have been very busy at work. Do you recommend staying the night at a hotel nearby? Love, Silvia
 ##LEZ lez0|Al supermercato
-r|@t108a|Di cosa lo ha accusato la guardia?|Taking goods without paying|Breaking a window|Hitting a customer|Di aver preso merce senza pagare.|«Accused him of taking goods».
+r|@t108a|Di cosa lo ha accusato la guardia?|Leaving the shop with things he had not bought|Breaking a window|Hitting a customer|Di aver preso merce senza pagare.|Nel testo c’è «Taking goods without paying».
 r|@t108a|Cosa ha ammesso alla fine?|Putting two bottles in his bag|Stealing money|Damaging the door|Di aver messo due bottiglie nella borsa.|«Admitted putting two bottles».
-r|@t108a|Cosa ha proposto un cliente?|Giving him a second chance|Calling the police again|Closing the shop|Di dargli una seconda possibilità.|«Suggested giving him a second chance».
+r|@t108a|Cosa ha proposto un cliente?|Letting him try again|Calling the police again|Closing the shop|Di dargli una seconda possibilità.|Nel testo c’è «Giving him a second chance».
 c|arrest=arrestare;guard=guardia;goods=merce;bottle=bottiglia;trouble=problemi
 s|«Negò di aver fatto qualcosa di male»:|He denied doing anything wrong.|He denied to do anything wrong.|He denied that doing anything wrong.|Negò di aver fatto qualcosa di male.|«Deny» + gerundio.
 a|At first the young man refused to show the guard what he had in his bag.|at on is do|All’inizio il giovane si rifiutò di mostrare alla guardia cosa aveva nella borsa.|«Refuse to».|refused=rifiutò
@@ -157,8 +157,8 @@ v|After «admit» and «deny» we often use the «-ing» form.|Dopo «admit» e 
 d|Everybody congratulated my cousin on passing her driving test at the first attempt.|Tutti si congratularono con mia cugina per aver superato l’esame di guida al primo tentativo.
 p|My boss insisted on paying for the lunch, although I tried to refuse.|Il mio capo insistette per pagare il pranzo, anche se cercai di rifiutare.
 ##LEZ lez3|La mail di Silvia
-r|@t108b|Chi si è offerto di guidare?|Marco|Anna|Silvia|Marco.|«Marco has offered to drive».
-r|@t108b|Perché partiranno presto?|To avoid the traffic|To buy a present|To find a hotel|Per evitare il traffico.|«To avoid the traffic».
+r|@t108b|Chi si è offerto di guidare?|A man called Marco|Anna|Silvia|Marco.|Nel testo c’è «Marco».
+r|@t108b|Perché partiranno presto?|To get there before the roads are busy|To buy a present|To find a hotel|Per evitare il traffico.|Nel testo c’è «To avoid the traffic».
 s|«Devo scusarmi per non aver risposto prima»:|I must apologise for not answering sooner.|I must apologise for not to answer sooner.|I must apologise of not answering sooner.|Devo scusarmi per non aver risposto prima.|«Apologise for not» + gerundio.
 z|Marco suggested [leaving/to leave/leave] early, and he reminded me [to buy/buying/of buy] a present.|Marco propose di partire presto e mi ricordò di comprare un regalo.|«Suggest» + gerundio; «remind» + persona + to.
 w|“I will drive you to the wedding,” Marco said.|OFFERED|Marco offered to drive me to the wedding|Marco si offrì di accompagnarmi al matrimonio.|«Offer to».
@@ -253,9 +253,9 @@ X|It is believed the thief to have escaped.|The thief is believed to have escape
 ##TESTO t109a|News report. A famous painting is reported to have disappeared from the city museum on Sunday night. It is believed that the thieves entered through a window on the roof. The painting is said to be worth more than two million euros. Police think that at least two people were involved. A witness is thought to have seen a white van near the back door at about three o’clock. The director of the museum says that new alarms are expected to be installed before the summer. So far nobody has been arrested.
 ##TESTO t109b|Guidebook. The tower above the village is said to be the oldest building in the valley. It is believed to have been built in the twelfth century by a rich family. According to a legend, a young woman was kept there for seven years. It is said that on winter nights you can still hear her singing. Historians think that the story was invented much later to attract visitors. The tower is expected to reopen to the public next spring, after the roof has been repaired.
 ##LEZ lez0|Il quadro scomparso
-r|@t109a|Da dove si crede siano entrati i ladri?|Through a window on the roof|Through the front door|Through the garden|Da una finestra sul tetto.|«Through a window on the roof».
-r|@t109a|Quanto si dice che valga il quadro?|More than two million euros|About a thousand euros|Nothing at all|Più di due milioni di euro.|«Worth more than two million euros».
-r|@t109a|Cosa si pensa abbia visto il testimone?|A white van|A red car|A man with a dog|Un furgone bianco.|«A white van near the back door».
+r|@t109a|Da dove si crede siano entrati i ladri?|Down through an opening above the building|Through the front door|Through the garden|Da una finestra sul tetto.|Nel testo c’è «Through a window on the roof».
+r|@t109a|Quanto si dice che valga il quadro?|Over €2 million|About a thousand euros|Nothing at all|Più di due milioni di euro.|Nel testo c’è «More than two million euros».
+r|@t109a|Cosa si pensa abbia visto il testimone?|A light-coloured vehicle for carrying goods|A red car|A man with a dog|Un furgone bianco.|Nel testo c’è «A white van».
 c|painting=dipinto;thief=ladro;roof=tetto;witness=testimone;van=furgone
 s|«Si dice che il quadro sia molto prezioso»:|The painting is said to be very valuable.|The painting is said that it is very valuable.|The painting says to be very valuable.|Si dice che il quadro sia molto prezioso.|Soggetto + «is said to».
 a|It is believed that the thieves knew exactly where the alarms were placed.|at on do am|Si ritiene che i ladri sapessero esattamente dove erano gli allarmi.|«It is believed that».|alarms=allarmi
@@ -275,7 +275,7 @@ v|«He is said to be rich» means that people say he is rich.|«He is said to be
 d|Several houses are reported to have been damaged by the storm during the night.|Si riferisce che diverse case siano state danneggiate dalla tempesta durante la notte.
 p|It is widely believed that exercise is good for the memory as well as for the body.|È opinione diffusa che l’esercizio faccia bene alla memoria oltre che al corpo.
 ##LEZ lez3|La torre del villaggio
-r|@t109b|Quando si ritiene sia stata costruita la torre?|In the twelfth century|Last year|In the nineteenth century|Nel dodicesimo secolo.|«In the twelfth century».
+r|@t109b|Quando si ritiene sia stata costruita la torre?|About nine hundred years ago, in the 1100s|Last year|In the nineteenth century|Nel dodicesimo secolo.|Nel testo c’è «In the twelfth century».
 r|@t109b|Cosa pensano gli storici della storia?|It was invented much later|It is completely true|It happened last winter|Che fu inventata molto più tardi.|«Invented much later».
 s|«Si dice che la torre sia l’edificio più antico»:|The tower is said to be the oldest building.|The tower is said to being the oldest building.|The tower is say to be the oldest building.|Si dice che la torre sia l’edificio più antico.|«Is said to be».
 z|The tower is believed [to have been/to be been/have been] built by a rich family, and it is expected [to reopen/reopening/that reopen] in spring.|Si ritiene che la torre sia stata costruita da una famiglia ricca e si prevede che riapra in primavera.|«To have been built»; «to reopen».
@@ -371,9 +371,9 @@ X|The number of cars have fallen.|The number of cars has fallen.|«The number of
 ##TESTO t110a|Report. A new survey of two thousand adults shows how we travel to work. Just over half of them go by car, about a quarter use public transport and one in ten walk. The rest cycle or work from home. Compared with five years ago, the number of people who work from home has doubled, while car use has fallen by six per cent. The average journey takes thirty-two minutes. Experts expect the figures for cycling to go up again if more bike lanes are built.
 ##TESTO t110b|Blog. Last January I started to write down how I spend my money. After six months the results surprised me. Almost a third of my salary goes on rent, and food takes about a fifth. The biggest surprise was coffee: I was spending about sixty euros a month! Since April I have made coffee at home, and that figure has fallen to fifteen euros. My savings have gone up by nearly ten per cent. It is a small change, but over a year it makes a real difference.
 ##LEZ lez0|Come andiamo al lavoro
-r|@t110a|Quanti vanno al lavoro in auto?|Just over half|About a quarter|One in ten|Poco più della metà.|«Just over half of them go by car».
+r|@t110a|Quanti vanno al lavoro in auto?|A little more than fifty per cent|About a quarter|One in ten|Poco più della metà.|Nel testo c’è «Just over half».
 r|@t110a|Cosa è raddoppiato in cinque anni?|People working from home|People driving|The length of the journey|Chi lavora da casa.|«Has doubled».
-r|@t110a|Quanto dura in media il viaggio?|Thirty-two minutes|Twelve minutes|One hour|Trentadue minuti.|«Thirty-two minutes».
+r|@t110a|Quanto dura in media il viaggio?|A bit over half an hour|Twelve minutes|One hour|Trentadue minuti.|Nel testo c’è «Thirty-two minutes».
 c|survey=sondaggio;average=media;journey=tragitto;quarter=un quarto;double=raddoppiare
 s|«Un quarto delle persone usa i mezzi»:|A quarter of the people use public transport.|A quarter of the people uses public transports.|A quarter from the people use public transport.|Un quarto delle persone usa i mezzi.|«A quarter of».
 a|Car use has fallen by six per cent compared with the figures of five years ago.|at do am we|L’uso dell’auto è calato del sei per cento rispetto a cinque anni fa.|«Fallen by».|figures=dati
@@ -393,8 +393,8 @@ v|If a number «doubles», it becomes twice as big.|Se un numero «doubles» div
 d|Sales in December were fifteen per cent higher than in the same month last year.|Le vendite di dicembre sono state del quindici per cento più alte dello stesso mese dell’anno scorso.
 p|The graph shows a slow but steady decrease in the number of accidents.|Il grafico mostra un calo lento ma costante del numero di incidenti.
 ##LEZ lez3|Le mie spese
-r|@t110b|Quanto dello stipendio va in affitto?|Almost a third|Half|A tenth|Quasi un terzo.|«Almost a third of my salary».
-r|@t110b|Quanto spende ora in caffè al mese?|Fifteen euros|Sixty euros|Five euros|Quindici euro.|«Fallen to fifteen euros».
+r|@t110b|Quanto dello stipendio va in affitto?|Close to thirty-three per cent|Half|A tenth|Quasi un terzo.|Nel testo c’è «Almost a third».
+r|@t110b|Quanto spende ora in caffè al mese?|Fifteen in European money|Sixty euros|Five euros|Quindici euro.|Nel testo c’è «Fifteen euros».
 s|«Il cibo prende circa un quinto»:|Food takes about a fifth of my salary.|Food takes about a five of my salary.|Food takes about the fifth on my salary.|Il cibo prende circa un quinto dello stipendio.|«A fifth».
 z|Since April my savings [have gone/are going/went] up [by/of/at] nearly ten per cent.|Da aprile i miei risparmi sono saliti di quasi il dieci per cento.|«Since» vuole il present perfect.
 w|Now I spend much less on coffee than before.|FALLEN|The money I spend on coffee has fallen a lot|La spesa per il caffè è calata molto.|«Has fallen».

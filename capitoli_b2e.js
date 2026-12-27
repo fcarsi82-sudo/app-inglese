@@ -18,8 +18,8 @@ X|You must not to pay: it is free.|You do not have to pay: it is free.|«Non c�
 ##TESTO t111b|Story. Last week my neighbour received a letter from the council. It said that he had built a new shed without permission and that he was required to pay a fine of five hundred euros. He was very upset, because he had asked a worker who told him that no permit was needed. In the end he went to the office with photos and the measurements. The official explained that a small shed does not need permission, so the fine was cancelled. He need not have worried, but he now checks the rules first.
 ##LEZ lez0|Le regole del parco
 r|@t111a|Cosa è vietato fare nel parco?|Lighting a barbecue|Having a picnic|Cycling on the main paths|Fare il barbecue.|«Barbecues are forbidden».
-r|@t111a|Come devono stare i cani?|On a lead at all times|Free on the grass|Only in the evening|Sempre al guinzaglio.|«Kept on a lead at all times».
-r|@t111a|A che ora chiudono i parchi d’estate?|At ten o’clock|At eight o’clock|They never close|Alle dieci.|«At ten o’clock in summer».
+r|@t111a|Come devono stare i cani?|Always tied to their owner by a strap|Free on the grass|Only in the evening|Sempre al guinzaglio.|Nel testo c’è «On a lead at all times».
+r|@t111a|A che ora chiudono i parchi d’estate?|At 10 p.m.|At eight o’clock|They never close|Alle dieci.|Nel testo c’è «At ten o’clock».
 c|lead=guinzaglio;path=sentiero;permission=permesso;fine=multa;rubbish=rifiuti
 s|«I cani vanno tenuti al guinzaglio»:|Dogs are required to be kept on a lead.|Dogs are required to keep on a lead.|Dogs require to be kept on a lead.|I cani devono essere tenuti al guinzaglio.|«Be required to» + passivo.
 a|Anyone who lights a fire in the park may be fined up to two hundred euros.|at on is do|Chiunque accenda un fuoco nel parco può essere multato fino a duecento euro.|«Up to».|fined=multato
@@ -40,7 +40,7 @@ d|Passengers are not allowed to stand near the doors while the train is moving.|
 p|If you break the rules again, you may lose your licence for a long period.|Se infrangi di nuovo le regole, potresti perdere la patente per molto tempo.
 ##LEZ lez3|La lettera del comune
 r|@t111b|Perché il vicino ha ricevuto una lettera?|He had built a shed without permission|He had not paid his rent|He had lit a fire|Aveva costruito un capanno senza permesso.|«Built a new shed without permission».
-r|@t111b|Come è finita?|The fine was cancelled|He paid five hundred euros|He demolished the shed|La multa è stata annullata.|«The fine was cancelled».
+r|@t111b|Come è finita?|In the end there was nothing to pay|He paid five hundred euros|He demolished the shed|La multa è stata annullata.|Nel testo c’è «The fine was cancelled».
 s|«Gli dissero che non serviva nessun permesso»:|He was told that no permit was needed.|He was told that no permit need.|He told that no permit was needed.|Gli dissero che non serviva nessun permesso.|Passivo: «he was told».
 z|A small shed [does not need/need not to/does not needs] permission, so he [need not have/must not have/should not] worried.|Un piccolo capanno non richiede permesso, quindi non c’era bisogno di preoccuparsi.|«Need not have» + participio.
 w|It was not necessary for him to worry, but he did.|NEED|He need not have worried|Non c’era bisogno che si preoccupasse.|«Need not have».
@@ -136,7 +136,7 @@ X|The house was such expensive that nobody bought it.|The house was so expensive
 ##TESTO t112b|Diary. My grandmother often told me how her family managed with very little. They were such a large family that bread was counted slice by slice. Her father earned so little that her mother sewed at night. Yet she never described those years as unhappy. The neighbours helped each other, and if one family had nothing, another shared what it had. She said that today people have so much that they forget to look next door. I do not know if she was right, but I think about it often.
 ##LEZ lez0|Affitti troppo alti
 r|@t112a|Perché i giovani non possono vivere vicino al lavoro?|Rents are too high|There is no transport|They do not like the centre|Gli affitti sono troppo alti.|«Rents have become so high».
-r|@t112a|Quanto spendono alcuni per una stanza?|More than half of their income|A tenth of their income|Almost nothing|Più di metà del reddito.|«More than half of their income».
+r|@t112a|Quanto spendono alcuni per una stanza?|Over fifty per cent of what they earn|A tenth of their income|Almost nothing|Più di metà del reddito.|Nel testo c’è «More than half of their income».
 r|@t112a|Cosa pensano i critici?|The measures are not enough|The measures are perfect|Rents will fall alone|Le misure non bastano.|«Not enough».
 c|rent=affitto;income=reddito;council=comune;measure=misura;resident=residente
 s|«Gli affitti sono così alti che non riesco a risparmiare»:|Rents are so high that I cannot save.|Rents are such high that I cannot save.|Rents are so high than I cannot save.|Gli affitti sono così alti che non riesco a risparmiare.|«So … that».
@@ -254,8 +254,8 @@ X|She plays swimming on Fridays.|She goes swimming on Fridays.|Con «swimming» 
 ##TESTO t113b|Interview. Sara, thirty-four, plays volleyball in an amateur team. “I started by chance, after moving to this town and knowing nobody. Instead of staying at home in the evenings, I went to watch a match. The coach asked me if I wanted to try. Now we train twice a week and play on Sundays. We rarely win, but that does not matter. By playing together, we have become real friends. I sleep better and I worry less about work. My only problem is finding shoes that do not hurt.”
 ##LEZ lez0|Cominciare a correre
 r|@t113a|Perché molti smettono presto?|They do too much at the beginning|They have no shoes|Running is expensive|Cominciano facendo troppo.|«They begin by doing too much».
-r|@t113a|Di quanto aumentare la distanza ogni settimana?|By ten per cent|By half|By double|Del dieci per cento.|«By ten per cent a week».
-r|@t113a|Cosa fare se senti dolore al ginocchio?|Stop before doing more damage|Run faster|Change shoes and continue|Fermarsi prima di peggiorare.|«Stop before doing more damage».
+r|@t113a|Di quanto aumentare la distanza ogni settimana?|By a tenth|By half|By double|Del dieci per cento.|Nel testo c’è «By ten per cent».
+r|@t113a|Cosa fare se senti dolore al ginocchio?|Give up running at once, before it gets worse|Run faster|Change shoes and continue|Fermarsi prima di peggiorare.|Nel testo c’è «Stop before doing more damage».
 c|enthusiasm=entusiasmo;distance=distanza;knee=ginocchio;ankle=caviglia;rest=riposo
 s|«Non correre mai senza riscaldarti»:|Never run without warming up.|Never run without to warm up.|Never run without warm up.|Non correre mai senza riscaldarti.|«Without» + gerundio.
 a|You can avoid injuries by increasing the distance very slowly each week.|at on do am|Puoi evitare infortuni aumentando la distanza molto lentamente ogni settimana.|«By» + gerundio.|injuries=infortuni
@@ -276,7 +276,7 @@ d|By drinking enough water during the match, the players avoided serious problem
 p|After sitting at a desk all day, a short walk makes me feel much better.|Dopo una giornata seduto alla scrivania, una breve passeggiata mi fa stare molto meglio.
 ##LEZ lez3|La squadra di Sara
 r|@t113b|Come ha cominciato Sara?|By going to watch a match|By answering an advert|Because of her doctor|Andando a vedere una partita.|«I went to watch a match».
-r|@t113b|Quante volte si allenano?|Twice a week|Every day|Once a month|Due volte a settimana.|«We train twice a week».
+r|@t113b|Quante volte si allenano?|Two times every seven days|Every day|Once a month|Due volte a settimana.|Nel testo c’è «Twice a week».
 s|«Invece di restare a casa è andata alla partita»:|Instead of staying at home, she went to a match.|Instead to stay at home, she went to a match.|Instead of stay at home, she went to a match.|Invece di restare a casa è andata a una partita.|«Instead of» + gerundio.
 z|[By playing/By play/With play] together, they [have become/became since/are become] real friends.|Giocando insieme sono diventate vere amiche.|«By» + -ing; present perfect.
 w|She moved to the town and after that she joined the team.|AFTER|After moving to the town she joined the team|Dopo essersi trasferita è entrata nella squadra.|«After» + gerundio.
@@ -371,8 +371,8 @@ X|The series is very awful.|The series is absolutely awful.|Con «awful» si usa
 ##TESTO t114a|Review. The Lighthouse Keeper is a quiet film about an old man who lives alone on a small island. One winter a young woman arrives after her boat has broken down. At first he is annoyed and she is frightened, but little by little they begin to talk. The photography is absolutely beautiful and the acting is excellent. The first half is rather slow, and some viewers may feel bored. However, the last twenty minutes are so moving that I left the cinema in silence. I would recommend it.
 ##TESTO t114b|Message. Hi Paul, have you started the new detective series yet? I watched all six episodes at the weekend. I was not very interested at first, because the main character seemed annoying. But by the third episode I was completely hooked. The plot is really clever and the ending surprised me a lot. My only complaint is the music, which is so loud that you sometimes cannot hear what people are saying. Put the subtitles on. Tell me what you think! Nina
 ##LEZ lez0|La recensione
-r|@t114a|Dove vive il protagonista?|On a small island|In a big city|In the mountains|Su una piccola isola.|«On a small island».
-r|@t114a|Com’è la prima metà del film?|Rather slow|Very exciting|Very funny|Piuttosto lenta.|«The first half is rather slow».
+r|@t114a|Dove vive il protagonista?|On a little piece of land surrounded by sea|In a big city|In the mountains|Su una piccola isola.|Nel testo c’è «On a small island».
+r|@t114a|Com’è la prima metà del film?|It moves quite slowly|Very exciting|Very funny|Piuttosto lenta.|Nel testo c’è «Rather slow».
 r|@t114a|Chi scrive consiglia il film?|Yes, they do|No, not at all|Only to children|Sì.|«I would recommend it».
 c|island=isola;boat=barca;acting=recitazione;viewer=spettatore;silence=silenzio
 s|«La recitazione è eccellente»:|The acting is excellent.|The acting is very excellent.|The actings are excellent.|La recitazione è eccellente.|«Excellent» non vuole «very».
@@ -393,7 +393,7 @@ v|A «tiring» day makes you feel «tired».|Una giornata «tiring» ti fa senti
 d|The actor was surprised when the audience stood up and started to clap.|L’attore rimase sorpreso quando il pubblico si alzò e cominciò ad applaudire.
 p|It was quite an amusing comedy, although some of the jokes were rather old.|Era una commedia abbastanza divertente, anche se alcune battute erano piuttosto vecchie.
 ##LEZ lez3|La serie poliziesca
-r|@t114b|Quanti episodi ha visto Nina?|All six|Only one|Three|Tutti e sei.|«All six episodes».
+r|@t114b|Quanti episodi ha visto Nina?|The whole series of half a dozen|Only one|Three|Tutti e sei.|Nel testo c’è «All six».
 r|@t114b|Di che cosa si lamenta?|The loud music|The slow plot|The bad acting|La musica troppo alta.|«My only complaint is the music».
 s|«All’inizio non ero molto interessata»:|I was not very interested at first.|I was not very interesting at first.|I did not very interested at first.|All’inizio non ero molto interessata.|«Interested».
 z|By the third episode she was completely [hooked/hook/hooking], and the ending [surprised/was surprise/surprising] her a lot.|Al terzo episodio era ormai presa e il finale l’ha molto sorpresa.|«Be hooked» = essere presi.

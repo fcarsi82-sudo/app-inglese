@@ -18,7 +18,7 @@ X|I am suppose to finish this today.|I am supposed to finish this today.|Si dice
 ##TESTO t103b|Email. Dear students, welcome to the evening English course. Lessons are on Tuesdays and Thursdays from seven to nine. You are expected to attend at least eight lessons out of ten. You are supposed to do a short piece of homework every week and hand it in by Monday. Food is not allowed in the computer room, but you may bring a bottle of water. At the end of the course there will be a written test and a short interview. Best wishes, Mrs Carter
 ##LEZ lez0|Niente telefono a scuola
 r|@t103a|Quando è vietato usare il telefono?|During the whole school day|Only during lessons|Only at lunchtime|Per tutta la giornata scolastica.|«During the school day, not even at lunchtime».
-r|@t103a|Dove devono lasciare il telefono gli studenti?|In a locker|At home|On the teacher’s desk|In un armadietto.|«In a locker».
+r|@t103a|Dove devono lasciare il telefono gli studenti?|In a small cupboard with a key|At home|On the teacher’s desk|In un armadietto.|Nel testo c’è «In a locker».
 r|@t103a|Cosa dice il preside dopo due mesi?|Students concentrate better|Students are still unhappy|Marks are worse|Gli studenti si concentrano meglio.|«Talk to each other more and concentrate better».
 c|locker=armadietto;headteacher=preside;pupil=alunno;parent=genitore;lunchtime=ora di pranzo
 s|«Non ci è permesso tenere il cappello in classe»:|We are not allowed to wear caps in class.|We are not allowed wear caps in class.|We do not allowed to wear caps in class.|Non ci è permesso tenere il cappello in classe.|«Be not allowed to».
@@ -39,8 +39,8 @@ v|«Hand in» means to give your work to the teacher.|«Hand in» significa cons
 d|Children under sixteen are not allowed to use the science laboratory without an adult.|I ragazzi sotto i sedici anni non possono usare il laboratorio di scienze senza un adulto.
 p|You are not supposed to copy your friend’s answers during an exam.|Non dovresti copiare le risposte del tuo amico durante un esame.
 ##LEZ lez3|Il corso serale
-r|@t103b|Quando ci sono le lezioni?|On Tuesdays and Thursdays|On Mondays and Fridays|Every evening|Il martedì e il giovedì.|«Tuesdays and Thursdays».
-r|@t103b|Entro quando si consegnano i compiti?|By Monday|By Friday|At the end of the course|Entro lunedì.|«Hand it in by Monday».
+r|@t103b|Quando ci sono le lezioni?|Twice a week, two days apart|On Mondays and Fridays|Every evening|Il martedì e il giovedì.|Nel testo c’è «On Tuesdays and Thursdays».
+r|@t103b|Entro quando si consegnano i compiti?|Before the next week starts|By Friday|At the end of the course|Entro lunedì.|Nel testo c’è «By Monday».
 s|«Bisogna frequentare almeno otto lezioni»:|You are expected to attend at least eight lessons.|You are expected attend at least eight lessons.|You expect to attend at least eight lessons.|Ci si aspetta che frequenti almeno otto lezioni.|«Be expected to».
 z|Food is not [allowed/allow/allowing] in the computer room, but you [may/must to/can to] bring water.|Il cibo non è permesso nell’aula computer, ma puoi portare dell’acqua.|«Allowed»; «may» + verbo base.
 w|It is your duty to do some homework every week.|SUPPOSED|You are supposed to do some homework every week|Dovresti fare dei compiti ogni settimana.|«Supposed to».
@@ -135,9 +135,9 @@ X|I whisper so that not to wake him.|I whisper so as not to wake him.|Con «not 
 ##TESTO t104a|Guide. How to stay safe online. Use a different password for every important account, and choose a long one so that nobody can guess it. In order to remember them all, you can use a password manager. Turn on two-step verification: the website will send a code to your phone to check that it is really you. Update your programs regularly in order to repair weak points. Finally, think twice before you click on a link in a message, even if it seems to come from your bank. Banks never ask for your password by email.
 ##TESTO t104b|Forum post. I am a father of two teenagers and I need some advice. My daughter shares a lot of photos, and I am afraid that strangers may see them. I showed her how to change the settings so that only her friends can look at her profile. My son plays online games at night. We decided to leave all the phones in the kitchen after ten so as not to lose sleep. It was difficult at first, but now the whole family sleeps better. What do you do in your house?
 ##LEZ lez0|Sicuri in rete
-r|@t104a|Perché la password deve essere lunga?|So that nobody can guess it|So that it looks nice|So that you forget it|Perché nessuno possa indovinarla.|«So that nobody can guess it».
+r|@t104a|Perché la password deve essere lunga?|To make it hard for others to discover it|So that it looks nice|So that you forget it|Perché nessuno possa indovinarla.|Nel testo c’è «So that nobody can guess it».
 r|@t104a|Cosa fa la verifica in due passaggi?|It sends a code to your phone|It deletes your account|It changes your password|Invia un codice al telefono.|«Send a code to your phone».
-r|@t104a|Cosa non chiedono mai le banche per e-mail?|Your password|Your name|Your opinion|La password.|«Banks never ask for your password by email».
+r|@t104a|Cosa non chiedono mai le banche per e-mail?|The secret word you use to log in|Your name|Your opinion|La password.|Nel testo c’è «Your password».
 c|password=parola d’accesso;guess=indovinare;code=codice;link=collegamento;settings=impostazioni
 s|«Uso un gestore per ricordare le password»:|I use a manager to remember my passwords.|I use a manager for remember my passwords.|I use a manager for to remember my passwords.|Uso un gestore per ricordare le password.|Scopo: «to» + verbo base.
 a|Update your programs regularly in order to repair their weak points before someone finds them.|at on is do|Aggiorna regolarmente i programmi per riparare i punti deboli prima che qualcuno li trovi.|«In order to».|weak=deboli
@@ -158,7 +158,7 @@ d|I copied all my pictures onto another disk so that I would not lose them.|Ho c
 p|In order to protect your privacy, read the conditions before you accept them.|Per proteggere la tua privacy, leggi le condizioni prima di accettarle.
 ##LEZ lez3|Un padre chiede consiglio
 r|@t104b|Di cosa ha paura il padre?|Strangers may see the photos|The photos are ugly|The games are expensive|Che degli sconosciuti vedano le foto.|«Strangers may see them».
-r|@t104b|Dove lasciano i telefoni dopo le dieci?|In the kitchen|In the bedroom|In the car|In cucina.|«In the kitchen after ten».
+r|@t104b|Dove lasciano i telefoni dopo le dieci?|In the room where they cook|In the bedroom|In the car|In cucina.|Nel testo c’è «In the kitchen».
 s|«Solo gli amici possono vedere il suo profilo»:|Only her friends can look at her profile.|Only her friends can to look at her profile.|Only her friends can looking at her profile.|Solo i suoi amici possono vedere il suo profilo.|«Can» + verbo base.
 z|We leave the phones downstairs [so as not to/so that not/for not to] lose [sleep/a sleep/the sleeps].|Lasciamo i telefoni di sotto per non perdere il sonno.|«So as not to»; «sleep» è non numerabile.
 w|I changed the settings because I wanted her friends to be the only ones to see her photos.|SO THAT|I changed the settings so that only her friends could see her photos|Ho cambiato le impostazioni perché solo gli amici potessero vedere le sue foto.|«So that … could».
@@ -276,7 +276,7 @@ d|I would have taken a photo if my phone had not run out of battery.|Avrei fatto
 p|If you had set an alarm, you would not have arrived so late for work.|Se avessi messo la sveglia, non saresti arrivato così tardi al lavoro.
 ##LEZ lez3|Un reclamo per e-mail
 r|@t105b|Che cosa è successo al volo?|It was cancelled|It was late|It was full|È stato cancellato.|«Our flight was cancelled».
-r|@t105b|Cosa avrebbero potuto fare se l’avessero saputo?|Taken the train|Stayed at home|Bought a car|Prendere il treno.|«We could have taken the train».
+r|@t105b|Cosa avrebbero potuto fare se l’avessero saputo?|Travelled by rail|Stayed at home|Bought a car|Prendere il treno.|Nel testo c’è «Taken the train».
 s|«Se ci aveste avvisati, avremmo cambiato i piani»:|If you had warned us, we would have changed our plans.|If you warned us, we would have changed our plans.|If you had warned us, we would have change our plans.|Se ci aveste avvisati, avremmo cambiato i piani.|«Had warned … would have changed».
 z|We [would not have paid/had not paid/would not pay] for a taxi if the message [had arrived/would arrive/has arrived] in time.|Non avremmo pagato un taxi se il messaggio fosse arrivato in tempo.|«Would not have» nella principale; «had» dopo «if».
 w|We lost a night at the hotel because the flight was cancelled.|NOT|If the flight had not been cancelled we would not have lost a night at the hotel|Se il volo non fosse stato cancellato, non avremmo perso una notte in albergo.|Terzo condizionale negativo.
@@ -372,7 +372,7 @@ X|I wish I did not say that yesterday.|I wish I had not said that yesterday.|Per
 ##TESTO t106b|Note. Dear neighbour, I am sorry to write to you, but I wish you would turn your music down after eleven o’clock. I start work very early and I have not slept well for two weeks. I also wish your friends would not leave their bicycles in front of my door. I am sure that we can solve this in a friendly way. Would you like to have a coffee with me on Saturday morning? We could talk about it calmly. With kind regards, Elena from the second floor
 ##LEZ lez0|I desideri dei lettori
 r|@t106a|Cosa vorrebbe Paolo?|Not to work at night|A bigger house|More money|Non lavorare di notte.|«I wish I did not work at night».
-r|@t106a|Cosa farebbe Giulia con più soldi?|Travel around Asia|Buy a garden|Stop studying|Viaggiare per l’Asia.|«I would travel around Asia».
+r|@t106a|Cosa farebbe Giulia con più soldi?|Take a long trip across a continent in the East|Buy a garden|Stop studying|Viaggiare per l’Asia.|Nel testo c’è «Travel around Asia».
 r|@t106a|Cosa rimpiange Franco?|Not spending more time with his parents|Not having a garden|Retiring too early|Non aver passato più tempo con i genitori.|«I only wish I had spent more time with my parents».
 c|retired=in pensione;health=salute;alive=vivo;garden=giardino;hardly=a malapena
 s|«Vorrei non lavorare di notte»:|I wish I did not work at night.|I wish I do not work at night.|I wish I would not work at night.|Vorrei non lavorare di notte.|«Wish» + past simple.
@@ -393,7 +393,7 @@ v|We use «I wish I had» to talk about a regret.|Usiamo «I wish I had» per pa
 d|I wish the weekend were longer, because I never have time to do everything.|Vorrei che il fine settimana fosse più lungo, perché non ho mai il tempo di fare tutto.
 p|He wishes he had not sold his old guitar, because he would like to play again.|Vorrebbe non aver venduto la vecchia chitarra, perché gli piacerebbe suonare di nuovo.
 ##LEZ lez3|Un biglietto al vicino
-r|@t106b|A che ora Elena vuole più silenzio?|After eleven o’clock|After nine o’clock|All day|Dopo le undici.|«After eleven o’clock».
+r|@t106b|A che ora Elena vuole più silenzio?|Late in the evening, from eleven|After nine o’clock|All day|Dopo le undici.|Nel testo c’è «After eleven o’clock».
 r|@t106b|Cosa propone Elena?|To have a coffee together|To call the police|To move to another floor|Di prendere un caffè insieme.|«Have a coffee with me».
 s|«Vorrei che abbassassi la musica»:|I wish you would turn the music down.|I wish you turn the music down.|I wish you would turning the music down.|Vorrei che abbassassi la musica.|«Would» + verbo base.
 z|I wish your friends [would not leave/will not leave/not leave] their bikes [in front of/in front/front of] my door.|Vorrei che i tuoi amici non lasciassero le bici davanti alla mia porta.|«Would not»; «in front of».

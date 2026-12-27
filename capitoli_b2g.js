@@ -135,8 +135,8 @@ X|There are many advantages, for instance to save money.|There are many advantag
 ##TESTO t120a|Essay. Is it better to study at home or in a library? This question matters to many students. First of all, home is comfortable and there is no time wasted travelling. In addition, you can eat and rest when you like. On the other hand, there are many distractions, such as the television and the fridge. A library, by contrast, is quiet and encourages concentration. However, it closes early. In conclusion, I believe that the library is better for difficult work and home for lighter tasks.
 ##TESTO t120b|Advice. Before writing, spend five minutes on a plan. Note your main idea and two or three arguments, and think of an example for each one. Begin every paragraph with a sentence that says what it is about. Do not put all your ideas into one long block, because the reader will get lost. Avoid repeating the same word: look for another. Finally, leave time to read your text again. Most mistakes can be found by reading slowly, preferably aloud.
 ##LEZ lez0|Casa o biblioteca
-r|@t120a|Quale vantaggio di casa viene citato?|No time wasted travelling|It is very quiet|It never closes early and has books|Non si perde tempo in viaggio.|«No time wasted travelling».
-r|@t120a|Che distrazioni ci sono a casa?|The television and the fridge|Other students|Loud traffic|Televisione e frigo.|«Such as the television and the fridge».
+r|@t120a|Quale vantaggio di casa viene citato?|You save the journey|It is very quiet|It never closes early and has books|Non si perde tempo in viaggio.|Nel testo c’è «No time wasted travelling».
+r|@t120a|Che distrazioni ci sono a casa?|The TV and food in the kitchen|Other students|Loud traffic|Televisione e frigo.|Nel testo c’è «The television and the fridge».
 r|@t120a|Qual è la conclusione?|Library for difficult work, home for lighter tasks|Home is always better|Students should not study|Biblioteca per i compiti difficili, casa per quelli leggeri.|«The library is better for difficult work».
 c|essay=saggio;comfortable=comodo;distraction=distrazione;task=compito;concentration=concentrazione
 s|«In primo luogo, a casa non si perde tempo»:|First of all, at home no time is wasted.|First at all, at home no time is wasted.|For first, at home no time is wasted.|In primo luogo, a casa non si perde tempo.|«First of all».
@@ -158,7 +158,7 @@ d|Not only is the train faster than the bus, but it is also more reliable.|Il tr
 p|Each new paragraph should bring a new idea instead of repeating the previous one.|Ogni nuovo paragrafo dovrebbe portare un’idea nuova invece di ripetere la precedente.
 ##LEZ lez3|Consigli per scrivere
 r|@t120b|Cosa fare prima di scrivere?|Make a plan|Write the conclusion|Count the words|Fare una scaletta.|«Spend five minutes on a plan».
-r|@t120b|Perché non fare un blocco unico?|The reader will get lost|It takes more paper|It is against the law|Il lettore si perde.|«The reader will get lost».
+r|@t120b|Perché non fare un blocco unico?|People reading will not be able to follow it|It takes more paper|It is against the law|Il lettore si perde.|Nel testo c’è «The reader will get lost».
 s|«Ogni paragrafo comincia con una frase che lo presenta»:|Each paragraph begins with a sentence that introduces it.|Each paragraph begin with a sentence that introduces it.|Every paragraphs begin with a sentence that introduce it.|Ogni paragrafo inizia con una frase che lo presenta.|«Each» + singolare.
 z|Avoid [repeating/to repeat/repeat] the same word, and leave time [to read/reading/for read] your text again.|Evita di ripetere la stessa parola e lascia tempo per rileggere.|«Avoid» + -ing; «time to».
 w|You can find most mistakes if you read slowly.|FOUND|Most mistakes can be found by reading slowly|Quasi tutti gli errori si trovano leggendo piano.|Passivo: «can be found».
@@ -254,7 +254,7 @@ X|It is high time the council does something.|It is high time the council did so
 ##TESTO t121b|Reply. Dear Ms Neri, thank you for your letter, which we are happy to publish. Several readers have written to us about the same matter. Not all of them share your view: some say that the district badly needs jobs. We have asked the council for an explanation and expect an answer next week. In the meantime, we would like to send a photographer to the green space. Could you let us know when you would be available? Yours sincerely, The Editor
 ##LEZ lez0|La lettera di Carla
 r|@t121a|A cosa risponde Carla?|An article about a new supermarket|A letter from the council|An advert for a shop|A un articolo sul nuovo supermercato.|«In response to your article».
-r|@t121a|Cosa sostituirà l’edificio?|The only green space|The old factory|A primary school|L’unico spazio verde.|«Replace the only green space».
+r|@t121a|Cosa sostituirà l’edificio?|The last park area|The old factory|A primary school|L’unico spazio verde.|Nel testo c’è «The only green space».
 r|@t121a|Dove propone di costruire?|In the empty factory by the river|In the town square|Next to her house|Nella fabbrica vuota vicino al fiume.|«The empty factory by the river».
 c|district=quartiere;replace=sostituire;factory=fabbrica;urge=esortare;meeting=riunione
 s|«Scrivo in risposta al vostro articolo»:|I am writing in response to your article.|I write in response of your article.|I am writing for response at your article.|Scrivo in risposta al vostro articolo.|«In response to».
@@ -276,7 +276,7 @@ d|Unless the pavement is repaired soon, somebody is going to have a serious fall
 p|We would be grateful if the person responsible could give us a clear date.|Saremmo grati se il responsabile potesse darci una data precisa.
 ##LEZ lez3|La risposta del direttore
 r|@t121b|Tutti i lettori sono d’accordo con Carla?|No, some say the district needs jobs|Yes, all of them|Nobody else has written|No, alcuni dicono che servono posti di lavoro.|«Not all of them share your view».
-r|@t121b|Cosa vuole mandare il giornale?|A photographer|A lawyer|A cheque|Un fotografo.|«Send a photographer».
+r|@t121b|Cosa vuole mandare il giornale?|Someone to take pictures|A lawyer|A cheque|Un fotografo.|Nel testo c’è «A photographer».
 s|«Saremo lieti di pubblicarla»:|We are happy to publish it.|We are happy publishing to it.|We are happy for publish it.|Siamo lieti di pubblicarla.|«Happy to».
 z|Several readers [have written/has written/have wrote] about the matter, and we [expect/are expect/expecting] an answer soon.|Diversi lettori hanno scritto sulla questione e aspettiamo presto una risposta.|Present perfect; present simple.
 w|Please tell us when you are free.|KNOW|Could you let us know when you are free|Può farci sapere quando è libera?|«Let somebody know».
@@ -371,8 +371,8 @@ X|He suggested me to read the article.|He suggested that I read the article.|«S
 ##TESTO t122a|Article. The old cinema in Via Roma, which has been closed for twelve years, is to become a cultural centre. It is said that the work will cost nearly two million euros. Some residents had wanted a car park instead, and they say that nobody asked their opinion. The mayor insists that there were three public meetings. She admits, however, that few young people attended. Unless the association finds volunteers, the building may only open at weekends. So far, forty people have offered to help.
 ##TESTO t122b|Diary. At the meeting tonight I wished I had stayed at home. Everybody was talking at once and nobody was listening. Then an old man, who had worked in that cinema as a boy, stood up. He told us that he had seen his first film from the little room behind the screen, and that it had changed his life. There was such a silence that you could hear the clock. Afterwards even those who wanted a car park seemed less certain. I put my name on the list of volunteers.
 ##LEZ lez0|Il vecchio cinema
-r|@t122a|Da quanto è chiuso il cinema?|Twelve years|Two years|Forty years|Da dodici anni.|«Closed for twelve years».
-r|@t122a|Cosa avrebbero voluto alcuni residenti?|A car park|A supermarket|A school|Un parcheggio.|«Had wanted a car park instead».
+r|@t122a|Da quanto è chiuso il cinema?|For over a decade|Two years|Forty years|Da dodici anni.|Nel testo c’è «Twelve years».
+r|@t122a|Cosa avrebbero voluto alcuni residenti?|A place to leave their vehicles|A supermarket|A school|Un parcheggio.|Nel testo c’è «A car park».
 r|@t122a|Quando potrebbe aprire solo?|If volunteers are not found|If it rains|If the mayor leaves|Se non si trovano volontari.|«Unless the association finds volunteers».
 c|cultural=culturale;association=associazione;volunteer=volontario;attend=partecipare;insist=insistere
 s|«Si dice che i lavori costeranno due milioni»:|It is said that the work will cost two million euros.|It says that the work will cost two millions euros.|It is told that the work will cost two millions of euros.|Si dice che i lavori costeranno due milioni.|«It is said that».
