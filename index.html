@@ -13,7 +13,7 @@
 <link rel="icon" href="icon-192.png">
 <title>App Inglese</title>
 <style>
-:root{--bg:#e9ecf2;--cream:#fff8ef;--ink:#2a1d10;--mut:#9a7d5c;--or:#ff8a3d;--or2:#cc6a24;--line:#f0dcc2;--blue:#2f80ff;--blue2:#1f5fcc;--red:#ff5a5f;--red2:#cc3d42;--grn:#58cc02;--grn2:#46a302;--ok:#dff6e8;--okb:#a9e5c2;--okt:#11623a;--no:#ffe0e0;--nob:#f5a9a9;--not:#8a1c1c;--yel:#ffc800}
+:root{--bg:#e9ecf2;--cream:#fff8ef;--ink:#2a1d10;--mut:#6f5637;--or:#ff8a3d;--or2:#cc6a24;--line:#f0dcc2;--blue:#2f80ff;--blue2:#1f5fcc;--red:#ff5a5f;--red2:#cc3d42;--grn:#58cc02;--grn2:#46a302;--ok:#dff6e8;--okb:#a9e5c2;--okt:#11623a;--no:#ffe0e0;--nob:#f5a9a9;--not:#8a1c1c;--yel:#ffc800}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
 button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;padding:0}
@@ -58,7 +58,7 @@ nav.bot button.on{color:var(--or2)}nav.bot button.on b{filter:none}
 .pbtn.gold{background:var(--yel);color:#6b4c00;box-shadow:0 4px 0 #c99f00;margin-top:8px}
 .sep{margin:6px 12px 0;text-align:center;color:var(--mut);font-weight:800;font-size:12px;letter-spacing:.05em;display:flex;align-items:center;gap:8px}.sep::before,.sep::after{content:"";flex:1;height:2px;background:var(--line)}
 .topbar{display:flex;align-items:center;gap:10px;padding:30px 16px 6px}
-.x{font-size:22px;color:#a08a70;width:30px;text-align:left}
+.x{font-size:22px;color:#6f5637;width:30px;text-align:left}
 .prog{flex:1;height:16px;border-radius:999px;background:var(--line);overflow:hidden;position:relative}.prog i{display:block;height:100%;background:var(--grn);border-radius:999px;transition:width .3s}
 .combo{font-size:11px;font-weight:900;color:var(--or);text-align:center;height:14px}
 main{flex:1;overflow-y:auto;padding:4px 16px 8px;display:flex;flex-direction:column}
@@ -70,10 +70,10 @@ h1{font-size:24px;margin:0 0 2px}h2{font-size:20px;margin:6px 0 10px}h3{font-siz
 .btn:active{transform:translateY(3px);box-shadow:0 2px 0 var(--grn2)}
 .btn.or{background:var(--or);box-shadow:0 5px 0 var(--or2)}.btn.blue{background:var(--blue);box-shadow:0 5px 0 var(--blue2)}
 .btn.red{background:var(--red);box-shadow:0 5px 0 var(--red2)}
-.btn.off{background:#e6d9c6;color:#a08a70;box-shadow:0 5px 0 #d4c4ac;pointer-events:none}
+.btn.off{background:#e6d9c6;color:#6f5a42;box-shadow:0 5px 0 #d4c4ac;pointer-events:none}
 .btn.sm{width:auto;min-height:40px;padding:0 14px;font-size:13px;margin:0}
 .ghost{display:block;width:100%;text-align:center;font-weight:900;color:var(--or2);padding:12px;letter-spacing:.04em;text-transform:uppercase;font-size:13px}
-.pill{display:flex;align-items:center;justify-content:center;text-align:center;border:2px solid var(--line);border-radius:14px;padding:8px 6px;font-size:13px;font-weight:700;color:#8a6a45;background:#fff;box-shadow:0 3px 0 var(--line);flex:1}
+.pill{display:flex;align-items:center;justify-content:center;text-align:center;border:2px solid var(--line);border-radius:14px;padding:8px 6px;font-size:13px;font-weight:700;color:#6f5637;background:#fff;box-shadow:0 3px 0 var(--line);flex:1}
 .pill.on{background:#ffe9d0;border-color:var(--or)}
 .r2{display:flex;gap:8px}
 .opt{display:block;width:100%;text-align:left;background:#fff;border:2px solid var(--line);border-radius:16px;padding:12px 14px;margin-bottom:8px;font-weight:600;font-size:16px;box-shadow:0 3px 0 var(--line)}
@@ -146,6 +146,16 @@ select{font:inherit;padding:6px 8px;border-radius:10px;border:2px solid var(--li
 .exam{margin:12px 14px 4px;border:3px solid #b9a1ee;background:#f3edff;border-radius:18px;padding:12px;display:flex;justify-content:space-between;align-items:center;gap:10px}.exam b{color:#4b2a9a}.exam small{display:block;color:#6a3fc2;font-weight:700;font-size:12px}.exam.lock{opacity:.5}.exb{flex:none;background:#7a4fd6;color:#fff;border-radius:14px;padding:10px 14px;font-weight:900;font-size:13px;box-shadow:0 4px 0 #5a35a8}.exb:disabled{background:#cbbfe8;box-shadow:0 4px 0 #b3a5d6}
 .scale{display:flex;gap:6px;margin:8px 0}.scale span{flex:1;text-align:center;padding:8px 0;border-radius:12px;background:var(--line);font-weight:900;color:var(--mut)}.scale span.on{background:var(--or);color:#fff}
 .bar3{display:flex;align-items:center;gap:8px;margin:6px 0}.bar3 span{width:128px;font-size:13px;font-weight:700}.bar3 .meter{flex:1;margin:0}.bar3 b{width:42px;text-align:right}
+/* esercizi: contenuto al centro dello spazio, pulsanti più grandi */
+main.lez>h2+*{margin-top:auto}main.lez>.sp{flex:0 0 0px;margin-top:auto}
+main.lez .opt{font-size:17px;padding:15px 16px;margin-bottom:10px}main.lez .pair .opt{font-size:16px;padding:15px 6px;margin:0 0 2px}
+main.lez .chip{font-size:17px;padding:10px 14px}main.lez .say{font-size:17.5px}main.lez .scene{padding:14px}main.lez .char{width:112px}main.lez .char .fig{max-height:136px}
+/* letture: a paragrafi, con il tipo di testo in evidenza */
+.read{border-left:5px solid var(--or);font-size:16.5px;line-height:1.65;padding:14px 16px}.read p{margin:0 0 11px}.read p:last-child{margin:0}
+.read .tipo{display:inline-block;font-size:11.5px;font-weight:900;letter-spacing:.06em;text-transform:uppercase;background:#ffe9d0;color:#8a4310;border-radius:7px;padding:2px 8px;margin-bottom:10px}
+/* icone disegnate */
+.ei{width:1.2em;height:1.2em;vertical-align:-.22em}nav.bot button b .ei{width:26px;height:26px;display:block;margin:0 auto}
+.flag{width:1.45em;height:.97em}.av{width:1.45em;height:1.45em;vertical-align:-.35em}.flame .ei,.big .ei{width:1.1em;height:1.1em}
 </style>
 </head>
 <body>
@@ -159,6 +169,7 @@ select{font:inherit;padding:6px 8px;border-radius:10px;border:2px solid var(--li
   <p>Le note vanno in <code>prototipo/CONTROLLO.md</code>.</p>
  </aside>
 </div>
+<script src="icone.js?v=1"></script>
 <script src="audio/map.js"></script>
 <script src="audio/chap.js"></script>
 <script src="unita1.js"></script>
@@ -683,6 +694,11 @@ async function wrCorreggi(){const it=cur(),W=st.wr||(st.wr={});if(W.busy)return;
   (o.errors||[]).forEach(e=>{if(e&&e.said&&e.correct)st.errs.unshift({tipo:'scrittura',frase:String(e.said),correzione:String(e.correct),spiegazione:String(e.why||''),fonte:'scrittura'})})}
  catch(e){W.err=e.status===401?'Accesso scaduto: esci e rientra.':'Non riesco a correggere adesso: '+(e.message||'riprova')}
  W.busy=false;draw()}
+// testo di lettura: etichetta del tipo di testo (la prima frase di una o due parole) e paragrafi di due o tre frasi
+function lettura(t){let tipo='';const m=String(t).match(/^([A-Z][\w’'-]*(?: [\w’'-]+){0,2})[.:]\s+/);if(m&&!/^(I|He|She|We|They|It|You)\b/.test(m[1])){tipo=m[1];t=t.slice(m[0].length)}
+ const f=String(t).replace(/\b(Mr|Mrs|Ms|Dr|St|a\.m|p\.m|e\.g|i\.e)\./g,'$1§').match(/[^.!?]+(?:[.!?]+[”"’)]*|$)\s*/g)||[t],out=[];let cur='';
+ f.forEach(x=>{cur+=x;if(cur.split(/\s+/).length>=28){out.push(cur);cur=''}});if(cur.trim()){if(out.length&&cur.split(/\s+/).length<10)out[out.length-1]+=cur;else out.push(cur)}
+ return `<div class="card read">${tipo?`<span class="tipo">${escH(tipo)}</span>`:''}${out.map(p=>`<p>${escH(p.replace(/§/g,'.').trim())}</p>`).join('')}</div>`}
 function bodyItem(){const it=cur();let h=`<h2>${it.q}</h2>`;
  if(it.t==='dettato'){h+=`<div style="display:flex;gap:8px"><button class="snd" data-say="${it.au}">🔊 <span class="wave">ılıılıılı</span></button><button class="snd" data-slow="${it.au}">🐢</button></div><textarea id="dett" rows="3" ${st.ck?'disabled':''} placeholder="Scrivi qui in inglese…" style="width:100%;font:inherit;font-size:18px;padding:12px;border:2px solid var(--line);border-radius:16px;margin-top:6px">${st.txt||''}</textarea>`}
  else if(it.t==='errore'){h+=`<div class="card" style="font-size:20px;font-weight:700;line-height:2">${it.par.map((w,i)=>`<button class="chip ${st.ck?(i===it.a?'':''):''}" style="${st.sel===i?'border-color:var(--blue);background:#eaf2ff':''}${st.ck&&i===it.a?';background:var(--ok);border-color:var(--okb)':st.ck&&i===st.sel?';background:var(--no);border-color:var(--nob)':''}" data-sel="${i}">${w}</button>`).join('')}</div><p class="mut">Tocca la parola che non va.</p>`}
@@ -690,7 +706,7 @@ function bodyItem(){const it=cur();let h=`<h2>${it.q}</h2>`;
  else if(it.t==='cloze'){if(!st.cz)st.cz=[];let gi=0;h+=`<div class="card" style="font-size:18px;line-height:2.1">${it.parts.map((x,i)=>{if(i%2===0)return escH(x);const k=(i-1)/2,o=st.shufG&&st.shufG[k]||(st.shufG=st.shufG||[],st.shufG[k]=shuf(it.gaps[k]));const v=st.cz[k],c=st.ck?(v===it.gaps[k][0]?'background:var(--ok);border-color:var(--okb)':'background:var(--no);border-color:var(--nob)'):'';return `<select data-cz="${k}" ${st.ck?'disabled':''} style="font:inherit;padding:3px 6px;border:2px solid var(--line);border-radius:10px;${c}"><option value=""></option>${o.map(w=>`<option ${v===w?'selected':''}>${escH(w)}</option>`).join('')}</select>`}).join('')}</div>`}
  else if(it.t==='riscrivi'){h+=`<div class="scene"><div class="char">${figL()}</div><div class="say">${escH(it.orig)}<br><b>${escH(it.kw)}</b></div></div><p class="mut">Riscrivi la frase con la parola data, senza cambiare il senso.</p><textarea id="dett" rows="3" ${st.ck?'disabled':''} placeholder="Scrivi qui in inglese…" style="width:100%;font:inherit;font-size:18px;padding:12px;border:2px solid var(--line);border-radius:16px">${escH(st.txt||'')}</textarea>`}
  else if(it.t==='scrivi'){const n=nPar(st.txt),ok=n>=it.min,W=st.wr||(st.wr={fb:null,busy:false,err:''});h+=`<div class="card"><b>Compito:</b> ${escH(it.task)}${it.chk.length?`<br><span class="mut">Da inserire: ${it.chk.map(escH).join(' · ')}</span>`:''}</div><textarea id="dett" rows="7" ${st.ck||W.busy?'disabled':''} placeholder="Scrivi qui in inglese…" style="width:100%;font:inherit;font-size:17px;padding:12px;border:2px solid var(--line);border-radius:16px">${escH(st.txt||'')}</textarea><div id="wcnt" style="font-weight:800;margin:4px 0;color:${ok?'#2f8f3a':'#cc3d42'}">${n} / ${it.min} parole minime</div>${W.fb?wrFb(W.fb,st.txt):W.busy?'<p class="mut">Gemini sta leggendo il tuo testo…</p>':`<button class="pill" data-wcor ${ok?'':'style="opacity:.4"'}>✏️ Fammi correggere</button>${W.err?`<p style="color:#cc3d42">${escH(W.err)}</p>`:''}`}`}
- else if(it.t==='scelta'){if(it.pass)h=`<h2>Leggi e rispondi</h2><div class="card" style="border-left:5px solid var(--or);font-size:17px;line-height:1.5">${escH(it.pass)}</div><p><b>${escH(it.q)}</b></p>`;else if(!it.fr&&!it.au)h=`<h2>Scegli la risposta</h2><div class="scene"><div class="char">${figL()}</div><div class="say">${it.q}</div></div>`;h+=(it.au?`<button class="snd" data-say="${it.au}">🔊 <span class="wave">ılıılıılı</span></button>`:'')+(it.fr?`<div class="scene"><div class="char">${/^Lily:/.test(it.fr)?fig('lily'):figL()}</div><div class="say">${it.fr}</div></div>`:'')+(it.qq?`<p><b>${it.qq}</b></p>`:'')+ordine(it).map(i=>`<button class="opt ${st.ck?(i===it.a?'ok':i===st.sel?'no':''):st.sel===i?'sel':''}" data-sel="${i}">${it.o[i]}</button>`).join('')}
+ else if(it.t==='scelta'){if(it.pass)h=`<h2>Leggi e rispondi</h2>${lettura(it.pass)}<p><b>${escH(it.q)}</b></p>`;else if(!it.fr&&!it.au)h=`<h2>Scegli la risposta</h2><div class="scene"><div class="char">${figL()}</div><div class="say">${it.q}</div></div>`;h+=(it.au?`<button class="snd" data-say="${it.au}">🔊 <span class="wave">ılıılıılı</span></button>`:'')+(it.fr?`<div class="scene"><div class="char">${/^Lily:/.test(it.fr)?fig('lily'):figL()}</div><div class="say">${it.fr}</div></div>`:'')+(it.qq?`<p><b>${it.qq}</b></p>`:'')+ordine(it).map(i=>`<button class="opt ${st.ck?(i===it.a?'ok':i===st.sel?'no':''):st.sel===i?'sel':''}" data-sel="${i}">${it.o[i]}</button>`).join('')}
  else if(it.t==='tessere'||it.t==='ascolta'){h+=it.t==='ascolta'?`<div style="display:flex;gap:8px"><button class="snd" data-say="${it.au}">🔊 <span class="wave">ılıılıılı</span></button><button class="snd" data-slow="${it.au}" aria-label="Più lento">🐢</button></div>`:`<div class="scene"><div class="char">${figL()}</div><div class="say">${it.it}</div></div>`;
   h+=`<div class="slot">${st.ord.map((w,i)=>`<button class="chip" data-un="${i}">${w}</button>`).join('')}</div><div>${(st.tl||(st.tl=shuf(it.par))).map((w,i)=>`<button class="chip ${st.oi.includes(i)?'used':''}" data-w="${w}" data-wi="${i}">${w}</button>`).join('')}</div>`}
  else if(it.t==='coppie'){if(!st.shuf)st.shuf=shuf(it.pairs.map(p=>p[1]));
@@ -708,7 +724,7 @@ function lez(){const L=st.L,it=cur(),pt=(L.i+(st.ck?1:0))/L.items.length*100;
  const solTxt=st.ck?(it.sol?it.sol.join(' '):it.t==='dettato'?it.au:it.t==='errore'?it.fix:it.t==='scelta'||it.t==='podcast'?it.o[it.a]:it.mean):'';
  const strip=st.ck?`<div class="strip ${st.right?'ok':'no'}"><b class="t">${st.right?(it.t==='pron'||it.t==='pronpar'?'Fatto!':['Perfetto!','Fantastico!','Ottimo!'][L.i%3]):'Soluzione corretta:'}</b><p>${st.right?(it.t==='errore'?'<b>Frase giusta:</b> '+it.fix+'<br>':'')+'<b>Significato:</b> '+it.mean:(difH(it)||solTxt)}${!st.right&&it.mean&&it.mean!==solTxt&&!['coppie','gruppi','pron','pronpar'].includes(it.t)?'<br>🇮🇹 <b>In italiano:</b> '+it.mean:''}${!st.right&&it.why?'<br>📘 '+it.why:''}${it.gl?'<br><span class="gl">📖 '+it.gl.map(g=>'<b>'+g[0]+'</b> = '+g[1]).join(' · ')+'</span>':''}</p><button class="btn ${st.right?'':'red'}" data-next>Continua</button></div>`:'';
  const btn=st.ck?'':`<div class="bar"><button class="btn ${auto?'off':ready()?'':'off'}" data-check>${auto?'Abbina tutte le coppie':'Controlla'}</button></div>`;
- return `<div class="topbar"><button class="x" data-x>✕</button><div class="prog"><i style="width:${pt}%"></i></div></div><div class="combo">${L.kind==='esame'?(PARTL[it._p]||'')+' · '+(L.i+1)+' di '+L.items.length:L.combo>=2?'COMBO ×'+L.combo+' 🔥':''}</div><main>${bodyItem()}<div class="sp"></div>${strip}</main>${btn}${st.cfm?`<div class="modal"><div><h2>Vuoi uscire?</h2><p class="mut">Se esci perdi i progressi di questa lezione.</p><button class="btn" data-cont>Continua a imparare</button><button class="ghost" data-exit>Esci</button></div></div>`:''}`;}
+ return `<div class="topbar"><button class="x" data-x>✕</button><div class="prog"><i style="width:${pt}%"></i></div></div><div class="combo">${L.kind==='esame'?(PARTL[it._p]||'')+' · '+(L.i+1)+' di '+L.items.length:L.combo>=2?'COMBO ×'+L.combo+' 🔥':''}</div><main class="lez">${bodyItem()}<div class="sp"></div>${strip}</main>${btn}${st.cfm?`<div class="modal"><div><h2>Vuoi uscire?</h2><p class="mut">Se esci perdi i progressi di questa lezione.</p><button class="btn" data-cont>Continua a imparare</button><button class="ghost" data-exit>Esci</button></div></div>`:''}`;}
 function finL(){const L=st.L,f=L.fin,pc=Math.max(40,Math.round(100-L.err*100/L.items.length*.6));
  if(L.kind==='esame')return exScreen();
  const doneNode=()=>{if(L.srs&&!L.srsDone){L.srsDone=true;try{srsUpd(L.srs,L.err,L.items.length)}catch(e){}}if(L.kind==='rec'||L.kind==='rec2'||L.kind==='ia')missInc('lez');if(L.idx!=null)markDone(L.idx,L.xp+8,5);else attivita(L.xp+8,5)};
