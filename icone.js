@@ -59,7 +59,7 @@ const P={
 };
 const M={'🎯':'bersaglio','🔊':'audio','🔇':'muto','✅':'spunta','❌':'errore','⬜':'quadro','💡':'idea','✏':'matita','📝':'foglio','📋':'foglio','🔥':'fiamma','⚡':'fulmine','✨':'stella','✦':'stella','🌟':'stella',
 '▶':'play','⏩':'avanti','⏭':'avanti','⏪':'indietro','⏸':'pausa','⏹':'stop','🩹':'cerotto','🔁':'ripeti','🔄':'ripeti','📘':'libro','📖':'libro','🔒':'lucchetto','🎉':'festa','🎥':'video','🎙':'micro','🐢':'lento','🎁':'regalo',
-'🏠':'casa','🗺':'mappa','🧭':'mappa','🏖':'mappa','📊':'grafico','⚙':'ingranaggio','📦':'scatola','🧠':'cervello','🎧':'cuffie','🎸':'stella','🧩':'scatola','🏅':'coppa','⏱':'orologio',
+'🏠':'casa','🗺':'mappa','🧭':'mappa','🏖':'mappa','📊':'grafico','⚙':'ingranaggio','📦':'scatola','🧠':'cervello','🎧':'cuffie','🎸':'stella','⚔':'coppa','🔔':'telefono','🧩':'scatola','🏅':'coppa','⏱':'orologio',
 '👋':'mano','✋':'mano','💪':'mano','😖':'faccia','🤔':'faccia','😎':'faccia','😤':'attenzione','🌱':'foglia','🛎':'calendario','🚆':'treno','💊':'salute','🩺':'salute','🍝':'posata','🍽':'posata','🥜':'attenzione',
 '📅':'calendario','🗓':'calendario','🛍':'borsa','✈':'aereo','🧳':'valigia','📞':'telefono','💼':'lavoro','🗣':'fumetto','💬':'fumetto','📰':'foglio','💷':'soldi','💌':'lettera','☕':'tazza','📍':'puntina','⬇':'scarica'};
 const svg=(c,d,cls)=>'<svg class="ic ei'+(cls||'')+'" viewBox="0 0 24 24" fill="none" stroke="'+c+'" style="color:'+(c==='currentColor'?'inherit':c)+'" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+d+'</svg>';
