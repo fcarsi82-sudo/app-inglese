@@ -405,6 +405,7 @@ function tabHome(){const ni=st.nodes.findIndex(n=>n.s==='now'),n=st.nodes[ni>=0?
  <div class="scene" style="margin-top:10px"><div class="char">${fig('volpe')}</div><div class="say">Pronto per l’inglese di oggi? Bastano ${st.prof.obiettivo_minuti} minuti.<small>Obiettivo di oggi: ${minOggi()} su ${st.prof.obiettivo_minuti} minuti</small></div></div>
  <div class="card or"><div class="mut" style="color:#7a5a38;font-weight:800">${st.nodes.some(x=>x.s==='done')?'CONTINUA DA DOVE ERI':'LA TUA PRIMA LEZIONE'}</div><h3>${n.t}</h3><div class="mut" style="color:#7a5a38">Capitolo ${numCap(n.u)} · ${unitOf(ni>=0?ni:0).titolo}</div><button class="btn or" data-startnow>▶ ${st.nodes.some(x=>x.s==='done')?'Continua':'Inizia'} · +20 XP</button><button class="ghost" data-tab="perc">Apri il percorso</button></div>
  <div class="card"><div style="display:flex;justify-content:space-between;align-items:center"><b>🔥 ${st.prof.giorni_di_fila} ${st.prof.giorni_di_fila===1?'giorno':'giorni'} di fila</b><span class="mut">${minOggi()>0?'oggi: fatto ✓':'oggi: ancora da fare'}</span></div><div class="wk">${[6,5,4,3,2,1,0].map(k=>{const d=new Date();d.setDate(d.getDate()-k);const key=d.toLocaleDateString('sv'),on=(st.days[key]||0)>0;return `<div>${'DLMMGVS'[d.getDay()]}<i class="${on?'on':''}">${on?'✓':''}</i></div>`}).join('')}</div><div class="meter"><i style="width:${Math.min(100,Math.round(minOggi()/st.prof.obiettivo_minuti*100))}%"></i></div><div class="mut" style="margin-top:4px">${minOggi()} / ${st.prof.obiettivo_minuti} minuti</div></div>
+ ${sfidaCard()}
  <h3 style="margin:8px 0">Missioni di oggi</h3>
  ${missHtml()}
  <button class="ghost" data-tab="mis">Vedi tutte le missioni</button>
@@ -441,10 +442,40 @@ function tabProg(){const P=st.prof,pv=Object.values(st.pdb),imp=pv.filter(r=>r.s
  ${rec.length?`<div class="card"><h3>Ultimi errori</h3>${rec.map(e=>`<div style="margin-bottom:6px"><span class="mut">${escH(e.frase||'')}</span><br><b>${escH(e.correzione||'')}</b></div>`).join('')}<button class="ghost" data-k="rip">🎯 Ripassali ora</button></div>`:''}
  ${(()=>{const w=weakTopics();return w.length&&RECM[w[0][0]]?`<button class="ghost" data-rec="${w[0][0]}">🩹 Scheda di recupero: ${escH(RECM[w[0][0]].tema)}</button>`:''})()}
  </div></div>`;}
+// ====== sfida settimanale (facoltativa) e promemoria ======
+async function caricaSfida(){if(!sess||!imp().sfida){st.sfida=null;return}
+ try{const r=await sb('/rest/v1/rpc/sfida_classifica',{method:'POST',body:{}});if(r.ok){st.sfida=await r.json();if(!st.screen)draw()}}catch(e){}}
+function sfidaCard(){if(!imp().sfida)return '';const c=st.sfida;
+ if(!c)return '<div class="card"><b>⚔️ Sfida della settimana</b><div class="mut">Carico i punti… serve la rete.</div></div>';
+ if(c.length<2)return '<div class="card"><b>⚔️ Sfida della settimana</b><div class="mut">Manca uno sfidante: deve accenderla anche l’altra persona, in Altro.</div></div>';
+ const ord=c.slice().sort((a,b)=>b.xp-a.xp),io=c.find(x=>x.io),altro=ord.find(x=>!x.io),d=io.xp-altro.xp;
+ const ieri_=c.slice().sort((a,b)=>b.xp_scorsa-a.xp_scorsa);
+ return `<div class="card"><b>⚔️ Sfida della settimana</b>${ord.map((x,i)=>`<div style="display:flex;justify-content:space-between;margin-top:6px${x.io?';font-weight:800':''}"><span>${i+1}. ${escH(x.nome||'Sfidante')}${x.io?' (tu)':''}</span><span>${x.xp} punti · ${x.minuti} min</span></div>`).join('')}<div class="mut" style="margin-top:6px">${d>0?'Sei avanti di '+d+' punti.':d<0?'Ti mancano '+(-d)+' punti per il primo posto.':'Siete pari.'}${ieri_[0].xp_scorsa>ieri_[1].xp_scorsa?' La scorsa settimana ha vinto '+escH(ieri_[0].nome||'lo sfidante')+'.':''} Si riparte ogni lunedì.</div></div>`}
+const b64b=s=>Uint8Array.from(atob((s+'='.repeat((4-s.length%4)%4)).replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0));
+async function iscrizione(){if(!('serviceWorker' in navigator)||!('PushManager' in window))return null;const reg=await navigator.serviceWorker.getRegistration();return reg?reg.pushManager.getSubscription():null}
+async function caricaPromemoria(){st.pora='';try{const s=await iscrizione();if(!s||!sess)return;const r=await sb('/rest/v1/push_iscrizioni?select=ora&endpoint=eq.'+encodeURIComponent(s.endpoint));if(r.ok){const x=(await r.json())[0];if(x)st.pora=x.ora}}catch(e){}}
+async function togliPush(){const s=await iscrizione();if(!s)return;if(sess)await sb('/rest/v1/push_iscrizioni?endpoint=eq.'+encodeURIComponent(s.endpoint),{method:'DELETE'});await s.unsubscribe()}
+async function promemoria(v){st.pmsg='';
+ try{if(v===''){await togliPush();st.pora='';st.pmsg='Promemoria spento su questo dispositivo.'}
+  else{const ios=/iPhone|iPad|iPod/.test(navigator.userAgent),casa=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+   if(!('serviceWorker' in navigator)||!('PushManager' in window)||!('Notification' in window))throw ios&&!casa?'Su iPhone prima aggiungi l’app alla schermata Home (Condividi › Aggiungi alla schermata Home) e aprila da lì.':'Questo browser non permette le notifiche.';
+   if(await Notification.requestPermission()!=='granted')throw 'Notifiche bloccate: consentile nelle impostazioni del telefono.';
+   const reg=await navigator.serviceWorker.ready;let s=await reg.pushManager.getSubscription();
+   if(!s){const r=await sb('/functions/v1/promemoria',{method:'POST',body:{azione:'chiave'}});if(!r.ok)throw 'Il server non risponde: riprova.';s=await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:b64b((await r.json()).chiave)})}
+   const j=s.toJSON(),r=await sb('/rest/v1/push_iscrizioni?on_conflict=endpoint',{method:'POST',body:[{endpoint:j.endpoint,user_id:sess.user.id,p256dh:j.keys.p256dh,auth:j.keys.auth,ora:+v}],headers:{Prefer:'resolution=merge-duplicates,return=minimal'}});
+   if(!r.ok)throw 'Non sono riuscito a salvare il promemoria: riprova.';st.pora=+v;st.pmsg='Fatto: ti avviso alle '+v+':00, solo se non hai ancora studiato.'}
+ }catch(e){st.pmsg=typeof e==='string'?e:'Non è andata: controlla la rete e riprova.'}draw()}
+async function provaPromemoria(){try{const s=await iscrizione();const r=await sb('/functions/v1/promemoria',{method:'POST',body:{azione:'prova',endpoint:s&&s.endpoint}});st.pmsg=r.ok?'Notifica di prova inviata: dovrebbe arrivare tra pochi secondi.':'Prova non riuscita: spegni e riaccendi il promemoria.'}catch(e){st.pmsg='Prova non riuscita: controlla la rete.'}draw()}
+async function cambiaSfida(on){st.prof.impostazioni=Object.assign({},imp(),{sfida:on});st.sfida=null;draw();
+ if(sess)await manda('/rest/v1/profiles?id=eq.'+sess.user.id,'PATCH',{impostazioni:st.prof.impostazioni},{Prefer:'return=minimal'});await caricaSfida();draw()}
 function tabAltro(){return `${hdr()}<div class="scroll"><div style="padding:0 16px 10px"><h1>Altro</h1>
  <div class="set">Account <span class="mut">${st.user} · ${st.email}</span></div>
  <div class="set">Minuti al giorno <select data-imp="min">${[5,10,15,20,30].map(m=>`<option value="${m}" ${+st.prof.obiettivo_minuti===m?'selected':''}>${m}</option>`).join('')}</select></div>
  <div class="set">Traduzione sotto la voce <select data-imp="cc"><option value="0" ${imp().cc?'':'selected'}>Solo se tocco CC</option><option value="1" ${imp().cc?'selected':''}>Sempre visibile</option></select></div>
+ <div class="set">Promemoria di studio <select data-imp="prom"><option value="">Spento</option>${[7,8,9,12,13,14,17,18,19,20,21,22].map(h=>`<option value="${h}" ${st.pora===h?'selected':''}>Alle ${h}:00</option>`).join('')}</select></div>
+ ${typeof st.pora==='number'?'<button class="ghost" data-prova>🔔 Prova la notifica</button>':''}${st.pmsg?`<div class="mut" style="margin:0 0 8px">${escH(st.pmsg)}</div>`:''}
+ <div class="set">Sfida settimanale <select data-imp="sfida"><option value="0" ${imp().sfida?'':'selected'}>Spenta</option><option value="1" ${imp().sfida?'selected':''}>Accesa</option></select></div>
+ <div class="mut" style="margin:0 0 8px">Se la accendi, chi l’ha accesa vede i tuoi punti e minuti della settimana.</div>
  <button class="btn blue" data-k="test">📝 Rifai il test di livello</button>
  <button class="card" data-gr="0"><b>📘 Schede di grammatica</b><div class="mut">Regola, esempi ed errori tipici</div></button>
  ${b1Card()}
@@ -852,12 +883,12 @@ const idNodo=i=>st.nodes[i].id;
 function salvaNodi(ch){if(!sess)return;const rows=ch.map(i=>({user_id:sess.user.id,nodo:idNodo(i),stato:{done:'fatto',now:'attuale',lock:'bloccato'}[st.nodes[i].s],aggiornato_il:new Date().toISOString()}));
  manda('/rest/v1/progressi?on_conflict=user_id,nodo','POST',rows,{Prefer:'resolution=merge-duplicates,return=minimal'})}
 function attivita(xp,min){const p=st.prof,t=oggi();if(p.ultimo_giorno!==t){p.giorni_di_fila=p.ultimo_giorno===ieri()?p.giorni_di_fila+1:1;p.ultimo_giorno=t}
- p.xp+=xp;st.days[t]=(st.days[t]||0)+min;if(!sess)return;
+ p.xp+=xp;st.days[t]=(st.days[t]||0)+min;st.gxp=st.gxp||{};st.gxp[t]=(st.gxp[t]||0)+xp;if(!sess)return;
  manda('/rest/v1/profiles?id=eq.'+sess.user.id,'PATCH',{xp:p.xp,giorni_di_fila:p.giorni_di_fila,ultimo_giorno:p.ultimo_giorno},{Prefer:'return=minimal'});
- manda('/rest/v1/giorni?on_conflict=user_id,giorno','POST',[{user_id:sess.user.id,giorno:t,minuti:st.days[t],xp:xp}],{Prefer:'resolution=merge-duplicates,return=minimal'})}
+ manda('/rest/v1/giorni?on_conflict=user_id,giorno','POST',[{user_id:sess.user.id,giorno:t,minuti:st.days[t],xp:st.gxp[t]}],{Prefer:'resolution=merge-duplicates,return=minimal'}).then(caricaSfida)}
 async function caricaTutto(){const uid=sess.user.id;
  const [rp,rn,rg]=await Promise.all([sb('/rest/v1/profiles?select=*&id=eq.'+uid),sb('/rest/v1/progressi?select=nodo,stato&user_id=eq.'+uid),
-  sb('/rest/v1/giorni?select=giorno,minuti&giorno=gte.'+(()=>{const d=new Date();d.setDate(d.getDate()-27);return d.toLocaleDateString('sv')})()+'&user_id=eq.'+uid)]);
+  sb('/rest/v1/giorni?select=giorno,minuti,xp&giorno=gte.'+(()=>{const d=new Date();d.setDate(d.getDate()-27);return d.toLocaleDateString('sv')})()+'&user_id=eq.'+uid)]);
  try{const [re,rw,rx]=await Promise.all([sb('/rest/v1/errori?select=id,tipo,frase,correzione,spiegazione,fonte&order=creato_il.desc&limit=100&user_id=eq.'+uid),sb('/rest/v1/parole?select=*&user_id=eq.'+uid),sb('/rest/v1/esami?select=tipo,creato_il,punteggio,parti,deboli,livello&order=creato_il.desc&limit=30&user_id=eq.'+uid)]);
   if(rx.ok)st.exams=await rx.json();
   if(re.ok)st.errs=await re.json();if(rw.ok){st.pdb={};(await rw.json()).forEach(r=>st.pdb[r.parola]=r)}}catch(e){}
@@ -867,7 +898,8 @@ async function caricaTutto(){const uid=sess.user.id;
  if(pr.ultimo_giorno&&pr.ultimo_giorno!==oggi()&&pr.ultimo_giorno!==ieri())st.prof.giorni_di_fila=0;
  if(rn.ok){const m={};(await rn.json()).forEach(x=>m[x.nodo]=x.stato);
   st.nodes.forEach((n,i)=>{const v=m[idNodo(i)];if(v)n.s={fatto:'done',attuale:'now',bloccato:'lock'}[v]});riallinea()}
- if(rg.ok)(await rg.json()).forEach(x=>st.days[x.giorno]=x.minuti);
+ if(rg.ok){st.gxp={};(await rg.json()).forEach(x=>{st.days[x.giorno]=x.minuti;st.gxp[x.giorno]=x.xp||0})}
+ caricaSfida();caricaPromemoria();
  await svuotaCoda();st.nuovo=rn.ok&&!imp().da&&!st.nodes.some(n=>n.s==='done')}
 async function avvia(){st.err='';
  if(!sess){st.screen='acc';draw();return}
@@ -882,8 +914,8 @@ async function entra(){const em=($('em').value||'').trim(),pw=$('pw').value||'';
   if(!r.ok){st.err=r.status===400?'Email o password non corrette.':'Accesso non riuscito ('+r.status+').';draw();return}
   setSess(await r.json());sfx('pop');await avvia()}
  catch(e){st.err='Nessuna connessione. Riprova.';draw()}}
-async function esci(){try{if(sess)await raw('/auth/v1/logout',{method:'POST'})}catch(e){}setSess(null);localStorage.removeItem('ai_coda');coda=[];
- st.prof={xp:0,giorni_di_fila:0,ultimo_giorno:null,obiettivo_minuti:15,nome:''};st.days={};st.exams=[];st.nodes.forEach((n,i)=>n.s=i===0?'now':'lock');st.user='';st.email='';st.tab='home';st.screen='acc';draw()}
+async function esci(){try{await togliPush()}catch(e){}try{if(sess)await raw('/auth/v1/logout',{method:'POST'})}catch(e){}setSess(null);localStorage.removeItem('ai_coda');coda=[];
+ st.prof={xp:0,giorni_di_fila:0,ultimo_giorno:null,obiettivo_minuti:15,nome:''};st.days={};st.gxp={};st.sfida=null;st.pora='';st.pmsg='';st.exams=[];st.nodes.forEach((n,i)=>n.s=i===0?'now':'lock');st.user='';st.email='';st.tab='home';st.screen='acc';draw()}
 // ====== conversazione vera con Gemini (la chiave sta sul server, funzione «gemini») ======
 const escH=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const SCEN=[
@@ -1053,6 +1085,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button,select');
  if(d.b1!==undefined){if(d.b1==='open'){sfx('pop');go();st.screen='b1';B1.open();draw()}else B1.click(d);return}
  if(d.login!==undefined){entra();return}
  if(d.logout!==undefined){esci();return}
+ if(d.prova!==undefined){provaPromemoria();return}
  if(d.retry!==undefined){avvia();return}
  if(d.say!==undefined){say(d.say);return}
  if(d.saltan!==undefined){sfx('tap');stopConv();saltaTappa(+d.saltan);go();st.screen=null;st.tab='perc';draw();return}
@@ -1133,7 +1166,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button,select');
  draw()});
 document.addEventListener('input',e=>{if(e.target.id==='dett'){st.txt=e.target.value;const it=cur&&st.L?cur():null,b=document.querySelector('[data-check]');if(it&&it.t==='scrivi'){const n=nPar(st.txt),c=document.getElementById('wcnt');if(c){c.textContent=n+' / '+it.min+' parole minime';c.style.color=n>=it.min?'#2f8f3a':'#cc3d42'}if(b)b.classList.toggle('off',!(st.wr&&st.wr.fb&&n>=it.min))}else if(b)b.classList.toggle('off',!(st.txt.trim()))}});
 document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target&&(e.target.id==='pw'||e.target.id==='em'))entra();else if(e.key==='Enter'&&e.target&&e.target.id==='ctx')sendTxt()});
-document.addEventListener('change',e=>{if(e.target.dataset&&e.target.dataset.cz!==undefined&&!st.ck){(st.cz=st.cz||[])[+e.target.dataset.cz]=e.target.value||null;const b=document.querySelector('[data-check]');if(b){const it=cur();b.classList.toggle('off',!it.gaps.every((g,i)=>st.cz[i]!=null))}return}const k=e.target.dataset&&e.target.dataset.imp;if(k==='min'){st.prof.obiettivo_minuti=+e.target.value;if(sess)manda('/rest/v1/profiles?id=eq.'+sess.user.id,'PATCH',{obiettivo_minuti:+e.target.value},{Prefer:'return=minimal'});draw();return}if(k==='cc'){setImp({cc:e.target.value==='1'});draw();return}if(e.target.dataset&&e.target.dataset.user!==undefined){st.user=e.target.value}});
+document.addEventListener('change',e=>{if(e.target.dataset&&e.target.dataset.cz!==undefined&&!st.ck){(st.cz=st.cz||[])[+e.target.dataset.cz]=e.target.value||null;const b=document.querySelector('[data-check]');if(b){const it=cur();b.classList.toggle('off',!it.gaps.every((g,i)=>st.cz[i]!=null))}return}const k=e.target.dataset&&e.target.dataset.imp;if(k==='prom'){promemoria(e.target.value);return}if(k==='sfida'){cambiaSfida(e.target.value==='1');return}if(k==='min'){st.prof.obiettivo_minuti=+e.target.value;if(sess)manda('/rest/v1/profiles?id=eq.'+sess.user.id,'PATCH',{obiettivo_minuti:+e.target.value},{Prefer:'return=minimal'});draw();return}if(k==='cc'){setImp({cc:e.target.value==='1'});draw();return}if(e.target.dataset&&e.target.dataset.user!==undefined){st.user=e.target.value}});
 draw();
 avvia();
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
