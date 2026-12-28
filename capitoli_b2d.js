@@ -32,7 +32,7 @@ s|«Disse che avrebbe telefonato il giorno dopo»:|She said that she would phone
 z|He [said/told/asked] me that he [had finished/has finish/have finished] the report the day before.|Mi disse che aveva finito la relazione il giorno prima.|«Told me»; past perfect.
 w|“Where do you work?” she asked me.|WHERE|She asked me where I worked|Mi chiese dove lavorassi.|Domanda riferita senza «do».
 t|Ci chiesero se avevamo una prenotazione.|They asked us if we had a booking.|at do is|«Asked if» + soggetto + verbo.|booking=prenotazione
-s|«Il capo ci disse di arrivare presto»:|The boss told us to arrive early.|The boss said us to arrive early.|The boss told us that arrive early.|Il capo ci disse di arrivare presto.|«Tell somebody to».
+s|«Il capo ci disse di arrivare presto»:|The boss told us to arrive early.|The boss said us to arrive early.|The boss told us that arrive early.|Il capo ci disse di arrivare presto.|«Tell someone to» + verbo.
 e|She asked what time did the shop close.|did|She asked what time the shop closed.|Chiese a che ora chiudesse il negozio.|Niente «did» nelle domande riferite.
 a|The guide told the visitors that the museum had been built two hundred years before.|at on is do|La guida disse ai visitatori che il museo era stato costruito duecento anni prima.|«Had been built».|guide=guida
 v|In reported speech, «tomorrow» often becomes «the next day».|Nel discorso riportato «tomorrow» diventa spesso «the next day».|V|In reported speech, «tomorrow» often becomes «the next day».
@@ -54,7 +54,7 @@ s|«Ha detto che richiamerà domani»:|He said that he would call back the next 
 c|message=messaggio;caller=chi chiama;urgent=urgente;available=disponibile;cancel=annullare
 a|The caller wanted to know whether the doctor was available on Friday afternoon.|at on is do|La persona al telefono voleva sapere se il medico era disponibile venerdì pomeriggio.|«Whether».|available=disponibile
 t|Ha detto che era una questione urgente.|She said that it was an urgent matter.|at do is|«Matter» = questione.|urgent=urgente
-s|«Mi ha chiesto di annullare l’appuntamento»:|She asked me to cancel the appointment.|She asked me cancel the appointment.|She asked to me to cancel the appointment.|Mi ha chiesto di annullare l’appuntamento.|«Ask somebody to».
+s|«Mi ha chiesto di annullare l’appuntamento»:|She asked me to cancel the appointment.|She asked me cancel the appointment.|She asked to me to cancel the appointment.|Mi ha chiesto di annullare l’appuntamento.|«Ask someone to» + verbo.
 e|The man asked me what was my name.|was|The man asked me what my name was.|L’uomo mi chiese come mi chiamassi.|Il verbo va dopo il soggetto.
 v|A «caller» is a person who phones somebody.|Un «caller» è chi telefona a qualcuno.|V|A «caller» is a person who phones somebody.
 d|A woman from the bank phoned and said that your new card was ready.|Una signora della banca ha chiamato e ha detto che la tua nuova carta è pronta.
@@ -76,7 +76,7 @@ s|«Il giornalista mi chiese da dove venissi»:|The reporter asked me where I ca
 c|interview=intervista;reporter=cronista;reply=rispondere;opinion=opinione;add=aggiungere
 a|The actor replied that he had never wanted to do any other job in his life.|at on is do|L’attore rispose che non aveva mai voluto fare un altro lavoro in vita sua.|«Had never wanted».|actor=attore
 t|Aggiunse che il film sarebbe uscito in estate.|He added that the film would come out in the summer.|at do is|«Come out» = uscire.|added=aggiunse
-s|«Volevano sapere che cosa ne pensassi»:|They wanted to know what I thought about it.|They wanted to know what did I think about it.|They wanted know what I thought about it.|Volevano sapere che cosa ne pensassi.|«Want to know».
+s|«Volevano sapere che cosa ne pensassi»:|They wanted to know what I thought about it.|They wanted to know what did I think about it.|They wanted know what I thought about it.|Volevano sapere che cosa ne pensassi.|Domanda indiretta: what + soggetto + verbo, senza «did».
 e|The singer said that she is nervous before that concert last week.|is|The singer said that she was nervous before that concert last week.|La cantante disse che era nervosa prima di quel concerto la settimana scorsa.|Il verbo arretra al passato.
 v|To «reply» means to give an answer.|«Reply» significa dare una risposta.|V|To «reply» means to give an answer.
 d|When the reporter asked about her future plans, she just smiled and said nothing.|Quando il cronista chiese dei suoi progetti, lei si limitò a sorridere senza dire nulla.
@@ -94,8 +94,8 @@ d|He mentioned that he might change job, but he did not explain the reason.|Acce
 p|She told us the whole story from the beginning, and nobody interrupted her.|Ci raccontò tutta la storia dall’inizio e nessuno la interruppe.
 t|Gli ho chiesto di parlare più lentamente.|I asked him to speak more slowly.|at do is|«Ask somebody to».|slowly=lentamente
 ##ASC
-k|Che cosa offre l’addetto a Marta?|A cup of coffee|A new room|A free dinner|While she was waiting, the man at the desk offered her a hot coffee.|Un caffè.|«Offered her a coffee».
-k|Che cosa chiede Luca alla riunione?|If they can still work from home|If they will earn more|If the office is near|One person at the meeting wanted to know if working from home would still be possible.|Se si può ancora lavorare da casa.|«Still be possible».
+k|Che cosa offre l’addetto a Marta?|A cup of coffee|A new room|A free dinner|While she was waiting, the man at the desk offered her a hot coffee.|Un caffè.|«Offered her a hot coffee»: un caffè.
+k|Che cosa chiede Luca alla riunione?|If they can still work from home|If they will earn more|If the office is near|One person at the meeting wanted to know if working from home would still be possible.|Se si può ancora lavorare da casa.|«If working from home would still be possible»: se si potrà ancora lavorare da casa.
 a|He said that the train was late and that we should not wait for him.|at on is do|Disse che il treno era in ritardo e che non dovevamo aspettarlo.|«Should not».|late=in ritardo
 v|«Whether» can introduce a yes or no question in reported speech.|«Whether» può introdurre una domanda sì o no nel discorso riportato.|V|«Whether» can introduce a yes or no question in reported speech.
 d|The woman asked me which bus she should take to get to the city hospital.|La donna mi chiese quale autobus dovesse prendere per l’ospedale.
@@ -150,7 +150,7 @@ s|«Propose di andare al ristorante»:|She suggested going to a restaurant.|She 
 z|He apologised [for/of/to] being late and promised [to arrive/arriving/arrive] earlier next time.|Si scusò del ritardo e promise di arrivare prima la prossima volta.|«Apologise for»; «promise to».
 w|“Do not forget to lock the door,” my mother said to me.|REMINDED|My mother reminded me to lock the door|Mia madre mi ricordò di chiudere a chiave.|«Remind somebody to».
 t|Mi ha accusato di aver usato la sua tazza.|She accused me of using her cup.|at do is|«Accuse somebody of» + gerundio.|cup=tazza
-s|«Si sono rifiutati di aspettare»:|They refused to wait any longer.|They refused waiting any longer.|They refused of wait any longer.|Si sono rifiutati di aspettare ancora.|«Refuse to».
+s|«Si sono rifiutati di aspettare»:|They refused to wait any longer.|They refused waiting any longer.|They refused of wait any longer.|Si sono rifiutati di aspettare ancora.|«Refuse to» + verbo base.
 e|Our teacher encouraged us reading more books in English.|reading|Our teacher encouraged us to read more books in English.|L’insegnante ci incoraggiò a leggere più libri in inglese.|«Encourage somebody to».
 a|The company has agreed to repair the machine without asking us for any money.|at on is do|L’azienda ha accettato di riparare la macchina senza chiederci soldi.|«Agree to».|machine=macchina
 v|After «admit» and «deny» we often use the «-ing» form.|Dopo «admit» e «deny» si usa spesso la forma in «-ing».|V|After «admit» and «deny» we often use the «-ing» form.
@@ -172,7 +172,7 @@ s|«Ha ammesso di aver mentito»:|He admitted lying to his parents.|He admitted 
 c|admit=ammettere;deny=negare;apologise=chiedere scusa;lie=mentire;truth=verità
 a|The boy denied eating the cake, but there was chocolate all over his face.|at on is do|Il bambino negò di aver mangiato la torta, ma aveva cioccolato su tutta la faccia.|«Deny» + gerundio.|face=faccia
 t|Si è scusata per averci fatto aspettare.|She apologised for making us wait.|at do is|«Apologise for» + gerundio.|wait=aspettare
-s|«Ha promesso di dire la verità»:|She promised to tell the truth.|She promised telling the truth.|She promised to say us the truth.|Ha promesso di dire la verità.|«Promise to».
+s|«Ha promesso di dire la verità»:|She promised to tell the truth.|She promised telling the truth.|She promised to say us the truth.|Ha promesso di dire la verità.|«Promise to» + verbo; «tell the truth» = dire la verità.
 e|He accused his brother for hiding the remote control.|for|He accused his brother of hiding the remote control.|Ha accusato il fratello di aver nascosto il telecomando.|«Accuse of».
 v|To «deny» something means to say that it is not true.|«Deny» qualcosa significa dire che non è vero.|V|To «deny» something means to say that it is not true.
 d|Instead of denying everything, you should simply admit that you were wrong.|Invece di negare tutto, dovresti semplicemente ammettere di aver sbagliato.
@@ -190,11 +190,11 @@ v|If you «encourage» somebody, you give them confidence to do something.|Se «
 d|The travel agent suggested booking the flights at least two months in advance.|L’agente di viaggio consigliò di prenotare i voli almeno due mesi prima.
 p|I would suggest that we meet again next week to discuss the details.|Proporrei di rivederci la prossima settimana per discutere i dettagli.
 ##LEZ xc|Lamentele e rifiuti
-s|«Si è lamentato del rumore»:|He complained about the noise.|He complained of noise about.|He complained for the noise.|Si è lamentato del rumore.|«Complain about».
+s|«Si è lamentato del rumore»:|He complained about the noise.|He complained of noise about.|He complained for the noise.|Si è lamentato del rumore.|«Complain about» = lamentarsi di.
 c|refuse=rifiutare;complain=lamentarsi;threaten=minacciare;accuse=accusare;agree=accettare
 a|The workers threatened to stop working unless the company paid them on time.|at on is do|Gli operai minacciarono di smettere di lavorare se l’azienda non li avesse pagati in tempo.|«Threaten to».|workers=operai
 t|Si rifiutò di firmare il contratto.|He refused to sign the contract.|at do is|«Refuse to».|sign=firmare
-s|«Accettò di restituire i soldi»:|The shop agreed to give the money back.|The shop agreed giving the money back.|The shop agreed for give the money back.|Il negozio accettò di restituire i soldi.|«Agree to».
+s|«Accettò di restituire i soldi»:|The shop agreed to give the money back.|The shop agreed giving the money back.|The shop agreed for give the money back.|Il negozio accettò di restituire i soldi.|«Agree to» + verbo.
 e|The guests complained that the room were too cold at night.|were|The guests complained that the room was too cold at night.|Gli ospiti si lamentarono che la camera era troppo fredda di notte.|«Room» è singolare.
 v|To «refuse» means to say that you will not do something.|«Refuse» significa dire che non farai qualcosa.|V|To «refuse» means to say that you will not do something.
 d|When the manager refused to listen, the customer asked to speak to someone else.|Quando il direttore si rifiutò di ascoltare, il cliente chiese di parlare con un altro.
@@ -212,8 +212,8 @@ d|In the end she agreed to forgive him if he promised not to do it again.|Alla f
 p|Sometimes it is better to suggest a break than to continue an argument.|A volte è meglio proporre una pausa che continuare a litigare.
 t|Propose di parlarne il giorno dopo.|She suggested talking about it the next day.|at do is|«Suggest» + gerundio.|next=dopo
 ##ASC
-k|Cosa ha rifiutato di fare l’uomo?|Open his bag|Pay the bill|Leave the street|When the guard asked him to, the man would not show what was inside his bag.|Aprire la borsa.|«Would not show».
-k|Cosa ha ricordato Marco a Silvia?|To buy a present|To call a taxi|To book a hotel|Marco told Silvia that she must not forget to get a present for the couple.|Di comprare un regalo.|«Not forget to get a present».
+k|Cosa ha rifiutato di fare l’uomo?|Open his bag|Pay the bill|Leave the street|When the guard asked him to, the man would not show what was inside his bag.|Aprire la borsa.|«Would not show what was inside his bag»: non voleva aprirla.
+k|Cosa ha ricordato Marco a Silvia?|To buy a present|To call a taxi|To book a hotel|Marco told Silvia that she must not forget to get a present for the couple.|Di comprare un regalo.|«Must not forget to get a present»: comprare un regalo.
 a|The girl admitted reading her sister’s diary and said that she was very sorry.|at on is do|La ragazza ammise di aver letto il diario della sorella e disse che le dispiaceva molto.|«Admit» + gerundio.|diary=diario
 v|To «threaten» means to say that you will do something bad.|«Threaten» significa dire che farai qualcosa di brutto.|V|To «threaten» means to say that you will do something bad.
 d|Nobody suggested calling an ambulance, although he was clearly not well.|Nessuno propose di chiamare un’ambulanza, anche se era evidente che non stava bene.
@@ -264,11 +264,11 @@ e|The thieves are believed that they escaped by car.|that|The thieves are believ
 d|The museum is expected to remain closed for at least a week after the theft.|Si prevede che il museo resti chiuso almeno una settimana dopo il furto.
 p|Nobody has been arrested yet, but the police are studying the videos from the street.|Non è stato ancora arrestato nessuno, ma la polizia sta studiando i video della strada.
 ##LEZ lez1|It is said, he is said to
-s|«Si dice che lui abbia tre case»:|He is said to have three houses.|He is said that he has three houses.|He says to have three houses.|Si dice che abbia tre case.|«Is said to».
+s|«Si dice che lui abbia tre case»:|He is said to have three houses.|He is said that he has three houses.|He says to have three houses.|Si dice che abbia tre case.|Passivo impersonale: He is said to + verbo.
 z|It [is thought/thinks/is think] that the factory [will close/to close/closing] next year.|Si pensa che la fabbrica chiuderà l’anno prossimo.|«It is thought that» + frase.
 w|People believe that the man is in Spain.|BELIEVED|The man is believed to be in Spain|Si ritiene che l’uomo sia in Spagna.|Soggetto + «is believed to».
 t|Si prevede che i prezzi salgano ancora.|Prices are expected to rise again.|at do is|«Are expected to».|rise=salire
-s|«Fu riferito che non c’erano feriti»:|It was reported that nobody was injured.|It was reported nobody to be injured.|It reported that nobody was injured.|Fu riferito che non c’erano feriti.|«It was reported that».
+s|«Fu riferito che non c’erano feriti»:|It was reported that nobody was injured.|It was reported nobody to be injured.|It reported that nobody was injured.|Fu riferito che non c’erano feriti.|«It was reported that…» = fu riferito che.
 e|The singer is reported to has cancelled all her concerts.|has|The singer is reported to have cancelled all her concerts.|Si riferisce che la cantante abbia annullato tutti i concerti.|Dopo «to» si usa «have».
 a|The new bridge is expected to be finished before the end of the autumn.|at on do am|Si prevede che il nuovo ponte sia finito prima della fine dell’autunno.|«To be finished».|bridge=ponte
 v|«He is said to be rich» means that people say he is rich.|«He is said to be rich» significa che la gente dice che è ricco.|V|«He is said to be rich» means that people say he is rich.
@@ -277,7 +277,7 @@ p|It is widely believed that exercise is good for the memory as well as for the 
 ##LEZ lez3|La torre del villaggio
 r|@t109b|Quando si ritiene sia stata costruita la torre?|About nine hundred years ago, in the 1100s|Last year|In the nineteenth century|Nel dodicesimo secolo.|Nel testo c’è «In the twelfth century».
 r|@t109b|Cosa pensano gli storici della storia?|It was invented much later|It is completely true|It happened last winter|Che fu inventata molto più tardi.|«Invented much later».
-s|«Si dice che la torre sia l’edificio più antico»:|The tower is said to be the oldest building.|The tower is said to being the oldest building.|The tower is say to be the oldest building.|Si dice che la torre sia l’edificio più antico.|«Is said to be».
+s|«Si dice che la torre sia l’edificio più antico»:|The tower is said to be the oldest building.|The tower is said to being the oldest building.|The tower is say to be the oldest building.|Si dice che la torre sia l’edificio più antico.|«Is said to be»: dopo «to» il verbo base.
 z|The tower is believed [to have been/to be been/have been] built by a rich family, and it is expected [to reopen/reopening/that reopen] in spring.|Si ritiene che la torre sia stata costruita da una famiglia ricca e si prevede che riapra in primavera.|«To have been built»; «to reopen».
 w|People say that you can hear singing on winter nights.|SAID|It is said that you can hear singing on winter nights|Si dice che nelle notti d’inverno si senta cantare.|«It is said that».
 a|The roof of the old tower has to be repaired before visitors can go inside.|at on do am|Il tetto della vecchia torre va riparato prima che i visitatori possano entrare.|«Has to be repaired».|repaired=riparato
@@ -290,7 +290,7 @@ s|«La polizia cerca il sospettato»:|The police are looking for the suspect.|Th
 c|suspect=sospettato;evidence=prove;investigation=indagine;victim=vittima;court=tribunale
 a|The suspect is alleged to have taken money from the company for several years.|at on do am|Il sospettato è accusato di aver sottratto denaro all’azienda per diversi anni.|«Is alleged to have».|several=diversi
 t|Non ci sono prove sufficienti.|There is not enough evidence.|at do are|«Evidence» è non numerabile.|enough=sufficienti
-s|«Si pensa che la vittima conoscesse il ladro»:|The victim is thought to have known the thief.|The victim is thought to knew the thief.|The victim thinks to have known the thief.|Si pensa che la vittima conoscesse il ladro.|«To have known».
+s|«Si pensa che la vittima conoscesse il ladro»:|The victim is thought to have known the thief.|The victim is thought to knew the thief.|The victim thinks to have known the thief.|Si pensa che la vittima conoscesse il ladro.|Azione precedente: is thought to have + participio.
 e|The police have found an important evidence in the garden.|an|The police have found important evidence in the garden.|La polizia ha trovato prove importanti in giardino.|«Evidence» non vuole «an».
 v|«Evidence» can help a court to decide what really happened.|Le «evidence» aiutano un tribunale a decidere cosa è successo davvero.|V|«Evidence» can help a court to decide what really happened.
 d|The investigation is expected to take several months because there are few witnesses.|Si prevede che l’indagine duri diversi mesi perché ci sono pochi testimoni.
@@ -308,11 +308,11 @@ v|A «rumour» is a story that may or may not be true.|Una «rumour» è una sto
 d|The actress is rumoured to be getting married, but she has not said anything yet.|Si vocifera che l’attrice si sposi, ma lei non ha ancora detto nulla.
 p|Before you pass on a piece of gossip, ask yourself whether it could hurt somebody.|Prima di riportare un pettegolezzo, chiediti se può ferire qualcuno.
 ##LEZ xc|Scienza e scoperte
-s|«Si ritiene che il pianeta abbia acqua»:|The planet is believed to have water.|The planet is believed that has water.|The planet believes to have water.|Si ritiene che il pianeta abbia acqua.|«Is believed to».
+s|«Si ritiene che il pianeta abbia acqua»:|The planet is believed to have water.|The planet is believed that has water.|The planet believes to have water.|Si ritiene che il pianeta abbia acqua.|«Is believed to have»: si ritiene che abbia.
 c|research=ricerca;scientist=scienziato;discovery=scoperta;claim=sostenere;prove=dimostrare
 a|Scientists claim that the new medicine can reduce the risk by almost a half.|at on do am|Gli scienziati sostengono che il nuovo farmaco riduca il rischio quasi della metà.|«Claim that».|half=metà
 t|La scoperta è considerata molto importante.|The discovery is considered to be very important.|at do are|«Is considered to be».|discovery=scoperta
-s|«Si stima che vivano lì duemila persone»:|About two thousand people are estimated to live there.|About two thousand people are estimated that live there.|About two thousand people estimate to live there.|Si stima che vi abitino circa duemila persone.|«Are estimated to».
+s|«Si stima che vivano lì duemila persone»:|About two thousand people are estimated to live there.|About two thousand people are estimated that live there.|About two thousand people estimate to live there.|Si stima che vi abitino circa duemila persone.|«Are estimated to live»: soggetto plurale + to + verbo.
 e|The remains are thought to be belonged to a king.|be|The remains are thought to have belonged to a king.|Si pensa che i resti appartenessero a un re.|«To have belonged».
 v|To «prove» something means to show that it is true.|«Prove» qualcosa significa dimostrare che è vero.|V|To «prove» something means to show that it is true.
 d|The results of the research are expected to be published at the beginning of next year.|Si prevede che i risultati della ricerca siano pubblicati all’inizio del prossimo anno.
@@ -330,8 +330,8 @@ d|The news of the discovery was published by all the local papers the following 
 p|What is reported in a headline is not always the same as what you read in the article.|Ciò che dice un titolo non sempre è uguale a ciò che si legge nell’articolo.
 t|La scuola dovrebbe riaprire lunedì.|The school is expected to reopen on Monday.|at do are|«Is expected to».|reopen=riaprire
 ##ASC
-k|Quando è scomparso il quadro?|On Sunday night|On Monday afternoon|Last summer|The museum says that the picture was taken some time on Sunday night.|Domenica notte.|«On Sunday night».
-k|Quando dovrebbe riaprire la torre?|Next spring|Next winter|In a week|Visitors will be able to go into the tower again in the spring of next year.|La prossima primavera.|«In the spring».
+k|Quando è scomparso il quadro?|On Sunday night|On Monday afternoon|Last summer|The museum says that the picture was taken some time on Sunday night.|Domenica notte.|«On Sunday night»: domenica notte.
+k|Quando dovrebbe riaprire la torre?|Next spring|Next winter|In a week|Visitors will be able to go into the tower again in the spring of next year.|La prossima primavera.|«In the spring of next year»: la prossima primavera.
 a|The driver is believed to have fallen asleep just before the accident happened.|at on do am|Si ritiene che il conducente si sia addormentato poco prima dell’incidente.|«To have fallen asleep».|asleep=addormentato
 v|A «witness» is a person who saw something happen.|Un «witness» è chi ha visto succedere qualcosa.|V|A «witness» is a person who saw something happen.
 d|It is hoped that the missing cat will return home before the weekend.|Si spera che il gatto scomparso torni a casa prima del fine settimana.
@@ -375,14 +375,14 @@ r|@t110a|Quanti vanno al lavoro in auto?|A little more than fifty per cent|About
 r|@t110a|Cosa è raddoppiato in cinque anni?|People working from home|People driving|The length of the journey|Chi lavora da casa.|«Has doubled».
 r|@t110a|Quanto dura in media il viaggio?|A bit over half an hour|Twelve minutes|One hour|Trentadue minuti.|Nel testo c’è «Thirty-two minutes».
 c|survey=sondaggio;average=media;journey=tragitto;quarter=un quarto;double=raddoppiare
-s|«Un quarto delle persone usa i mezzi»:|A quarter of the people use public transport.|A quarter of the people uses public transports.|A quarter from the people use public transport.|Un quarto delle persone usa i mezzi.|«A quarter of».
+s|«Un quarto delle persone usa i mezzi»:|A quarter of the people use public transport.|A quarter of the people uses public transports.|A quarter from the people use public transport.|Un quarto delle persone usa i mezzi.|«A quarter of» = un quarto di; «transport» non ha plurale.
 a|Car use has fallen by six per cent compared with the figures of five years ago.|at do am we|L’uso dell’auto è calato del sei per cento rispetto a cinque anni fa.|«Fallen by».|figures=dati
 t|Una persona su dieci va a piedi.|One in ten people walk to work.|at do is|«One in ten».|walk=andare a piedi
 e|The average journey take thirty-two minutes each way.|take|The average journey takes thirty-two minutes each way.|Il tragitto medio dura trentadue minuti per tratta.|Soggetto singolare: «takes».
 d|About a tenth of the people in the survey said that they usually walk to the office.|Circa un decimo delle persone ha detto di andare di solito a piedi in ufficio.
 p|If more bike lanes are built, the number of cyclists will probably increase.|Se si costruiranno più piste, il numero dei ciclisti probabilmente aumenterà.
 ##LEZ lez1|Percentuali e andamenti
-s|«I prezzi sono saliti del dieci per cento»:|Prices have gone up by ten per cent.|Prices have gone up of ten per cent.|Prices are gone up by ten per cent.|I prezzi sono saliti del dieci per cento.|«Go up by».
+s|«I prezzi sono saliti del dieci per cento»:|Prices have gone up by ten per cent.|Prices have gone up of ten per cent.|Prices are gone up by ten per cent.|I prezzi sono saliti del dieci per cento.|«Go up by» indica di quanto; l’ausiliare è «have».
 z|The number of students [has/have/are] risen [by/of/from] two hundred this year.|Il numero degli studenti è salito di duecento quest’anno.|«The number of» è singolare; «by».
 w|Twice as many people use the app now.|DOUBLED|The number of people who use the app has doubled|Il numero di chi usa l’app è raddoppiato.|«Has doubled».
 t|Il prezzo è sceso a cinque euro.|The price fell to five euros.|at do is|Valore finale con «to».|fell=sceso
@@ -395,7 +395,7 @@ p|The graph shows a slow but steady decrease in the number of accidents.|Il graf
 ##LEZ lez3|Le mie spese
 r|@t110b|Quanto dello stipendio va in affitto?|Close to thirty-three per cent|Half|A tenth|Quasi un terzo.|Nel testo c’è «Almost a third».
 r|@t110b|Quanto spende ora in caffè al mese?|Fifteen in European money|Sixty euros|Five euros|Quindici euro.|Nel testo c’è «Fifteen euros».
-s|«Il cibo prende circa un quinto»:|Food takes about a fifth of my salary.|Food takes about a five of my salary.|Food takes about the fifth on my salary.|Il cibo prende circa un quinto dello stipendio.|«A fifth».
+s|«Il cibo prende circa un quinto»:|Food takes about a fifth of my salary.|Food takes about a five of my salary.|Food takes about the fifth on my salary.|Il cibo prende circa un quinto dello stipendio.|Le frazioni usano gli ordinali: a fifth.
 z|Since April my savings [have gone/are going/went] up [by/of/at] nearly ten per cent.|Da aprile i miei risparmi sono saliti di quasi il dieci per cento.|«Since» vuole il present perfect.
 w|Now I spend much less on coffee than before.|FALLEN|The money I spend on coffee has fallen a lot|La spesa per il caffè è calata molto.|«Has fallen».
 a|Writing down every expense is a simple way to understand where the money goes.|at do am we|Annotare ogni spesa è un modo semplice per capire dove vanno i soldi.|Gerundio soggetto.|expense=spesa
@@ -404,18 +404,18 @@ e|I was spending about sixty euros for month on coffee.|for|I was spending about
 d|The results surprised me, because I had never counted the small things that I bought.|I risultati mi hanno sorpreso perché non avevo mai contato le piccole cose che compravo.
 p|Over a whole year a small saving every week becomes quite a large amount of money.|In un anno intero un piccolo risparmio settimanale diventa una bella somma.
 ##LEZ xa|Frazioni e percentuali
-s|«Due terzi degli intervistati hanno detto sì»:|Two thirds of those asked said yes.|Two third of those asked said yes.|Two thirds from those asked said yes.|Due terzi degli intervistati hanno detto sì.|«Two thirds».
+s|«Due terzi degli intervistati hanno detto sì»:|Two thirds of those asked said yes.|Two third of those asked said yes.|Two thirds from those asked said yes.|Due terzi degli intervistati hanno detto sì.|Due terzi: two thirds, con la s.
 c|per cent=per cento;majority=maggioranza;minority=minoranza;fifth=quinto;total=totale
 a|Only a small minority of the members voted against the new timetable.|at do am we|Solo una piccola minoranza dei soci ha votato contro il nuovo orario.|«Vote against».|members=soci
 t|La maggioranza è d’accordo.|The majority of people agree.|at do is|«The majority of».|agree=essere d’accordo
-s|«In totale sono arrivate trecento persone»:|A total of three hundred people arrived.|A total from three hundred people arrived.|In totally three hundred people arrived.|In totale sono arrivate trecento persone.|«A total of».
+s|«In totale sono arrivate trecento persone»:|A total of three hundred people arrived.|A total from three hundred people arrived.|In totally three hundred people arrived.|In totale sono arrivate trecento persone.|«A total of» = in totale.
 e|Forty per cents of the energy comes from the sun.|cents|Forty per cent of the energy comes from the sun.|Il quaranta per cento dell’energia viene dal sole.|«Per cent» non ha la «s».
 v|The «majority» means more than half of a group.|La «majority» è più della metà di un gruppo.|V|The «majority» means more than half of a group.
 d|Nine out of ten people in our street say that they would like more trees.|Nove persone su dieci nella nostra via dicono che vorrebbero più alberi.
 t|Meno di un quinto ha risposto no.|Fewer than a fifth answered no.|at do is|«Fewer than».|answered=risposto
 p|The results are shown in percentages so that they are easier to compare.|I risultati sono in percentuale così è più facile confrontarli.
 ##LEZ xb|Grafici
-s|«La linea sale fino a giugno»:|The line goes up until June.|The line go up until June.|The line goes up until to June.|La linea sale fino a giugno.|«Go up until».
+s|«La linea sale fino a giugno»:|The line goes up until June.|The line go up until June.|The line goes up until to June.|La linea sale fino a giugno.|«The line» è singolare: goes; «until» = fino a.
 c|graph=grafico;chart=diagramma;increase=aumento;decrease=calo;peak=picco
 a|The chart compares the amount of rain that fell in four different cities.|at do am we|Il diagramma confronta la quantità di pioggia caduta in quattro città diverse.|«Amount of».|amount=quantità
 w|The number of tourists became lower last year.|WENT|The number of tourists went down last year|Il numero di turisti è sceso l’anno scorso.|«Go down».
@@ -437,7 +437,7 @@ d|The answers were collected by telephone over a period of three weeks in Octobe
 t|Non dobbiamo credere a ogni numero che leggiamo.|We should not believe every number that we read.|at do is|«Should not».|believe=credere
 p|Before you trust a statistic, find out who asked the questions and why.|Prima di fidarti di una statistica, scopri chi ha fatto le domande e perché.
 ##LEZ xd|Commentare i dati
-s|«In media lavoriamo quaranta ore»:|On average we work forty hours a week.|In average we work forty hours a week.|On the average of we work forty hours a week.|In media lavoriamo quaranta ore a settimana.|«On average».
+s|«In media lavoriamo quaranta ore»:|On average we work forty hours a week.|In average we work forty hours a week.|On the average of we work forty hours a week.|In media lavoriamo quaranta ore a settimana.|«On average» = in media.
 c|rise=salire;fall=scendere;remain=rimanere;steady=costante;slight=lieve
 a|There was a slight fall in the spring, but the general trend is still upwards.|at do am we|C’è stato un lieve calo in primavera, ma la tendenza generale resta in salita.|«Slight fall».|upwards=in salita
 t|La cifra è più che raddoppiata.|The figure has more than doubled.|at do is|«More than doubled».|figure=cifra
@@ -448,8 +448,8 @@ d|The population of the town has grown slowly but steadily over the last twenty 
 p|Numbers can tell an interesting story, but only if we know how they were collected.|I numeri possono raccontare una storia interessante, ma solo se sappiamo come sono stati raccolti.
 t|I costi sono rimasti quasi invariati.|Costs have remained almost the same.|at do is|«Remain the same».|almost=quasi
 ##ASC
-k|Quante persone hanno risposto al sondaggio sul lavoro?|Two thousand|Two hundred|Twenty thousand|The people who took part in the study about travel to work were two thousand adults.|Duemila.|«Two thousand».
-k|Cosa fa ora l’autore del blog a casa?|He makes coffee|He cooks dinner|He works|To save money, the writer of the blog now prepares his own coffee in the kitchen.|Si fa il caffè.|«His own coffee».
+k|Quante persone hanno risposto al sondaggio sul lavoro?|Two thousand|Two hundred|Twenty thousand|The people who took part in the study about travel to work were two thousand adults.|Duemila.|«Two thousand adults»: duemila persone.
+k|Cosa fa ora l’autore del blog a casa?|He makes coffee|He cooks dinner|He works|To save money, the writer of the blog now prepares his own coffee in the kitchen.|Si fa il caffè.|«Prepares his own coffee»: si fa il caffè.
 a|Electricity bills have gone up by almost a quarter since last winter.|at do am we|Le bollette della luce sono salite di quasi un quarto dallo scorso inverno.|«Gone up by».|bills=bollette
 v|An «average» is found by adding numbers and dividing by how many there are.|Una «average» si trova sommando i numeri e dividendo per quanti sono.|V|An «average» is found by adding numbers and dividing by how many there are.
 d|The percentage of young people who read a printed newspaper is very low.|La percentuale di giovani che leggono un giornale di carta è molto bassa.

@@ -21,7 +21,7 @@ r|@t103a|Quando è vietato usare il telefono?|During the whole school day|Only d
 r|@t103a|Dove devono lasciare il telefono gli studenti?|In a small cupboard with a key|At home|On the teacher’s desk|In un armadietto.|Nel testo c’è «In a locker».
 r|@t103a|Cosa dice il preside dopo due mesi?|Students concentrate better|Students are still unhappy|Marks are worse|Gli studenti si concentrano meglio.|«Talk to each other more and concentrate better».
 c|locker=armadietto;headteacher=preside;pupil=alunno;parent=genitore;lunchtime=ora di pranzo
-s|«Non ci è permesso tenere il cappello in classe»:|We are not allowed to wear caps in class.|We are not allowed wear caps in class.|We do not allowed to wear caps in class.|Non ci è permesso tenere il cappello in classe.|«Be not allowed to».
+s|«Non ci è permesso tenere il cappello in classe»:|We are not allowed to wear caps in class.|We are not allowed wear caps in class.|We do not allowed to wear caps in class.|Non ci è permesso tenere il cappello in classe.|«Be allowed to» = avere il permesso di.
 a|Teachers are expected to switch off their own phones before they enter the classroom.|at on is do|Ci si aspetta che gli insegnanti spengano il telefono prima di entrare in classe.|«Be expected to».|enter=entrare
 t|Dovresti lasciare il telefono nell’armadietto.|You are supposed to leave your phone in the locker.|at do is|«Be supposed to».|locker=armadietto
 e|The pupils is not allowed to leave the building during the break.|is|The pupils are not allowed to leave the building during the break.|Gli alunni non possono uscire dall’edificio durante l’intervallo.|«Pupils» è plurale: «are».
@@ -32,7 +32,7 @@ s|«Dovremmo consegnare il compito venerdì»:|We are supposed to hand in the ho
 z|Students [are not allowed/do not allowed/are not allow] to smoke anywhere in the school.|Agli studenti non è permesso fumare in nessuna parte della scuola.|«Be not allowed to».
 w|The rule says that visitors must not park here.|ALLOWED|Visitors are not allowed to park here|Ai visitatori non è permesso parcheggiare qui.|«Not allowed to».
 t|Ci si aspetta che tu arrivi in orario.|You are expected to arrive on time.|at do is|«Be expected to».|on time=in orario
-s|«La lezione doveva iniziare alle nove»:|The lesson was supposed to start at nine.|The lesson was supposed to started at nine.|The lesson supposed to start at nine.|La lezione doveva iniziare alle nove.|«Was supposed to».
+s|«La lezione doveva iniziare alle nove»:|The lesson was supposed to start at nine.|The lesson was supposed to started at nine.|The lesson supposed to start at nine.|La lezione doveva iniziare alle nove.|«Be supposed to» + verbo base.
 e|Am I allow to open the window, please?|allow|Am I allowed to open the window, please?|Posso aprire la finestra, per favore?|Si dice «allowed».
 a|We were supposed to have a maths test today, but the teacher changed the date.|at on is do|Oggi dovevamo avere un compito di matematica, ma l’insegnante ha cambiato data.|«Were supposed to».|date=data
 v|«Hand in» means to give your work to the teacher.|«Hand in» significa consegnare il lavoro all’insegnante.|V|«Hand in» means to give your work to the teacher.
@@ -41,7 +41,7 @@ p|You are not supposed to copy your friend’s answers during an exam.|Non dovre
 ##LEZ lez3|Il corso serale
 r|@t103b|Quando ci sono le lezioni?|Twice a week, two days apart|On Mondays and Fridays|Every evening|Il martedì e il giovedì.|Nel testo c’è «On Tuesdays and Thursdays».
 r|@t103b|Entro quando si consegnano i compiti?|Before the next week starts|By Friday|At the end of the course|Entro lunedì.|Nel testo c’è «By Monday».
-s|«Bisogna frequentare almeno otto lezioni»:|You are expected to attend at least eight lessons.|You are expected attend at least eight lessons.|You expect to attend at least eight lessons.|Ci si aspetta che frequenti almeno otto lezioni.|«Be expected to».
+s|«Bisogna frequentare almeno otto lezioni»:|You are expected to attend at least eight lessons.|You are expected attend at least eight lessons.|You expect to attend at least eight lessons.|Ci si aspetta che frequenti almeno otto lezioni.|«Be expected to» = ci si aspetta che tu.
 z|Food is not [allowed/allow/allowing] in the computer room, but you [may/must to/can to] bring water.|Il cibo non è permesso nell’aula computer, ma puoi portare dell’acqua.|«Allowed»; «may» + verbo base.
 w|It is your duty to do some homework every week.|SUPPOSED|You are supposed to do some homework every week|Dovresti fare dei compiti ogni settimana.|«Supposed to».
 a|At the end of the course there will be a written test and a short interview.|at on is do|Alla fine del corso ci saranno un test scritto e un breve colloquio.|«There will be».|interview=colloquio
@@ -54,14 +54,14 @@ s|«La mia materia preferita era storia»:|My favourite subject was history.|My 
 c|subject=materia;mark=voto;pass=superare;fail=bocciare;term=quadrimestre
 a|I passed all my exams last term, although my maths mark was not very high.|at on is do|Lo scorso quadrimestre ho superato tutti gli esami, anche se il voto di matematica non era molto alto.|«Although».|passed=superato
 t|Se non studi, potresti non superare l’esame.|If you do not study, you might fail the exam.|at are is|«Might» + verbo base.|fail=non superare
-s|«Ha preso un bel voto in inglese»:|She got a good mark in English.|She took a good vote in English.|She got a good mark on the English.|Ha preso un bel voto in inglese.|«Get a mark».
+s|«Ha preso un bel voto in inglese»:|She got a good mark in English.|She took a good vote in English.|She got a good mark on the English.|Ha preso un bel voto in inglese.|Il voto a scuola è «mark»; «vote» è il voto elettorale.
 e|I am very good in science but not so good at art.|in|I am very good at science but not so good at art.|Sono molto bravo in scienze ma non tanto in arte.|Si dice «good at».
 v|To «fail» an exam means that you do not pass it.|«Fail» un esame significa non superarlo.|V|To «fail» an exam means that you do not pass it.
 d|The history teacher gave us some interesting projects instead of traditional tests.|La professoressa di storia ci ha dato dei progetti interessanti invece dei soliti compiti in classe.
 t|Devo ripassare tutto prima della fine del quadrimestre.|I have to revise everything before the end of term.|at do is|«Revise» = ripassare.|revise=ripassare
 p|Some students get nervous before an exam, even when they have studied a lot.|Alcuni studenti si agitano prima di un esame, anche quando hanno studiato molto.
 ##LEZ xb|Studiare bene
-s|«Sto studiando per l’esame»:|I am studying for the exam.|I am studying at the exam.|I studying for the exam.|Sto studiando per l’esame.|«Study for an exam».
+s|«Sto studiando per l’esame»:|I am studying for the exam.|I am studying at the exam.|I studying for the exam.|Sto studiando per l’esame.|«Study for an exam»; il continuous vuole «am».
 c|revise=ripassare;notes=appunti;memorise=imparare a memoria;concentrate=concentrarsi;deadline=scadenza
 a|Taking notes by hand can help you to remember what the teacher has explained.|at on is do|Prendere appunti a mano può aiutare a ricordare ciò che l’insegnante ha spiegato.|«Take notes».|by hand=a mano
 w|You have to hand in the project before Monday.|DEADLINE|The deadline for the project is Monday|La scadenza per il progetto è lunedì.|«Deadline for».
@@ -72,7 +72,7 @@ v|A «deadline» is the last day to finish a piece of work.|Una «deadline» è 
 d|My sister records the lessons and listens to them again while she is on the bus.|Mia sorella registra le lezioni e le riascolta mentre è sull’autobus.
 p|Short breaks help the brain to keep the information for a longer time.|Le pause brevi aiutano il cervello a conservare le informazioni più a lungo.
 ##LEZ xc|Scuola e università
-s|«Vorrebbe andare all’università»:|She would like to go to university.|She would like to go to the university study.|She would like going at university.|Vorrebbe andare all’università.|«Go to university».
+s|«Vorrebbe andare all’università»:|She would like to go to university.|She would like to go to the university study.|She would like going at university.|Vorrebbe andare all’università.|«Go to university», senza articolo.
 c|degree=laurea;lecture=lezione universitaria;campus=campus;fee=tassa;graduate=laurearsi
 a|University fees are so high in some countries that many students have to work at night.|at on is do|In alcuni paesi le tasse universitarie sono così alte che molti studenti devono lavorare di notte.|«So … that».|fees=tasse
 t|Si è laureato in medicina tre anni fa.|He graduated in medicine three years ago.|at do is|«Graduate in».|graduated=laureato
@@ -94,8 +94,8 @@ d|Good attendance is important, but it does not show how much a person has reall
 p|A good teacher makes difficult subjects clear and makes students feel curious.|Un buon insegnante rende chiare le materie difficili e rende curiosi gli studenti.
 t|Imparare una lingua richiede tempo e pazienza.|Learning a language takes time and patience.|are do is|Gerundio soggetto.|patience=pazienza
 ##ASC
-k|Cosa devono fare gli studenti con il telefono?|Leave it in a locker|Give it to their parents|Use it at lunch|When they get to school, pupils have to put their phones away in a locker.|Lasciarlo in un armadietto.|«In a locker».
-k|Quante lezioni su dieci bisogna frequentare?|At least eight|Only five|All ten|Everybody on the course has to come to eight lessons out of ten or more.|Almeno otto.|«Eight out of ten».
+k|Cosa devono fare gli studenti con il telefono?|Leave it in a locker|Give it to their parents|Use it at lunch|When they get to school, pupils have to put their phones away in a locker.|Lasciarlo in un armadietto.|«Put their phones away in a locker»: nell’armadietto.
+k|Quante lezioni su dieci bisogna frequentare?|At least eight|Only five|All ten|Everybody on the course has to come to eight lessons out of ten or more.|Almeno otto.|«Eight lessons out of ten or more»: almeno otto.
 a|Students who are late more than three times are supposed to talk to the headteacher.|at on is do|Gli studenti che arrivano in ritardo più di tre volte dovrebbero parlare con il preside.|«Be supposed to».|late=in ritardo
 v|A «term» is one of the parts of the school year.|Un «term» è una delle parti dell’anno scolastico.|V|A «term» is one of the parts of the school year.
 d|In some countries children are not expected to start school before the age of seven.|In alcuni paesi non ci si aspetta che i bambini inizino la scuola prima dei sette anni.
@@ -146,7 +146,7 @@ e|You should think twice before you will click on a strange link.|will|You shoul
 d|The website will send a code to your phone to check that it is really you.|Il sito invierà un codice al tuo telefono per controllare che sia davvero tu.
 p|A long password with numbers and letters is much harder to guess than a short one.|Una password lunga con numeri e lettere è molto più difficile da indovinare di una corta.
 ##LEZ lez1|To, in order to, so that
-s|«Ho scritto il codice per non dimenticarlo»:|I wrote the code down so as not to forget it.|I wrote the code down so that not to forget it.|I wrote the code down for not forget it.|Ho scritto il codice per non dimenticarlo.|«So as not to».
+s|«Ho scritto il codice per non dimenticarlo»:|I wrote the code down so as not to forget it.|I wrote the code down so that not to forget it.|I wrote the code down for not forget it.|Ho scritto il codice per non dimenticarlo.|«So as not to» = per non.
 z|She turned off her phone [so that/in order/for] nobody [could/can to/will to] disturb her.|Ha spento il telefono perché nessuno potesse disturbarla.|«So that» + soggetto + «could».
 w|I use headphones because I do not want to disturb other people.|SO AS|I use headphones so as not to disturb other people|Uso le cuffie per non disturbare gli altri.|«So as not to».
 t|Ci mandano un avviso per proteggere il conto.|They send us an alert to protect the account.|at do is|Scopo: «to».|alert=avviso
@@ -168,11 +168,11 @@ e|It was difficult at the first, but now everybody sleeps better.|the|It was dif
 d|I would like to know what other families do in order to limit the time on screens.|Vorrei sapere cosa fanno le altre famiglie per limitare il tempo davanti agli schermi.
 p|Teenagers should understand that a photo on the internet can stay there for years.|Gli adolescenti dovrebbero capire che una foto in rete può restarci per anni.
 ##LEZ xa|Dispositivi
-s|«La batteria è scarica»:|The battery is flat.|The battery is empty of charge.|The battery is down of power.|La batteria è scarica.|«Flat battery».
+s|«La batteria è scarica»:|The battery is flat.|The battery is empty of charge.|The battery is down of power.|La batteria è scarica.|Una batteria scarica è «flat».
 c|battery=batteria;charger=caricabatterie;screen=schermo;keyboard=tastiera;headphones=cuffie
 a|I always carry a charger with me in case my battery runs out during the day.|at on is do|Porto sempre con me un caricabatterie nel caso la batteria si scarichi durante il giorno.|«Run out».|runs out=si esaurisce
 t|Lo schermo si è rotto quando mi è caduto il telefono.|The screen broke when I dropped my phone.|at do is|Past simple.|dropped=fatto cadere
-s|«Devi collegare la stampante»:|You have to plug in the printer.|You have to plug on the printer.|You have to plug up to the printer.|Devi collegare la stampante.|«Plug in».
+s|«Devi collegare la stampante»:|You have to plug in the printer.|You have to plug on the printer.|You have to plug up to the printer.|Devi collegare la stampante.|«Plug in» = collegare alla presa.
 e|My computer is very slowly since the last update.|slowly|My computer has been very slow since the last update.|Il mio computer è molto lento dall’ultimo aggiornamento.|Aggettivo «slow» e present perfect con «since».
 v|You use a «charger» to give power to your phone.|Si usa un «charger» per dare energia al telefono.|V|You use a «charger» to give power to your phone.
 d|Could you turn the volume down, so that I can hear what the man is saying?|Potresti abbassare il volume, così sento cosa dice quel signore?
@@ -194,14 +194,14 @@ s|«Ho ricevuto un messaggio sospetto»:|I received a suspicious message.|I rece
 c|scam=truffa;fake=falso;suspicious=sospetto;steal=rubare;warn=avvertire
 a|Thieves send fake messages that look real in order to steal money from people.|at on is do|I ladri mandano messaggi falsi che sembrano veri per rubare soldi alle persone.|«In order to».|thieves=ladri
 t|La banca mi ha avvertito di una truffa.|The bank warned me about a scam.|at do is|«Warn about».|scam=truffa
-s|«Qualcuno ha rubato la mia password»:|Somebody has stolen my password.|Somebody has robbed my password.|Somebody has stole my password.|Qualcuno ha rubato la mia password.|«Steal, stole, stolen».
+s|«Qualcuno ha rubato la mia password»:|Somebody has stolen my password.|Somebody has robbed my password.|Somebody has stole my password.|Qualcuno ha rubato la mia password.|«Steal» le cose, «rob» persone o luoghi; participio «stolen».
 e|If a price seems too good to be truth it is probably a scam.|truth|If a price seems too good to be true it is probably a scam.|Se un prezzo sembra troppo bello per essere vero, probabilmente è una truffa.|Aggettivo: «true».
 v|A «scam» is a dishonest way to get money from people.|Uno «scam» è un modo disonesto di prendere soldi alle persone.|V|A «scam» is a dishonest way to get money from people.
 d|My grandfather nearly paid a fake bill that had arrived by email last week.|Mio nonno stava per pagare una bolletta falsa arrivata per e-mail la settimana scorsa.
 t|Non rispondere mai a un messaggio che ti mette fretta.|Never answer a message that puts pressure on you.|do at is|Imperativo con «never».|pressure=pressione
 p|Call the company with the number on its official website, not the one in the message.|Chiama l’azienda al numero del sito ufficiale, non a quello nel messaggio.
 ##LEZ xd|Parlare di tecnologia
-s|«La tecnologia ha cambiato il nostro modo di lavorare»:|Technology has changed the way we work.|The technology has changed the way of we work.|Technology has change the way we work.|La tecnologia ha cambiato il nostro modo di lavorare.|«The way we work».
+s|«La tecnologia ha cambiato il nostro modo di lavorare»:|Technology has changed the way we work.|The technology has changed the way of we work.|Technology has change the way we work.|La tecnologia ha cambiato il nostro modo di lavorare.|«The way we work»; participio «changed»; «technology» senza articolo.
 c|device=dispositivo;network=rete;invention=invenzione;progress=progresso;addicted=dipendente
 a|Some people are so addicted to their phones that they check them every five minutes.|at on is do|Alcuni sono così dipendenti dal telefono che lo controllano ogni cinque minuti.|«Addicted to».|check=controllare
 t|Uso la rete per parlare con i parenti lontani.|I use the network to talk to relatives who live far away.|at do is|Scopo: «to».|relatives=parenti
@@ -212,8 +212,8 @@ d|New inventions can make our lives easier, but they can also create new problem
 p|The question is not whether technology is good or bad, but how we decide to use it.|La questione non è se la tecnologia sia buona o cattiva, ma come decidiamo di usarla.
 t|Nessuna password è sicura al cento per cento.|No password is completely safe.|at do is|«No» + nome.|completely=completamente
 ##ASC
-k|Cosa manda il sito al telefono?|A code|A photo|A bill|To make sure that it is really you, the site sends a short code to your mobile.|Un codice.|«A short code».
-k|Che cosa fa la famiglia dopo le dieci?|They leave the phones in the kitchen|They play online games|They share photos|After ten o’clock nobody keeps a phone, because they all stay in the kitchen.|Lasciano i telefoni in cucina.|«In the kitchen».
+k|Cosa manda il sito al telefono?|A code|A photo|A bill|To make sure that it is really you, the site sends a short code to your mobile.|Un codice.|«The site sends a short code»: un codice.
+k|Che cosa fa la famiglia dopo le dieci?|They leave the phones in the kitchen|They play online games|They share photos|After ten o’clock nobody keeps a phone, because they all stay in the kitchen.|Lasciano i telefoni in cucina.|«They all stay in the kitchen»: i telefoni restano in cucina.
 a|I never save my card details on a website, so that nobody can use them.|at on is do|Non salvo mai i dati della carta su un sito, così nessuno può usarli.|«So that … can».|details=dati
 v|A «password manager» is a program that remembers your passwords.|Un «password manager» è un programma che ricorda le tue password.|V|A «password manager» is a program that remembers your passwords.
 d|She covered the keyboard with her hand so that the people behind her could not see.|Ha coperto la tastiera con la mano perché le persone dietro di lei non vedessero.
@@ -277,7 +277,7 @@ p|If you had set an alarm, you would not have arrived so late for work.|Se avess
 ##LEZ lez3|Un reclamo per e-mail
 r|@t105b|Che cosa è successo al volo?|It was cancelled|It was late|It was full|È stato cancellato.|«Our flight was cancelled».
 r|@t105b|Cosa avrebbero potuto fare se l’avessero saputo?|Travelled by rail|Stayed at home|Bought a car|Prendere il treno.|Nel testo c’è «Taken the train».
-s|«Se ci aveste avvisati, avremmo cambiato i piani»:|If you had warned us, we would have changed our plans.|If you warned us, we would have changed our plans.|If you had warned us, we would have change our plans.|Se ci aveste avvisati, avremmo cambiato i piani.|«Had warned … would have changed».
+s|«Se ci aveste avvisati, avremmo cambiato i piani»:|If you had warned us, we would have changed our plans.|If you warned us, we would have changed our plans.|If you had warned us, we would have change our plans.|Se ci aveste avvisati, avremmo cambiato i piani.|Terzo condizionale: if + had + participio, would have + participio.
 z|We [would not have paid/had not paid/would not pay] for a taxi if the message [had arrived/would arrive/has arrived] in time.|Non avremmo pagato un taxi se il messaggio fosse arrivato in tempo.|«Would not have» nella principale; «had» dopo «if».
 w|We lost a night at the hotel because the flight was cancelled.|NOT|If the flight had not been cancelled we would not have lost a night at the hotel|Se il volo non fosse stato cancellato, non avremmo perso una notte in albergo.|Terzo condizionale negativo.
 a|I therefore ask you to return all the money that we spent because of this problem.|at on is do|Vi chiedo quindi di restituire tutto il denaro che abbiamo speso per questo problema.|«Because of».|therefore=quindi
@@ -286,7 +286,7 @@ e|I am writing about my holiday at last month.|at|I am writing about my holiday 
 d|If the staff had been more helpful, I would not have written this complaint.|Se il personale fosse stato più disponibile, non avrei scritto questo reclamo.
 p|I look forward to receiving your answer and a full refund as soon as possible.|Attendo la vostra risposta e il rimborso completo al più presto.
 ##LEZ xa|Occasioni perse
-s|«Ho perso il treno»:|I have missed the train.|I have lost the train.|I have miss the train.|Ho perso il treno.|«Miss a train».
+s|«Ho perso il treno»:|I have missed the train.|I have lost the train.|I have miss the train.|Ho perso il treno.|Il treno si «perde» con «miss», participio «missed».
 c|miss=perdere;chance=occasione;regret=rimpiangere;mistake=errore;luckily=per fortuna
 a|He regrets not learning to play an instrument when he was a child.|at on is do|Rimpiange di non aver imparato a suonare uno strumento da bambino.|«Regret» + gerundio.|instrument=strumento
 t|Se non avessi perso quella occasione, ora vivrei altrove.|If I had not missed that chance, I would live somewhere else now.|at do is|«Had not» + participio; effetto nel presente.|somewhere else=altrove
@@ -297,7 +297,7 @@ d|My uncle could have been a professional footballer if he had not broken his le
 t|Tutti facciamo errori da cui possiamo imparare.|We all make mistakes that we can learn from.|do at is|«Make a mistake».|mistakes=errori
 p|If I had listened to my parents, I would have saved myself a lot of trouble.|Se avessi ascoltato i miei genitori, mi sarei risparmiato molti guai.
 ##LEZ xb|Per un pelo
-s|«Per poco non sono caduto»:|I almost fell down.|I almost felt down.|I fell almost to down.|Per poco non sono caduto.|«Fall, fell, fallen».
+s|«Per poco non sono caduto»:|I almost fell down.|I almost felt down.|I fell almost to down.|Per poco non sono caduto.|«Almost» + verbo al passato; il passato di «fall» è «fell».
 c|accident=incidente;damage=danno;insurance=assicurazione;escape=scampare;seat belt=cintura di sicurezza
 a|If the driver had not stopped in time, there would have been a serious accident.|at on is do|Se l’autista non si fosse fermato in tempo, ci sarebbe stato un grave incidente.|«There would have been».|in time=in tempo
 w|He was not wearing a seat belt, so he was badly hurt.|WOULD|If he had been wearing a seat belt he would not have been badly hurt|Se avesse avuto la cintura, non si sarebbe fatto molto male.|«Would not have been».
@@ -312,14 +312,14 @@ s|«Mi dispiace di essere arrivato tardi»:|I am sorry I arrived late.|I am sorr
 c|apologise=scusarsi;excuse=scusa;blame=dare la colpa;fault=colpa;forget=dimenticare
 a|I would have phoned you earlier, but I had left my mobile at the office.|at on is do|Ti avrei chiamato prima, ma avevo lasciato il cellulare in ufficio.|«Had left».|earlier=prima
 t|Non è stata colpa tua.|It was not your fault.|at do is|«Fault» = colpa.|fault=colpa
-s|«Scusa, me ne sono dimenticato»:|Sorry, I completely forgot about it.|Sorry, I completely forgot of it.|Sorry, I am completely forgot about it.|Scusa, me ne sono completamente dimenticato.|«Forget about».
+s|«Scusa, me ne sono dimenticato»:|Sorry, I completely forgot about it.|Sorry, I completely forgot of it.|Sorry, I am completely forgot about it.|Scusa, me ne sono completamente dimenticato.|«Forget about something»; past simple di «forget»: forgot.
 e|She blamed me of the delay, although it was not my fault.|of|She blamed me for the delay, although it was not my fault.|Mi ha dato la colpa del ritardo, anche se non era colpa mia.|Si dice «blame somebody for».
 v|To «apologise» means to say that you are sorry.|«Apologise» significa chiedere scusa.|V|To «apologise» means to say that you are sorry.
 d|If you had reminded me about the meeting, I would certainly have been there.|Se mi avessi ricordato la riunione, ci sarei stato di sicuro.
 t|Volevo scusarmi per quello che ho detto ieri.|I wanted to apologise for what I said yesterday.|at do is|«Apologise for».|yesterday=ieri
 p|I am really sorry, and I promise that it will not happen again.|Mi dispiace davvero e prometto che non succederà più.
 ##LEZ xd|E se fosse andata diversamente
-s|«La storia avrebbe potuto essere diversa»:|History could have been very different.|History could be have very different.|The history could had been very different.|La storia avrebbe potuto essere molto diversa.|«Could have been».
+s|«La storia avrebbe potuto essere diversa»:|History could have been very different.|History could be have very different.|The history could had been very different.|La storia avrebbe potuto essere molto diversa.|«Could have» + participio: avrebbe potuto essere (been).
 c|discover=scoprire;invent=inventare;event=avvenimento;result=risultato;century=secolo
 a|If nobody had invented the internet, we would have grown up in a very different way.|at on is do|Se nessuno avesse inventato internet, saremmo cresciuti in modo molto diverso.|«Grow up».|grown up=cresciuti
 t|Se non fosse stato per lei, non avrei mai finito.|If it had not been for her, I would never have finished.|at do is|«If it had not been for».|never=mai
@@ -330,8 +330,8 @@ d|Some important discoveries would never have happened if scientists had not mad
 p|Thinking about the past is useful only if it helps us to decide better in the future.|Pensare al passato è utile solo se ci aiuta a decidere meglio in futuro.
 t|Che cosa sarebbe cambiato nella tua vita?|What would have changed in your life?|at do is|Domanda con «would have».|changed=cambiato
 ##ASC
-k|Dove fu offerto un lavoro a Laura?|In Canada|In England|In her town|A company from Canada wanted Laura to work for them ten years ago.|In Canada.|«Canada».
-k|Perché hanno pagato un taxi?|Because nobody had told them about the flight|Because the train was full|Because they were tired|They took a taxi to the airport, since no one had informed them that the plane would not leave.|Perché nessuno li aveva avvisati del volo.|«No one had informed them».
+k|Dove fu offerto un lavoro a Laura?|In Canada|In England|In her town|A company from Canada wanted Laura to work for them ten years ago.|In Canada.|«A company from Canada wanted Laura»: l’offerta era in Canada.
+k|Perché hanno pagato un taxi?|Because nobody had told them about the flight|Because the train was full|Because they were tired|They took a taxi to the airport, since no one had informed them that the plane would not leave.|Perché nessuno li aveva avvisati del volo.|«No one had informed them»: nessuno li aveva avvisati del volo.
 a|If I had taken an umbrella, I would not have got so wet on the way home.|at on is do|Se avessi preso l’ombrello, non mi sarei bagnato così tornando a casa.|«Got wet».|wet=bagnato
 v|A «refund» is money that a company gives back to you.|Un «refund» è denaro che un’azienda ti restituisce.|V|A «refund» is money that a company gives back to you.
 d|We might have won the prize if we had sent our project a week earlier.|Forse avremmo vinto il premio se avessimo mandato il progetto una settimana prima.
@@ -408,14 +408,14 @@ s|«Vorrei che la smettesse di interrompermi»:|I wish he would stop interruptin
 c|complain=lamentarsi;annoying=fastidioso;rude=maleducato;polite=educato;patient=paziente
 a|It is really annoying when people talk loudly on the phone in a quiet train.|at on is do|È davvero fastidioso quando la gente parla a voce alta al telefono in un treno silenzioso.|«Annoying».|loudly=a voce alta
 t|Vorrei che la gente fosse più educata.|I wish people were more polite.|at do is|«Wish» + «were».|polite=educata
-s|«Si lamenta sempre del tempo»:|He is always complaining about the weather.|He is always complaining of weather it.|He always complaining about the weather.|Si lamenta sempre del tempo.|«Complain about».
+s|«Si lamenta sempre del tempo»:|He is always complaining about the weather.|He is always complaining of weather it.|He always complaining about the weather.|Si lamenta sempre del tempo.|«Always» + present continuous esprime fastidio per un’abitudine.
 e|I wish my brother will not use my things without asking.|will|I wish my brother would not use my things without asking.|Vorrei che mio fratello non usasse le mie cose senza chiedere.|Dopo «wish» si usa «would».
 v|A «rude» person is not polite to other people.|Una persona «rude» non è educata con gli altri.|V|A «rude» person is not polite to other people.
 d|I wish the shop assistants would not follow me while I am looking around.|Vorrei che i commessi non mi seguissero mentre do un’occhiata.
 t|Se solo fossi più paziente con i bambini!|If only I were more patient with the children!|at do is|«If only I were».|patient=paziente
 p|Instead of complaining all the time, we should try to do something about it.|Invece di lamentarci sempre, dovremmo provare a fare qualcosa.
 ##LEZ xb|Migliorarsi
-s|«Vorrei essere più organizzato»:|I wish I were more organised.|I wish I am more organised.|I wish to be I more organised.|Vorrei essere più organizzato.|«Wish I were».
+s|«Vorrei essere più organizzato»:|I wish I were more organised.|I wish I am more organised.|I wish to be I more organised.|Vorrei essere più organizzato.|«I wish» + past (were) per desiderare un presente diverso.
 c|improve=migliorare;goal=obiettivo;confident=sicuro di sé;shy=timido;effort=sforzo
 a|Shy people often wish they could speak in public without feeling nervous.|at on is do|Le persone timide spesso vorrebbero poter parlare in pubblico senza agitarsi.|«Wish they could».|shy=timide
 w|I regret that I did not take up a sport when I was young.|HAD|I wish I had taken up a sport when I was young|Vorrei aver iniziato uno sport da giovane.|«Wish I had».
@@ -437,7 +437,7 @@ d|Our neighbours are so kind that we would not like to move anywhere else.|I nos
 t|Vorrei che la mia camera fosse più luminosa.|I wish my bedroom were brighter.|at do is|«Wish» + «were».|brighter=più luminosa
 p|The ideal home for me would be a small house with a big window and a quiet garden.|La casa ideale per me sarebbe una casetta con una grande finestra e un giardino tranquillo.
 ##LEZ xd|Scrivere di desideri
-s|«Vorrei che le giornate avessero più ore»:|I wish there were more hours in a day.|I wish there was being more hours in a day.|I wish there are more hours in a day.|Vorrei che le giornate avessero più ore.|«Wish there were».
+s|«Vorrei che le giornate avessero più ore»:|I wish there were more hours in a day.|I wish there was being more hours in a day.|I wish there are more hours in a day.|Vorrei che le giornate avessero più ore.|«I wish there were»: passato anche se si parla di adesso.
 c|dream=sogno;hope=sperare;achieve=raggiungere;content=contento;grateful=grato
 a|We should be grateful for what we have instead of always wishing for more.|at on is do|Dovremmo essere grati per ciò che abbiamo invece di desiderare sempre di più.|«Grateful for».|grateful=grati
 t|Spero che tu possa realizzare il tuo sogno.|I hope you can achieve your dream.|at do is|«Hope» + presente, non «wish».|achieve=realizzare
@@ -448,8 +448,8 @@ d|Some dreams come true only after many years of patient work and small steps.|A
 p|I do not wish I were somebody else, but I do wish I worried a little less.|Non vorrei essere qualcun altro, ma vorrei preoccuparmi un po’ meno.
 t|Chi si accontenta vive più sereno.|People who are content live more peacefully.|at do is|Frase relativa con «who».|peacefully=serenamente
 ##ASC
-k|Che lavoro fa Paolo?|He is a nurse|He is a student|He is retired|Paolo works in a hospital as a nurse, and he often does the night shift.|È un infermiere.|«As a nurse».
-k|Da quanto Elena dorme male?|For two weeks|For two days|For a year|Elena from the second floor says that she has been sleeping badly for two weeks.|Da due settimane.|«For two weeks».
+k|Che lavoro fa Paolo?|He is a nurse|He is a student|He is retired|Paolo works in a hospital as a nurse, and he often does the night shift.|È un infermiere.|«Works… as a nurse»: fa l’infermiere.
+k|Da quanto Elena dorme male?|For two weeks|For two days|For a year|Elena from the second floor says that she has been sleeping badly for two weeks.|Da due settimane.|«For two weeks»: da due settimane.
 a|I wish the people upstairs would not move their furniture in the middle of the night.|at on is do|Vorrei che quelli di sopra non spostassero i mobili in piena notte.|«Would not».|furniture=mobili
 v|If you «complain», you say that you are not happy about something.|Se «complain» dici che non sei contento di qualcosa.|V|If you «complain», you say that you are not happy about something.
 d|If only I could remember where I put my keys this morning!|Se solo riuscissi a ricordare dove ho messo le chiavi stamattina!

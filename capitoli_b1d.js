@@ -32,7 +32,7 @@ s|«Questa borsa è troppo cara»:|This bag is too expensive.|This bag is enough
 z|There [are/is/was] too [many/much/more] meetings, and I don’t have [enough/too/many] time to finish my work.|Ci sono troppe riunioni e non ho abbastanza tempo per finire il lavoro.|«Too many» + plurale; «enough time».
 w|The flat is very small, so we cannot live in it.|ENOUGH|The flat is not big enough for us to live in|L’appartamento non è abbastanza grande perché ci viviamo.|«Not big enough».
 t|Ci sono troppe tasse in questo paese.|There are too many taxes in this country.|are at do|«Too many».|taxes=tasse
-s|«Non ho abbastanza soldi per la vacanza»:|I don’t have enough money for the holiday.|I don’t have money enough for the holiday.|I have not enough of money for holiday.|Non ho abbastanza soldi per la vacanza.|«Enough money».
+s|«Non ho abbastanza soldi per la vacanza»:|I don’t have enough money for the holiday.|I don’t have money enough for the holiday.|I have not enough of money for holiday.|Non ho abbastanza soldi per la vacanza.|«Enough» va prima del nome: enough money.
 e|It is enough late to phone the bank now.|enough|It is too late to phone the bank now.|È troppo tardi per telefonare alla banca ora.|«Too late».
 a|He works too much, so he is always tired and has no free time.|are at on is|Lavora troppo, quindi è sempre stanco e non ha tempo libero.|«Works too much».|tired=stanco
 v|«Too» means more than you want or need.|«Too» significa più di quanto vuoi o ti serve.|V|«Too» means more than you want or need.
@@ -41,7 +41,7 @@ p|The rent is too high, so we are looking for a cheaper flat that is closer to t
 ##LEZ lez3|Chiedere un aumento
 r|@t78b|Perché Laura scrive a Mr Hughes?|To ask for a pay rise|To resign|To ask for holidays|Per chiedere un aumento.|«Why I deserve a pay rise».
 r|@t78b|Cosa ha fatto Laura nell’ultimo anno?|Trained colleagues and brought in clients|Changed department|Worked part-time|Ha formato colleghi e portato clienti.|«Trained two new colleagues… brought in three clients».
-s|«Il mio stipendio non basta per l’affitto»:|My salary is not high enough to cover my rent.|My salary is not enough high for covering rent.|My salary is too low enough for the rent.|Il mio stipendio non basta per l’affitto.|«Not high enough to».
+s|«Il mio stipendio non basta per l’affitto»:|My salary is not high enough to cover my rent.|My salary is not enough high for covering rent.|My salary is too low enough for the rent.|Il mio stipendio non basta per l’affitto.|«Enough» va dopo l’aggettivo: high enough.
 z|I would be [grateful/gratefully/gratitude] if we [could/can/will] talk about it again next week.|Le sarei grata se potessimo parlarne di nuovo la settimana prossima.|«Would be grateful if we could».
 w|I have trained two new colleagues and I have never been late.|DESERVE|I think I deserve a pay rise because I have trained two new colleagues and I have never been late|Penso di meritare un aumento perché ho formato due colleghi e non sono mai stata in ritardo.|«Deserve a pay rise».
 a|At the moment the cost of living in the city is too high for my salary.|are at on is|In questo momento il costo della vita in città è troppo alto per il mio stipendio.|«Too high for».|cost=costo
@@ -83,7 +83,7 @@ v|A «wage» is money paid by the hour, and a «salary» is paid every month.|Un
 d|My employer pays my salary into my bank account on the twenty-fifth of every month.|Il mio datore di lavoro versa il mio stipendio sul conto in banca il venticinque di ogni mese.
 p|Some companies give their workers a bonus at Christmas or when the company has a good year.|Alcune aziende danno ai dipendenti un premio a Natale o quando l’azienda ha un buon anno.
 ##LEZ xd|Scrivere sul denaro
-s|«Chiedo un chiarimento sul mio stipendio»:|I am writing to ask about my salary.|I write for asking my salary.|I am writing to know of my salary.|Scrivo per chiedere del mio stipendio.|«Ask about».
+s|«Chiedo un chiarimento sul mio stipendio»:|I am writing to ask about my salary.|I write for asking my salary.|I am writing to know of my salary.|Scrivo per chiedere del mio stipendio.|«Ask about» = chiedere informazioni su.
 c|payslip=busta paga;deduction=trattenuta;insurance=assicurazione;pension=pensione;total=totale
 a|There seems to be a mistake on my payslip: the total is lower than usual.|are at on is|Sembra che ci sia un errore sulla mia busta paga: il totale è più basso del solito.|«Lower than usual».|total=totale
 t|Allego una copia della mia busta paga.|I enclose a copy of my payslip.|are at do|«Payslip».|payslip=busta paga
@@ -94,8 +94,8 @@ s|«Quale frase è adatta a una richiesta di chiarimento?»|Could you please exp
 x|Scrivi un’e-mail a un capo per chiedere un aumento di stipendio: spiega perché lo meriti e di’ che cosa chiedi. Usa «enough» o «too» almeno una volta.|50|Saluto e motivo dell’e-mail;Almeno due ragioni per cui meriti un aumento;Cosa chiedi e quando;Chiusura cortese|Dear Mr Hughes, I am writing to ask…
 p|I would be grateful if you could check the figures and tell me whether there is a mistake.|Le sarei grato se potesse controllare le cifre e dirmi se c’è un errore.
 ##ASC
-k|Quanto costa l’affitto al mese?|Nine hundred pounds|Six hundred pounds|Fifteen hundred pounds|The flat is nice, but the rent is nine hundred pounds a month, and that is too much for us.|Novecento sterline.|«Nine hundred pounds».
-k|Perché non può comprare la macchina?|She doesn’t have enough money|It is too old|She doesn’t like it|I would love to buy this car, but I don’t have enough money at the moment.|Perché non ha abbastanza soldi.|«Don’t have enough money».
+k|Quanto costa l’affitto al mese?|Nine hundred pounds|Six hundred pounds|Fifteen hundred pounds|The flat is nice, but the rent is nine hundred pounds a month, and that is too much for us.|Novecento sterline.|«Nine hundred pounds a month»: 900 sterline al mese.
+k|Perché non può comprare la macchina?|She doesn’t have enough money|It is too old|She doesn’t like it|I would love to buy this car, but I don’t have enough money at the moment.|Perché non ha abbastanza soldi.|«I don’t have enough money»: le mancano i soldi.
 a|I think we spend too much on food and not enough on saving.|are at on is|Penso che spendiamo troppo per il cibo e non abbastanza per risparmiare.|«Too much… not enough».|spend=spendere
 v|The sentence «We have enough time» means that we have all the time we need.|La frase «We have enough time» significa che abbiamo tutto il tempo che ci serve.|V|The sentence «We have enough time» means that we have all the time we need.
 d|If you pay by card, you do not need to carry too much cash with you.|Se paghi con la carta non devi portare troppi contanti con te.
@@ -172,7 +172,7 @@ s|«L’ufficio apre alle nove e chiude alle cinque»:|The office opens at nine 
 c|opening hours=orario di apertura;appointment=appuntamento;schedule=orario programmato;deadline=scadenza;diary=agenda
 a|The shop is open from Monday to Saturday, but it is closed on Sundays.|are at on is|Il negozio è aperto dal lunedì al sabato, ma è chiuso la domenica.|«Closed on Sundays».|closed=chiuso
 t|A che ora è l’appuntamento?|What time is the appointment?|are at do|«What time».|appointment=appuntamento
-s|«Lavoro dal lunedì al sabato»:|I work from Monday to Saturday.|I work since Monday until Saturday.|I work of Monday to Saturday.|Lavoro dal lunedì al sabato.|«From… to».
+s|«Lavoro dal lunedì al sabato»:|I work from Monday to Saturday.|I work since Monday until Saturday.|I work of Monday to Saturday.|Lavoro dal lunedì al sabato.|«From Monday to Saturday» = dal lunedì al sabato.
 e|The meeting is on ten o’clock.|on|The meeting is at ten o’clock.|La riunione è alle dieci.|«At» con le ore.
 v|A «deadline» is the last day or time by which something must be done.|Una «deadline» è l’ultimo giorno o ora entro cui qualcosa deve essere fatto.|V|A «deadline» is the last day or time by which something must be done.
 d|We are open every day, except on public holidays.|Siamo aperti ogni giorno, tranne nei giorni festivi.
@@ -201,7 +201,7 @@ v|«To prioritise» means to decide what is most important and do it first.|«To
 d|If you have too many tasks, make a list and start with the most urgent one.|Se hai troppi compiti, fai una lista e comincia dal più urgente.
 p|I am sorry, but I have to cancel our meeting, because something urgent has come up.|Mi dispiace, ma devo annullare la nostra riunione, perché è sorta una cosa urgente.
 ##LEZ xd|Scrivere un programma
-s|«Ti scrivo per confermare l’orario»:|I am writing to confirm the time.|I write to confirm of the time.|I am writing for confirm the time.|Ti scrivo per confermare l’orario.|«To confirm».
+s|«Ti scrivo per confermare l’orario»:|I am writing to confirm the time.|I write to confirm of the time.|I am writing for confirm the time.|Ti scrivo per confermare l’orario.|«I am writing to» + verbo: lo scopo del messaggio.
 c|agenda=ordine del giorno;attend=partecipare;confirm=confermare;available=disponibile;timetable=orario
 a|Please confirm whether you will be able to attend the meeting on Tuesday at ten.|are at on is|Per favore confermi se potrà partecipare alla riunione di martedì alle dieci.|«Confirm whether».|attend=partecipare
 t|Sarò disponibile dopo le due.|I will be available after two o’clock.|am at do|«Available».|available=disponibile
@@ -212,8 +212,8 @@ s|«Quale frase è adatta a un’e-mail di conferma?»|I am writing to confirm o
 x|Scrivi un’e-mail per fissare una riunione con un collega: proponi un giorno e un’ora, dì quanto durerà e chiedi di confermare. Usa almeno una frase con «by» o «until».|55|Saluto e motivo;Giorno, ora e luogo;Quanto dura la riunione;Chiedi conferma entro un giorno|Hi Tom, I would like to arrange a meeting…
 p|Could you let me know by tomorrow evening if this time is convenient for you?|Potresti farmi sapere entro domani sera se questo orario ti va bene?
 ##ASC
-k|Quando è la riunione?|On Tuesday at ten|On Monday at nine|On Friday at four|The team meeting is on Tuesday at ten o’clock in the large room.|Martedì alle dieci.|«Tuesday at ten».
-k|Fino a quando resta in ufficio?|Until six|Until noon|Until nine|I have a lot to do, so I will stay at the office until six o’clock.|Fino alle sei.|«Until six».
+k|Quando è la riunione?|On Tuesday at ten|On Monday at nine|On Friday at four|The team meeting is on Tuesday at ten o’clock in the large room.|Martedì alle dieci.|«On Tuesday at ten»: «on» per il giorno, «at» per l’ora.
+k|Fino a quando resta in ufficio?|Until six|Until noon|Until nine|I have a lot to do, so I will stay at the office until six o’clock.|Fino alle sei.|«Until six» = fino alle sei.
 a|I am afraid I cannot attend the meeting, because I am travelling on that day.|are at on is|Temo di non poter partecipare alla riunione, perché quel giorno viaggio.|«Cannot attend».|travelling=viaggiando
 v|The sentence «I am meeting him tomorrow» describes an arrangement for the future.|La frase «I am meeting him tomorrow» descrive un appuntamento fissato per il futuro.|V|The sentence «I am meeting him tomorrow» describes an arrangement for the future.
 d|We are going to open a second shop in the centre of the city next spring.|Apriremo un secondo negozio nel centro della città la primavera prossima.
@@ -257,18 +257,18 @@ r|@t80a|Quanti membri ha la squadra?|Half a dozen|Four|Ten|Sei.|Nel testo c’è
 r|@t80a|Chi si prende cura del sito web?|Two colleagues, a man and a woman|Anna and Carlo|Mark|Luca e Sara.|Nel testo c’è «Luca and Sara».
 r|@t80a|Cosa fa Mark da solo?|Much of the form filling|The customer service|The website|Gran parte del lavoro d’ufficio.|Nel testo c’è «A lot of the paperwork».
 c|team=squadra;member=membro;paperwork=lavoro d’ufficio;manager=direttore;website=sito web
-s|«Si aiutano a vicenda»:|They help each other.|They help themselves each.|They help one to another each.|Si aiutano a vicenda.|«Each other».
+s|«Si aiutano a vicenda»:|They help each other.|They help themselves each.|They help one to another each.|Si aiutano a vicenda.|«Each other» = l’un l’altro; «themselves» = da sé.
 a|Both of them have been with the company for ten years.|are at on is|Tutti e due lavorano per l’azienda da dieci anni.|«Both of them».|years=anni
 t|Mi sono presentato alla squadra.|I introduced myself to the team.|are at do|«Myself».|team=squadra
 e|He does a lot of the paperwork by hisself.|hisself|He does a lot of the paperwork by himself.|Fa gran parte del lavoro d’ufficio da solo.|Forma corretta: «himself».
 d|When someone is on holiday, somebody else takes their place.|Quando qualcuno è in ferie, un altro prende il suo posto.
 p|Anna and Carlo help each other when there are too many phone calls.|Anna e Carlo si aiutano a vicenda quando ci sono troppe telefonate.
 ##LEZ lez1|Riflessivi e reciproci
-s|«Mi sono fatto male»:|I hurt myself.|I hurt me.|I hurted me myself.|Mi sono fatto male.|«Myself».
+s|«Mi sono fatto male»:|I hurt myself.|I hurt me.|I hurted me myself.|Mi sono fatto male.|«Hurt myself» = farsi male; il passato di «hurt» è «hurt».
 z|She taught [herself/her/she] English, and now she helps [other/others/each other] learn it.|Ha imparato l’inglese da sola e ora aiuta gli altri a impararlo.|«Herself»; «others».
 w|Paul and Anna talk to Paul and Anna every day.|EACH|Paul and Anna talk to each other every day|Paul e Anna si parlano ogni giorno.|«Each other».
 t|Ci siamo divertiti molto alla festa.|We enjoyed ourselves a lot at the party.|are at do|«Enjoyed ourselves».|party=festa
-s|«Ho fatto tutto da solo»:|I did everything by myself.|I did everything alone myself.|I did everything on myself.|Ho fatto tutto da solo.|«By myself».
+s|«Ho fatto tutto da solo»:|I did everything by myself.|I did everything alone myself.|I did everything on myself.|Ho fatto tutto da solo.|«By myself» = da solo.
 e|The children can dress themself.|themself|The children can dress themselves.|I bambini si sanno vestire da soli.|Plurale: «themselves».
 a|My colleagues and I trust each other completely, and we never argue.|are at on is|I miei colleghi e io ci fidiamo completamente e non litighiamo mai.|«Each other».|argue=litigare
 v|We use «each other» when two or more people do the same thing to one another.|Usiamo «each other» quando due o più persone fanno la stessa cosa l’una all’altra.|V|We use «each other» when two or more people do the same thing to one another.
@@ -290,14 +290,14 @@ s|«Entrambi i miei colleghi parlano inglese»:|Both my colleagues speak English
 c|task=compito;share=dividere;responsible=responsabile;deadline=scadenza;support=aiutare
 a|We share the tasks, so that each of us does what he or she does best.|are at on is|Dividiamo i compiti così che ognuno faccia ciò che sa fare meglio.|«Share the tasks».|share=dividere
 t|Io mi occupo della contabilità e lui delle vendite.|I am in charge of accounting and he is in charge of sales.|am at do|«In charge of».|accounting=contabilità
-s|«Nessuno dei due ha ragione»:|Neither of them is right.|None of both is right.|Neither of them are not right.|Nessuno dei due ha ragione.|«Neither of them is».
+s|«Nessuno dei due ha ragione»:|Neither of them is right.|None of both is right.|Neither of them are not right.|Nessuno dei due ha ragione.|«Neither of them» = nessuno dei due, con verbo affermativo.
 e|We both has finished the report.|has|We have both finished the report.|Abbiamo finito tutti e due il rapporto.|«We have both».
 v|If somebody is «in charge of» a task, they are responsible for it.|Se qualcuno è «in charge of» un compito, ne è responsabile.|V|If somebody is «in charge of» a task, they are responsible for it.
 d|Either you or I must call the client before lunch.|O tu o io dobbiamo chiamare il cliente prima di pranzo.
 t|Posso aiutarti con quel lavoro?|Can I help you with that job?|are at do|«Help you with».|job=lavoro
 p|Each member of the team has a clear task, and everybody knows what the others are doing.|Ogni membro della squadra ha un compito chiaro e tutti sanno cosa fanno gli altri.
 ##LEZ xb|Aiutarsi sul lavoro
-s|«Posso chiederti un favore?»|Can I ask you a favour?|Can I ask to you a favour?|May I ask for you a favour?|Posso chiederti un favore?|«Ask somebody a favour».
+s|«Posso chiederti un favore?»|Can I ask you a favour?|Can I ask to you a favour?|May I ask for you a favour?|Posso chiederti un favore?|«Ask you a favour», senza «to».
 c|favour=favore;support=sostegno;cooperate=collaborare;encourage=incoraggiare;advice=consiglio
 a|My colleagues always give me good advice, and they never make me feel stupid.|are at on is|I miei colleghi mi danno sempre buoni consigli e non mi fanno mai sentire stupido.|«Advice» è non numerabile.|stupid=stupido
 w|I did the work with the help of my colleagues.|HELPED|My colleagues helped me with the work|I miei colleghi mi hanno aiutato con il lavoro.|«Help somebody with».
@@ -308,7 +308,7 @@ v|When we «cooperate», we work together to achieve a common goal.|Quando «coo
 d|Thanks to the support of the whole team, we managed to finish on time.|Grazie al sostegno di tutta la squadra siamo riusciti a finire in tempo.
 p|If you need any help with the new software, don’t hesitate to ask me or one of the others.|Se hai bisogno di aiuto con il nuovo software, non esitare a chiedere a me o a uno degli altri.
 ##LEZ xc|Opinioni diverse
-s|«Non sono d’accordo con te»:|I don’t agree with you.|I am not agree with you.|I don’t agree to you.|Non sono d’accordo con te.|«Agree with».
+s|«Non sono d’accordo con te»:|I don’t agree with you.|I am not agree with you.|I don’t agree to you.|Non sono d’accordo con te.|«Agree» è un verbo: I don’t agree with.
 c|agree=essere d’accordo;disagree=non essere d’accordo;compromise=compromesso;suggest=suggerire;opinion=opinione
 a|We disagree about the date, but I am sure we will find a compromise.|are at on is|Non siamo d’accordo sulla data, ma sono sicuro che troveremo un compromesso.|«Find a compromise».|compromise=compromesso
 w|I think you are right, and so does my colleague.|BOTH|Both my colleague and I think you are right|Sia il mio collega sia io pensiamo che tu abbia ragione.|«Both… and».
@@ -319,7 +319,7 @@ v|A «compromise» is an agreement in which each side gives up something.|Un «c
 d|Neither of us wants to argue, so let’s try to find a compromise.|Nessuno dei due vuole litigare, quindi proviamo a trovare un compromesso.
 p|We have different opinions, but we respect each other, and we always try to find a solution together.|Abbiamo opinioni diverse, ma ci rispettiamo e cerchiamo sempre di trovare una soluzione insieme.
 ##LEZ xd|Scrivere alla squadra
-s|«Vorrei ringraziare tutti»:|I would like to thank everybody.|I would like to thanks everybody.|I would like thank to everybody.|Vorrei ringraziare tutti.|«Would like to thank».
+s|«Vorrei ringraziare tutti»:|I would like to thank everybody.|I would like to thanks everybody.|I would like thank to everybody.|Vorrei ringraziare tutti.|«I would like to thank»: dopo «to» il verbo base.
 c|thank=ringraziare;congratulate=congratularsi;celebrate=festeggiare;achievement=risultato;effort=impegno
 a|Congratulations to everybody on the team for such a good result and for all your effort.|are at on is|Congratulazioni a tutti nella squadra per un risultato così buono e per tutto il vostro impegno.|«Effort».|effort=impegno
 t|Abbiamo festeggiato il risultato tutti insieme.|We celebrated the result all together.|am at do|«All together».|result=risultato
@@ -330,8 +330,8 @@ s|«Quale frase è adatta a un messaggio di ringraziamento?»|Thank you all for 
 x|Scrivi un messaggio di ringraziamento alla tua squadra dopo un progetto riuscito: di’ cosa avete fatto, ringrazia due persone in modo preciso e proponi di festeggiare. Usa «each other» o «yourselves».|55|Saluto e ringraziamento generale;Cosa avete fatto insieme;Ringraziamento preciso a due persone;Proposta di festeggiare|Hi everyone, I would like to thank all of you for…
 p|I think we worked really well together, and I hope that we can celebrate the result next week.|Penso che abbiamo lavorato davvero bene insieme e spero che possiamo festeggiare il risultato la settimana prossima.
 ##ASC
-k|Quanti sono nella squadra?|Five|Three|Eight|Our team is small: only five people, and we all help each other.|Cinque.|«Only five people».
-k|Chi risponde al telefono oggi?|Either Anna or Carlo|Mark|Nobody|Today either Anna or Carlo will answer the phone, because Sara is on holiday.|O Anna o Carlo.|«Either Anna or Carlo».
+k|Quanti sono nella squadra?|Five|Three|Eight|Our team is small: only five people, and we all help each other.|Cinque.|«Only five people»: sono in cinque.
+k|Chi risponde al telefono oggi?|Either Anna or Carlo|Mark|Nobody|Today either Anna or Carlo will answer the phone, because Sara is on holiday.|O Anna o Carlo.|«Either Anna or Carlo» = o Anna o Carlo.
 a|Both of us agree that the new plan is much better than the old one.|are at on is|Tutti e due siamo d’accordo che il nuovo piano è molto meglio del vecchio.|«Both of us».|better=meglio
 v|The word «yourselves» is used when you speak to more than one person.|La parola «yourselves» si usa quando si parla a più di una persona.|V|The word «yourselves» is used when you speak to more than one person.
 d|Neither of the two candidates has much experience in this kind of work.|Nessuno dei due candidati ha molta esperienza in questo tipo di lavoro.
@@ -375,7 +375,7 @@ r|@t81a|Qual è il problema?|The printer keeps stopping|The computer is slow|The
 r|@t81a|Cosa dice il messaggio sullo schermo?|A sheet is stuck inside the machine|No ink|Out of order|Carta inceppata.|Nel testo c’è «Paper jam».
 r|@t81a|Cosa ha già provato Marta?|Switched it off and on and changed the paper|Called the supplier|Bought a new machine|Ha spento e riacceso e cambiato la carta.|«Switched it off and on twice… changed the paper».
 c|printer=stampante;jam=inceppamento;sensor=sensore;technician=tecnico;ticket=segnalazione
-s|«La stampante continua a fermarsi»:|The printer keeps stopping.|The printer continues stop.|The printer is keeping to stop.|La stampante continua a fermarsi.|«Keeps + -ing».
+s|«La stampante continua a fermarsi»:|The printer keeps stopping.|The printer continues stop.|The printer is keeping to stop.|La stampante continua a fermarsi.|«Keep» + -ing = continuare a.
 a|I have already switched it off and on twice, but nothing has worked.|are at on is|L’ho già spenta e riaccesa due volte, ma non è servito a nulla.|«Switched it off and on».|twice=due volte
 t|C’è qualcosa che non va con il computer.|There is something wrong with the computer.|are at do|«Something wrong with».|wrong=sbagliato
 e|The machine doesn’t works properly.|works|The machine doesn’t work properly.|La macchina non funziona bene.|Dopo «doesn’t» il verbo base.
@@ -395,7 +395,7 @@ p|We could ask the technician to come tomorrow, or we could try to repair it our
 ##LEZ lez3|La risposta del tecnico
 r|@t81b|Che cosa pensa Dan del problema?|It is probably the small sensor|The paper is too old|The machine is too big|Probabilmente è il piccolo sensore.|«Probably the small sensor».
 r|@t81b|Cosa consiglia di fare per prima cosa?|Clean the sensor with a dry cloth|Replace the machine|Call the police|Pulire il sensore con un panno asciutto.|«I suggest cleaning it gently with a dry cloth».
-s|«Faresti meglio a non usarla»:|You had better not use it.|You had not better to use it.|You better not to use it.|Faresti meglio a non usarla.|«Had better not + base».
+s|«Faresti meglio a non usarla»:|You had better not use it.|You had not better to use it.|You better not to use it.|Faresti meglio a non usarla.|«Had better not» + verbo base, senza «to».
 z|In the meantime, you [could/can/would] use the machine on the first floor, [because/so/but] it works well.|Nel frattempo potresti usare la macchina del primo piano, perché funziona bene.|«Could» per suggerire.
 w|I will arrive tomorrow at nine to look at the machine.|COME|I will come to look at it tomorrow morning at nine|Verrò a guardarla domani mattina alle nove.|«Come to look at».
 a|It might damage the paper, so please do not use the printer until I come.|are at on is|Potrebbe rovinare la carta, quindi per favore non usi la stampante finché non arrivo.|«Might damage».|damage=rovinare
@@ -415,7 +415,7 @@ d|It was working well this morning, but then it suddenly stopped.|Funzionava ben
 t|Hai provato a spegnerlo e riaccenderlo?|Have you tried turning it off and on again?|are at do|«Have you tried».|tried=provato
 p|The machine makes a strange noise and then it stops, so I am afraid that something is broken inside.|La macchina fa uno strano rumore e poi si ferma, quindi temo che si sia rotto qualcosa dentro.
 ##LEZ xb|Chiedere e dare aiuto
-s|«Può venire a dare un’occhiata?»|Could you come and have a look?|Could you come to have a look it?|Can you come for looking?|Può venire a dare un’occhiata?|«Have a look».
+s|«Può venire a dare un’occhiata?»|Could you come and have a look?|Could you come to have a look it?|Can you come for looking?|Può venire a dare un’occhiata?|«Come and have a look» = venire a dare un’occhiata; «could you» + verbo base.
 c|help desk=assistenza;repair=riparare;replace=sostituire;fix=sistemare;check=controllare
 a|The technician told me to switch off the machine and wait for him.|are at on is|Il tecnico mi ha detto di spegnere la macchina e di aspettarlo.|«Told me to».|wait=aspettare
 w|I will repair it by myself if you give me an hour.|FIX|I can fix it by myself if you give me an hour|Posso sistemarla da solo se mi dai un’ora.|«Fix it by myself».
@@ -426,7 +426,7 @@ v|When a technician «fixes» a machine, he makes it work again.|Quando un tecni
 d|The help desk is open from eight until six, and you can phone them if you have a problem.|L’assistenza è aperta dalle otto alle sei e potete telefonare loro se avete un problema.
 p|We have replaced the old part with a new one, and now the machine works perfectly.|Abbiamo sostituito il vecchio pezzo con uno nuovo e ora la macchina funziona perfettamente.
 ##LEZ xc|Soluzioni a problemi di lavoro
-s|«Che cosa dovremmo fare?»|What should we do?|What we should do?|What do we should?|Che cosa dovremmo fare?|«Should we».
+s|«Che cosa dovremmo fare?»|What should we do?|What we should do?|What do we should?|Che cosa dovremmo fare?|Domanda: What should + soggetto + verbo?
 c|solution=soluzione;option=possibilità;risk=rischio;choose=scegliere;decide=decidere
 a|There are two options: we can wait for the supplier, or we can find another one.|are at on is|Ci sono due possibilità: aspettare il fornitore o trovarne un altro.|«Two options».|supplier=fornitore
 w|We have two ways to solve the problem, and I prefer the first one.|OPTION|I prefer the first option|Preferisco la prima possibilità.|«Option».
@@ -437,7 +437,7 @@ v|If you «weigh up» the options, you think carefully about the good and bad po
 d|The cheapest solution is not always the best, so let’s look at all the options.|La soluzione più economica non è sempre la migliore, quindi guardiamo tutte le possibilità.
 p|I think the best way is to ask the supplier for a faster delivery, because we cannot lose the client.|Penso che la strada migliore sia chiedere al fornitore una consegna più rapida, perché non possiamo perdere il cliente.
 ##LEZ xd|Scrivere una segnalazione
-s|«Scrivo per segnalare un problema»:|I am writing to report a problem.|I write to signal a problem.|I am writing for reporting a problem.|Scrivo per segnalare un problema.|«Report a problem».
+s|«Scrivo per segnalare un problema»:|I am writing to report a problem.|I write to signal a problem.|I am writing for reporting a problem.|Scrivo per segnalare un problema.|«Report a problem» = segnalare un problema.
 c|report=segnalare;fault=guasto;urgent=urgente;attach=allegare;reply=rispondere
 a|I would be grateful if somebody could look at the problem as soon as possible.|are at on is|Le sarei grato se qualcuno potesse esaminare il problema il prima possibile.|«Look at the problem».|possible=possibile
 t|Allego una foto del guasto.|I am attaching a photo of the fault.|am at do|«Attach».|photo=foto
@@ -448,8 +448,8 @@ s|«Quale frase è adatta a una segnalazione?»|The printer on the second floor 
 x|Scrivi una segnalazione all’assistenza tecnica: spiega il problema, cosa hai già provato e cosa chiedi. Usa almeno un suggerimento con «suggest», «should» o «could».|55|Saluto e problema;Cosa hai già provato;Cosa chiedi e quanto è urgente;Almeno un suggerimento|Dear Help Desk, I am writing to report a problem with…
 p|Thank you for your help, and please let me know if you need any more information.|Grazie per il suo aiuto e mi faccia sapere se servono altre informazioni.
 ##ASC
-k|Cosa propone Anna?|To call the supplier|To wait until Monday|To cancel the order|I suggest calling the supplier right now, and asking them to send the goods tomorrow.|Di chiamare il fornitore.|«Calling the supplier».
-k|Che consiglio dà il tecnico?|Not to use the printer|To buy a new one|To clean the room|You had better not use the printer, because it could damage the paper.|Di non usare la stampante.|«You had better not use the printer».
+k|Cosa propone Anna?|To call the supplier|To wait until Monday|To cancel the order|I suggest calling the supplier right now, and asking them to send the goods tomorrow.|Di chiamare il fornitore.|«I suggest calling the supplier»: propone di chiamare il fornitore.
+k|Che consiglio dà il tecnico?|Not to use the printer|To buy a new one|To clean the room|You had better not use the printer, because it could damage the paper.|Di non usare la stampante.|«You had better not use the printer»: meglio non usarla.
 a|Why don’t we try to solve the problem together before we call the manager?|are at on is|Perché non proviamo a risolvere il problema insieme prima di chiamare il direttore?|«Why don’t we».|together=insieme
 v|The sentence «Let’s try again» is a suggestion.|La frase «Let’s try again» è un suggerimento.|V|The sentence «Let’s try again» is a suggestion.
 d|If the problem comes back, call me immediately and I will come and look at it.|Se il problema torna, chiamami subito e verrò a guardarlo.

@@ -61,7 +61,7 @@ d|Farmers are worried because the summers are hotter and the harvest is smaller 
 t|Il livello del mare salirà di alcuni centimetri.|The sea level will rise by a few centimetres.|are at do|«By» indica di quanto.|centimetres=centimetri
 p|Scientists are studying how much the planet will warm up in the next fifty years.|Gli scienziati studiano di quanto il pianeta si scalderà nei prossimi cinquant’anni.
 ##LEZ xb|Energia pulita
-s|«Usiamo l’energia solare»:|We use solar energy.|We use energy of sun.|We use the sun energy.|Usiamo l’energia solare.|«Solar energy».
+s|«Usiamo l’energia solare»:|We use solar energy.|We use energy of sun.|We use the sun energy.|Usiamo l’energia solare.|«Solar energy»: l’aggettivo va prima del nome.
 c|solar=solare;wind=vento;renewable=rinnovabile;fossil fuel=combustibile fossile;bill=bolletta
 a|Wind farms produce clean electricity, but some people do not like how they look.|are at on is|I parchi eolici producono elettricità pulita, ma ad alcuni non piace il loro aspetto.|«Wind farms».|farm=parco, azienda
 w|You can save money on your bills if you do not use the heating too much.|UNLESS|You can save money on your bills unless you use the heating too much|Puoi risparmiare sulle bollette a meno che usi troppo il riscaldamento.|«Unless» = se non.
@@ -94,8 +94,8 @@ d|I think that we all have a responsibility to look after the planet for the peo
 p|Provided that we start today, it is still possible to slow down climate change.|Purché si cominci oggi, è ancora possibile rallentare il cambiamento climatico.
 t|Il clima sta cambiando più in fretta di quanto pensavamo.|The climate is changing faster than we thought.|are at do|«Faster than».|faster=più in fretta
 ##ASC
-k|Cosa installeranno sul tetto della scuola?|Solar panels|A garden|A swimming pool|The village has decided to put solar panels on top of the school building.|Pannelli solari.|«Solar panels».
-k|Quando la città avrà aria più pulita?|If people use public transport more often|If people drive more|Never|The air will be cleaner provided that people use public transport more often.|Se la gente usa più spesso i mezzi pubblici.|«Provided that».
+k|Cosa installeranno sul tetto della scuola?|Solar panels|A garden|A swimming pool|The village has decided to put solar panels on top of the school building.|Pannelli solari.|«Solar panels» = pannelli solari.
+k|Quando la città avrà aria più pulita?|If people use public transport more often|If people drive more|Never|The air will be cleaner provided that people use public transport more often.|Se la gente usa più spesso i mezzi pubblici.|«Provided that» = a patto che.
 a|Unless the weather changes, the harvest will be smaller this year than last year.|are at on is|A meno che il tempo cambi, il raccolto sarà più piccolo quest’anno dell’anno scorso.|«Unless» + presente.|harvest=raccolto
 v|«Drought» is a long period without rain.|«Drought» è un lungo periodo senza pioggia.|V|«Drought» is a long period without rain.
 d|Scientists say that the planet is getting warmer every single year.|Gli scienziati dicono che il pianeta diventa più caldo ogni singolo anno.
@@ -139,7 +139,7 @@ r|@t100a|Cosa fa l’autore con i jeans vecchi?|He takes them to a repair shop|H
 r|@t100a|Cosa preferisce indossare?|Tops that someone else has worn before|New shirts|Cheap shirts|Camicie di seconda mano.|Nel testo c’è «Second-hand shirts».
 r|@t100a|Qual è stato il risultato?|They fill one bin every two weeks|They have no bins|They fill more bins|Riempiono un bidone ogni due settimane.|«One bin every two weeks».
 c|rubbish=rifiuti;packaging=imballaggio;second-hand=di seconda mano;repair=riparare;bin=bidone
-s|«Preferisco camminare a guidare»:|I prefer walking to driving.|I prefer walking than driving.|I prefer to walking to drive.|Preferisco camminare a guidare.|«Prefer … to».
+s|«Preferisco camminare a guidare»:|I prefer walking to driving.|I prefer walking than driving.|I prefer to walking to drive.|Preferisco camminare a guidare.|«Prefer doing to doing».
 a|We would rather buy fewer things and choose products that last for many years.|are at on is|Preferiremmo comprare meno cose e scegliere prodotti che durano molti anni.|«Would rather» + verbo base.|last=durare
 t|Invece di buttare le bottiglie, le portiamo al centro di raccolta.|Instead of throwing away the bottles, we take them to the recycling centre.|are at do|«Instead of» + gerundio.|bottles=bottiglie
 e|I would rather to save money than buy expensive clothes every month.|to|I would rather save money than buy expensive clothes every month.|Preferirei risparmiare che comprare vestiti costosi ogni mese.|Dopo «would rather» si usa il verbo base senza «to».
@@ -150,7 +150,7 @@ s|«Preferirei restare a casa stasera»:|I would rather stay at home tonight.|I 
 z|I [prefer/would/am] cycling to work [to/than/that] driving.|Preferisco andare al lavoro in bici che guidare.|«Prefer … to».
 w|I do not buy a new phone, but I repair the old one.|INSTEAD|Instead of buying a new phone I repair the old one|Invece di comprare un telefono nuovo riparo quello vecchio.|«Instead of» + gerundio.
 t|Preferiresti un tè o un caffè?|Would you prefer tea or coffee?|are at do|«Would you prefer».|prefer=preferire
-s|«Usiamo borse di stoffa invece di borse di plastica»:|We use cloth bags instead of plastic ones.|We use cloth bags instead plastic ones.|We use cloth bags instead to plastic ones.|Usiamo borse di stoffa invece di borse di plastica.|«Instead of».
+s|«Usiamo borse di stoffa invece di borse di plastica»:|We use cloth bags instead of plastic ones.|We use cloth bags instead plastic ones.|We use cloth bags instead to plastic ones.|Usiamo borse di stoffa invece di borse di plastica.|«Instead of» + nome; «ones» sostituisce «bags».
 e|Instead to throw the bottle away, I put it in the right bin.|to|Instead of throwing the bottle away, I put it in the right bin.|Invece di buttare la bottiglia, la metto nel bidone giusto.|Si dice «instead of» + gerundio.
 a|Rather than throwing food away, we try to cook only what we really need.|are at on is|Invece di buttare il cibo, cerchiamo di cucinare solo ciò che ci serve davvero.|«Rather than».|throwing=buttando
 v|«Second-hand» means that somebody used it before.|«Second-hand» significa che qualcuno l’ha già usato.|V|«Second-hand» means that somebody used it before.
@@ -168,7 +168,7 @@ e|Plastic go in the yellow containers, not in the blue ones.|go|Plastic goes in 
 d|The staff will help you if you have any questions about the rubbish that you bring.|Il personale ti aiuterà se hai domande sui rifiuti che porti.
 p|Instead of leaving objects outside the gate, ask the staff for help.|Invece di lasciare oggetti fuori dal cancello, chiedi aiuto al personale.
 ##LEZ xa|Consumi e acquisti
-s|«Compro solo ciò che mi serve»:|I only buy what I need.|I only buy what I needs.|I only buy that I need.|Compro solo ciò che mi serve.|«What I need».
+s|«Compro solo ciò che mi serve»:|I only buy what I need.|I only buy what I needs.|I only buy that I need.|Compro solo ciò che mi serve.|«What I need» = ciò che mi serve; con «I» niente -s.
 c|consumer=consumatore;purchase=acquisto;discount=sconto;brand=marca;receipt=scontrino
 a|Many consumers would rather pay more for a product that lasts than buy something cheap.|are at on is|Molti consumatori preferirebbero pagare di più un prodotto che dura che comprare qualcosa di economico.|«Would rather … than».|consumers=consumatori
 t|Preferisco pagare con la carta che in contanti.|I prefer paying by card to paying in cash.|are at do|«Prefer … to».|cash=contanti
@@ -179,7 +179,7 @@ d|It is easy to buy things that you do not need when there are big discounts in 
 t|Aveva preferito comprare una marca meno famosa.|He preferred to buy a less famous brand.|are at do|«Preferred to».|brand=marca
 p|Before you buy something expensive, think about whether you really need it.|Prima di comprare qualcosa di costoso, pensa se ti serve davvero.
 ##LEZ xb|Vestiti e moda
-s|«Questa giacca è di seconda mano»:|This jacket is second-hand.|This jacket has second-hand.|This jacket is a second-hand.|Questa giacca è di seconda mano.|«Is second-hand».
+s|«Questa giacca è di seconda mano»:|This jacket is second-hand.|This jacket has second-hand.|This jacket is a second-hand.|Questa giacca è di seconda mano.|«Second-hand» è un aggettivo: senza articolo.
 c|fashion=moda;fabric=tessuto;cotton=cotone;wardrobe=armadio;trend=tendenza
 a|Fast fashion encourages people to buy more clothes than they really need every season.|are at on is|La moda veloce spinge la gente a comprare più vestiti di quelli che servono ogni stagione.|«Encourages … to».|encourages=incoraggia
 w|I prefer to wear old clothes, and I do not buy new ones.|RATHER|I would rather wear old clothes than buy new ones|Preferirei indossare vestiti vecchi che comprarne di nuovi.|«Would rather … than».
@@ -212,8 +212,8 @@ d|I would prefer to spend my holidays in a quiet place rather than in a big tour
 p|If you save a little money every month, after a year you will have a nice amount.|Se risparmi un po’ di soldi ogni mese, dopo un anno avrai una bella somma.
 t|Non compriamo niente che non ci serva davvero.|We do not buy anything that we do not really need.|are at do|«Anything that».|anything=niente
 ##ASC
-k|Dove porta i jeans vecchi l’autore?|To a repair shop|To a charity|To the bin|Instead of throwing away his old jeans, he takes them to a repair shop near his house.|In un negozio di riparazioni.|«Repair shop».
-k|Quanti bidoni riempiono ora?|One every two weeks|One every day|Three every week|Now the family fills only one bin every two weeks, and not every three days.|Uno ogni due settimane.|«Every two weeks».
+k|Dove porta i jeans vecchi l’autore?|To a repair shop|To a charity|To the bin|Instead of throwing away his old jeans, he takes them to a repair shop near his house.|In un negozio di riparazioni.|«To a repair shop»: da chi li ripara.
+k|Quanti bidoni riempiono ora?|One every two weeks|One every day|Three every week|Now the family fills only one bin every two weeks, and not every three days.|Uno ogni due settimane.|«One bin every two weeks»: uno ogni due settimane.
 a|We would rather buy a few good things than many cheap things that break quickly.|are at on is|Preferiremmo comprare poche cose buone che molte cose economiche che si rompono presto.|«Would rather … than».|break=rompersi
 v|«Landfill» is a place where rubbish is buried.|«Landfill» è un posto dove i rifiuti vengono sepolti.|V|«Landfill» is a place where rubbish is buried.
 d|Many families are trying to produce less rubbish and to reuse as many things as possible.|Molte famiglie cercano di produrre meno rifiuti e di riutilizzare più cose possibile.
@@ -257,14 +257,14 @@ r|@t101a|Quanto ci mettono gli automobilisti ad attraversare la città?|Nearly s
 r|@t101a|Cosa costruirà il comune?|A pair of new paths for bikes|A new motorway|A big car park|Due nuove piste ciclabili.|Nel testo c’è «Two new cycle lanes».
 r|@t101a|Cosa pensa il sindaco?|That people should give the new idea a chance|The new system will fail|Nothing will change|Vale la pena provare il nuovo sistema.|Nel testo c’è «It is worth trying the new system».
 c|traffic jam=ingorgo;rush hour=ora di punta;cycle lane=pista ciclabile;shuttle bus=navetta;shopkeeper=negoziante
-s|«Ci vogliono venti minuti per arrivare in centro»:|It takes twenty minutes to get to the centre.|It takes twenty minutes for get to the centre.|It takes twenty minutes getting to the centre.|Ci vogliono venti minuti per arrivare in centro.|«It takes + tempo + to».
+s|«Ci vogliono venti minuti per arrivare in centro»:|It takes twenty minutes to get to the centre.|It takes twenty minutes for get to the centre.|It takes twenty minutes getting to the centre.|Ci vogliono venti minuti per arrivare in centro.|«It takes… to» + verbo base.
 a|It takes more than an hour to cross the city when there is a traffic jam.|are at on is|Ci vuole più di un’ora per attraversare la città quando c’è un ingorgo.|«It takes».|cross=attraversare
 t|Non ha senso aspettare un autobus che non arriva.|There is no point in waiting for a bus that does not come.|are at do|«No point in» + gerundio.|waiting=aspettando
 e|I spent an hour to wait for the bus yesterday evening.|to|I spent an hour waiting for the bus yesterday evening.|Ieri sera ho passato un’ora ad aspettare l’autobus.|«Spend time» + gerundio.
 d|Many people leave their cars at home and take the metro, because it is faster during the rush hour.|Molte persone lasciano l’auto a casa e prendono la metro, perché è più veloce nell’ora di punta.
 p|The council wants to build new cycle lanes and make the bus service more frequent.|Il comune vuole costruire nuove piste ciclabili e rendere più frequente il servizio di autobus.
 ##LEZ lez1|It takes… e il gerundio
-s|«Quanto ci vuole per andare in stazione?»:|How long does it take to get to the station?|How long it takes to get to the station?|How much time takes to get to the station?|Quanto ci vuole per andare in stazione?|«How long does it take».
+s|«Quanto ci vuole per andare in stazione?»:|How long does it take to get to the station?|How long it takes to get to the station?|How much time takes to get to the station?|Quanto ci vuole per andare in stazione?|«How long does it take to…?»
 z|It [takes/spends/needs] me ten minutes [to/for/in] walk to the office.|Mi ci vogliono dieci minuti per andare a piedi in ufficio.|«It takes me… to».
 w|Driving to the centre is useless because there is no parking.|POINT|There is no point in driving to the centre because there is no parking|Non ha senso andare in centro in macchina perché non c’è parcheggio.|«No point in» + gerundio.
 t|Passo mezz’ora ogni mattina a cercare parcheggio.|I spend half an hour every morning looking for a parking space.|are at do|«Spend … -ing».|parking=parcheggio
@@ -277,7 +277,7 @@ p|It takes about twenty minutes to cycle from my house to the university campus.
 ##LEZ lez3|Un messaggio dalla metro
 r|@t101b|Perché Anna farà tardi?|The metro was delayed|She lost her keys|She is ill|La metro era in ritardo.|«A delay on the metro».
 r|@t101b|Da quanto aspetta Anna sul binario?|For a third of an hour|Ten minutes|One hour|Venti minuti.|Nel testo c’è «Twenty minutes».
-s|«Ci vogliono quindici minuti per arrivare da te»:|It takes fifteen minutes to get to your house.|It takes fifteen minutes for getting to your house.|It takes fifteen minutes to getting to your house.|Ci vogliono quindici minuti per arrivare da te.|«It takes + tempo + to».
+s|«Ci vogliono quindici minuti per arrivare da te»:|It takes fifteen minutes to get to your house.|It takes fifteen minutes for getting to your house.|It takes fifteen minutes to getting to your house.|Ci vogliono quindici minuti per arrivare da te.|«It takes fifteen minutes to get»: sempre «to» + verbo base.
 z|There is no point [in/on/of] taking a taxi now, because [the traffic is/the traffic are/traffics is] terrible.|Non ha senso prendere un taxi ora, perché il traffico è terribile.|«No point in» + gerundio; «traffic» è singolare.
 w|I could take a taxi, but it is useless now because of the traffic.|POINT|I could take a taxi but there is no point because of the traffic|Potrei prendere un taxi ma non ha senso a causa del traffico.|«No point».
 a|The next train should arrive in ten minutes, so I will be there soon after eight.|are at on is|Il prossimo treno dovrebbe arrivare tra dieci minuti, quindi sarò lì subito dopo le otto.|«Should arrive».|soon=presto
@@ -290,14 +290,14 @@ s|«L’autobus notturno passa ogni venti minuti»:|The night bus comes every tw
 c|ticket=biglietto;timetable=orario;platform=binario;fare=tariffa;season ticket=abbonamento
 a|A monthly season ticket is cheaper than buying a single ticket every day.|are at on is|Un abbonamento mensile costa meno che comprare un biglietto singolo ogni giorno.|«Cheaper than».|monthly=mensile
 t|Quanto costa un abbonamento mensile?|How much does a monthly season ticket cost?|are at do|«How much does».|monthly=mensile
-s|«Il treno parte dal binario tre»:|The train leaves from platform three.|The train leaves of platform three.|The train leaves to platform three.|Il treno parte dal binario tre.|«Leaves from».
+s|«Il treno parte dal binario tre»:|The train leaves from platform three.|The train leaves of platform three.|The train leaves to platform three.|Il treno parte dal binario tre.|«From platform three»: la partenza vuole «from».
 e|The next bus arrive in five minutes, so we do not need a taxi.|arrive|The next bus arrives in five minutes, so we do not need a taxi.|Il prossimo autobus arriva tra cinque minuti, quindi non ci serve un taxi.|Terza persona: «arrives».
 v|A «fare» is the price that you pay for a journey.|La «fare» è il prezzo che si paga per un viaggio.|V|A «fare» is the price that you pay for a journey.
 d|You can buy tickets from the machine at the station or with the application on your phone.|Puoi comprare i biglietti alla macchinetta in stazione o con l’app sul telefono.
 t|Il biglietto vale per novanta minuti su tutti i mezzi.|The ticket is valid for ninety minutes on all vehicles.|are at do|«Valid for».|vehicles=mezzi
 p|Public transport is cheaper and cleaner than using a private car every day.|I trasporti pubblici costano meno e inquinano meno che usare ogni giorno un’auto privata.
 ##LEZ xb|Bici e monopattini
-s|«Vado al lavoro in bicicletta ogni giorno»:|I go to work by bike every day.|I go to work with bike every day.|I go to work on bike every day.|Vado al lavoro in bicicletta ogni giorno.|«By bike».
+s|«Vado al lavoro in bicicletta ogni giorno»:|I go to work by bike every day.|I go to work with bike every day.|I go to work on bike every day.|Vado al lavoro in bicicletta ogni giorno.|«By bike», senza articolo.
 c|helmet=casco;bike lane=pista ciclabile;scooter=monopattino;lock=lucchetto;pedestrian=pedone
 a|Cyclists must wear a helmet and use lights when it is dark outside, for safety.|are at on is|I ciclisti devono portare il casco e usare le luci quando fuori è buio, per sicurezza.|«Must wear».|cyclists=ciclisti
 w|It is useless to go to the office by car because it is faster by bike.|WORTH|It is worth going to the office by bike because it is faster|Vale la pena andare in ufficio in bici perché è più veloce.|«Worth» + gerundio.
@@ -308,7 +308,7 @@ v|A «pedestrian» is a person who goes on foot.|Un «pedestrian» è una person
 d|In many European cities the number of people who go to work by bike has doubled in ten years.|In molte città europee il numero di persone che vanno al lavoro in bici è raddoppiato in dieci anni.
 p|I think that it is worth building more bike lanes to make the roads safer for everybody.|Penso che valga la pena costruire più piste ciclabili per rendere le strade più sicure per tutti.
 ##LEZ xc|Parcheggi e zone a traffico limitato
-s|«Non c’è posto per parcheggiare»:|There is no space to park.|There is not place to park.|There are no space to park.|Non c’è posto per parcheggiare.|«There is no + nome».
+s|«Non c’è posto per parcheggiare»:|There is no space to park.|There is not place to park.|There are no space to park.|Non c’è posto per parcheggiare.|«Space» non si conta: there is no space.
 c|parking space=parcheggio;fine=multa;restricted zone=zona a traffico limitato;permit=permesso;resident=residente
 a|Only residents with a permit can drive into the restricted zone in the old town.|are at on is|Solo i residenti con un permesso possono entrare con l’auto nella zona a traffico limitato del centro storico.|«Permit».|old town=centro storico
 t|Se parcheggi qui, prenderai una multa.|If you park here, you will get a fine.|are at do|«If» + presente.|fine=multa
@@ -330,8 +330,8 @@ d|If people used public transport more often, the roads would be quieter and the
 p|One possible solution is to close the city centre to private cars during weekends.|Una possibile soluzione è chiudere il centro alle auto private nei fine settimana.
 t|Pagare di più per entrare in centro potrebbe ridurre l’inquinamento.|Paying more to enter the centre could reduce pollution.|are at do|Gerundio soggetto.|enter=entrare
 ##ASC
-k|Quanto ci mettono gli automobilisti ad attraversare il centro?|About an hour|About ten minutes|About three hours|During the rush hour it takes drivers about an hour to cross the city centre.|Circa un’ora.|«About an hour».
-k|Come arriverà Anna alla cena?|By metro, a little late|By taxi|On foot|Anna will take the next metro, and she will arrive for dinner a little late.|In metro, un po’ in ritardo.|«Next metro».
+k|Quanto ci mettono gli automobilisti ad attraversare il centro?|About an hour|About ten minutes|About three hours|During the rush hour it takes drivers about an hour to cross the city centre.|Circa un’ora.|«About an hour»: circa un’ora.
+k|Come arriverà Anna alla cena?|By metro, a little late|By taxi|On foot|Anna will take the next metro, and she will arrive for dinner a little late.|In metro, un po’ in ritardo.|«The next metro… a little late»: in metro e un po’ in ritardo.
 a|There is no point in driving when the metro takes only fifteen minutes to the centre.|are at on is|Non ha senso andare in auto quando la metro impiega solo quindici minuti per il centro.|«No point in».|metro=metropolitana
 v|A «traffic jam» is a long line of cars that cannot move.|Un «traffic jam» è una lunga fila di auto che non riesce a muoversi.|V|A «traffic jam» is a long line of cars that cannot move.
 d|It takes longer to find a parking space than to drive across the whole town.|Ci vuole più tempo a trovare parcheggio che ad attraversare in auto tutta la città.
@@ -408,14 +408,14 @@ s|«Ho mal di testa da due giorni»:|I have had a headache for two days.|I have 
 c|headache=mal di testa;prescription=ricetta;medicine=medicina;appointment=appuntamento;check-up=controllo
 a|The doctor gave me a prescription for a medicine that I have to take twice a day.|are at on is|Il medico mi ha dato una ricetta per una medicina che devo prendere due volte al giorno.|«Twice a day».|twice=due volte
 t|Mi dispiace, non mi sento bene da stamattina.|I am sorry, I have not felt well since this morning.|are at do|Present perfect + «since».|since=da
-s|«Il medico mi ha consigliato di riposare»:|The doctor advised me to rest.|The doctor advised me rest.|The doctor advised me resting.|Il medico mi ha consigliato di riposare.|«Advise somebody to».
+s|«Il medico mi ha consigliato di riposare»:|The doctor advised me to rest.|The doctor advised me rest.|The doctor advised me resting.|Il medico mi ha consigliato di riposare.|«Advise someone to» + verbo.
 e|Make sure that you takes the medicine after every meal.|takes|Make sure that you take the medicine after every meal.|Assicurati di prendere la medicina dopo ogni pasto.|Con «you» si usa «take».
 v|A «prescription» is a paper from a doctor for medicine.|Una «prescription» è un foglio del medico per una medicina.|V|A «prescription» is a paper from a doctor for medicine.
 d|You have to make an appointment first if you want to see a specialist at the hospital.|Devi prima prendere un appuntamento se vuoi vedere uno specialista all’ospedale.
 t|Ho bisogno di un controllo prima di iniziare lo sport.|I need a check-up before I start playing sport.|are at do|«Check-up».|check-up=controllo
 p|If the symptoms do not improve in a few days, come back and we will do some tests.|Se i sintomi non migliorano in pochi giorni, torni e faremo degli esami.
 ##LEZ xb|Stili di vita sani
-s|«Dormo almeno otto ore a notte»:|I sleep at least eight hours a night.|I sleep minimum eight hours at night.|I sleep at least of eight hours a night.|Dormo almeno otto ore a notte.|«At least».
+s|«Dormo almeno otto ore a notte»:|I sleep at least eight hours a night.|I sleep minimum eight hours at night.|I sleep at least of eight hours a night.|Dormo almeno otto ore a notte.|«At least» = almeno, senza «of».
 c|diet=dieta;exercise=esercizio;sleep=sonno;stress=stress;habit=abitudine
 a|Doing exercise for thirty minutes a day is good for your heart and for your mood.|are at on is|Fare esercizio per trenta minuti al giorno fa bene al cuore e all’umore.|Gerundio soggetto.|mood=umore
 w|Do not eat too much sugar because it is bad for you.|AVOID|Avoid eating too much sugar because it is bad for you|Evita di mangiare troppo zucchero perché ti fa male.|«Avoid» + gerundio.
@@ -426,11 +426,11 @@ v|«Stress» is a feeling of worry that makes you tense.|Lo «stress» è una se
 d|Many people do not realise that a short walk after lunch can improve digestion and mood.|Molte persone non si rendono conto che una breve passeggiata dopo pranzo può migliorare la digestione e l’umore.
 p|I try to eat well, sleep enough and do some exercise at least three times a week.|Cerco di mangiare bene, dormire abbastanza e fare un po’ di esercizio almeno tre volte a settimana.
 ##LEZ xc|Prevenzione
-s|«La prevenzione è meglio della cura»:|Prevention is better than cure.|Prevention is better then cure.|Prevention is best than cure.|La prevenzione è meglio della cura.|«Better than».
+s|«La prevenzione è meglio della cura»:|Prevention is better than cure.|Prevention is better then cure.|Prevention is best than cure.|La prevenzione è meglio della cura.|Comparativo «better than»; «then» vuol dire «poi».
 c|prevention=prevenzione;infection=infezione;screening=controllo preventivo;risk=rischio;wash=lavare
 a|Regular screening can detect some illnesses early, when treatment is more effective.|are at on is|I controlli regolari possono scoprire alcune malattie presto, quando la cura è più efficace.|«Screening».|detect=scoprire
 t|Lavarsi le mani spesso riduce il rischio di infezioni.|Washing your hands often reduces the risk of infections.|are at do|Gerundio soggetto.|risk=rischio
-s|«Fai attenzione a non toccare le ferite»:|Be careful not to touch the wounds.|Be careful to not touching the wounds.|Be careful no to touch the wounds.|Fai attenzione a non toccare le ferite.|«Be careful not to».
+s|«Fai attenzione a non toccare le ferite»:|Be careful not to touch the wounds.|Be careful to not touching the wounds.|Be careful no to touch the wounds.|Fai attenzione a non toccare le ferite.|«Not to» + verbo base.
 e|Vaccines protect us from catch dangerous diseases.|catch|Vaccines protect us from catching dangerous diseases.|I vaccini ci proteggono dal contrarre malattie pericolose.|«Protect from» + gerundio.
 v|«Risk» is the chance that something bad can happen.|Il «risk» è la possibilità che accada qualcosa di brutto.|V|«Risk» is the chance that something bad can happen.
 d|Most infections spread when people are close to each other, especially in closed rooms.|La maggior parte delle infezioni si diffonde quando le persone sono vicine, soprattutto in stanze chiuse.
@@ -448,8 +448,8 @@ d|A good public health system gives everybody the chance to get treatment, whate
 p|Remember that it is never too late to improve your lifestyle and look after your health.|Ricorda che non è mai troppo tardi per migliorare il tuo stile di vita e prenderti cura della salute.
 t|Non ignorare il dolore se dura troppo a lungo.|Do not ignore the pain if it lasts too long.|are at do|«Do not» + verbo base.|ignore=ignorare
 ##ASC
-k|Fino a quando si può prenotare il vaccino in farmacia?|Until the end of December|Until the end of January|Only until Friday|You can book the vaccine at any pharmacy until the end of this December.|Fino alla fine di dicembre.|«End of December».
-k|Cosa consiglia la nutrizionista per colazione?|Not to skip it|To skip it|To eat only sweets|The nutritionist says that it is important not to skip breakfast during the week.|Di non saltarla.|«Not to skip».
+k|Fino a quando si può prenotare il vaccino in farmacia?|Until the end of December|Until the end of January|Only until Friday|You can book the vaccine at any pharmacy until the end of this December.|Fino alla fine di dicembre.|«Until the end of this December»: fino a fine dicembre.
+k|Cosa consiglia la nutrizionista per colazione?|Not to skip it|To skip it|To eat only sweets|The nutritionist says that it is important not to skip breakfast during the week.|Di non saltarla.|«Important not to skip breakfast»: non saltarla.
 a|Always read the instructions carefully before you give any medicine to a child.|are at on is|Leggi sempre con attenzione le istruzioni prima di dare una medicina a un bambino.|«Instructions».|instructions=istruzioni
 v|A «vaccine» protects the body against a disease.|Un «vaccine» protegge il corpo contro una malattia.|V|A «vaccine» protects the body against a disease.
 d|Washing your hands with soap for twenty seconds is one of the best ways to prevent infections.|Lavarsi le mani con il sapone per venti secondi è uno dei modi migliori per prevenire le infezioni.

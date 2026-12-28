@@ -41,7 +41,7 @@ p|Are you coming with us, or have you made other plans for the summer?|Vieni con
 ##LEZ lez3|Consigli prima di partire
 r|@t123b|Cosa bisogna controllare per prima cosa?|That the document will still be valid|That the weather is good|That the hotel has a pool|Che il documento sia ancora valido.|«Still be valid».
 r|@t123b|Perché leggere le condizioni?|Because you may not get your money back|Prices go down later|The deposit is free|Alcune prenotazioni non si annullano.|Nel testo c’è «Some bookings cannot be cancelled».
-s|«Lascia un po’ di tempo libero per le sorprese»:|Leave some free time for surprises.|Let some free time for surprises to.|Leave some time free of the surprise.|Lascia del tempo libero per le sorprese.|«Leave time for».
+s|«Lascia un po’ di tempo libero per le sorprese»:|Leave some free time for surprises.|Let some free time for surprises to.|Leave some time free of the surprise.|Lascia del tempo libero per le sorprese.|«Leave» = lasciare tempo; «let» significa permettere.
 z|Start by [checking/to check/check] your passport and keep a copy [of/to/about] every document.|Comincia controllando il passaporto e tieni copia di ogni documento.|«By» + -ing; «copy of».
 w|It is possible that the company will not give your money back.|MIGHT|The company might not give your money back|La compagnia potrebbe non ridarti i soldi.|«Might not».
 a|Tell somebody at home where you are going to sleep each night of the trip.|at on is do|Di’ a qualcuno a casa dove dormirai ogni notte del viaggio.|Domanda indiretta: ordine affermativo.|trip=viaggio
@@ -50,7 +50,7 @@ e|Compare the prices early, but read the conditions before to pay.|to|Compare th
 d|A paper copy can be very useful when your phone has no battery left.|Una copia di carta può essere utilissima quando il telefono è scarico.
 p|The more carefully you prepare, the less you need to worry while you are away.|Più ti prepari con cura, meno devi preoccuparti mentre sei via.
 ##LEZ xa|Prenotare
-s|«Ho pagato un acconto del venti per cento»:|I have paid a twenty per cent deposit.|I have paid a deposit of the twenty per cents.|I have payed a twenty per cent deposit.|Ho versato un acconto del venti per cento.|«Pay, paid, paid».
+s|«Ho pagato un acconto del venti per cento»:|I have paid a twenty per cent deposit.|I have paid a deposit of the twenty per cents.|I have payed a twenty per cent deposit.|Ho versato un acconto del venti per cento.|«A deposit» = un acconto; il passato di «pay» è «paid».
 c|deposit=acconto;refund=rimborso;booking=prenotazione;cancel=annullare;confirm=confermare
 a|The company sent me an email to confirm that our booking had gone through.|at on is do|La ditta mi ha mandato una mail per confermare che la prenotazione era andata a buon fine.|«Go through» = andare in porto.|gone through=andata in porto
 t|Possiamo ancora annullare senza pagare?|Can we still cancel without paying?|at do is|«Without» + gerundio.|cancel=annullare
@@ -94,8 +94,8 @@ d|If the ferry is cancelled, they are going to take the longer road over the mou
 p|We have not planned everything, and that is exactly what makes the trip exciting.|Non abbiamo programmato tutto, ed è proprio questo a rendere il viaggio emozionante.
 t|Torniamo il giorno ventitré.|We are coming back on the twenty third.|at do is|Programma fissato.|back=indietro
 ##ASC
-k|Dove dorme Nadia la notte prima del volo?|Near the airport|At her cousin’s house|In the valley|Because the plane leaves so early, the friends will spend the previous night close to the airport.|Vicino all’aeroporto.|«Close to the airport».
-k|Cosa consigliano di dire a un parente?|Where you are going to sleep|How much you spent|Which clothes you packed|One of the tips is to let someone in the family know the places where you will spend the nights.|Dove dormirai.|«The places where you will spend the nights».
+k|Dove dorme Nadia la notte prima del volo?|Near the airport|At her cousin’s house|In the valley|Because the plane leaves so early, the friends will spend the previous night close to the airport.|Vicino all’aeroporto.|«Close to the airport»: vicino all’aeroporto.
+k|Cosa consigliano di dire a un parente?|Where you are going to sleep|How much you spent|Which clothes you packed|One of the tips is to let someone in the family know the places where you will spend the nights.|Dove dormirai.|«The places where you will spend the nights»: dove dormirai.
 a|The travel agent is going to email us the final programme by Tuesday.|at on is do|L’agenzia ci manderà il programma definitivo entro martedì.|«By» = entro.|final=definitivo
 v|If a booking is «confirmed», it has been accepted for certain.|Se una prenotazione è «confirmed», è stata accettata.|V|If a booking is «confirmed», it has been accepted for certain.
 d|We are thinking of going somewhere quiet where we can walk and read all day.|Stiamo pensando di andare in un posto tranquillo dove camminare e leggere tutto il giorno.
@@ -139,7 +139,7 @@ r|@t124a|Perché la valigia era un problema?|It was too heavy|It was locked|It w
 r|@t124a|Cosa ha rallentato i controlli?|A forgotten bottle of water|A lost passport|A broken machine|Una bottiglia d’acqua dimenticata.|«A bottle of water in my rucksack».
 r|@t124a|Cosa hanno fatto durante il ritardo?|They ate and played cards|They shouted at the staff|They went home|Hanno mangiato e giocato a carte.|«Played cards until they called our row».
 c|gate=uscita;delay=ritardo;rucksack=zaino;row=fila;board=tabellone
-s|«Il volo doveva partire alle due e mezza»:|The flight was due to leave at half past two.|The flight was due leaving at half past two.|The flight must to leave at half past two.|Il volo doveva partire alle due e mezza.|«Be due to».
+s|«Il volo doveva partire alle due e mezza»:|The flight was due to leave at half past two.|The flight was due leaving at half past two.|The flight must to leave at half past two.|Il volo doveva partire alle due e mezza.|«Due to» + verbo = previsto che.
 a|The man beside us was shouting at the woman who worked for the airline.|at on is do|L’uomo accanto a noi urlava contro la donna che lavorava per la compagnia.|«Shout at».|airline=compagnia aerea
 t|I controlli hanno richiesto un’eternità.|Security took ages.|at do is|«Take ages».|ages=un’eternità
 e|I moved my boots into the bag of my daughter because was too heavy.|was|I moved my boots into the bag of my daughter because mine was too heavy.|Ho spostato gli stivali nella borsa di mia figlia perché la mia pesava troppo.|Serve il soggetto «mine».
@@ -168,11 +168,11 @@ e|The delay was cause by strong winds over the mountains.|cause|The delay was ca
 d|Passengers with connecting flights should speak to a member of the crew before landing.|I passeggeri con coincidenze dovrebbero parlare con l’equipaggio prima dell’atterraggio.
 p|The local time is one hour ahead, so remember to change your watch.|L’ora locale è avanti di un’ora, quindi ricorda di regolare l’orologio.
 ##LEZ xa|Check-in
-s|«Posso avere un posto vicino al finestrino?»:|Could I have a window seat?|Could I to have a window seat?|Could I have a seat of window?|Posso avere un posto finestrino?|«Window seat».
+s|«Posso avere un posto vicino al finestrino?»:|Could I have a window seat?|Could I to have a window seat?|Could I have a seat of window?|Posso avere un posto finestrino?|«A window seat»: il nome del posto va dopo «window».
 c|boarding pass=carta d’imbarco;aisle=corridoio;scale=bilancia;hand luggage=bagaglio a mano;label=etichetta
 a|You will have to pay extra if your suitcase is over twenty three kilos.|at on is do|Dovrai pagare un extra se la valigia supera i ventitré chili.|«Over» = oltre.|extra=in più
 t|Siamo stati messi su file diverse.|We have been put in different rows.|at do is|Passivo del present perfect.|rows=file
-s|«Devo togliere il computer dallo zaino?»:|Do I have to take my laptop out of my bag?|Must I to take my laptop out of my bag?|Do I have take my laptop out from my bag?|Devo togliere il portatile dallo zaino?|«Take something out of».
+s|«Devo togliere il computer dallo zaino?»:|Do I have to take my laptop out of my bag?|Must I to take my laptop out of my bag?|Do I have take my laptop out from my bag?|Devo togliere il portatile dallo zaino?|«Do I have to…?» + verbo base.
 e|Liquids of more than a hundred millilitres are not allow in hand luggage.|allow|Liquids of more than a hundred millilitres are not allowed in hand luggage.|I liquidi oltre cento millilitri non sono ammessi nel bagaglio a mano.|«Are not allowed».
 v|An «aisle» seat is next to the passage in the middle of the plane.|Un posto «aisle» è sul corridoio.|V|An «aisle» seat is next to the passage in the middle of the plane.
 d|If you put a bright ribbon on your case, you will recognise it at once on the belt.|Se metti un nastro colorato sulla valigia la riconoscerai subito sul nastro.
@@ -190,11 +190,11 @@ v|«Turbulence» is a sudden movement of the air that shakes a plane.|La «turbu
 d|The little girl in front of us had never flown before and could not stop looking out.|La bambina davanti a noi non aveva mai volato e non smetteva di guardare fuori.
 p|Drinking plenty of water helps you to feel less tired when you get off.|Bere molta acqua aiuta a sentirsi meno stanchi quando si scende.
 ##LEZ xc|Ritardi e coincidenze
-s|«Abbiamo perso la coincidenza»:|We have missed our connection.|We have lost our connection plane of.|We are missed our connection.|Abbiamo perso la coincidenza.|«Miss a connection».
+s|«Abbiamo perso la coincidenza»:|We have missed our connection.|We have lost our connection plane of.|We are missed our connection.|Abbiamo perso la coincidenza.|«Connection» = coincidenza; si «perde» con «miss».
 c|connection=coincidenza;voucher=buono;compensation=risarcimento;cancelled=annullato;terminal=terminal
 a|The airline gave every passenger a voucher so that they could have dinner.|at on is do|La compagnia diede a ogni passeggero un buono per poter cenare.|«So that … could».|voucher=buono
 t|Ho diritto a un risarcimento?|Am I entitled to compensation?|at do is|«Be entitled to».|entitled=avere diritto
-s|«Ci metteranno sul prossimo volo»:|They will put us on the next flight.|They will put us in the next flight to.|They will putting us on the next flight.|Ci metteranno sul prossimo volo.|«On a flight».
+s|«Ci metteranno sul prossimo volo»:|They will put us on the next flight.|They will put us in the next flight to.|They will putting us on the next flight.|Ci metteranno sul prossimo volo.|«On the next flight»: sugli aerei si usa «on».
 e|Our flight has been cancelled and the next one is not leaving until tomorrow morning at earliest.|earliest|Our flight has been cancelled and the next one is not leaving until tomorrow morning at the earliest.|Il volo è annullato e il prossimo non parte prima di domattina.|«At the earliest».
 v|If a flight is «overbooked», more tickets have been sold than there are seats.|Se un volo è «overbooked» sono stati venduti più biglietti dei posti.|V|If a flight is «overbooked», more tickets have been sold than there are seats.
 d|We spent the night on the benches because every hotel near the airport was full.|Passammo la notte sulle panche perché tutti gli alberghi vicini erano pieni.
@@ -212,8 +212,8 @@ d|The man at the desk wrote down our description and gave us a reference number.
 p|Put a change of clothes in your small bag, just in case the big one goes elsewhere.|Metti un cambio nel bagaglio piccolo, nel caso quello grande finisca altrove.
 t|La valigia è arrivata danneggiata.|The suitcase arrived damaged.|at do is|Participio come aggettivo.|damaged=danneggiata
 ##ASC
-k|Quanto era il ritardo ad Atene?|Two hours|Three hours|Ten minutes|At the gate, the family found that they would have to wait a couple of hours more.|Due ore.|«A couple of hours».
-k|A che ora prevede di atterrare il comandante?|A quarter past five|Half past two|Ten o’clock|The captain says the plane should be on the ground fifteen minutes after five.|Alle cinque e un quarto.|«Fifteen minutes after five».
+k|Quanto era il ritardo ad Atene?|Two hours|Three hours|Ten minutes|At the gate, the family found that they would have to wait a couple of hours more.|Due ore.|«A couple of hours»: due ore.
+k|A che ora prevede di atterrare il comandante?|A quarter past five|Half past two|Ten o’clock|The captain says the plane should be on the ground fifteen minutes after five.|Alle cinque e un quarto.|«Fifteen minutes after five»: alle cinque e un quarto.
 a|Passengers for Madrid are requested to go to gate number seven immediately.|at on is do|I passeggeri per Madrid sono pregati di recarsi subito all’uscita sette.|«Be requested to».|requested=pregati
 v|When a plane «takes off», it leaves the ground.|Quando un aereo «takes off» lascia il suolo.|V|When a plane «takes off», it leaves the ground.
 d|I always feel nervous until the wheels have touched the ground again.|Sono sempre nervoso finché le ruote non toccano di nuovo terra.
@@ -286,18 +286,18 @@ e|He laughed and said me that I could stay where I was.|said|He laughed and told
 d|If he had noticed at once, he would never have found that little shop.|Se se ne fosse accorto subito, non avrebbe mai trovato quel negozietto.
 p|Getting lost is sometimes the fastest way of discovering a town.|Perdersi a volte è il modo più rapido di scoprire una città.
 ##LEZ xa|Biglietti
-s|«Un’andata e ritorno per Bath, per favore»:|A return to Bath, please.|A go and come back to Bath, please.|A returning for Bath, please.|Andata e ritorno per Bath.|«A return to».
+s|«Un’andata e ritorno per Bath, per favore»:|A return to Bath, please.|A go and come back to Bath, please.|A returning for Bath, please.|Andata e ritorno per Bath.|«A return» = biglietto di andata e ritorno.
 c|single=solo andata;return=andata e ritorno;platform=binario;timetable=orario;validate=convalidare
 a|You must validate the ticket in the machine before you get on the train.|at on is do|Devi convalidare il biglietto nella macchinetta prima di salire.|«Before you get on».|validate=convalidare
 t|Da che binario parte il treno per Bath?|Which platform does the Bath train leave from?|at is are|Preposizione in fondo.|platform=binario
-s|«C’è uno sconto per studenti?»:|Is there a discount for students?|Is there a sconto of students?|Has there a discount for the students of?|C’è uno sconto studenti?|«A discount for».
+s|«C’è uno sconto per studenti?»:|Is there a discount for students?|Is there a sconto of students?|Has there a discount for the students of?|C’è uno sconto studenti?|«A discount for» = uno sconto per.
 e|How much is the fare until the airport from here?|until|How much is the fare to the airport from here?|Quanto costa andare da qui all’aeroporto?|«Fare to» un luogo.
 v|A «single» ticket takes you one way only.|Un biglietto «single» vale per la sola andata.|V|A «single» ticket takes you one way only.
 d|It is worth buying a weekly pass if you are going to use the metro every day.|Conviene il settimanale se userai la metro tutti i giorni.
 t|L’ultima corsa è a mezzanotte.|The last service is at midnight.|at do are|«At midnight».|service=corsa
 p|Some cities let you pay by holding your card near a small screen on board.|In alcune città si paga avvicinando la carta a un piccolo schermo a bordo.
 ##LEZ xb|Autista e passeggeri
-s|«Può lasciarmi all’angolo?»:|Could you drop me at the corner?|Could you leave me at the angle?|Could you to drop me at the corner?|Può lasciarmi all’angolo?|«Drop somebody at».
+s|«Può lasciarmi all’angolo?»:|Could you drop me at the corner?|Could you leave me at the angle?|Could you to drop me at the corner?|Può lasciarmi all’angolo?|«Drop someone» = far scendere; «corner» è l’angolo di strada.
 c|driver=autista;tip=mancia;meter=tassametro;boot=bagagliaio;traffic jam=ingorgo
 a|The driver put our cases in the boot and started the meter straight away.|at on is do|L’autista mise le valigie nel bagagliaio e avviò subito il tassametro.|«Straight away».|straight away=subito
 w|Is the journey to the centre long?|TAKE|How long does it take to get to the centre|Quanto ci vuole per arrivare in centro?|«How long does it take».
@@ -308,18 +308,18 @@ v|The «boot» of a car is the space for luggage at the back.|Il «boot» è il 
 d|He knew every back street and got us there ten minutes earlier than we expected.|Conosceva ogni stradina e ci portò lì dieci minuti prima del previsto.
 p|In some countries it is normal to agree on the price before you get in.|In alcuni paesi è normale concordare il prezzo prima di salire.
 ##LEZ xc|Avvisi e problemi
-s|«Il treno è in ritardo di venti minuti»:|The train is running twenty minutes late.|The train is running twenty minutes in late.|The train runs late of twenty minutes now.|Il treno ha venti minuti di ritardo.|«Run late».
+s|«Il treno è in ritardo di venti minuti»:|The train is running twenty minutes late.|The train is running twenty minutes in late.|The train runs late of twenty minutes now.|Il treno ha venti minuti di ritardo.|«Running late» = in ritardo.
 c|strike=sciopero;signal=segnale;diversion=deviazione;delay repay=rimborso per ritardo;announcement=annuncio
 a|Owing to a strike, only one train in three will run tomorrow morning.|at on is do|A causa dello sciopero domattina circolerà un treno su tre.|«Owing to» = a causa di.|owing to=a causa di
 t|La linea è chiusa fino a nuovo avviso.|The line is closed until further notice.|at do are|«Until further notice».|notice=avviso
-s|«Abbiamo saputo della deviazione troppo tardi»:|We heard about the diversion too late.|We heard of about the diversion too late.|We have heard the diversion too much late.|Abbiamo saputo della deviazione tardi.|«Hear about».
+s|«Abbiamo saputo della deviazione troppo tardi»:|We heard about the diversion too late.|We heard of about the diversion too late.|We have heard the diversion too much late.|Abbiamo saputo della deviazione tardi.|«Hear about» = venire a sapere di; «too late» = troppo tardi.
 e|The announcement was so quiet that nobody could not understand it.|not|The announcement was so quiet that nobody could understand it.|L’annuncio era così basso che nessuno lo capiva.|Niente doppia negazione.
 v|A «diversion» is a different route used when the usual one is closed.|Una «diversion» è una deviazione quando il percorso solito è chiuso.|V|A «diversion» is a different route used when the usual one is closed.
 d|We might as well have a coffee, since the next one is not due for another hour.|Tanto vale prendere un caffè, visto che il prossimo è fra un’ora.
 t|Il nostro autobus è stato soppresso.|Our bus has been withdrawn.|at do is|Passivo.|withdrawn=soppresso
 p|Checking the company’s website before leaving home can save you a long wait.|Controllare il sito prima di uscire può risparmiarti una lunga attesa.
 ##LEZ xd|Spiegare un percorso
-s|«Prendi il tram e scendi alla terza fermata»:|Take the tram and get off at the third stop.|Take the tram and go off to the third stop.|Take the tram and get out at the three stop.|Prendi il tram e scendi alla terza.|«Get off at».
+s|«Prendi il tram e scendi alla terza fermata»:|Take the tram and get off at the third stop.|Take the tram and go off to the third stop.|Take the tram and get out at the three stop.|Prendi il tram e scendi alla terza.|«Get off» dai mezzi; si dice «the third stop».
 c|route=percorso;stop=fermata;line=linea;connection point=nodo;shortcut=scorciatoia
 a|The quickest route is to take the metro and then walk across the park.|at on is do|La via più veloce è prendere la metro e poi attraversare il parco a piedi.|Infinito dopo «is».|across=attraverso
 t|Non puoi sbagliare.|You cannot miss it.|at do is|«Miss» = non vedere.|miss=mancare
@@ -330,8 +330,8 @@ d|Go past the church, keep straight on and it is the green door next to the chem
 p|If you get lost, send me the name of the street and I will come to meet you.|Se ti perdi, mandami il nome della via e ti vengo incontro.
 t|Conta tre fermate dopo il ponte.|Count three stops after the bridge.|at is are|Imperativo.|bridge=ponte
 ##ASC
-k|Quanto tempo in più bisogna calcolare?|One hour|Half an hour|Two hours|Travellers are told to give themselves sixty more minutes than usual.|Un’ora.|«Sixty more minutes».
-k|Dove è sceso il viaggiatore di Lisbona?|At a bakery|At the last stop|At his hotel|He left the tram where an elderly woman had shown him a shop that sold bread and cakes.|Davanti a una panetteria.|«A shop that sold bread and cakes».
+k|Quanto tempo in più bisogna calcolare?|One hour|Half an hour|Two hours|Travellers are told to give themselves sixty more minutes than usual.|Un’ora.|«Sixty more minutes»: un’ora in più.
+k|Dove è sceso il viaggiatore di Lisbona?|At a bakery|At the last stop|At his hotel|He left the tram where an elderly woman had shown him a shop that sold bread and cakes.|Davanti a una panetteria.|«A shop that sold bread and cakes»: un forno.
 a|Passengers are reminded to take all their belongings with them when they leave.|at on is do|Si ricorda ai passeggeri di portare con sé tutti gli effetti personali.|«Be reminded to».|belongings=effetti personali
 v|The «fare» is the money that you pay for a journey.|La «fare» è il prezzo di un viaggio.|V|The «fare» is the money that you pay for a journey.
 d|There is a night bus, but it only comes past once every hour and a half.|C’è un notturno, ma passa solo ogni ora e mezza.
@@ -375,7 +375,7 @@ r|@t126a|Per quante notti è la prenotazione?|Two pairs of nights|Seven|Three|Qu
 r|@t126a|Perché serve il piano terra?|Her mother finds stairs difficult|She has heavy bags|She likes the garden|La madre fatica con le scale.|«My mother finds stairs difficult».
 r|@t126a|Come viaggiano?|They drive there|By train|By plane|In auto.|Nel testo c’è «By car».
 c|twin room=camera doppia;ground floor=piano terra;stairs=scale;parking=parcheggio;nearby=nelle vicinanze
-s|«Vorrei prenotare una camera tripla»:|I would like to book a triple room.|I would like booking a triple room.|I would to like book a triple room.|Vorrei prenotare una tripla.|«Would like to».
+s|«Vorrei prenotare una camera tripla»:|I would like to book a triple room.|I would like booking a triple room.|I would to like book a triple room.|Vorrei prenotare una tripla.|«I would like to» + verbo base; «triple room» = tripla.
 a|I was wondering if you had a room that did not face the main road.|at on is do|Mi chiedevo se aveste una camera che non dia sulla strada principale.|«Face» = dare su.|face=dare su
 t|Sarebbe possibile arrivare tardi?|Would it be possible to arrive late?|at do is|«Would it be possible to».|late=tardi
 e|Could you tell me whether is there a car park near the hotel?|is|Could you tell me whether there is a car park near the hotel?|Può dirmi se c’è un parcheggio vicino all’albergo?|Domanda indiretta: «there is».
@@ -395,7 +395,7 @@ p|A request sounds much friendlier when you begin by saying sorry for the troubl
 ##LEZ lez3|La recensione
 r|@t126b|Qual era l’unico problema?|The loud sounds coming from the bar|A dirty room|Rude owners|Il rumore del bar.|Nel testo c’è «Noise from the bar».
 r|@t126b|Come hanno risolto?|They moved the guests to the back|They closed the bar|They gave the money back|Li hanno spostati sul retro.|«Move us to the back».
-s|«La posizione non potrebbe essere migliore»:|The position could not be better.|The position could not be more good.|The position cannot to be better.|La posizione non potrebbe essere migliore.|«Could not be better».
+s|«La posizione non potrebbe essere migliore»:|The position could not be better.|The position could not be more good.|The position cannot to be better.|La posizione non potrebbe essere migliore.|«Could not be better» = non potrebbe essere migliore.
 z|The bar, [which/who/what] was below our room, stayed open [until/by/since] one.|Il bar sotto la camera restava aperto fino all’una.|«Which» per cose; «until».
 w|They said they could give us a different room.|OFFERED|They offered to move us to another room|Si offrirono di spostarci in un’altra camera.|«Offer to».
 a|The room was small, but everything in it was perfectly clean and new.|at on is do|La camera era piccola ma tutto era pulitissimo e nuovo.|«Everything» + singolare.|clean=pulito
@@ -404,7 +404,7 @@ e|The owners were extremely kindness to us during our stay.|kindness|The owners 
 d|Had they not moved us, we would probably have left a much less friendly review.|Se non ci avessero spostati, avremmo lasciato una recensione molto meno gentile.
 p|A problem that is solved quickly is often remembered with pleasure.|Un problema risolto in fretta spesso si ricorda con piacere.
 ##LEZ xa|Arrivo
-s|«Ho una prenotazione a nome Sala»:|I have a reservation in the name of Sala.|I have a reservation at name of Sala.|I have a reserve in the name from Sala.|Ho una prenotazione a nome Sala.|«In the name of».
+s|«Ho una prenotazione a nome Sala»:|I have a reservation in the name of Sala.|I have a reservation at name of Sala.|I have a reserve in the name from Sala.|Ho una prenotazione a nome Sala.|«In the name of» = a nome di.
 c|reservation=prenotazione;reception=portineria;key card=chiave elettronica;lift=ascensore;floor=piano
 a|Breakfast is served on the first floor between seven and half past ten.|at on is do|La colazione è servita al primo piano tra le sette e le dieci e mezza.|Passivo: «is served».|served=servita
 t|La camera non è ancora pronta.|The room is not ready yet.|at do are|«Not … yet».|ready=pronta
@@ -415,7 +415,7 @@ d|Would you like a room with a shower or would you rather have a bath?|Preferisc
 t|La sala colazioni è in fondo al corridoio.|The breakfast room is at the end of the corridor.|at do is|«At the end of».|corridor=corridoio
 p|If you need anything during the night, just dial nine on the telephone by the bed.|Se di notte le serve qualcosa, faccia il nove sul telefono accanto al letto.
 ##LEZ xb|Servizi e guasti
-s|«L’aria condizionata fa un rumore strano»:|The air conditioning is making a strange noise.|The air conditioning is doing a strange noise.|The air conditioning makes now a noise strange.|Il condizionatore fa un rumore strano.|«Make a noise».
+s|«L’aria condizionata fa un rumore strano»:|The air conditioning is making a strange noise.|The air conditioning is doing a strange noise.|The air conditioning makes now a noise strange.|Il condizionatore fa un rumore strano.|Un rumore si «fa» con «make».
 c|heating=riscaldamento;towel=asciugamano;pillow=cuscino;tap=rubinetto;leak=perdere acqua
 a|The tap in the bathroom has been leaking ever since we arrived this morning.|at on is do|Il rubinetto del bagno perde da quando siamo arrivati stamattina.|«Ever since».|leaking=perdendo
 w|Nobody has cleaned our room today.|BEEN|Our room has not been cleaned today|La camera oggi non è stata pulita.|Passivo del present perfect.
@@ -430,7 +430,7 @@ s|«Credo ci sia un errore nel conto»:|I think there is a mistake on the bill.|
 c|bill=conto;charge=addebitare;tax=tassa;minibar=frigobar;deposit refund=restituzione cauzione
 a|We have been charged for two drinks that we did not take from the minibar.|at on is do|Ci hanno addebitato due bibite che non abbiamo preso dal frigobar.|«Be charged for».|charged=addebitato
 t|La tassa di soggiorno si paga a parte.|The tourist tax is paid separately.|at do is|Passivo.|separately=a parte
-s|«Possiamo pagare con due carte diverse?»:|Can we pay with two different cards?|Can we pay with two differents cards?|Can we to pay with two different cards?|Possiamo pagare con due carte diverse?|«Pay with».
+s|«Possiamo pagare con due carte diverse?»:|Can we pay with two different cards?|Can we pay with two differents cards?|Can we to pay with two different cards?|Possiamo pagare con due carte diverse?|Gli aggettivi non hanno plurale: different cards.
 e|Could you explain me what this extra charge is for?|me|Could you explain what this extra charge is for?|Può spiegarmi a cosa serve questo supplemento?|«Explain» senza «me».
 v|If you «check out», you pay and leave the hotel.|«Check out» significa pagare e lasciare l’albergo.|V|If you «check out», you pay and leave the hotel.
 d|They took the charge off the bill as soon as we showed them that the bottles were full.|Tolsero l’addebito appena mostrammo che le bottiglie erano piene.
@@ -448,8 +448,8 @@ d|We were delighted to find fresh flowers in the room and a short note from the 
 p|Small family hotels often make up in kindness for what they lack in size.|I piccoli alberghi familiari spesso compensano in gentilezza ciò che manca in spazio.
 t|Abbiamo bisogno di due letti separati.|We need two separate beds.|at is are|«Separate».|separate=separati
 ##ASC
-k|A che ora pensano di arrivare in albergo?|Around eleven at night|At midday|Early in the morning|The writer warns that they will probably get there late in the evening, at about eleven.|Verso le undici di sera.|«Late in the evening».
-k|Cosa c’era di speciale a colazione?|Home made jam|Fresh fish|Italian coffee|The guests praised the breakfast, and in particular the jam that was made in the house.|La marmellata fatta in casa.|«The jam made in the house».
+k|A che ora pensano di arrivare in albergo?|Around eleven at night|At midday|Early in the morning|The writer warns that they will probably get there late in the evening, at about eleven.|Verso le undici di sera.|«Late in the evening, at about eleven»: verso le undici di sera.
+k|Cosa c’era di speciale a colazione?|Home made jam|Fresh fish|Italian coffee|The guests praised the breakfast, and in particular the jam that was made in the house.|La marmellata fatta in casa.|«The jam that was made in the house»: marmellata fatta in casa.
 a|Guests are kindly asked to leave their rooms by eleven on the day of departure.|at on is do|Si pregano gli ospiti di lasciare le camere entro le undici il giorno della partenza.|«Be asked to».|guests=ospiti
 v|A «twin room» has two single beds.|Una «twin room» ha due letti singoli.|V|A «twin room» has two single beds.
 d|The receptionist apologised for the mistake and gave us a free dinner.|La receptionist si scusò per l’errore e ci offrì la cena.

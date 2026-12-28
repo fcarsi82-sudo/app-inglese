@@ -32,7 +32,7 @@ s|«La ragazza con cui viaggio»:|The girl I am travelling with.|The girl with I
 z|The guide [to whom/to who/to that] we gave the money is the one [whose/who’s/which] jacket was red.|La guida a cui demmo i soldi è quella con la giacca rossa.|«To whom»; «whose».
 w|We stayed with a family and they were lovely.|WITH|The family we stayed with were lovely|La famiglia da cui stavamo era adorabile.|Preposizione in fondo.
 t|È il museo di cui ti parlavo.|It is the museum I was telling you about.|at do does|«Tell about».|telling=parlando
-s|«Il motivo per cui siamo venuti»:|The reason for which we came.|The reason for that we came.|The reason which for we came.|Il motivo per cui siamo venuti.|«For which».
+s|«Il motivo per cui siamo venuti»:|The reason for which we came.|The reason for that we came.|The reason which for we came.|Il motivo per cui siamo venuti.|«The reason for which»: «that» non può seguire la preposizione.
 e|The people we were waiting never arrived.|waiting|The people we were expecting never arrived.|Le persone che aspettavamo non arrivarono mai.|«Wait» vuole «for»; «expect» no.
 a|The boat in which we crossed the lake was older than any of the passengers.|at of is do|La barca su cui attraversammo il lago era più vecchia di tutti i passeggeri.|«In which».|crossed=attraversato
 v|After a preposition we cannot use «that» as a relative pronoun.|Dopo una preposizione non si può usare «that» come relativo.|V|After a preposition we cannot use «that» as a relative pronoun.
@@ -54,7 +54,7 @@ s|«Il ragazzo da cui ho comprato la mappa»:|The boy I bought the map from.|The
 c|neighbour=vicino;colleague=collega;acquaintance=conoscente;relative=parente;companion=compagno
 a|My travelling companion, about whom I had heard so much, turned out to be very shy.|at of is do|Il mio compagno di viaggio, di cui avevo tanto sentito, si rivelò timidissimo.|«Turn out to be».|shy=timido
 t|La persona a cui devi rivolgerti è in pausa.|The person you need to speak to is on a break.|at do does|«Speak to».|break=pausa
-s|«Qualcuno su cui puoi contare»:|Somebody you can rely on.|Somebody on you can rely.|Somebody whom you can rely.|Qualcuno su cui contare.|«Rely on».
+s|«Qualcuno su cui puoi contare»:|Somebody you can rely on.|Somebody on you can rely.|Somebody whom you can rely.|Qualcuno su cui contare.|La preposizione va in fondo: somebody you can rely on.
 e|The nurse whom I spoke to her was very reassuring.|her|The nurse whom I spoke to was very reassuring.|L’infermiera con cui parlai fu molto rassicurante.|Niente doppio pronome.
 v|«Whose» can refer to the family or the house of a person.|«Whose» indica ciò che appartiene a qualcuno.|V|«Whose» can refer to the family or the house of a person.
 d|The student next to whom I was placed spent the entire flight explaining bees to me.|Lo studente accanto a me passò tutto il volo a spiegarmi le api.
@@ -76,14 +76,14 @@ s|«La borsa in cui tengo i documenti»:|The bag I keep my papers in.|The bag in
 c|drawer=cassetto;envelope=busta;suitcase=valigia;purse=borsellino;shelf=mensola
 a|The drawer in which I left my watch is the one underneath the small mirror.|at of is do|Il cassetto dove ho lasciato l’orologio è quello sotto lo specchietto.|«In which».|underneath=sotto
 t|La mappa su cui ti ho segnato la strada è qui.|The map I marked the route on is here.|at do does|Preposizione in fondo.|route=strada
-s|«La festa a cui siamo stati invitati»:|The party we were invited to.|The party to we were invited.|The party which we invited were to.|La festa a cui ci invitarono.|«Invite to».
+s|«La festa a cui siamo stati invitati»:|The party we were invited to.|The party to we were invited.|The party which we invited were to.|La festa a cui ci invitarono.|«The party we were invited to»: «to» resta dopo il verbo.
 e|Is this the envelope which you put the money in it?|it|Is this the envelope which you put the money in?|È la busta in cui hai messo i soldi?|Niente «it».
 v|In «the chair I sat on», the word «on» cannot be left out.|In «the chair I sat on» la preposizione non si può togliere.|V|In «the chair I sat on», the word «on» cannot be left out.
 d|The one thing without which I never travel is a small bag of coffee.|La sola cosa senza cui non viaggio mai è un sacchettino di caffè.
 t|La chiave di cui hai bisogno è sulla mensola.|The key you need is on the shelf.|at do does|«Need» senza preposizione.|shelf=mensola
 p|Label the suitcase with something by which you can pick it out at a glance.|Metti sulla valigia qualcosa da cui riconoscerla a colpo d’occhio.
 ##LEZ xd|Raccontare un ricordo
-s|«È un giorno a cui penso spesso»:|It is a day I often think about.|It is a day about I often think.|It is a day I think often about it.|È un giorno a cui penso spesso.|«Think about».
+s|«È un giorno a cui penso spesso»:|It is a day I often think about.|It is a day about I often think.|It is a day I think often about it.|È un giorno a cui penso spesso.|«Think about» resta unito; niente «it» alla fine.
 c|memory=ricordo;childhood=infanzia;kindness=gentilezza;occasion=occasione;journey=viaggio
 a|The kindness with which they received us is something that I shall not forget.|at of do|La gentilezza con cui ci accolsero è qualcosa che non dimenticherò.|«With which».|received=accolsero
 t|È il viaggio di cui vado più fiero.|It is the journey I am most proud of.|at do does|«Proud of».|proud=fiero
@@ -94,8 +94,8 @@ d|We still exchange cards with the family at whose table we ate that first eveni
 p|Memories are attached to particular rooms far more often than to whole countries.|I ricordi si legano a singole stanze molto più che a interi paesi.
 t|È qualcosa a cui non avevo pensato.|It is something I had not thought of.|at do does|«Think of».|something=qualcosa
 ##ASC
-k|Chi ha mostrato il paese?|A woman whose mother knew the grandfather|A tour company|The mayor|Their guide was a lady, and her own mother had been acquainted with the old man.|Una donna la cui madre lo conosceva.|«Her own mother knew him».
-k|Dove si incontra il gruppo?|At the old bridge|At the farm|At the inn|Walkers are asked to gather by the ancient crossing over the river.|Al vecchio ponte.|«The crossing over the river».
+k|Chi ha mostrato il paese?|A woman whose mother knew the grandfather|A tour company|The mayor|Their guide was a lady, and her own mother had been acquainted with the old man.|Una donna la cui madre lo conosceva.|«A lady, and her own mother had been acquainted with the old man»: sua madre conosceva il nonno.
+k|Dove si incontra il gruppo?|At the old bridge|At the farm|At the inn|Walkers are asked to gather by the ancient crossing over the river.|Al vecchio ponte.|«The ancient crossing over the river»: il vecchio ponte.
 a|The ferry on which we had meant to travel was cancelled because of the storm.|at of is do|Il traghetto su cui dovevamo viaggiare fu annullato per la tempesta.|«On which».|meant=intendevamo
 v|A «lead» is what you use to hold a dog.|Un «lead» è il guinzaglio.|V|A «lead» is what you use to hold a dog.
 d|The path we had been warned about turned out to be the loveliest part of the walk.|Il sentiero di cui ci avevano avvertiti risultò la parte più bella.
@@ -139,7 +139,7 @@ r|@t140a|Qual è la parte più bella?|The path along the water|The airport road|
 r|@t140a|Cosa c’è sulla collina?|Quieter narrow lanes|A shopping centre|A large park|Vicoli più tranquilli.|«The narrow lanes there are quieter».
 r|@t140a|Chi dovrebbe evitare il ponte?|Anyone who is afraid of high places|Children|Cyclists|Chi soffre l’altezza.|Nel testo c’è «People who dislike heights».
 c|riverside=lungofiume;lane=vicolo;doorstep=soglia;dusk=crepuscolo;heights=altezze
-s|«La salita vale la pena»:|The climb is well worth it.|The climb worths it well.|It is worth well to climb.|La salita vale la pena.|«Be worth it».
+s|«La salita vale la pena»:|The climb is well worth it.|The climb worths it well.|It is worth well to climb.|La salita vale la pena.|«Be worth it» = valere la pena.
 a|The best lunch that I have ever eaten cost me less than a bus ticket.|at of is do|Il miglior pranzo della mia vita mi è costato meno di un biglietto del bus.|«Ever» con superlativo.|cost=costato
 t|È di gran lunga la zona più graziosa.|It is by far the prettiest area.|at do does|«By far».|prettiest=più graziosa
 e|It is one of the most beautiful walk in the whole country.|walk|It is one of the most beautiful walks in the whole country.|È una delle passeggiate più belle del paese.|Plurale dopo «one of the».
@@ -168,7 +168,7 @@ e|Verona is more famous as Bologna, but that does not make it better.|as|Verona 
 d|I have nothing against famous places; I simply prefer the ones where I can sit down.|Non ho nulla contro i luoghi famosi, preferisco solo quelli dove posso sedermi.
 p|Ask two people which city is better and you will usually receive three opinions.|Chiedi a due persone quale città è meglio e di solito avrai tre pareri.
 ##LEZ xa|Monumenti
-s|«Non perderti il duomo»:|You mustn’t miss the cathedral.|You mustn’t to miss the cathedral.|You don’t must lose the cathedral.|Non perderti il duomo.|«Mustn’t miss».
+s|«Non perderti il duomo»:|You mustn’t miss the cathedral.|You mustn’t to miss the cathedral.|You don’t must lose the cathedral.|Non perderti il duomo.|«Mustn’t» + verbo base; «miss» = perdersi.
 c|sight=cosa da vedere;cathedral=cattedrale;tower=torre;fountain=fontana;gallery=galleria
 a|The gallery is small enough to see properly in a single morning.|at by is do|La galleria è abbastanza piccola da vederla bene in una mattina.|«Enough to».|properly=per bene
 t|La torre vale la pena di essere salita.|The tower is worth climbing.|at do does|«Worth» + -ing.|climbing=salire
@@ -179,7 +179,7 @@ d|Buy a combined ticket, which lets you into five places over two whole days.|Co
 t|Ci sono lavori sulla facciata.|There is work going on at the front.|at do does|«Go on» = essere in corso.|front=facciata
 p|Half an hour in front of one painting can be worth more than a whole museum at a run.|Mezz’ora davanti a un quadro può valere più di un museo intero di corsa.
 ##LEZ xb|Quartieri
-s|«È un quartiere vivace di sera»:|It is a lively district at night.|It is a district lively in the night.|It is an alive district at night.|È un quartiere vivace la sera.|«At night».
+s|«È un quartiere vivace di sera»:|It is a lively district at night.|It is a district lively in the night.|It is an alive district at night.|È un quartiere vivace la sera.|«Lively» = vivace; l’aggettivo va prima del nome.
 c|district=quartiere;suburb=periferia;outskirts=dintorni;centre=centro;neighbourhood=rione
 a|We rented a room on the outskirts, where prices are roughly half as high.|at by is do|Affittammo una stanza in periferia, dove i prezzi sono circa la metà.|«Half as high».|roughly=circa
 w|You should certainly walk round the market.|WORTH|The market is well worth walking round|Vale la pena girare il mercato.|«Worth» + -ing.
@@ -190,7 +190,7 @@ v|The «outskirts» are the areas at the edge of a town.|Gli «outskirts» sono 
 d|Wherever the students live, you can usually be sure of a cheap and noisy supper.|Dove abitano gli studenti, di solito sei sicuro di una cena economica e rumorosa.
 p|A city shows its real face in the streets where nothing in particular happens.|Una città mostra il suo vero volto nelle vie dove non succede niente di speciale.
 ##LEZ xc|Consigliare
-s|«Fossi in te, andrei a piedi»:|If I were you, I would walk.|If I was you, I will walk.|If I would be you, I would walk.|Fossi in te andrei a piedi.|«If I were you».
+s|«Fossi in te, andrei a piedi»:|If I were you, I would walk.|If I was you, I will walk.|If I would be you, I would walk.|Fossi in te andrei a piedi.|Consiglio: If I were you, I would…
 c|recommend=consigliare;avoid=evitare;book=prenotare;skip=saltare;stroll=passeggiare
 a|I strongly recommend booking the guided visit, which sells out days ahead.|at by is do|Consiglio vivamente di prenotare la visita guidata, che si esaurisce giorni prima.|«Recommend» + -ing.|ahead=in anticipo
 t|Puoi anche saltare l’acquario.|You can safely skip the aquarium.|at do does|«Skip».|skip=saltare
@@ -201,7 +201,7 @@ d|Whatever else you do, leave one afternoon free for wandering about with no pla
 t|Vale la pena restare un giorno in più.|It is worth staying an extra day.|at do does|«Worth» + -ing.|extra=in più
 p|Good advice about a city begins by asking what sort of thing the other person enjoys.|Un buon consiglio su una città comincia chiedendo cosa piace all’altro.
 ##LEZ xd|Descrivere una città
-s|«La città è famosa per le sue ceramiche»:|The town is famous for its pottery.|The town is famous of its pottery.|The town is famous by its potteries.|La città è famosa per le ceramiche.|«Famous for».
+s|«La città è famosa per le sue ceramiche»:|The town is famous for its pottery.|The town is famous of its pottery.|The town is famous by its potteries.|La città è famosa per le ceramiche.|«Famous for»; «pottery» non ha plurale.
 c|skyline=profilo della città;harbour=porto;atmosphere=atmosfera;architecture=architettura;population=popolazione
 a|The town is surrounded by hills and divided in two by a slow green river.|at of is do|La città è circondata da colline e divisa in due da un fiume lento e verde.|«Surrounded by».|surrounded=circondata
 t|L’atmosfera è rilassata e accogliente.|The atmosphere is relaxed and welcoming.|at do does|Aggettivi dopo «be».|welcoming=accogliente
@@ -212,8 +212,8 @@ d|From the ferry the skyline looks exactly as it does on the label of the local 
 p|Every city has one hour of the day at which it is at its very best.|Ogni città ha un’ora del giorno in cui dà il meglio.
 t|Non c’è posto migliore per guardare il tramonto.|There is no better place to watch the sunset.|at do does|«No better».|sunset=tramonto
 ##ASC
-k|Dove è stato servito il pranzo memorabile?|On a doorstep|In a famous restaurant|On a boat|The writer says that the cheapest and finest meal was eaten on the step in front of a house.|Sulla soglia di casa.|«The step in front of a house».
-k|Perché a Bologna si resta asciutti?|Because of the covered walkways|Because it never rains|Because of the buses|The city has so many arcades that you can cross it without getting wet.|Per i portici.|«So many arcades».
+k|Dove è stato servito il pranzo memorabile?|On a doorstep|In a famous restaurant|On a boat|The writer says that the cheapest and finest meal was eaten on the step in front of a house.|Sulla soglia di casa.|«On the step in front of a house»: sul gradino di una porta.
+k|Perché a Bologna si resta asciutti?|Because of the covered walkways|Because it never rains|Because of the buses|The city has so many arcades that you can cross it without getting wet.|Per i portici.|«So many arcades»: i portici.
 a|The city walls are lit every evening until well after midnight.|at of is do|Le mura sono illuminate ogni sera fin ben oltre mezzanotte.|«Well after».|walls=mura
 v|A «lively» area is full of activity and people.|Una zona «lively» è piena di vita.|V|A «lively» area is full of activity and people.
 d|We had meant to stay for one night and were still there at the end of the week.|Volevamo restare una notte ed eravamo ancora lì a fine settimana.
@@ -264,7 +264,7 @@ e|Please do not try swim near the rocks below the falls.|swim|Please do not try 
 d|Remember to take home everything that you brought, including the orange peel.|Ricordati di riportare a casa tutto, comprese le bucce d’arancia.
 p|You hear running water long before the trees allow you to see it.|Si sente l’acqua correre ben prima che gli alberi la lascino vedere.
 ##LEZ lez1|-ing o to
-s|«Abbiamo deciso di tornare»:|We decided to turn back.|We decided turning back.|We decided of turn back.|Decidemmo di tornare indietro.|«Decide to».
+s|«Abbiamo deciso di tornare»:|We decided to turn back.|We decided turning back.|We decided of turn back.|Decidemmo di tornare indietro.|«Decide to» + verbo; «turn back» = tornare indietro.
 z|I enjoy [walking/to walk/walk] in the rain, but I hope [to see/seeing/see] some sun.|Mi piace camminare sotto la pioggia ma spero in un po’ di sole.|«Enjoy» + -ing; «hope» + to.
 w|Shall we go for a swim?|FANCY|Do you fancy going for a swim|Ti va di nuotare?|«Fancy» + -ing.
 t|Abbiamo finito di montare la tenda al buio.|We finished putting up the tent in the dark.|at do does|«Finish» + -ing.|dark=buio
@@ -277,7 +277,7 @@ p|Learning to read a map is worth far more than buying an expensive pair of boot
 ##LEZ lez3|Il deserto
 r|@t141b|Come immaginava il deserto?|As a boring, level, yellow place|Full of colours|Cold and green|Piatto, giallo e noioso.|Nel testo c’è «Flat, yellow and dull».
 r|@t141b|Cosa fa il fratello quando se ne parla?|He looks and changes the subject|He describes it at length|He shows photos|Guarda e cambia discorso.|«We simply look at each other».
-s|«Non sono mai riuscito a descriverlo»:|I have never managed to describe it.|I have never managed describing it.|I never managed have to describe it.|Non sono mai riuscito a descriverlo.|«Manage to».
+s|«Non sono mai riuscito a descriverlo»:|I have never managed to describe it.|I have never managed describing it.|I never managed have to describe it.|Non sono mai riuscito a descriverlo.|«Manage to» = riuscire a.
 z|We [stopped to/stopped for/stop to] sleep, and then we [stopped talking/stopped to talking/stop talk].|Ci fermammo a dormire e poi smettemmo di parlare.|Due usi di «stop».
 w|He does not try to describe it any more.|GIVEN|He has given up trying|Ha rinunciato a provarci.|«Give up» + -ing.
 a|I spent three days watching the colours of the sand change from hour to hour.|at by is do|Passai tre giorni a guardare i colori della sabbia cambiare di ora in ora.|«Spend time» + -ing.|sand=sabbia
@@ -290,14 +290,14 @@ s|«Il sole tramontava dietro le montagne»:|The sun was setting behind the moun
 c|peak=vetta;wood=bosco;stream=ruscello;meadow=prato;slope=pendio
 a|The stream was so clear that we could count the stones at the bottom.|at by is do|Il ruscello era così limpido che si contavano i sassi sul fondo.|«So … that».|clear=limpido
 t|Il prato era pieno di fiori selvatici.|The meadow was full of wild flowers.|at do does|«Full of».|wild=selvatici
-s|«Ci siamo persi nel bosco»:|We got lost in the wood.|We lost ourself in the wood.|We were lose in the wood.|Ci perdemmo nel bosco.|«Get lost».
+s|«Ci siamo persi nel bosco»:|We got lost in the wood.|We lost ourself in the wood.|We were lose in the wood.|Ci perdemmo nel bosco.|«Get lost» = perdersi.
 e|From the peak you can see three valley and, on a clear day, the sea.|valley|From the peak you can see three valleys and, on a clear day, the sea.|Dalla vetta si vedono tre valli e, col sereno, il mare.|Plurale.
 v|A «stream» is smaller than a river.|Uno «stream» è più piccolo di un fiume.|V|A «stream» is smaller than a river.
 d|The slope looked gentle from below, which only proves how little one can tell from below.|Il pendio sembrava dolce dal basso, il che prova quanto poco si capisca da sotto.
 t|L’aria era fresca e profumava di pino.|The air was cool and smelled of pine.|at do does|«Smell of».|pine=pino
 p|A forest sounds quite different in the hour just before it rains.|Un bosco suona in modo diverso nell’ora che precede la pioggia.
 ##LEZ xb|Coste e mare
-s|«La marea sta salendo»:|The tide is coming in.|The tide is becoming high in.|The sea tide is come in.|La marea sta salendo.|«Come in».
+s|«La marea sta salendo»:|The tide is coming in.|The tide is becoming high in.|The sea tide is come in.|La marea sta salendo.|La marea che sale: «the tide is coming in».
 c|cliff=scogliera;tide=marea;shore=riva;wave=onda;bay=baia
 a|Check the times of the tide before walking round to the next bay.|at by is do|Controlla gli orari della marea prima di girare fino alla baia successiva.|«Before» + -ing.|bay=baia
 w|Swimming here is dangerous, so do not do it.|AVOID|You should avoid swimming here|Evita di nuotare qui.|«Avoid» + -ing.
@@ -319,7 +319,7 @@ d|If you sit still for long enough, creatures that had hidden will carry on as b
 t|Meglio non lasciare tracce.|It is best to leave no trace.|at do does|«It is best to».|trace=traccia
 p|The animals were there first, and it is we who are passing through.|Gli animali c’erano prima, e siamo noi di passaggio.
 ##LEZ xd|Raccontare un’escursione
-s|«Valeva ogni goccia di sudore»:|It was worth every drop of sweat.|It worthed every drop of sweat.|It was worthy every drop of the sweat.|Valeva ogni goccia di sudore.|«Be worth».
+s|«Valeva ogni goccia di sudore»:|It was worth every drop of sweat.|It worthed every drop of sweat.|It was worthy every drop of the sweat.|Valeva ogni goccia di sudore.|«Worth» + nome; non è un verbo.
 c|hike=escursione;view=panorama;blister=vescica;summit=cima;shelter=riparo
 a|By the time we reached the summit I had given up pretending that I was not tired.|at by is do|Arrivati in cima avevo smesso di fingere di non essere stanco.|«Give up» + -ing.|pretending=fingere
 t|Ci siamo fermati a mangiare al riparo di una roccia.|We stopped to eat in the shelter of a rock.|at do does|«Stop to».|shelter=riparo
@@ -330,8 +330,8 @@ d|We had intended to turn round at noon, but the view kept persuading us to go o
 p|The walk down is where most people discover which muscles they had forgotten about.|È in discesa che si scoprono i muscoli dimenticati.
 t|Non vedo l’ora di tornarci.|I can’t wait to go back.|at do does|«Can’t wait to».|wait=aspettare
 ##ASC
-k|Cosa si sente prima di vedere?|The waterfall|The sheep|The mill wheel|Walkers will notice the noise of falling water while it is still hidden from view.|La cascata.|«The noise of falling water».
-k|Quanti giorni nel deserto?|Three|One|Ten|The writer passed three whole days looking at the sand and the sky.|Tre.|«Three whole days».
+k|Cosa si sente prima di vedere?|The waterfall|The sheep|The mill wheel|Walkers will notice the noise of falling water while it is still hidden from view.|La cascata.|«The noise of falling water»: la cascata.
+k|Quanti giorni nel deserto?|Three|One|Ten|The writer passed three whole days looking at the sand and the sky.|Tre.|«Three whole days»: tre giorni interi.
 a|The footpath is closed in spring so that the young birds can be left in peace.|at by is do|In primavera il sentiero è chiuso per lasciare in pace i piccoli.|«So that … can».|peace=pace
 v|A «cliff» is a high steep face of rock.|Una «cliff» è una parete di roccia alta e ripida.|V|A «cliff» is a high steep face of rock.
 d|On the way back we met an old man who had been walking that path for sixty years.|Tornando incontrammo un vecchio che percorreva quel sentiero da sessant’anni.
@@ -375,14 +375,14 @@ r|@t142a|Da dove arriva la pioggia?|It comes in from the Atlantic side|From the 
 r|@t142a|Cosa potrebbe essere annullato?|Some boats|School buses|Flights to the capital|I traghetti.|Nel testo c’è «Ferry services».
 r|@t142a|Cosa fare se abiti vicino al fiume?|Park your vehicle somewhere higher|Stay in the car|Open the windows|Spostare l’auto in alto.|Nel testo c’è «Move your car to higher ground».
 c|forecast=previsione;flooding=allagamento;gust=raffica;spell=intervallo;ground=terreno
-s|«È probabile che piova entro mezzanotte»:|It is likely to rain by midnight.|It is likely raining by midnight.|It is likely that rain by midnight will.|Probabile pioggia entro mezzanotte.|«Be likely to».
+s|«È probabile che piova entro mezzanotte»:|It is likely to rain by midnight.|It is likely raining by midnight.|It is likely that rain by midnight will.|Probabile pioggia entro mezzanotte.|«Likely to» + verbo; «by midnight» = entro mezzanotte.
 a|Winds on the coast could reach ninety kilometres an hour during the night.|at of is do|Sulla costa il vento potrebbe toccare i novanta all’ora nella notte.|«An hour» = all’ora.|reach=raggiungere
 t|C’è il rischio di allagamenti.|There is a risk of flooding.|at do does|«A risk of».|flooding=allagamenti
 e|Tomorrow afternoon should to be brighter, with some sunny spells.|to|Tomorrow afternoon should be brighter, with some sunny spells.|Domani pomeriggio dovrebbe schiarire.|«Should» + base.
 d|Although the sun may come out later, you will still need a warm coat.|Anche se più tardi uscirà il sole, servirà un cappotto pesante.
 p|A forecast is a statement of chances and not a promise about your picnic.|Una previsione parla di probabilità, non promette nulla al tuo picnic.
 ##LEZ lez1|Previsioni e probabilità
-s|«Pioveva a dirotto»:|It was pouring with rain.|It was raining strong.|It was pour of rain.|Pioveva a dirotto.|«Pour with rain».
+s|«Pioveva a dirotto»:|It was pouring with rain.|It was raining strong.|It was pour of rain.|Pioveva a dirotto.|«Pour with rain» = diluviare.
 z|If the river [rises/will rise/rose] tonight, we [will have to/have to had/would have] leave the house.|Se stanotte il fiume sale dovremo lasciare casa.|Primo condizionale.
 w|It will probably snow on the pass.|LIKELY|It is likely to snow on the pass|Probabilmente nevicherà sul passo.|«Likely to».
 t|C’è una possibilità di neve.|There is a chance of snow.|at do does|«A chance of».|chance=possibilità
@@ -404,7 +404,7 @@ e|The whole street was standing outside on pyjamas, looking at the roofs.|on|The
 d|It is curious what one remembers afterwards: not the noise, but the blanket.|È curioso cosa si ricorda poi: non il rumore, ma la coperta.
 p|Practising what to do when nothing is happening is never a waste of time.|Esercitarsi a cosa fare quando non succede niente non è tempo perso.
 ##LEZ xa|Che tempo fa
-s|«Si sta schiarendo»:|It is brightening up.|It is becoming clear up.|It brightens up now is.|Si sta schiarendo.|«Brighten up».
+s|«Si sta schiarendo»:|It is brightening up.|It is becoming clear up.|It brightens up now is.|Si sta schiarendo.|«Brighten up» = schiarirsi.
 c|shower=acquazzone;breeze=brezza;drizzle=pioggerella;heatwave=ondata di caldo;frost=gelata
 a|There was a gentle breeze off the sea that made the afternoon just bearable.|at of is do|Una brezza leggera dal mare rendeva il pomeriggio appena sopportabile.|«Off the sea».|bearable=sopportabile
 t|Non è che una pioggerellina.|It is only a bit of drizzle.|at do does|«A bit of».|drizzle=pioggerella
@@ -448,8 +448,8 @@ d|Had we listened to the woman at the kiosk, we would have been home before the 
 p|A really violent storm has a way of turning strangers into temporary friends.|Una tempesta violenta sa trasformare gli sconosciuti in amici di un’ora.
 t|I tuoni facevano tremare i vetri.|The thunder was rattling the windows.|at do does|Past continuous.|rattling=tremare
 ##ASC
-k|Quando dovrebbe migliorare?|Tomorrow afternoon|Tonight|Next week|According to the forecast, the sun should show itself again after midday tomorrow.|Domani pomeriggio.|«After midday tomorrow».
-k|Cosa diede lo sconosciuto alla figlia?|A blanket|A torch|A sandwich|In the street, a man they did not know gave the girl something warm to wrap herself in.|Una coperta.|«Something warm to wrap in».
+k|Quando dovrebbe migliorare?|Tomorrow afternoon|Tonight|Next week|According to the forecast, the sun should show itself again after midday tomorrow.|Domani pomeriggio.|«After midday tomorrow»: domani pomeriggio.
+k|Cosa diede lo sconosciuto alla figlia?|A blanket|A torch|A sandwich|In the street, a man they did not know gave the girl something warm to wrap herself in.|Una coperta.|«Something warm to wrap herself in»: una coperta.
 a|Trains may be delayed tomorrow as a result of leaves and branches on the line.|at of is do|Domani i treni potrebbero ritardare per foglie e rami sui binari.|«As a result of».|branches=rami
 v|A «gust» is a sudden strong rush of wind.|Una «gust» è una raffica.|V|A «gust» is a sudden strong rush of wind.
 d|By morning the water had gone down, leaving a line of mud along every wall.|Al mattino l’acqua era calata lasciando una riga di fango su ogni muro.

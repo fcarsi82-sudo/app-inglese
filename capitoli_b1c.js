@@ -32,7 +32,7 @@ s|«Ho gestito un gruppo di cinque persone»:|I managed a team of five people.|I
 z|I [organised/organise/organising] events and [trained/train/training] new staff.|Ho organizzato eventi e formato nuovo personale.|Passato semplice, tutti due i verbi.
 w|I am in charge of the sales team.|RESPONSIBLE|I am responsible for the sales team|Sono responsabile del team vendite.|«Responsible for».
 t|Lavoro in questa azienda dal 2019.|I have worked for this company since 2019.|am at did|«Since 2019».|since=da
-s|«Sono interessato a questo lavoro»:|I am interested in this job.|I am interested at this job.|I am interesting in this job.|Sono interessato a questo lavoro.|«Interested in».
+s|«Sono interessato a questo lavoro»:|I am interested in this job.|I am interested at this job.|I am interesting in this job.|Sono interessato a questo lavoro.|«Interested in»; «interesting» invece vuol dire «interessante».
 e|I am good in dealing with difficult customers.|in|I am good at dealing with difficult customers.|Sono bravo a trattare con clienti difficili.|«Good at».
 a|I increased sales by fifteen per cent in my first year.|are at on is|Ho aumentato le vendite del quindici per cento nel mio primo anno.|«Increased by».|increased=aumentai
 v|In a CV we usually use short sentences and avoid long explanations.|In un CV di solito si usano frasi brevi ed evitando lunghe spiegazioni.|V|In a CV we usually use short sentences and avoid long explanations.
@@ -42,7 +42,7 @@ p|I have a degree in economics and I speak fluent English and basic French.|Ho u
 r|@t74b|Per quale posto si candida Giulia?|A job at the front desk|Manager|Cook|Receptionist.|Nel testo c’è «Receptionist».
 r|@t74b|Da quanto lavora in albergo?|For the last four years|One year|Ten years|Da quattro anni.|Nel testo c’è «Four years».
 r|@t74b|Quali lingue parla?|Two: her hotel guests can use English or French with her|English and German|Spanish and Italian|Inglese e francese.|Nel testo c’è «English and French».
-s|«Allego il mio CV»:|I enclose my CV.|I attach in this my CV.|I put with this the CV.|Allego il mio CV.|«Enclose».
+s|«Allego il mio CV»:|I enclose my CV.|I attach in this my CV.|I put with this the CV.|Allego il mio CV.|«I enclose» = allego, nelle lettere formali.
 z|I would [welcome/welcoming/to welcome] the opportunity to [meet/meeting/met] you.|Sarei lieta di avere l’opportunità di incontrarla.|«Would welcome the opportunity to + verbo base».
 w|I started working in a hotel four years ago, and I still work there.|FOR|I have worked in a hotel for four years|Lavoro in un albergo da quattro anni.|«Have worked… for».
 a|I am interested in working for a larger company where I can learn more.|are at on is|Sono interessata a lavorare per un’azienda più grande dove posso imparare di più.|«Interested in working».|larger=più grande
@@ -54,7 +54,7 @@ s|«Mi sono laureato nel 2020»:|I graduated in 2020.|I have graduated in 2020.|
 c|graduate=laurearsi;degree=laurea;training=formazione;skills=competenze;achievement=risultato
 a|After I graduated, I worked for two years as an assistant in a small firm.|are at on is|Dopo la laurea ho lavorato due anni come assistente in una piccola ditta.|«As an assistant».|firm=ditta
 t|Ho frequentato un corso di contabilità.|I took a course in accounting.|are at do|«Take a course».|accounting=contabilità
-s|«Mi occupo delle vendite»:|I work in sales.|I work at sells.|I am working in sell.|Mi occupo delle vendite.|«Work in sales».
+s|«Mi occupo delle vendite»:|I work in sales.|I work at sells.|I am working in sell.|Mi occupo delle vendite.|«I work in sales» = lavoro nelle vendite.
 e|I worked in this company from three years.|from|I have worked in this company for three years.|Lavoro in questa azienda da tre anni.|«For» + durata.
 v|«Achievement» means something good that you have done with success.|«Achievement» significa qualcosa di buono che hai fatto con successo.|V|«Achievement» means something good that you have done with success.
 d|I left my last job because I wanted new challenges.|Ho lasciato l’ultimo lavoro perché volevo nuove sfide.
@@ -72,7 +72,7 @@ v|«Hard-working» describes a person who works with a lot of energy and effort.
 d|My colleagues say that I am patient, honest and always ready to help.|I miei colleghi dicono che sono paziente, onesto e sempre pronto ad aiutare.
 p|I enjoy meeting new people and I am good at explaining things in a simple way.|Mi piace conoscere persone nuove e sono bravo a spiegare le cose in modo semplice.
 ##LEZ xc|Candidarsi
-s|«Vorrei candidarmi per il posto di commesso»:|I would like to apply for the position of shop assistant.|I would like apply to the place of shop assistant.|I want to candidate for the post of assistant.|Vorrei candidarmi per il posto di commesso.|«Apply for».
+s|«Vorrei candidarmi per il posto di commesso»:|I would like to apply for the position of shop assistant.|I would like apply to the place of shop assistant.|I want to candidate for the post of assistant.|Vorrei candidarmi per il posto di commesso.|«Apply for» = candidarsi a.
 c|apply=candidarsi;position=posto;candidate=candidato;interview=colloquio;shortlist=rosa dei candidati
 a|We received more than fifty applications, but only five candidates were invited for an interview.|are at on is|Abbiamo ricevuto più di cinquanta candidature, ma solo cinque candidati sono stati invitati al colloquio.|«Were invited».|invited=invitati
 w|I am sending my application for the job of driver.|APPLY|I am writing to apply for the job of driver|Scrivo per candidarmi al posto di autista.|«Apply for».
@@ -94,8 +94,8 @@ s|«Quale frase è adatta a una lettera di presentazione?»|I believe my experie
 x|Scrivi una lettera di presentazione breve per un lavoro che ti piacerebbe fare: di’ quale posto vuoi, che esperienza hai e perché sei adatto.|50|Saluto e posto per cui ti candidi;La tua esperienza;Le tue qualità;Chiusura e firma|Dear Sir or Madam, I am writing to apply for…
 p|Please find enclosed my CV, and thank you for considering my application.|Allego il mio CV e la ringrazio per aver considerato la mia candidatura.
 ##ASC
-k|Per quale lavoro si candida Mara?|Shop assistant|Teacher|Nurse|Hello, I am calling about the position of shop assistant that you advertised last week.|Commessa.|«Shop assistant».
-k|Perché ha lasciato il lavoro?|She wanted new challenges|She was ill|She moved city|I left my last job because I wanted new challenges and more responsibility.|Voleva nuove sfide.|«New challenges».
+k|Per quale lavoro si candida Mara?|Shop assistant|Teacher|Nurse|Hello, I am calling about the position of shop assistant that you advertised last week.|Commessa.|«The position of shop assistant»: il posto di commesso o commessa.
+k|Perché ha lasciato il lavoro?|She wanted new challenges|She was ill|She moved city|I left my last job because I wanted new challenges and more responsibility.|Voleva nuove sfide.|«Because I wanted new challenges»: cercava nuove sfide.
 a|I have worked in the same office since 2018, and I enjoy it very much.|are at on is|Lavoro nello stesso ufficio dal 2018 e mi piace molto.|«Since 2018».|enjoy=divertirsi
 v|The word «reliable» means that people can trust you.|La parola «reliable» significa che le persone possono fidarsi di te.|V|The word «reliable» means that people can trust you.
 d|My main strengths are good communication and a positive attitude.|I miei punti di forza sono una buona comunicazione e un atteggiamento positivo.
@@ -139,14 +139,14 @@ r|@t75a|Da quanto tempo lavora Mark in banca?|Since half a decade ago|For five m
 r|@t75a|Che cosa ha fatto Mark di recente?|Trained new employees and learned a computer system|Opened a new bank|Looked for a new job|Ha formato i nuovi assunti e imparato un sistema informatico.|«Training… learning».
 r|@t75a|Come descrive Mark l’anno?|Busy but useful|Quiet and boring|Short and easy|Intenso ma utile.|«Busy year, but I have learned a lot».
 c|recently=di recente;for=per (durata);since=da (momento);train=formare;system=sistema
-s|«Lavoro qui da cinque anni»:|I have been working here for five years.|I am working here since five years.|I work here from five years.|Lavoro qui da cinque anni.|«Have been working… for».
+s|«Lavoro qui da cinque anni»:|I have been working here for five years.|I am working here since five years.|I work here from five years.|Lavoro qui da cinque anni.|Dura ancora: have been working + for.
 a|How long have you been waiting for the doctor?|are at on is|Da quanto aspetti il dottore?|«How long have you been».|waiting=aspettando
 t|Studio inglese da settembre.|I have been studying English since September.|am at do|«Since September».|studying=studiando
 e|I am living in this city since 2015.|am|I have been living in this city since 2015.|Vivo in questa città dal 2015.|Present perfect continuous.
 d|He has been working in the same office for ten years.|Lavora nello stesso ufficio da dieci anni.
 p|I have been training the new employees, and I have also been learning a new computer system.|Ho formato i nuovi assunti e ho anche imparato un nuovo sistema informatico.
 ##LEZ lez1|For e since
-s|«Da quando studi tedesco?»|How long have you been studying German?|Since when you study German?|How long are you studying German?|Da quanto studi tedesco?|«How long have you been».
+s|«Da quando studi tedesco?»|How long have you been studying German?|Since when you study German?|How long are you studying German?|Da quanto studi tedesco?|«How long have you been…?» per un’attività che continua.
 z|I have been working here [for/since/from] three years, [since/for/from] 2023.|Lavoro qui da tre anni, dal 2023.|«For» + durata, «since» + data.
 w|I started learning English two years ago.|BEEN|I have been learning English for two years|Studio inglese da due anni.|«Have been learning… for».
 t|Sta piovendo da stamattina.|It has been raining since this morning.|is at do|«Since this morning».|raining=piovendo
@@ -212,8 +212,8 @@ s|«Quale risposta è corretta a “How long have you been here?”»|I have bee
 x|Scrivi un breve paragrafo sulla tua vita professionale (o scolastica): da quanto tempo fai quello che fai e cosa hai fatto di recente. Usa il present perfect continuous.|50|Da quanto tempo fai il tuo lavoro o studio;Cosa hai fatto di recente;Almeno tre frasi con have/has been + -ing;Un obiettivo per il futuro|I have been working as…
 p|I have been working here since I left school, and I have learned something new every year.|Lavoro qui da quando ho lasciato la scuola e ho imparato qualcosa di nuovo ogni anno.
 ##ASC
-k|Da quanto tempo aspetta Luca?|For an hour|For ten minutes|Since Monday|I am sorry I am late. Have you been waiting for long? Yes, I have been waiting for an hour.|Da un’ora.|«For an hour».
-k|Cosa ha fatto Anna oggi?|She has been cleaning the house|She has been shopping|She has been sleeping|Look at the floor, it is so clean. Yes, I have been cleaning the house all morning.|Ha pulito la casa.|«Cleaning the house».
+k|Da quanto tempo aspetta Luca?|For an hour|For ten minutes|Since Monday|I am sorry I am late. Have you been waiting for long? Yes, I have been waiting for an hour.|Da un’ora.|«I have been waiting for an hour»: da un’ora.
+k|Cosa ha fatto Anna oggi?|She has been cleaning the house|She has been shopping|She has been sleeping|Look at the floor, it is so clean. Yes, I have been cleaning the house all morning.|Ha pulito la casa.|«I have been cleaning the house all morning»: ha pulito casa.
 a|How long have you been studying English, and why did you decide to start?|are at on is|Da quanto studi inglese e perché hai deciso di iniziare?|«How long have you been».|decide=decidere
 v|The sentence «I have been working here since 2020» is in the present perfect continuous.|La frase «I have been working here since 2020» è al present perfect continuous.|V|The sentence «I have been working here since 2020» is in the present perfect continuous.
 d|They have been talking about the new project for the whole afternoon.|Parlano del nuovo progetto da tutto il pomeriggio.
@@ -257,14 +257,14 @@ r|@t76a|Cosa chiede il selezionatore?|A time when the candidate solved a problem
 r|@t76a|Perché il cliente era arrabbiato?|What he had bought arrived after the expected date|The price was too high|The shop was closed|Il suo ordine era in ritardo.|Nel testo c’è «His order was late».
 r|@t76a|Come è finita la storia?|The customer wrote a positive review|The customer cancelled|The candidate lost the job|Il cliente ha scritto una recensione positiva.|«Wrote a positive review».
 c|strength=punto di forza;weakness=punto debole;example=esempio;review=recensione;responsibility=responsabilità
-s|«Uno dei miei punti di forza è l’ascolto»:|One of my strengths is listening.|One of my strengths are listening.|One my strength is the listen.|Uno dei miei punti di forza è l’ascolto.|«One of my strengths is».
+s|«Uno dei miei punti di forza è l’ascolto»:|One of my strengths is listening.|One of my strengths are listening.|One my strength is the listen.|Uno dei miei punti di forza è l’ascolto.|«One of my» + plurale, ma il verbo è singolare: is.
 a|That’s a good question. Let me think about it for a moment.|are at on is|È una buona domanda. Fatemi pensare un momento.|«Let me think».|moment=momento
 t|Ho cercato di ascoltare con attenzione.|I tried to listen carefully.|are at do|«Carefully».|carefully=con attenzione
 e|I found a faster delivery and the customer was happy for it.|for|I found a faster delivery and the customer was happy about it.|Ho trovato una consegna più rapida e il cliente ne è stato contento.|«Happy about».
 d|My manager thanked me in front of the whole team.|Il mio capo mi ha ringraziato davanti a tutto il team.
 p|I listened carefully, I apologised, and then I arranged a faster delivery.|Ho ascoltato con attenzione, mi sono scusato e poi ho organizzato una consegna più rapida.
 ##LEZ lez1|Presentare punti di forza e debolezze
-s|«A volte faccio fatica a dire di no»:|I sometimes find it difficult to say no.|I sometimes find difficult say no.|Sometimes I have difficult to say no.|A volte faccio fatica a dire di no.|«Find it difficult to».
+s|«A volte faccio fatica a dire di no»:|I sometimes find it difficult to say no.|I sometimes find difficult say no.|Sometimes I have difficult to say no.|A volte faccio fatica a dire di no.|«Find it difficult to» + verbo: serve «it».
 z|I [sometimes/never/always] find it difficult to say no, [so/because/although] I have started to plan better.|A volte faccio fatica a dire di no, quindi ho iniziato a pianificare meglio.|«So» dà la conseguenza.
 w|I am good at staying calm when things are difficult.|STRENGTHS|One of my strengths is staying calm when things are difficult|Uno dei miei punti di forza è restare calmo nelle difficoltà.|«One of my strengths».
 t|Ho imparato a organizzare meglio il tempo.|I have learned to organise my time better.|am at do|«Have learned to».|learned=imparato
@@ -278,7 +278,7 @@ p|My biggest weakness is that I sometimes work too slowly, because I want everyt
 r|@t76b|Qual è il punto debole del candidato?|He finds it hard to say no|He is always late|He does not like teamwork|Fa fatica a dire di no.|«Find it difficult to say no».
 r|@t76b|Cosa ha iniziato a fare per migliorare?|Plan his week more carefully|Work fewer hours|Ask for a day off|Pianificare con più cura la settimana.|«Started to plan my week more carefully».
 r|@t76b|Dove si vede fra cinque anni?|As a team leader|In another country|At home|Come capo squadra.|«I would like to be a team leader».
-s|«Fra cinque anni vorrei essere capo squadra»:|In five years I would like to be a team leader.|In five years I will like be a team leader.|After five years I want to be team leader.|Fra cinque anni vorrei essere capo squadra.|«Would like to be».
+s|«Fra cinque anni vorrei essere capo squadra»:|In five years I would like to be a team leader.|In five years I will like be a team leader.|After five years I want to be team leader.|Fra cinque anni vorrei essere capo squadra.|«In five years» = fra cinque anni; «would like to be».
 z|I would like to [be/being/been] a team leader and I [hope/hopes/hoping] I will still be learning.|Vorrei essere capo squadra e spero di imparare ancora.|«Would like to be»; «I hope».
 w|I want to improve my English.|WOULD|I would like to improve my English|Vorrei migliorare il mio inglese.|«Would like to».
 a|I have chosen this company because it offers real opportunities to grow.|are at on is|Ho scelto questa azienda perché offre vere opportunità di crescita.|«Opportunities to grow».|grow=crescere
@@ -286,7 +286,7 @@ e|I hope to be still learning in five years.|still|I hope to still be learning i
 d|I am looking for a company where I can develop my skills and take on more responsibility.|Cerco un’azienda dove posso sviluppare le mie competenze e assumere più responsabilità.
 p|In five years’ time I hope to be responsible for a small team of my own.|Fra cinque anni spero di essere responsabile di un piccolo team tutto mio.
 ##LEZ xa|Domande tipiche
-s|«Mi parli di lei»:|Tell me about yourself.|Say me about you.|Tell to me about you.|Mi parli di lei.|«Tell me about».
+s|«Mi parli di lei»:|Tell me about yourself.|Say me about you.|Tell to me about you.|Mi parli di lei.|«Tell me about yourself»: la classica domanda da colloquio.
 c|background=percorso;weakness=punto debole;salary=stipendio;notice=preavviso;reference=referenza
 a|Could you tell me a little about your previous experience?|are at on is|Potrebbe dirmi qualcosa della sua esperienza precedente?|«Previous».|previous=precedente
 t|Perché ha lasciato il suo ultimo lavoro?|Why did you leave your last job?|are at have|«Why did you».|leave=lasciare
@@ -330,8 +330,8 @@ s|«Quale chiusura è adatta al colloquio?»|Thank you very much for your time t
 x|Scrivi le risposte che daresti a tre domande di un colloquio: «Tell me about yourself», «What is your biggest strength?» e «Where do you see yourself in five years?».|50|Risposta a «Tell me about yourself»;Un punto di forza con un esempio;Un progetto per i prossimi cinque anni;Frasi complete e cortesi|Tell me about yourself: I am…
 p|It was a pleasure to meet you, and I hope to hear from you soon.|È stato un piacere conoscerla e spero di avere presto sue notizie.
 ##ASC
-k|Qual è il punto debole del candidato?|He is too perfectionist|He is always late|He is shy|My biggest weakness is that I am a perfectionist, and I sometimes spend too much time on small details.|È troppo perfezionista.|«A perfectionist».
-k|Perché vuole il lavoro?|It offers opportunities to grow|It is close to home|It pays more|I am applying for this job because the company offers real opportunities to grow and learn.|Perché offre opportunità di crescita.|«Opportunities to grow».
+k|Qual è il punto debole del candidato?|He is too perfectionist|He is always late|He is shy|My biggest weakness is that I am a perfectionist, and I sometimes spend too much time on small details.|È troppo perfezionista.|«I am a perfectionist»: il difetto è il perfezionismo.
+k|Perché vuole il lavoro?|It offers opportunities to grow|It is close to home|It pays more|I am applying for this job because the company offers real opportunities to grow and learn.|Perché offre opportunità di crescita.|«Opportunities to grow and learn»: possibilità di crescita.
 a|Do you have any other questions about the position before we finish?|are at on is|Ha altre domande sul posto prima di finire?|«Before we finish».|finish=finire
 v|«Strength» is the opposite of «weakness».|«Strength» è il contrario di «weakness».|V|«Strength» is the opposite of «weakness».
 d|I would like to thank you for the opportunity to talk about the position.|Vorrei ringraziarla per l’opportunità di parlare di questo posto.
@@ -382,7 +382,7 @@ e|If I would have more time, I would write a book.|would|If I had more time, I w
 d|I think I would never be bored if I could choose my own job.|Penso che non mi annoierei mai se potessi scegliere il mio lavoro.
 p|If I had more free time, I would learn to play the guitar and write a book.|Se avessi più tempo libero, imparerei a suonare la chitarra e scriverei un libro.
 ##LEZ lez1|If + passato, would + base
-s|«Se fossi in te, accetterei»:|If I were you, I would accept.|If I was you, I will accept.|If I am you, I would accept.|Se fossi in te, accetterei.|«If I were you».
+s|«Se fossi in te, accetterei»:|If I were you, I would accept.|If I was you, I will accept.|If I am you, I would accept.|Se fossi in te, accetterei.|Secondo condizionale: If I were you, I would…
 z|If I [had/have/would have] a bigger salary, I [would/will/had] buy a new car.|Se avessi uno stipendio più alto, comprerei una macchina nuova.|«If + had… would buy».
 w|I don’t have enough time, so I don’t study more.|IF|If I had more time, I would study more|Se avessi più tempo, studierei di più.|Ipotesi irreale.
 t|Cosa faresti se perdessi il lavoro?|What would you do if you lost your job?|did at will|«Would you do… if you lost».|lost=perdesti
@@ -408,7 +408,7 @@ s|«Se potessi, mi licenzierei subito»:|If I could, I would resign immediately.
 c|resign=dimettersi;promote=promuovere;earn=guadagnare;retire=andare in pensione;achieve=raggiungere
 a|If I won a lot of money, I would not stop working, but I would work fewer hours.|are at on is|Se vincessi molti soldi, non smetterei di lavorare, ma lavorerei meno ore.|«Fewer hours».|fewer=meno
 t|Se fossi promosso, avrei più responsabilità.|If I were promoted, I would have more responsibility.|am at will|«If I were promoted».|promoted=promosso
-s|«Cosa faresti se fossi al mio posto?»|What would you do if you were me?|What will you do if you are me?|What do you do if you would be me?|Cosa faresti se fossi al mio posto?|«Would you do… if you were».
+s|«Cosa faresti se fossi al mio posto?»|What would you do if you were me?|What will you do if you are me?|What do you do if you would be me?|Cosa faresti se fossi al mio posto?|Domanda ipotetica: would + verbo base; dopo «if» il passato.
 e|If I would earn more, I would save more.|would|If I earned more, I would save more.|Se guadagnassi di più, risparmierei di più.|Dopo «if» il passato semplice.
 v|«If I were you» is a common way to give advice.|«If I were you» è un modo comune per dare un consiglio.|V|«If I were you» is a common way to give advice.
 d|If I could change one thing about my job, I would have more flexible hours.|Se potessi cambiare una cosa del mio lavoro, avrei orari più flessibili.
@@ -426,7 +426,7 @@ v|We use the first conditional for things that are possible, and the second cond
 d|If I were the owner of this company, I would change the working hours.|Se fossi il proprietario di questa azienda, cambierei l’orario.
 p|If we finish early on Friday, we will have lunch together, but if not, we will go home.|Se finiamo presto venerdì pranzeremo insieme, altrimenti andremo a casa.
 ##LEZ xc|Obiettivi
-s|«Il mio obiettivo è migliorare l’inglese»:|My goal is to improve my English.|My goal is improve my English.|My goal it is to improving English.|Il mio obiettivo è migliorare l’inglese.|«Goal is to + verbo».
+s|«Il mio obiettivo è migliorare l’inglese»:|My goal is to improve my English.|My goal is improve my English.|My goal it is to improving English.|Il mio obiettivo è migliorare l’inglese.|«My goal is to» + verbo.
 c|goal=obiettivo;target=traguardo;aim=scopo;ambition=ambizione;achieve=raggiungere
 a|My main ambition is to run my own business before I turn forty.|are at on is|La mia ambizione principale è gestire un’attività tutta mia prima dei quarant’anni.|«Ambition».|business=attività
 w|I hope to be a manager in five years.|TARGET|My target is to be a manager in five years|Il mio traguardo è diventare direttore fra cinque anni.|«My target is to».
@@ -437,7 +437,7 @@ v|An ambition is something that you strongly want to achieve in your life.|Un’
 d|In order to reach my goal, I will need to take a course and save some money.|Per raggiungere il mio obiettivo, dovrò frequentare un corso e risparmiare dei soldi.
 p|I have set myself a goal: by the end of the year I want to speak English fluently.|Mi sono dato un obiettivo: entro la fine dell’anno voglio parlare inglese correntemente.
 ##LEZ xd|Parlare di futuro
-s|«Cosa speri di fare fra dieci anni?»|What do you hope to be doing in ten years?|What you hope do in ten years?|What do you hoping to doing in ten years?|Cosa speri di fare fra dieci anni?|«Hope to be doing».
+s|«Cosa speri di fare fra dieci anni?»|What do you hope to be doing in ten years?|What you hope do in ten years?|What do you hoping to doing in ten years?|Cosa speri di fare fra dieci anni?|«Hope to be doing»: ciò che si spera di stare facendo allora.
 c|future=futuro;plan=piano;hope=sperare;expect=aspettarsi;intend=avere intenzione
 a|I intend to finish my studies first, and then I will look for a job abroad.|are at on is|Ho intenzione di finire prima gli studi e poi cercherò un lavoro all’estero.|«Intend to».|intend=avere intenzione
 t|Mi aspetto di lavorare qui ancora per qualche anno.|I expect to work here for a few more years.|am at do|«Expect to».|expect=aspettarsi
@@ -448,8 +448,8 @@ s|«Quale frase è un’ipotesi irreale?»|If I lived in London, I would learn E
 x|Scrivi un testo su «Se potessi scegliere qualsiasi lavoro»: cosa faresti, perché, cosa sarebbe difficile e cosa faresti per arrivarci. Usa il secondo condizionale.|50|Che lavoro sceglieresti;Perché;Cosa sarebbe difficile;Almeno tre frasi con if + passato e would|If I could choose any job, I would be…
 p|If I had the chance, I would spend a year working in another country.|Se ne avessi la possibilità, passerei un anno a lavorare in un altro paese.
 ##ASC
-k|Cosa farebbe Tom con più soldi?|Start his own company|Buy a boat|Stop working|If I had more money, I would start my own company and employ ten people.|Aprirebbe un’azienda tutta sua.|«Start my own company».
-k|Che consiglio dà Anna?|Talk to the manager|Leave immediately|Do nothing|If I were you, I would talk to the manager before I made a decision.|Parlare con il direttore.|«Talk to the manager».
+k|Cosa farebbe Tom con più soldi?|Start his own company|Buy a boat|Stop working|If I had more money, I would start my own company and employ ten people.|Aprirebbe un’azienda tutta sua.|«I would start my own company»: aprirebbe un’azienda.
+k|Che consiglio dà Anna?|Talk to the manager|Leave immediately|Do nothing|If I were you, I would talk to the manager before I made a decision.|Parlare con il direttore.|«I would talk to the manager»: consiglia di parlare col responsabile.
 a|If you could change anything about your job, what would it be?|are at on is|Se potessi cambiare qualcosa del tuo lavoro, cosa sarebbe?|«What would it be».|change=cambiare
 v|The sentence «If I won, I would be happy» is about an unlikely situation.|La frase «If I won, I would be happy» riguarda una situazione improbabile.|V|The sentence «If I won, I would be happy» is about an unlikely situation.
 d|I would not leave this job unless I found a much better offer.|Non lascerei questo lavoro a meno che non trovassi un’offerta molto migliore.

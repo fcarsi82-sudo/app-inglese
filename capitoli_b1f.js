@@ -21,7 +21,7 @@ r|@t86a|Cosa devono portare tutti i lavoratori?|Protection for the head and feet
 r|@t86a|Perché le uscite di emergenza devono restare libere?|To let people get out fast in an emergency|So that boxes are safe|So that the floor is dry|Perché tutti possano uscire in fretta.|Nel testo c’è «So that everybody can leave quickly».
 r|@t86a|Cosa si fa per sollevare cose pesanti?|You get another person to lift with you|Lift them alone|Run|Si chiede aiuto a un collega.|Nel testo c’è «Ask a colleague to help».
 c|helmet=casco;floor=pavimento;slip=scivolare;exit=uscita;supervisor=capo reparto
-s|«Uso la scala per arrivare al soffitto»:|I use a ladder to reach the ceiling.|I use a ladder for reach the ceiling.|I use a ladder for to reach the ceiling.|Uso la scala per arrivare al soffitto.|«To + verbo».
+s|«Uso la scala per arrivare al soffitto»:|I use a ladder to reach the ceiling.|I use a ladder for reach the ceiling.|I use a ladder for to reach the ceiling.|Uso la scala per arrivare al soffitto.|«To» + verbo esprime lo scopo.
 a|Do not run, because the floor can be wet and you could slip.|are at on is|Non correre, perché il pavimento può essere bagnato e potresti scivolare.|«You could slip».|slip=scivolare
 t|Tieni le uscite libere in modo che tutti possano uscire.|Keep the exits free so that everybody can get out.|are at do|«So that».|exits=uscite
 e|It is dangerous lifting heavy things alone.|lifting|It is dangerous to lift heavy things alone.|È pericoloso sollevare da soli cose pesanti.|«Dangerous to» + verbo.
@@ -41,7 +41,7 @@ p|We keep the first-aid box near the entrance so that everybody can find it quic
 ##LEZ lez3|Un rapporto sull’incidente
 r|@t86b|Cosa è successo martedì mattina?|An employee injured himself while using something sharp|A machine broke|A fire started|Un operaio si è tagliato la mano.|Nel testo c’è «A worker cut his hand».
 r|@t86b|Perché si è tagliato?|He had not switched the machine off|He was running|He had no gloves|Non aveva spento la macchina.|«He had not switched it off first».
-s|«Sono andato in ospedale per precauzione»:|I went to hospital as a precaution.|I went to hospital for precaution.|I went at hospital as a precaution.|Sono andato in ospedale per precauzione.|«As a precaution».
+s|«Sono andato in ospedale per precauzione»:|I went to hospital as a precaution.|I went to hospital for precaution.|I went at hospital as a precaution.|Sono andato in ospedale per precauzione.|«As a precaution» = per precauzione.
 z|The company has decided [to/for/of] give every worker a safety course, [in order/for order/by order] to avoid similar accidents.|L’azienda ha deciso di dare a ogni lavoratore un corso di sicurezza, per evitare incidenti simili.|«Decide to»; «in order to».
 w|The worker wasn’t careful, so he cut his hand.|CAREFUL|He should have been more careful;He wasn’t careful enough|Avrebbe dovuto essere più attento.|«Careful».
 a|A colleague called the first-aid team, and they put a bandage on the wound.|are at on is|Un collega ha chiamato la squadra di primo soccorso e hanno messo una benda sulla ferita.|«Bandage».|bandage=benda
@@ -50,11 +50,11 @@ e|The accident happens on Tuesday morning at nine o’clock.|happens|The acciden
 d|Nobody else was hurt, and the machine was repaired the same afternoon.|Nessun altro si è fatto male e la macchina è stata riparata nel pomeriggio stesso.
 p|The report says that the worker is fine and that he will return to work on Monday.|Il rapporto dice che il lavoratore sta bene e che tornerà al lavoro lunedì.
 ##LEZ xa|Segnali e cartelli
-s|«Vietato fumare»:|Smoking is not allowed.|Smoking not allow.|It is not allow to smoke.|Vietato fumare.|«Not allowed».
+s|«Vietato fumare»:|Smoking is not allowed.|Smoking not allow.|It is not allow to smoke.|Vietato fumare.|Il verbo come soggetto va in -ing: Smoking is not allowed.
 c|sign=cartello;danger=pericolo;warning=avvertenza;fire=incendio;alarm=allarme
 a|When the fire alarm rings, leave the building by the nearest exit.|are at on is|Quando suona l’allarme antincendio, esci dall’edificio dall’uscita più vicina.|«Fire alarm».|alarm=allarme
 t|Attenzione: pavimento bagnato.|Caution: wet floor.|are at do|«Wet floor».|wet=bagnato
-s|«Stai attento a non scivolare»:|Be careful not to slip.|Be careful don’t slip.|Be careful to not to slip.|Stai attento a non scivolare.|«Be careful not to».
+s|«Stai attento a non scivolare»:|Be careful not to slip.|Be careful don’t slip.|Be careful to not to slip.|Stai attento a non scivolare.|«Be careful not to» + verbo.
 e|You mustn’t to use your phone while you are driving the forklift.|to|You mustn’t use your phone while you are driving the forklift.|Non devi usare il telefono mentre guidi il muletto.|Dopo «mustn’t» il verbo base.
 v|A «warning» tells you that something may be dangerous.|Un «warning» ti avverte che qualcosa può essere pericoloso.|V|A «warning» tells you that something may be dangerous.
 d|Danger! Do not enter this area without a helmet and special shoes.|Pericolo! Non entrare in quest’area senza casco e scarpe speciali.
@@ -72,7 +72,7 @@ v|An «emergency» is a dangerous situation that needs action immediately.|Una �
 d|The nurse asked me what happened and how long ago the accident occurred.|L’infermiera mi ha chiesto cosa fosse successo e quanto tempo prima fosse avvenuto l’incidente.
 p|Stay with the injured person until the ambulance arrives, and keep talking to them calmly.|Resta con la persona ferita finché arriva l’ambulanza e continua a parlarle con calma.
 ##LEZ xc|Salute al lavoro
-s|«Mi fa male la schiena»:|My back hurts.|My back is hurting me pain.|I have hurt in my back.|Mi fa male la schiena.|«Hurt».
+s|«Mi fa male la schiena»:|My back hurts.|My back is hurting me pain.|I have hurt in my back.|Mi fa male la schiena.|La parte del corpo + «hurts».
 c|back=schiena;stress=stress;posture=postura;rest=riposo;healthy=sano
 a|Sit with your back straight, and take a short break from the screen every hour.|are at on is|Siediti con la schiena dritta e fai una breve pausa dallo schermo ogni ora.|«Straight».|straight=dritto
 t|Dormo poco e il lavoro mi stanca molto.|I sleep little and work makes me very tired.|are at do|«Makes me tired».|tired=stanco
@@ -83,7 +83,7 @@ d|Take a walk at lunchtime in order to clear your head and get some fresh air.|F
 t|Un buon riposo è importante per la salute.|A good rest is important for your health.|are at do|«For your health».|health=salute
 p|Many companies offer a gym or a quiet room so that their workers can relax during the day.|Molte aziende offrono una palestra o una stanza tranquilla in modo che i lavoratori possano rilassarsi durante la giornata.
 ##LEZ xd|Scrivere un avviso di sicurezza
-s|«Per favore, leggete questo avviso con attenzione»:|Please read this notice carefully.|Please reading this notice careful.|Please to read this notice with careful.|Per favore leggete questo avviso con attenzione.|«Carefully».
+s|«Per favore, leggete questo avviso con attenzione»:|Please read this notice carefully.|Please reading this notice careful.|Please to read this notice with careful.|Per favore leggete questo avviso con attenzione.|Dopo «please» l’imperativo; l’avverbio è «carefully».
 c|notice=avviso;rule=regola;visitor=visitatore;badge=cartellino;procedure=procedura
 a|All visitors must sign in at the reception and wear a badge during their visit.|are at on is|Tutti i visitatori devono registrarsi alla reception e portare un cartellino durante la visita.|«Sign in».|badge=cartellino
 t|Segui la procedura per ogni emergenza.|Follow the procedure in every emergency.|are at do|«Procedure».|procedure=procedura
@@ -94,8 +94,8 @@ d|Anybody who does not follow these rules will be asked to leave the building.|A
 p|Thank you for your attention, and let’s all work together to keep this place safe.|Grazie per l’attenzione e lavoriamo tutti insieme per mantenere sicuro questo posto.
 t|Segnala qualsiasi pericolo al tuo responsabile.|Report any danger to your supervisor.|are at do|«Report».|report=segnalare
 ##ASC
-k|Perché serve il casco?|To protect the head|To look nice|To keep warm|Workers wear a helmet to protect their head from falling objects.|Per proteggere la testa.|«To protect their head».
-k|Dove si trova la cassetta del pronto soccorso?|Near the entrance|In the office|In the car|The first-aid box is near the entrance so that everybody can find it quickly.|Vicino all’ingresso.|«Near the entrance».
+k|Perché serve il casco?|To protect the head|To look nice|To keep warm|Workers wear a helmet to protect their head from falling objects.|Per proteggere la testa.|«To protect their head»: per proteggere la testa.
+k|Dove si trova la cassetta del pronto soccorso?|Near the entrance|In the office|In the car|The first-aid box is near the entrance so that everybody can find it quickly.|Vicino all’ingresso.|«Near the entrance» = vicino all’ingresso.
 a|Be careful not to touch the machine until it has stopped completely.|are at on is|Stai attento a non toccare la macchina finché non si è fermata del tutto.|«Be careful not to».|completely=del tutto
 v|The word «helmet» means something hard that you wear on your head to protect it.|La parola «helmet» indica qualcosa di rigido che si porta in testa per proteggerla.|V|The word «helmet» means something hard that you wear on your head to protect it.
 d|Please report every accident, even a small one, so that we can learn from it.|Per favore segnalate ogni incidente, anche piccolo, così possiamo imparare.
@@ -159,7 +159,7 @@ p|Because of the strike, many trains were cancelled, so thousands of people coul
 ##LEZ lez3|Una nota interna
 r|@t87b|Di quanto è in ritardo il progetto?|A fortnight|Two days|Two months|Di due settimane.|Nel testo c’è «Two weeks».
 r|@t87b|Qual è il motivo principale?|A program the team needed did not arrive on time|The client changed his mind|The office was closed|Il fornitore ha consegnato il software in ritardo.|Nel testo c’è «The supplier delivered the software late».
-s|«Per questo, i test non sono iniziati in tempo»:|Because of this, the testing could not start on time.|Because this, the testing could not start on time.|Because of that the testing couldn’t to start on time.|Per questo i test non sono potuti cominciare in tempo.|«Because of this».
+s|«Per questo, i test non sono iniziati in tempo»:|Because of this, the testing could not start on time.|Because this, the testing could not start on time.|Because of that the testing couldn’t to start on time.|Per questo i test non sono potuti cominciare in tempo.|«Because of» + nome o pronome.
 z|Two programmers were absent [because of/because/due] illness, [so/because/due to] we hired a temporary worker.|Due programmatori erano assenti a causa di una malattia, perciò abbiamo assunto un lavoratore temporaneo.|«Because of» + nome; «so».
 w|The supplier was late, so the testing could not begin.|RESULT|The supplier was late. As a result, the testing could not begin|Il fornitore era in ritardo; di conseguenza i test non potevano cominciare.|«As a result».
 a|We have asked the supplier for a discount because of the delay.|are at on is|Abbiamo chiesto al fornitore uno sconto a causa del ritardo.|«Because of the delay».|delay=ritardo
@@ -172,14 +172,14 @@ s|«A causa di un errore, la fattura è sbagliata»:|Due to a mistake, the invoi
 c|reason=motivo;result=risultato;cause=causa;mistake=errore;delay=ritardo
 a|The main reason for the delay is that the new machine arrived two weeks late.|are at on is|Il motivo principale del ritardo è che la macchina nuova è arrivata con due settimane di ritardo.|«Reason».|reason=motivo
 t|Il risultato è che abbiamo perso un cliente importante.|The result is that we lost an important client.|are at do|«The result is that».|client=cliente
-s|«Ho dimenticato l’appuntamento, perciò mi dispiace»:|I forgot the appointment, so I am sorry.|I forgot the appointment, because I am sorry.|I forgot the appointment, due to I am sorry.|Ho dimenticato l’appuntamento, perciò mi dispiace.|«So».
+s|«Ho dimenticato l’appuntamento, perciò mi dispiace»:|I forgot the appointment, so I am sorry.|I forgot the appointment, because I am sorry.|I forgot the appointment, due to I am sorry.|Ho dimenticato l’appuntamento, perciò mi dispiace.|«So» = perciò; «because» introduce invece la causa.
 e|He was late due to he missed the train.|to|He was late because he missed the train.|È arrivato tardi perché ha perso il treno.|«Due to» + nome; «because» + frase.
 v|The «cause» of a problem is the thing that makes it happen.|La «cause» di un problema è la cosa che lo fa succedere.|V|The «cause» of a problem is the thing that makes it happen.
 d|The reason why the sales went down is that our competitor opened a new shop nearby.|Il motivo per cui le vendite sono calate è che il nostro concorrente ha aperto un nuovo negozio vicino.
 t|Per colpa del traffico siamo arrivati un’ora dopo.|Because of the traffic, we arrived an hour later.|are at do|«Because of the traffic».|traffic=traffico
 p|There were two main causes: the high prices and the lack of staff, and as a result we lost customers.|Ci sono state due cause principali: i prezzi alti e la mancanza di personale, e di conseguenza abbiamo perso clienti.
 ##LEZ xb|Numeri e andamento
-s|«Le vendite sono aumentate del cinque per cento»:|Sales rose by five per cent.|Sales rose of five per cent.|Sales rise five per cent.|Le vendite sono aumentate del cinque per cento.|«Rose by».
+s|«Le vendite sono aumentate del cinque per cento»:|Sales rose by five per cent.|Sales rose of five per cent.|Sales rise five per cent.|Le vendite sono aumentate del cinque per cento.|«Rise by» indica di quanto; il passato è «rose».
 c|rise=aumentare;fall=calare;increase=aumento;decrease=diminuzione;stable=stabile
 a|The number of customers increased from two hundred to three hundred in six months.|are at on is|Il numero di clienti è passato da duecento a trecento in sei mesi.|«From… to».|increased=aumentato
 w|Last year we had 100 customers and this year we have 120.|INCREASED|The number of customers increased by twenty per cent;The number of customers has increased by twenty per cent|Il numero di clienti è aumentato del venti per cento.|«Increased by».
@@ -190,7 +190,7 @@ v|If a number is «stable», it does not go up or down.|Se un numero è «stable
 d|The graph shows that the number of visitors dropped sharply in the winter months.|Il grafico mostra che il numero di visitatori è calato bruscamente nei mesi invernali.
 p|Compared with last year, the profit has fallen slightly, but the number of customers is still growing.|Rispetto all’anno scorso il profitto è calato leggermente, ma il numero di clienti continua a crescere.
 ##LEZ xc|Collegare le idee
-s|«Inoltre, abbiamo ricevuto due reclami»:|In addition, we received two complaints.|Besides of that, we received two complaints.|Addition, we received two complaints.|Inoltre abbiamo ricevuto due reclami.|«In addition».
+s|«Inoltre, abbiamo ricevuto due reclami»:|In addition, we received two complaints.|Besides of that, we received two complaints.|Addition, we received two complaints.|Inoltre abbiamo ricevuto due reclami.|«In addition» = inoltre.
 c|firstly=in primo luogo;secondly=in secondo luogo;finally=infine;moreover=inoltre;however=tuttavia
 a|Firstly, the price is too high. Secondly, the delivery is too slow.|are at on is|In primo luogo il prezzo è troppo alto. In secondo luogo la consegna è troppo lenta.|«Firstly… secondly».|delivery=consegna
 t|In conclusione, consiglio di cambiare fornitore.|In conclusion, I recommend changing supplier.|are at do|«In conclusion».|recommend=consigliare
@@ -201,7 +201,7 @@ d|Finally, I would like to say that the team worked very hard during the whole p
 t|Per questi motivi propongo una nuova strategia.|For these reasons, I propose a new strategy.|are at do|«For these reasons».|strategy=strategia
 p|To sum up, the results are good, but we must continue to improve our service.|Riassumendo, i risultati sono buoni, ma dobbiamo continuare a migliorare il servizio.
 ##LEZ xd|Scrivere il rapporto
-s|«Questo rapporto riguarda le vendite dell’ultimo trimestre»:|This report is about the sales of the last quarter.|This report talks the sales of the last quarter.|This report is regarding of the last quarter sales.|Questo rapporto riguarda le vendite dell’ultimo trimestre.|«Is about».
+s|«Questo rapporto riguarda le vendite dell’ultimo trimestre»:|This report is about the sales of the last quarter.|This report talks the sales of the last quarter.|This report is regarding of the last quarter sales.|Questo rapporto riguarda le vendite dell’ultimo trimestre.|«Be about» = riguardare.
 c|report=rapporto;quarter=trimestre;summary=riassunto;conclusion=conclusione;recommendation=raccomandazione
 a|The aim of this report is to explain why our sales went down in the last quarter.|are at on is|Lo scopo di questo rapporto è spiegare perché le vendite sono calate nell’ultimo trimestre.|«The aim of».|aim=scopo
 t|Il rapporto è composto da tre parti.|The report has three parts.|are at do|«Parts».|parts=parti
@@ -212,8 +212,8 @@ d|My recommendation is that we change the supplier, because the service has been
 p|I hope that this report is useful, and I am available if you have any questions.|Spero che questo rapporto sia utile e sono a disposizione per qualsiasi domanda.
 t|La conclusione è che dobbiamo agire subito.|The conclusion is that we must act immediately.|are at do|«Conclusion».|immediately=subito
 ##ASC
-k|Perché le vendite sono calate?|Because of bad weather|Because of a strike|Because of a fire|Sales went down because of the bad weather, and a few customers also complained about the prices.|A causa del maltempo.|«Because of the bad weather».
-k|Quando finirà il progetto?|By the end of the month|Next year|Next week|The project is late, but we expect to finish it by the end of the month.|Entro la fine del mese.|«By the end of the month».
+k|Perché le vendite sono calate?|Because of bad weather|Because of a strike|Because of a fire|Sales went down because of the bad weather, and a few customers also complained about the prices.|A causa del maltempo.|«Because of the bad weather»: per il maltempo.
+k|Quando finirà il progetto?|By the end of the month|Next year|Next week|The project is late, but we expect to finish it by the end of the month.|Entro la fine del mese.|«By the end of the month» = entro fine mese.
 a|The delivery was late, so the client asked for a discount.|are at on is|La consegna era in ritardo, quindi il cliente ha chiesto uno sconto.|«So».|discount=sconto
 v|The word «therefore» is more formal than «so».|La parola «therefore» è più formale di «so».|V|The word «therefore» is more formal than «so».
 d|As a result of the changes, the number of complaints fell by half.|In seguito ai cambiamenti il numero di reclami è dimezzato.
@@ -286,7 +286,7 @@ e|I wonder that each employee will have their own desk.|that|I wonder whether ea
 d|I look forward to your reply, and thank you very much for your help.|Attendo con piacere la sua risposta e la ringrazio molto per l’aiuto.
 p|Please tell me what documents I need to bring on the first day at the new office.|Mi dica per favore quali documenti devo portare il primo giorno nel nuovo ufficio.
 ##LEZ xa|Chiedere in ufficio
-s|«Sa chi si occupa delle paghe?»|Do you know who is in charge of the payroll?|Do you know who is in charge the payroll?|Do you know who in charge is of the payroll?|Sa chi si occupa delle paghe?|«Who is».
+s|«Sa chi si occupa delle paghe?»|Do you know who is in charge of the payroll?|Do you know who is in charge the payroll?|Do you know who in charge is of the payroll?|Sa chi si occupa delle paghe?|«In charge of» = responsabile di; domanda indiretta: who is in charge.
 c|payroll=paghe;department=reparto;manager=direttore;form=modulo;deadline=scadenza
 a|Could you tell me which department I should contact about my holiday?|are at on is|Può dirmi a quale reparto devo rivolgermi per le mie ferie?|«Which department».|contact=contattare
 t|Non so dove abbia messo il modulo.|I don’t know where I have put the form.|are at do|«Where I have put».|form=modulo
@@ -330,8 +330,8 @@ d|I look forward to hearing from you, and thank you in advance for your help.|Sp
 p|If you need any other details, please let me know and I will send them as soon as possible.|Se ha bisogno di altri dettagli me lo faccia sapere e li manderò il prima possibile.
 t|Può dirmi se la lezione di prova è gratuita?|Could you tell me if the trial lesson is free?|are at do|«Trial lesson».|trial=di prova
 ##ASC
-k|Cosa vuole sapere il cliente?|What time the shop opens|Where the station is|How old the manager is|The customer would like to know what time the shop opens on Saturday.|A che ora apre il negozio.|«What time the shop opens».
-k|Dov’è la sala riunioni?|On the second floor|In the hall|Outside|Could you tell me where the meeting room is? It is on the second floor.|Al secondo piano.|«On the second floor».
+k|Cosa vuole sapere il cliente?|What time the shop opens|Where the station is|How old the manager is|The customer would like to know what time the shop opens on Saturday.|A che ora apre il negozio.|«What time the shop opens»: l’orario di apertura.
+k|Dov’è la sala riunioni?|On the second floor|In the hall|Outside|Could you tell me where the meeting room is? It is on the second floor.|Al secondo piano.|«On the second floor» = al secondo piano.
 a|I wonder whether the manager has already received my email.|are at on is|Mi chiedo se il direttore abbia già ricevuto la mia e-mail.|«I wonder whether».|received=ricevuto
 v|After «I wonder» we use «if» or «whether», and the verb comes after the subject.|Dopo «I wonder» si usa «if» o «whether» e il verbo viene dopo il soggetto.|V|After «I wonder» we use «if» or «whether», and the verb comes after the subject.
 d|Do you know if the museum is open on Monday morning?|Sa se il museo è aperto lunedì mattina?
@@ -375,7 +375,7 @@ r|@t89a|Perché è stata annullata la riunione di venerdì?|The director was ill
 r|@t89a|Quando è stata rimandata?|It will now happen early next week|Until Monday|For ever|A martedì prossimo.|Nel testo c’è «Until next Tuesday».
 r|@t89a|Cosa è finito mercoledì?|There was nothing left to print on|Coffee|Time|La carta.|Nel testo c’è «Paper».
 c|call off=annullare;put off=rimandare;set up=organizzare;run out of=finire;hand in=consegnare
-s|«Dobbiamo rimandare l’incontro»:|We must put off the meeting.|We must put the meeting of.|We must put out the meeting.|Dobbiamo rimandare l’incontro.|«Put off».
+s|«Dobbiamo rimandare l’incontro»:|We must put off the meeting.|We must put the meeting of.|We must put out the meeting.|Dobbiamo rimandare l’incontro.|«Put off» = rimandare.
 a|A new colleague has taken over my old project, and I am setting up a new team.|are at on is|Un nuovo collega ha preso in carico il mio vecchio progetto e io sto organizzando una nuova squadra.|«Take over»; «set up».|colleague=collega
 t|Abbiamo finito la carta, quindi dobbiamo ordinarne altra.|We have run out of paper, so we must order some more.|are at do|«Run out of».|order=ordinare
 e|The director called of the meeting because he was ill.|of|The director called off the meeting because he was ill.|Il direttore ha annullato la riunione perché era malato.|«Call off».
@@ -386,7 +386,7 @@ s|«Compilalo e consegnalo»:|Fill it in and hand it in.|Fill in it and hand in 
 z|We are looking [into/in/at to] the problem, and we will find [out/in/up] the cause soon.|Stiamo esaminando il problema e scopriremo presto la causa.|«Look into»; «find out».
 w|The manager refused the offer because it was too low.|DOWN|The manager turned down the offer|Il direttore ha rifiutato l’offerta.|«Turn down».
 t|Dobbiamo occuparci di molti clienti questa settimana.|We have to deal with many clients this week.|are at do|«Deal with».|clients=clienti
-s|«Ho avuto un’idea»:|I came up with an idea.|I came out with idea.|I came to up an idea.|Ho avuto un’idea.|«Come up with».
+s|«Ho avuto un’idea»:|I came up with an idea.|I came out with idea.|I came to up an idea.|Ho avuto un’idea.|«Come up with» = farsi venire un’idea.
 e|They carried on a survey among the customers.|on|They carried out a survey among the customers.|Hanno condotto un sondaggio tra i clienti.|«Carry out».
 a|The company is going to take on ten new workers before the summer.|are at on is|L’azienda assumerà dieci nuovi lavoratori prima dell’estate.|«Take on».|workers=lavoratori
 v|«Turn down» means «refuse» an offer, a job or a request.|«Turn down» significa «rifiutare» un’offerta, un lavoro o una richiesta.|V|«Turn down» means «refuse» an offer, a job or a request.
@@ -404,18 +404,18 @@ e|We will look the problem into and call you tomorrow.|into|We will look into th
 d|The shop has sorted out the problem, and the parcel will arrive on Friday.|Il negozio ha risolto il problema e il pacco arriverà venerdì.
 p|I am sorry about the delay, and I will deal with this matter personally.|Mi dispiace per il ritardo e mi occuperò personalmente della questione.
 ##LEZ xa|Giornata in ufficio
-s|«Si è presentato in ritardo»:|He turned up late.|He turned on late.|He turned off late.|Si è presentato in ritardo.|«Turn up».
+s|«Si è presentato in ritardo»:|He turned up late.|He turned on late.|He turned off late.|Si è presentato in ritardo.|«Turn up» = presentarsi, arrivare.
 c|turn up=presentarsi;take over=subentrare;sort out=risolvere;carry on=continuare;look after=occuparsi di
 a|Could you look after my clients while I am away, and carry on with the project?|are at on is|Potresti occuparti dei miei clienti mentre sono via e continuare il progetto?|«Look after»; «carry on».|clients=clienti
 t|Ho dovuto mettere da parte il lavoro per rispondere alle mail.|I had to put the work aside to answer the emails.|are at do|«Put aside».|aside=da parte
-s|«Chi si occupa dei clienti?»|Who looks after the clients?|Who looks the clients after?|Who looks up the clients?|Chi si occupa dei clienti?|«Look after».
+s|«Chi si occupa dei clienti?»|Who looks after the clients?|Who looks the clients after?|Who looks up the clients?|Chi si occupa dei clienti?|«Look after» = occuparsi di; le due parti restano unite.
 e|The meeting was put of until next week.|of|The meeting was put off until next week.|La riunione è stata rimandata alla settimana prossima.|«Put off».
 v|«Carry on» means «continue» doing something.|«Carry on» significa «continuare» a fare qualcosa.|V|«Carry on» means «continue» doing something.
 d|My colleague will take over the project when I go on holiday next month.|Il mio collega subentrerà nel progetto quando andrò in ferie il mese prossimo.
 t|Siamo rimasti senza caffè e senza biscotti.|We ran out of coffee and biscuits.|are at will|«Run out of».|biscuits=biscotti
 p|When the manager turned up, everybody stopped talking and went back to work.|Quando il direttore si è presentato, tutti hanno smesso di parlare e sono tornati al lavoro.
 ##LEZ xb|Riunioni e progetti
-s|«Dobbiamo organizzare una nuova riunione»:|We have to set up a new meeting.|We have to set a new meeting up it.|We have to set on a new meeting.|Dobbiamo organizzare una nuova riunione.|«Set up».
+s|«Dobbiamo organizzare una nuova riunione»:|We have to set up a new meeting.|We have to set a new meeting up it.|We have to set on a new meeting.|Dobbiamo organizzare una nuova riunione.|«Set up» = organizzare.
 c|set up=organizzare;go ahead=procedere;back up=sostenere;work out=risolvere;bring up=sollevare
 a|Nobody brought up the problem during the meeting, so we decided to go ahead with the plan.|are at on is|Nessuno ha sollevato il problema durante la riunione, quindi abbiamo deciso di procedere con il piano.|«Bring up»; «go ahead».|decided=deciso
 w|The client wants to cancel the contract, but we hope to solve this problem.|WORK|We hope to work it out;We hope we can work it out|Speriamo di risolvere la questione.|«Work out».
@@ -426,18 +426,18 @@ v|If you «go ahead» with something, you start doing it after a decision.|Se «
 d|If we back up each other, the team will be stronger and more successful.|Se ci sosteniamo a vicenda, la squadra sarà più forte e avrà più successo.
 p|After a long discussion, we worked out a plan and set up a meeting for next Monday.|Dopo una lunga discussione abbiamo elaborato un piano e organizzato una riunione per lunedì prossimo.
 ##LEZ xc|Carriera e lavoro
-s|«Vado d’accordo con i miei colleghi»:|I get on well with my new colleagues.|I get along to my new colleagues.|I go on well with my new colleagues.|Vado d’accordo con i miei nuovi colleghi.|«Get on with».
+s|«Vado d’accordo con i miei colleghi»:|I get on well with my new colleagues.|I get along to my new colleagues.|I go on well with my new colleagues.|Vado d’accordo con i miei nuovi colleghi.|«Get on well with» = andare d’accordo con.
 c|give up=lasciare;take on=assumere;get on with=andare d’accordo con;look forward to=non vedere l’ora di;sign up=iscriversi
 a|I get on well with my colleagues, and I am looking forward to the next project.|are at on is|Vado d’accordo con i colleghi e non vedo l’ora di cominciare il prossimo progetto.|«Get on with».|project=progetto
 t|Mi sono iscritto a un corso di inglese serale.|I signed up for an evening English course.|are at do|«Sign up for».|evening=serale
-s|«Ha lasciato il lavoro l’anno scorso»:|She gave up her job last year.|She gave on her job last year.|She gave away to her job last year.|Ha lasciato il lavoro l’anno scorso.|«Give up».
+s|«Ha lasciato il lavoro l’anno scorso»:|She gave up her job last year.|She gave on her job last year.|She gave away to her job last year.|Ha lasciato il lavoro l’anno scorso.|«Give up a job» = lasciare il lavoro.
 e|My company is going to take in ten new workers.|in|My company is going to take on ten new workers.|La mia azienda assumerà dieci nuovi lavoratori.|«Take on» = assumere.
 v|When you «give up» something, you stop doing it.|Quando «give up» qualcosa, smetti di farla.|V|When you «give up» something, you stop doing it.
 d|He gave up smoking and started to do more exercise, and now he feels much better.|Ha smesso di fumare e ha iniziato a fare più esercizio, e ora si sente molto meglio.
 t|Non vedo l’ora di cominciare il nuovo lavoro.|I am looking forward to starting the new job.|are at do|«Looking forward to».|starting=cominciare
 p|If you want to get on in your career, you should keep learning and take on new challenges.|Se vuoi fare carriera, devi continuare a imparare e accettare nuove sfide.
 ##LEZ xd|Scrivere con i phrasal verbs
-s|«Le scrivo per rimandare l’appuntamento»:|I am writing to put off our appointment.|I am writing to put our appointment of.|I am writing for putting off our appointment.|Le scrivo per rimandare l’appuntamento.|«Put off».
+s|«Le scrivo per rimandare l’appuntamento»:|I am writing to put off our appointment.|I am writing to put our appointment of.|I am writing for putting off our appointment.|Le scrivo per rimandare l’appuntamento.|«To put off» + cosa: lo scopo si esprime con «to».
 c|put off=rimandare;call off=annullare;carry out=eseguire;find out=scoprire;sort out=risolvere
 a|We have decided to call off the meeting and to set up a new one next month.|are at on is|Abbiamo deciso di annullare la riunione e di organizzarne una nuova il mese prossimo.|«Call off»; «set up».|month=mese
 t|Spero che riusciamo a risolvere presto il problema.|I hope that we can sort out the problem soon.|are at do|«Sort out».|soon=presto
@@ -448,8 +448,8 @@ d|I will let you know as soon as I find out more about the problem.|Ti farò sap
 p|Thank you for your patience while we sort out the problem with your order.|Grazie per la pazienza mentre risolviamo il problema con il suo ordine.
 t|Abbiamo rimandato la festa a sabato.|We have put the party off until Saturday.|are at do|«Put off».|party=festa
 ##ASC
-k|Cosa è stato annullato?|The meeting on Friday|The party|The course|The director called off the meeting on Friday, but we will set up a new one soon.|La riunione di venerdì.|«Called off the meeting».
-k|Perché il lavoro è fermo?|They ran out of paper|There is no light|The boss is away|The printer has stopped because we have run out of paper.|Hanno finito la carta.|«Run out of paper».
+k|Cosa è stato annullato?|The meeting on Friday|The party|The course|The director called off the meeting on Friday, but we will set up a new one soon.|La riunione di venerdì.|«Called off the meeting»: ha annullato la riunione.
+k|Perché il lavoro è fermo?|They ran out of paper|There is no light|The boss is away|The printer has stopped because we have run out of paper.|Hanno finito la carta.|«We have run out of paper»: è finita la carta.
 a|Could you look into this problem and tell me what you find out?|are at on is|Potresti esaminare questo problema e dirmi cosa scopri?|«Look into»; «find out».|problem=problema
 v|A «phrasal verb» has two or three words and often a new meaning.|Un «phrasal verb» ha due o tre parole e spesso un significato nuovo.|V|A «phrasal verb» has two or three words and often a new meaning.
 d|We have to deal with a lot of emails every morning before we can start the real work.|Dobbiamo occuparci di molte e-mail ogni mattina prima di poter cominciare il lavoro vero.

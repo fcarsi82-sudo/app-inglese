@@ -15,7 +15,7 @@ X|I was born on 1990.|I was born in 1990.|Con gli anni «in».
 ##SCENA c21a|📅|Fissare un giorno|a friend who wants to organise a dinner|choose a day and a time for dinner, say when you are busy|scegli giorno e ora per una cena, di’ quando sei occupato|un amico che organizza una cena|jack
 ##SCENA c21b|🎂|Compleanni|a colleague preparing a birthday calendar|say your birthday, ask about theirs, talk about your favourite month|di’ quando compi gli anni, chiedi il suo, parla del mese preferito|una collega che prepara il calendario dei compleanni|lily
 ##LEZ lez0|I giorni
-s|Che giorno viene dopo «Tuesday»?|Wednesday|Thursday|Monday|Mercoledì.|«Wednesday».
+s|Che giorno viene dopo «Tuesday»?|Wednesday|Thursday|Monday|Mercoledì.|L’ordine è Tuesday (martedì), Wednesday (mercoledì), Thursday (giovedì).
 c|Monday=lunedì;Tuesday=martedì;Thursday=giovedì;Friday=venerdì;Sunday=domenica
 a|I work from Monday to Friday.|for on at|Lavoro dal lunedì al venerdì.|«From… to…».|from Monday=da lunedì
 t|Sabato sto a casa.|On Saturday I stay at home.|in the stays|Con i giorni «on».|I stay=sto
@@ -26,7 +26,7 @@ d|What day is it today?|Che giorno è oggi?
 t|A domani mattina.|See you tomorrow morning.|at the day|Niente articolo.|tomorrow morning=domani mattina
 p|Tuesday, Wednesday and Thursday.|Martedì, mercoledì e giovedì.
 ##LEZ lez1|I mesi e le stagioni
-s|Che mese viene dopo «June»?|July|January|August|Luglio.|«July».
+s|Che mese viene dopo «June»?|July|January|August|Luglio.|L’ordine è May, June, July, August: dopo giugno viene luglio.
 c|January=gennaio;March=marzo;June=giugno;August=agosto;October=ottobre
 a|It is very hot here in August.|on at much is|Qui ad agosto fa molto caldo.|Con i mesi «in».|hot=caldo
 t|Il mio compleanno è a maggio.|My birthday is in May.|on of the|Mesi: «in».|birthday=compleanno
@@ -41,14 +41,14 @@ s|Come si dice «il primo maggio»?|the first of May|the one of May|first from M
 c|today=oggi;tomorrow=domani;yesterday=ieri;week=settimana;year=anno
 a|The meeting is on the third of March.|in three march’s for|La riunione è il tre marzo.|Data con «on».|third=tre (ordinale)
 t|Sono nato nel 1990.|I was born in 1990.|on at am|«I was born» = sono nato.|I was born=sono nato
-s|Chiedi la data di oggi.|What is the date today?|Which day of number is?|What date have we?|Che data è oggi?|«What is the date?»
+s|Chiedi la data di oggi.|What is the date today?|Which day of number is?|What date have we?|Che data è oggi?|La data si chiede con «What is the date…?»; la domanda è fatta con il verbo «essere».
 e|My birthday is the two of April.|two|My birthday is the second of April.|Il mio compleanno è il due aprile.|Ordinale: «second».
 v|Next week I am on holiday.|La settimana scorsa ero in ferie.|F|La prossima settimana sono in ferie.
 d|The twentieth of September.|Il venti settembre.
 t|La prossima settimana.|Next week.|the after weeks|Senza «the».|next=prossimo
 p|My birthday is on the fifth of June.|Il mio compleanno è il cinque giugno.
 ##LEZ xa|Ogni quanto
-s|«Due volte alla settimana»:|twice a week|two times for week|double in week|Due volte alla settimana.|«Twice a».
+s|«Due volte alla settimana»:|twice a week|two times for week|double in week|Due volte alla settimana.|«Twice» = due volte; poi «a week», senza preposizione (once, twice, three times a week).
 c|always=sempre;often=spesso;sometimes=a volte;never=mai;usually=di solito
 a|I usually have lunch at one o’clock.|use in of for|Di solito pranzo all’una.|«Usually» prima del verbo.|usually=di solito
 t|Non arrivo mai tardi.|I am never late.|don’t no ever|«Never» dopo «be».|never=mai
@@ -59,7 +59,7 @@ d|How often do you cook?|Ogni quanto cucini?
 t|Vado a correre una volta alla settimana.|I go running once a week.|one for run|«Once a week».|once=una volta
 p|I always have coffee in the morning.|La mattina prendo sempre il caffè.
 ##LEZ xb|Feste e ricorrenze
-s|«Buon compleanno!»:|Happy birthday!|Good birthday!|Happy year old!|Buon compleanno!|«Happy birthday».
+s|«Buon compleanno!»:|Happy birthday!|Good birthday!|Happy year old!|Buon compleanno!|La formula fissa è «Happy birthday»; non si usa «good».
 c|Christmas=Natale;Easter=Pasqua;New Year=Capodanno;holiday=vacanza;party=festa
 a|We have a big party at Christmas.|on in of made|A Natale facciamo una grande festa.|«At Christmas».|at Christmas=a Natale
 t|Buon anno a tutti.|Happy New Year everyone.|good years all|«Happy New Year».|everyone=tutti
@@ -81,18 +81,18 @@ d|See you later this afternoon.|A più tardi, nel pomeriggio.
 t|Il treno è partito un’ora fa.|The train left an hour ago.|before leaves one|«Ago».|ago=fa
 p|Not now, maybe later.|Non adesso, forse più tardi.
 ##LEZ xd|L’agenda
-s|«Sono occupato venerdì»:|I am busy on Friday.|I have occupied Friday.|I am full in Friday.|Venerdì sono occupato.|«Busy».
+s|«Sono occupato venerdì»:|I am busy on Friday.|I have occupied Friday.|I am full in Friday.|Venerdì sono occupato.|«Sono occupato» è «I am busy»; «full» vuol dire pieno, anche di cibo.
 c|busy=occupato;free=libero;meeting=riunione;appointment=appuntamento;diary=agenda
 a|I have an appointment at the dentist on Monday.|a in of are|Lunedì ho un appuntamento dal dentista.|«Appointment» per dentista e medico.|dentist=dentista
 t|Sei libero giovedì?|Are you free on Thursday?|do have in|«Free» con «be».|free=libero
-s|Proponi un altro giorno.|What about Wednesday?|How about is Wednesday?|And if Wednesday be?|E mercoledì?|«What about…?»
+s|Proponi un altro giorno.|What about Wednesday?|How about is Wednesday?|And if Wednesday be?|E mercoledì?|«What about…?» + nome o giorno fa una proposta: e se…?
 e|I can’t on the Monday.|the|I can’t on Monday.|Lunedì non posso.|I giorni senza articolo.
 v|The meeting is every Tuesday morning.|La riunione è ogni martedì mattina.|V|La riunione è ogni martedì mattina.
 d|I will write it in my diary.|Me lo segno in agenda.
 t|Mercoledì va benissimo per me.|Wednesday is perfect for me.|goes to my|«È perfetto per me».|perfect=perfetto
 p|Is Friday morning good for you?|Ti va bene venerdì mattina?
 ##ASC
-k|Quando è la festa?|Sabato sera|Domenica mattina|Venerdì sera|The party is on Saturday evening at my flat.|La festa è sabato sera.|«Saturday evening».
+k|Quando è la festa?|Sabato sera|Domenica mattina|Venerdì sera|The party is on Saturday evening at my flat.|La festa è sabato sera.|«Saturday evening» = sabato sera; «evening» è la sera, «night» la notte.
 k|Quando è il compleanno di Ben?|Il 12 luglio|Il 20 luglio|Il 12 giugno|Ben was born on the twelfth of July.|È il dodici luglio.|«Twelfth» = dodicesimo.
 a|I never work at the weekend.|not in the works|Nel fine settimana non lavoro mai.|«Never» = mai.|weekend=fine settimana
 v|The course starts in September.|Il corso comincia a dicembre.|F|Il corso comincia a settembre.
@@ -136,18 +136,18 @@ s|«Fa freddo»:|It is cold.|It makes cold.|There is cold.|Fa freddo.|Per il tem
 c|sunny=soleggiato;cloudy=nuvoloso;windy=ventoso;foggy=nebbioso;warm=tiepido
 a|It is very windy on the coast today.|makes wind in much|Oggi sulla costa c’è molto vento.|«Windy» = ventoso.|coast=costa
 t|Sta piovendo forte.|It is raining hard.|does rain’s strong|«Hard» per la pioggia forte.|hard=forte
-s|Chiedi che tempo fa.|What is the weather like?|How weather is it making?|What time does it?|Che tempo fa?|«What… like?»
+s|Chiedi che tempo fa.|What is the weather like?|How weather is it making?|What time does it?|Che tempo fa?|La domanda fissa sul meteo è «What is the weather like?»; «time» è l’ora.
 e|It rains at the moment.|rains|It is raining at the moment.|In questo momento piove.|Adesso: presente continuo.
 v|It is sunny but quite cold.|C’è il sole ma fa piuttosto freddo.|V|C’è il sole ma fa piuttosto freddo.
 d|It often snows in January.|A gennaio nevica spesso.
 t|Domani sarà nuvoloso.|Tomorrow will be cloudy.|is makes clouds|«Will be» per il futuro.|will be=sarà
 p|What a lovely sunny day.|Che bella giornata di sole.
 ##LEZ lez1|I vestiti
-s|«Le scarpe»:|shoes|socks|shorts|Scarpe.|«Shoes».
+s|«Le scarpe»:|shoes|socks|shorts|Scarpe.|«Shoes» scarpe, «socks» calzini, «shorts» pantaloncini.
 c|shirt=camicia;trousers=pantaloni;dress=vestito (da donna);jumper=maglione;hat=cappello
 a|I need a new pair of trousers.|trouser par the of|Ho bisogno di un paio di pantaloni nuovi.|«A pair of».|a pair of=un paio di
 t|Questa gonna è troppo corta.|This skirt is too short.|very much low|«Too» = troppo.|skirt=gonna
-s|«Indossare»:|wear|dress on|carry|Indossare.|«Wear».
+s|«Indossare»:|wear|dress on|carry|Indossare.|«Wear» = avere addosso; «carry» è portare in mano, «dress» si usa per vestire qualcuno o vestirsi.
 e|These trousers is very nice.|is|These trousers are very nice.|Questi pantaloni sono molto belli.|«Trousers» è plurale.
 v|He has got black boots and grey socks.|Ha gli stivali neri e i calzini grigi.|V|Ha gli stivali neri e i calzini grigi.
 d|Put your jacket on.|Mettiti la giacca.
@@ -176,7 +176,7 @@ d|It is freezing outside.|Fuori si gela.
 t|Hai freddo?|Are you cold?|have do chill|«Are you…?»|cold=freddo
 p|It is too warm for a coat.|Fa troppo caldo per il cappotto.
 ##LEZ xb|Nel negozio di vestiti
-s|Chiedi di provare delle scarpe.|Can I try them on?|Can I prove them?|Can I taste them?|Posso provarle?|«Try on».
+s|Chiedi di provare delle scarpe.|Can I try them on?|Can I prove them?|Can I taste them?|Posso provarle?|«Try on» è provare un capo; il pronome sta in mezzo: try them on.
 c|fitting room=camerino;size=taglia;medium=media;large=grande;sale=saldi
 a|The fitting rooms are over there.|room is in here|I camerini sono laggiù.|«Fitting room».|over there=laggiù
 t|Ce l’avete in blu?|Have you got it in blue?|of are with|«In» + colore.|in blue=in blu
@@ -187,22 +187,22 @@ d|These shoes are too tight.|Queste scarpe sono troppo strette.
 t|Ne avete una più grande?|Have you got a bigger one?|more big is|Comparativo corto: -er.|bigger=più grande
 p|Can I try these trousers on?|Posso provare questi pantaloni?
 ##LEZ xc|Vestirsi secondo il tempo
-s|Piove: cosa prendi?|an umbrella|sunglasses|sandals|Un ombrello.|«Umbrella».
+s|Piove: cosa prendi?|an umbrella|sunglasses|sandals|Un ombrello.|Con la pioggia si prende «an umbrella»; «an» perché la parola inizia per vocale.
 c|raincoat=impermeabile;boots=stivali;scarf=sciarpa;sunglasses=occhiali da sole;T-shirt=maglietta
 a|Take your sunglasses because it is very bright.|take the why of|Prendi gli occhiali da sole perché c’è molta luce.|«Because» = perché.|bright=luminoso
 t|Non dimenticare la sciarpa.|Don’t forget your scarf.|no of the|Imperativo negativo: «Don’t».|don’t forget=non dimenticare
-s|Completa: «It is snowing, so I am ___ my boots.»|wearing|carrying on|dressing|Nevica, quindi metto gli stivali.|«Wear».
+s|Completa: «It is snowing, so I am ___ my boots.»|wearing|carrying on|dressing|Nevica, quindi metto gli stivali.|Per i vestiti e le scarpe addosso si usa «wear»: I am wearing my boots.
 e|The mountains are very wind.|wind|The mountains are very windy.|In montagna c’è molto vento.|Serve l’aggettivo «windy».
 v|You don’t need a coat today.|Oggi ti serve il cappotto.|F|Oggi non ti serve il cappotto.
 d|It might rain this afternoon.|Forse nel pomeriggio piove.
 t|Fa caldo, togliti il maglione.|It is hot, take your jumper off.|makes put out|«Take off» = togliere.|take off=togliere
 p|Don’t forget your raincoat.|Non dimenticare l’impermeabile.
 ##LEZ xd|Le stagioni e i posti
-s|«In inverno fa buio presto»:|In winter it gets dark early.|At winter is dark soon.|In the winter does night early.|In inverno fa buio presto.|«It gets dark».
+s|«In inverno fa buio presto»:|In winter it gets dark early.|At winter is dark soon.|In the winter does night early.|In inverno fa buio presto.|«It gets dark» = si fa buio; le stagioni vogliono «in»: in winter.
 c|beach=spiaggia;mountain=montagna;snow=neve;rain=pioggia;cloud=nuvola
 a|There is a lot of snow in the mountains.|are much on of|In montagna c’è molta neve.|«A lot of».|a lot of=molto
 t|D’estate andiamo al mare.|In summer we go to the beach.|at sea goes|«Go to the beach».|beach=mare, spiaggia
-s|«Che stagione ti piace di più?»|Which season do you like best?|What season is liking you more?|Which season you prefer to like?|Quale stagione preferisci?|«Like best».
+s|«Che stagione ti piace di più?»|Which season do you like best?|What season is liking you more?|Which season you prefer to like?|Quale stagione preferisci?|«Like best» = preferire tra più cose; la domanda usa «do»: do you like best?
 e|In England rains a lot.|rains|In England it rains a lot.|In Inghilterra piove molto.|Serve il soggetto «it».
 v|Spring is my favourite season.|La primavera è la mia stagione preferita.|V|La primavera è la mia stagione preferita.
 d|The sun is shining today.|Oggi splende il sole.
@@ -249,7 +249,7 @@ X|I like the pizza.|I like pizza.|In generale, senza «the».
 ##SCENA c23a|🥗|A cena da amici|a friend who has invited you for dinner|say what you like and what you don’t eat, ask for more|di’ cosa ti piace e cosa non mangi, chiedi il bis|la padrona di casa|lily
 ##SCENA c23b|🧺|La spesa|a shop assistant in a small grocery|ask for bread, milk and fruit, ask where things are and pay|chiedi pane, latte e frutta, chiedi dove sono le cose e paga|il commesso di un negozio di alimentari|jack
 ##LEZ lez0|Gli alimenti
-s|«Il pane»:|bread|beard|butter|Pane.|«Bread».
+s|«Il pane»:|bread|beard|butter|Pane.|«Bread» pane, «beard» barba, «butter» burro: attento a bread e beard.
 c|bread=pane;cheese=formaggio;meat=carne;rice=riso;egg=uovo
 a|I have eggs and toast for breakfast.|egg and’s to lunch|A colazione mangio uova e pane tostato.|«For breakfast».|toast=pane tostato
 t|C’è del latte nel frigo.|There is some milk in the fridge.|are any a|«Some» nelle affermative.|fridge=frigorifero
@@ -260,7 +260,7 @@ d|Would you like some cheese?|Vuoi un po’ di formaggio?
 t|Non c’è zucchero.|There isn’t any sugar.|some no’t are|Negazione: «any».|sugar=zucchero
 p|Bread, butter and strawberry jam.|Pane, burro e marmellata di fragole.
 ##LEZ lez1|Frutta e verdura
-s|«La fragola»:|strawberry|raspberry|cherry|Fragola.|«Strawberry».
+s|«La fragola»:|strawberry|raspberry|cherry|Fragola.|«Strawberry» fragola, «raspberry» lampone, «cherry» ciliegia.
 c|apple=mela;orange=arancia;potato=patata;onion=cipolla;carrot=carota
 a|You should eat more vegetables and fruit.|vegetable eats of fruits|Dovresti mangiare più verdura e frutta.|«Fruit» di solito è singolare.|vegetables=verdure
 t|Mi piacciono le pesche.|I like peaches.|the am likes|Senza «the».|peaches=pesche
@@ -271,11 +271,11 @@ d|A salad with tomatoes and cucumber.|Un’insalata con pomodori e cetriolo.
 t|Quanta frutta mangi?|How much fruit do you eat?|many fruits are|«Fruit» non si conta: «much».|how much=quanto
 p|Three apples and two bananas.|Tre mele e due banane.
 ##LEZ lez3|Le bevande
-s|«Una tazza di tè»:|a cup of tea|a glass tea|a cup from tea|Una tazza di tè.|«A cup of».
+s|«Una tazza di tè»:|a cup of tea|a glass tea|a cup from tea|Una tazza di tè.|Contenitore + «of» + contenuto: a cup of tea.
 c|water=acqua;juice=succo;beer=birra;wine=vino;milk=latte
 a|Could I have a glass of orange juice?|cup from the juices|Potrei avere un bicchiere di succo d’arancia?|«A glass of».|a glass of=un bicchiere di
 t|Bevo il caffè senza zucchero.|I drink coffee without sugar.|no with the|«Without» = senza.|without=senza
-s|Offri da bere.|Would you like something to drink?|Do you want drinking?|Will you to drink something?|Vuoi qualcosa da bere?|«Something to drink».
+s|Offri da bere.|Would you like something to drink?|Do you want drinking?|Will you to drink something?|Vuoi qualcosa da bere?|«Would you like + something to drink?» è il modo cortese di offrire.
 e|She drink tea every morning.|drink|She drinks tea every morning.|Beve tè ogni mattina.|Terza persona: «-s».
 v|I would rather have water, thanks.|Preferirei dell’acqua, grazie.|V|Preferirei dell’acqua, grazie.
 d|Still or sparkling water?|Acqua naturale o frizzante?
@@ -286,7 +286,7 @@ s|«La cena»:|dinner|diner|lunch|Cena.|Breakfast, lunch, dinner.
 c|breakfast=colazione;lunch=pranzo;dinner=cena;snack=spuntino;meal=pasto
 a|We usually have dinner at half past eight.|make the in to|Di solito ceniamo alle otto e mezza.|«Have dinner», senza articolo.|have dinner=cenare
 t|Cosa mangi a pranzo?|What do you have for lunch?|eat’s at does|«For lunch».|for lunch=a pranzo
-s|«Faccio colazione»:|I have breakfast.|I make breakfast to me.|I do the breakfast.|Faccio colazione.|«Have breakfast».
+s|«Faccio colazione»:|I have breakfast.|I make breakfast to me.|I do the breakfast.|Faccio colazione.|I pasti vogliono «have», senza articolo: have breakfast, have lunch.
 e|I don’t take breakfast on Sundays.|take|I don’t have breakfast on Sundays.|La domenica non faccio colazione.|Con i pasti «have».
 v|Lunch is ready, come and sit down.|Il pranzo è pronto, vieni a sederti.|V|Il pranzo è pronto, vieni a sederti.
 d|What is for dinner tonight?|Cosa c’è per cena stasera?
@@ -297,7 +297,7 @@ s|«Adoro il cioccolato»:|I love chocolate.|I adore the chocolate much.|Chocola
 c|sweet=dolce;salty=salato;sour=aspro;spicy=piccante;bitter=amaro
 a|This soup is a bit too salty for me.|salt little’s of much|Questa zuppa è un po’ troppo salata per me.|«A bit» = un po’.|a bit=un po’
 t|È davvero buonissimo.|It is really delicious.|very much deliciously|«Really delicious».|really=davvero
-s|Di’ che non mangi carne.|I don’t eat meat.|I not eat meat.|I am not eating the meats never.|Non mangio carne.|«I don’t eat».
+s|Di’ che non mangi carne.|I don’t eat meat.|I not eat meat.|I am not eating the meats never.|Non mangio carne.|La negazione è «don’t» + verbo base: I don’t eat meat.
 e|He don’t like fish.|don’t|He doesn’t like fish.|Non gli piace il pesce.|Terza persona: «doesn’t».
 v|I am allergic to nuts.|Sono allergico alle noci.|V|Sono allergico alla frutta secca.
 d|The curry is very spicy.|Il curry è molto piccante.
@@ -315,11 +315,11 @@ d|Can you lay the table?|Puoi apparecchiare?
 t|Lavo i piatti.|I wash the dishes.|clean’s plate do|«Wash the dishes».|dishes=piatti
 p|The chicken is in the oven.|Il pollo è in forno.
 ##LEZ xd|Ordinare in breve
-s|«Il conto, per favore»:|The bill, please.|The count, please.|The note of pay, please.|Il conto, per favore.|«Bill».
+s|«Il conto, per favore»:|The bill, please.|The count, please.|The note of pay, please.|Il conto, per favore.|Al ristorante il conto è «the bill»; «count» è il conteggio.
 c|menu=menù;waiter=cameriere;starter=antipasto;main course=secondo;dessert=dolce
 a|For the main course I will have the fish.|at of have’s a|Come secondo prendo il pesce.|«I will have» = prendo.|main course=piatto principale
 t|Siamo pronti per ordinare.|We are ready to order.|for at ordering|«Ready to» + verbo.|ready=pronti
-s|Il cameriere chiede «Anything else?».|No, that is all, thank you.|Yes, nothing.|Else is good.|No, è tutto, grazie.|«That is all».
+s|Il cameriere chiede «Anything else?».|No, that is all, thank you.|Yes, nothing.|Else is good.|No, è tutto, grazie.|«Anything else?» = altro? Si risponde «That is all» per dire che basta così.
 e|Can I have the menu to see?|see|Can I see the menu, please?|Posso vedere il menù?|L’ordine è «see the menu».
 v|The dessert was excellent.|L’antipasto era eccellente.|F|Il dolce era eccellente.
 d|A table for four, please.|Un tavolo per quattro, per favore.
@@ -366,7 +366,7 @@ X|I go to home.|I go home.|«Home» senza «to».
 ##SCENA c24a|⏰|La tua giornata|a new colleague curious about your daily routine|describe your day from morning to night and ask about theirs|racconta la tua giornata e chiedi della sua|un nuovo collega|david
 ##SCENA c24b|🏃|Il tempo libero|a neighbour who wants to do something together|say what you do in your free time and agree on an activity|di’ cosa fai nel tempo libero e accordatevi su un’attività|la vicina|margaret
 ##LEZ lez0|La mattina
-s|«Mi alzo»:|I get up.|I wake me.|I lift up me.|Mi alzo.|«Get up».
+s|«Mi alzo»:|I get up.|I wake me.|I lift up me.|Mi alzo.|«Get up» = alzarsi dal letto, senza pronome riflessivo.
 c|wake up=svegliarsi;get up=alzarsi;have a shower=fare la doccia;get dressed=vestirsi;leave home=uscire di casa
 a|I wake up at half past six every day.|wakes on all days|Mi sveglio alle sei e mezza tutti i giorni.|«Every day».|every day=ogni giorno
 t|Faccio la doccia prima di colazione.|I have a shower before breakfast.|do make the|«Have a shower».|before=prima di
@@ -377,11 +377,11 @@ d|I always get up early.|Mi alzo sempre presto.
 t|Mi vesto in fretta.|I get dressed quickly.|dress me quick|«Get dressed».|quickly=in fretta
 p|First I wake up, then I have a shower.|Prima mi sveglio, poi faccio la doccia.
 ##LEZ lez1|Al lavoro
-s|«Vado al lavoro in autobus»:|I go to work by bus.|I go at work with the bus.|I go to the work in bus.|Vado al lavoro in autobus.|«By bus».
+s|«Vado al lavoro in autobus»:|I go to work by bus.|I go at work with the bus.|I go to the work in bus.|Vado al lavoro in autobus.|Mezzi di trasporto con «by» senza articolo: by bus, by train.
 c|by car=in macchina;by train=in treno;on foot=a piedi;office=ufficio;break=pausa
 a|My boss arrives at eight and leaves at six.|arrive leave on to|Il mio capo arriva alle otto e va via alle sei.|Terza persona.|arrives=arriva
 t|Facciamo una pausa alle undici.|We have a break at eleven.|make pause in|«Have a break».|break=pausa
-s|«Come vai al lavoro?»|How do you get to work?|How you go in work?|With what do you work?|Come vai al lavoro?|«Get to work».
+s|«Come vai al lavoro?»|How do you get to work?|How you go in work?|With what do you work?|Come vai al lavoro?|«How do you get to…?» chiede come si raggiunge un posto; la domanda vuole «do».
 e|He go to the office on foot.|go|He goes to the office on foot.|Va in ufficio a piedi.|«Goes».
 v|We have a meeting every morning.|Abbiamo una riunione ogni mattina.|V|Abbiamo una riunione ogni mattina.
 d|I have lunch at my desk.|Pranzo alla scrivania.
@@ -399,7 +399,7 @@ d|We have dinner together.|Ceniamo insieme.
 t|Di solito dormo sette ore.|I usually sleep seven hours.|for hour’s am|Durata senza preposizione.|sleep=dormo
 p|I am always tired in the evening.|La sera sono sempre stanco.
 ##LEZ xa|Le faccende
-s|«Fare la spesa»:|do the shopping|make the shopping|do the spend|Fare la spesa.|«Do the shopping».
+s|«Fare la spesa»:|do the shopping|make the shopping|do the spend|Fare la spesa.|Con le faccende si usa «do»: do the shopping, do the washing.
 c|clean=pulire;tidy=riordinare;iron=stirare;washing=bucato;rubbish=spazzatura
 a|On Saturday morning I do the housework.|make in homework’s of|Il sabato mattina faccio le faccende.|«Housework» ≠ «homework».|housework=faccende di casa
 t|Porto fuori la spazzatura.|I take the rubbish out.|bring of carry|«Take out».|take out=portare fuori
@@ -444,7 +444,7 @@ t|Prima porto i bambini a scuola.|First I take the children to school.|bring at 
 p|Then I go back home and relax.|Poi torno a casa e mi rilasso.
 ##ASC
 k|A che ora si alza Laura?|Alle sei|Alle sette|Alle otto|Laura gets up at six because she starts work early.|Si alza alle sei.|«Because» = perché.
-k|Come va al lavoro Paul?|In bicicletta|In autobus|In treno|Paul doesn’t drive. He goes to work by bike.|Va in bici.|«By bike».
+k|Come va al lavoro Paul?|In bicicletta|In autobus|In treno|Paul doesn’t drive. He goes to work by bike.|Va in bici.|«By bike» = in bicicletta; «doesn’t drive» esclude l’auto.
 a|In the evening she reads or listens to music.|read listen at of|La sera legge o ascolta musica.|Terza persona con «-s».|or=oppure
 v|He never has breakfast during the week.|In settimana non fa mai colazione.|V|In settimana non fa mai colazione.
 d|What do you do after work?|Cosa fai dopo il lavoro?

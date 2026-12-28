@@ -41,7 +41,7 @@ p|Letting children help to plan the day makes them far less likely to complain.|
 ##LEZ lez3|Il traghetto
 r|@t147b|Cosa è successo a Ollie?|He was sick twice|He got lost|He fell asleep at once|Ha vomitato due volte.|«Ollie was sick twice».
 r|@t147b|Con chi ha fatto amicizia Molly?|Two older people who had stopped working|A sailor|Another little girl|Una coppia di pensionati.|Nel testo c’è «A retired couple».
-s|«Ci hanno lasciato aiutare col cruciverba»:|They let her help with the crossword.|They let her to help with the crossword.|They allowed her help at crossword.|La fecero aiutare.|«Let her help».
+s|«Ci hanno lasciato aiutare col cruciverba»:|They let her help with the crossword.|They let her to help with the crossword.|They allowed her help at crossword.|La fecero aiutare.|«Let someone» + verbo base, senza «to».
 z|The staff would not [allow/let/make] us to stay, so we [were made to/made to/were made] carry the bags upstairs.|Non ci lasciarono restare e dovemmo portare i bagagli.|«Allow … to».
 w|The sight of the cliffs made the children very happy.|LOVED|The children loved seeing the cliffs|I bimbi adorarono vedere le scogliere.|«Love» + -ing.
 a|I had not expected a crossword to keep my daughter quiet for a whole hour.|at has is do|Non immaginavo che un cruciverba la tenesse buona un’ora intera.|«Keep somebody quiet».|quiet=buona
@@ -50,18 +50,18 @@ e|Molly made friends to an old couple who were sitting by the window.|to|Molly m
 d|You could tell from their faces that all the trouble had been forgotten.|Si vedeva dalle facce che ogni fatica era dimenticata.
 p|The hardest part of a family journey is usually the last half hour.|La parte più dura di un viaggio in famiglia di solito è l’ultima mezz’ora.
 ##LEZ xa|Prima di partire
-s|«Ti ricordi di mettere in valigia il peluche?»:|Did you remember to pack the teddy?|Did you remember packing the teddy to take?|Did you remind to pack the teddy?|Hai preso il peluche?|«Remember to».
+s|«Ti ricordi di mettere in valigia il peluche?»:|Did you remember to pack the teddy?|Did you remember packing the teddy to take?|Did you remind to pack the teddy?|Hai preso il peluche?|«Remember to» + verbo = ricordarsi di fare.
 c|pushchair=passeggino;nappy=pannolino;teddy=orsacchiotto;bottle=biberon;cot=culla
 a|Ask the hotel in advance whether they can provide a cot and a high chair.|at has was do|Chiedi prima all’hotel se hanno culla e seggiolone.|«Provide».|provide=fornire
 t|Ha bisogno di un pisolino.|She needs a nap.|at does has|«Need» + nome.|nap=pisolino
-s|«Il passeggino si può imbarcare gratis»:|You can check in the pushchair for free.|You can to check in the pushchair free.|You can check the pushchair in gratis of.|Il passeggino viaggia gratis.|«For free».
+s|«Il passeggino si può imbarcare gratis»:|You can check in the pushchair for free.|You can to check in the pushchair free.|You can check the pushchair in gratis of.|Il passeggino viaggia gratis.|«Check in» = imbarcare; dopo «can» il verbo base.
 e|Make sure you have enough nappies, because shops on islands close very early in the evening time.|time|Make sure you have enough nappies, because shops on islands close very early in the evening.|Fate scorta di pannolini: sulle isole chiudono presto.|«In the evening» basta.
 v|A «cot» is a small bed for a baby.|Un «cot» è un lettino per neonati.|V|A «cot» is a small bed for a baby.
 d|Write your phone number on a band round each child’s wrist, just in case.|Scrivete il numero su un braccialetto al polso di ogni bimbo, non si sa mai.
 t|Portiamo qualcosa da sgranocchiare.|We are taking something to nibble.|at has does|Futuro programmato.|nibble=sgranocchiare
 p|Packing for a baby takes longer than the flight itself.|Fare la valigia a un neonato dura più del volo.
 ##LEZ xb|In viaggio
-s|«Soffre la macchina»:|He gets car sick.|He is sicking of the car.|He has the car sickness always of.|Soffre il mal d’auto.|«Get car sick».
+s|«Soffre la macchina»:|He gets car sick.|He is sicking of the car.|He has the car sickness always of.|Soffre il mal d’auto.|«Car sick» = soffrire la macchina.
 c|bored=annoiato;seat belt=cintura;snack=merenda;window seat=posto finestrino;crayons=pastelli
 w|The children quarrelled because they had nothing to do.|BORED|The children quarrelled because they were bored|Litigavano perché annoiati.|«Be bored».
 z|We [kept/let/made] them busy [by/with/from] asking them to count red cars.|Li tenemmo occupati facendogli contare le auto rosse.|«By» + -ing.
@@ -72,18 +72,18 @@ v|«Travel sick» means feeling ill because of the movement.|«Travel sick» è 
 d|A game costs nothing and weighs nothing, which cannot be said for most toys.|Un gioco non costa e non pesa, a differenza di tanti giocattoli.
 p|Questions about when we will arrive start before the car has left the street.|Le domande sull’arrivo cominciano prima di lasciare la via.
 ##LEZ xc|Regole e sicurezza
-s|«Non lasciare la mano della mamma»:|Don’t let go of Mum’s hand.|Don’t let to go Mum’s hand.|Don’t leave the hand of Mum to go.|Tieni la mano della mamma.|«Let go of».
+s|«Non lasciare la mano della mamma»:|Don’t let go of Mum’s hand.|Don’t let to go Mum’s hand.|Don’t leave the hand of Mum to go.|Tieni la mano della mamma.|«Let go of» = lasciare la presa.
 c|lifejacket=giubbotto;railing=ringhiera;steps=gradini;shallow=basso;supervise=sorvegliare
 a|Children under ten must be accompanied by an adult on the upper deck.|at has was do|Sotto i dieci anni sul ponte alto serve un adulto.|«Be accompanied by».|deck=ponte
 t|L’acqua qui è bassa.|The water is shallow here.|at has does|Aggettivo.|shallow=bassa
-s|«Metti il giubbotto»:|Put your lifejacket on.|Put on you the lifejacket.|Dress your lifejacket.|Metti il giubbotto.|«Put … on».
+s|«Metti il giubbotto»:|Put your lifejacket on.|Put on you the lifejacket.|Dress your lifejacket.|Metti il giubbotto.|«Put on» = indossare; «on» può andare dopo l’oggetto.
 e|Young swimmers should always be supervise in water that looks calm.|supervise|Young swimmers should always be supervised in water that looks calm.|I piccoli nuotatori vanno sempre sorvegliati.|Participio nel passivo.
 v|A «railing» is a fence you can hold on to.|Una «railing» è una ringhiera.|V|A «railing» is a fence you can hold on to.
 d|Agree on a meeting point, and make the older child repeat it back to you.|Fissate un punto di ritrovo e fatelo ripetere al più grande.
 t|Ai bambini non è permesso entrare da soli.|Children are not allowed in on their own.|at do does|«On their own».|own=soli
 p|A rule explained calmly at breakfast works better than a shout at the water’s edge.|Una regola spiegata a colazione funziona meglio di un urlo in riva.
 ##LEZ xd|Raccontare la vacanza
-s|«Ci siamo divertiti tutti»:|We all had a lovely time.|We all passed a lovely time.|All we have had a lovely time of it.|Ci siamo divertiti tutti.|«Have a lovely time».
+s|«Ci siamo divertiti tutti»:|We all had a lovely time.|We all passed a lovely time.|All we have had a lovely time of it.|Ci siamo divertiti tutti.|«Have a lovely time» = divertirsi.
 c|memory=ricordo;sandcastle=castello di sabbia;tantrum=capriccio;giggle=risatina;exhausted=sfinito
 a|There was one enormous tantrum on the first day and none at all after that.|at has is do|Un capriccio enorme il primo giorno e poi nessuno.|«None at all».|tantrum=capriccio
 t|Hanno costruito un castello con un fossato.|They built a castle with a moat.|at have does|Passato di «build».|moat=fossato
@@ -94,8 +94,8 @@ d|In a few years they will not want to come, so we are making the most of it.|Tr
 p|Tired parents still take out the same photographs and smile at them.|I genitori sfiniti riguardano le stesse foto e sorridono.
 t|Ci mancheranno le serate in spiaggia.|We are going to miss the evenings on the beach.|at has does|Futuro con «going to».|miss=mancheranno
 ##ASC
-k|Quante volte è stato male Ollie?|Twice|Once|Not at all|The boy was ill on two separate occasions during the crossing.|Due volte.|«Two separate occasions».
-k|Cosa consiglia il testo per ogni bambino?|A tiny bag with a favourite thing|A large suitcase|A new tablet|Every child should carry their own little bag holding something they love.|Uno zainetto.|«Something they love».
+k|Quante volte è stato male Ollie?|Twice|Once|Not at all|The boy was ill on two separate occasions during the crossing.|Due volte.|«On two separate occasions»: due volte.
+k|Cosa consiglia il testo per ogni bambino?|A tiny bag with a favourite thing|A large suitcase|A new tablet|Every child should carry their own little bag holding something they love.|Uno zainetto.|«Their own little bag holding something they love»: uno zainetto con una cosa cara.
 a|A spare jumper is worth its weight in gold on a chilly evening ferry.|at has is do|Un maglione di scorta vale oro su un traghetto serale fresco.|«Worth its weight in gold».|jumper=maglione
 v|A «pushchair» is what British people call a stroller.|«Pushchair» è il passeggino in inglese britannico.|V|A «pushchair» is what British people call a stroller.
 d|By the second week they had stopped asking for the television altogether.|Alla seconda settimana avevano smesso del tutto di chiedere la tv.
@@ -139,14 +139,14 @@ r|@t148a|Cosa indossare sempre?|Something to protect your head and help you floa
 r|@t148a|Cosa fare se si cade nella corrente?|Lie on your back with feet downstream|Stand up quickly|Swim upstream|Schiena e piedi a valle.|«Feet pointing downstream».
 r|@t148a|Dove non pagaiare?|Beneath the tree that has come down|Near Kirsty|Behind the guide|Sotto l’albero caduto.|Nel testo c’è «Under the fallen tree».
 c|helmet=casco;paddle=pagaiare;downstream=a valle;prize=premio;frightened=spaventato
-s|«Se hai paura, dillo»:|If you are frightened, say so.|If you have fear, tell it.|If you are frighten, say that so.|Se hai paura, dillo.|«Say so».
+s|«Se hai paura, dillo»:|If you are frightened, say so.|If you have fear, tell it.|If you are frighten, say that so.|Se hai paura, dillo.|«Say so» = dillo; «frightened» = spaventato.
 a|Keep your weight low and your eyes on the water ahead of you.|at has is do|Tieni il peso basso e gli occhi sull’acqua davanti.|Istruzioni con imperativo.|weight=peso
 t|Restate dietro di me.|Stay behind me.|at do does|Imperativo.|behind=dietro
 e|Make sure your helmet is fasten properly before you leave the bank.|fasten|Make sure your helmet is fastened properly before you leave the bank.|Allacciate bene il casco prima di partire.|Participio.
 d|Nobody will laugh at you for asking to have the instructions repeated.|Nessuno riderà se chiedi di ripetere le istruzioni.
 p|A good instructor watches faces as closely as they watch the river.|Un bravo istruttore osserva le facce quanto il fiume.
 ##LEZ lez1|Preposizioni
-s|«Sono appassionata di vela»:|I’m really keen on sailing.|I’m really keen of sailing.|I’m really keen for to sail.|Adoro la vela.|«Keen on».
+s|«Sono appassionata di vela»:|I’m really keen on sailing.|I’m really keen of sailing.|I’m really keen for to sail.|Adoro la vela.|«Keen on» = appassionato di.
 z|She is afraid [of/from/for] water but very interested [in/on/to] learning.|Ha paura dell’acqua ma vuole imparare.|«Afraid of»; «interested in».
 w|Camping is new to me and I find it strange.|USED|I am not used to camping|Non sono abituato a campeggiare.|«Be used to» + -ing.
 t|Sono negata ad arrampicare.|I am hopeless at climbing.|at has does|«Hopeless at».|hopeless=negata
@@ -159,7 +159,7 @@ p|Being bad at something new is the price of ever becoming good at it.|Essere sc
 ##LEZ lez3|Il diario
 r|@t148b|Perché ha accettato di venire?|Didn’t dare say they hate the cold|Loves the outdoors|Won a free holiday|Non osava ammettere di odiare il freddo.|«Did not dare admit».
 r|@t148b|Cosa è cambiato al terzo giorno?|She no longer minded seeming silly|Became an expert|Went home|Non temeva più la figuraccia.|Nel testo c’è «Stopped being afraid of looking foolish».
-s|«Tremavo come una foglia»:|I was shaking like a leaf.|I was shaking as leaf one.|I shaked like a leaf was.|Tremavo come una foglia.|«Like a leaf».
+s|«Tremavo come una foglia»:|I was shaking like a leaf.|I was shaking as leaf one.|I shaked like a leaf was.|Tremavo come una foglia.|«Shake like a leaf» = tremare come una foglia.
 z|I still [wasn’t/didn’t/haven’t] good at it, but I had stopped [being/to be/be] afraid.|Non ero ancora bravo ma non avevo più paura.|«Stop» + -ing.
 w|My friends really wanted to do the trip.|KEEN|My friends were keen on the trip|Gli amici tenevano al viaggio.|«Keen on».
 a|Somewhere halfway down the rock I began, to my surprise, to enjoy myself.|at has is do|A metà roccia cominciai con sorpresa a divertirmi.|«Enjoy myself».|halfway=a metà
@@ -172,14 +172,14 @@ s|«Mi serve un’imbracatura più piccola»:|I need a smaller harness.|I need o
 c|harness=imbracatura;rope=corda;torch=torcia;compass=bussola;sleeping bag=sacco a pelo
 a|Waterproof clothes can be borrowed from the centre at no extra cost.|at has was do|I capi impermeabili si prendono in prestito gratis.|«At no extra cost».|borrowed=prestito
 t|Controllate due volte il nodo.|Check the knot twice.|at do does|Imperativo.|knot=nodo
-s|«Il sacco a pelo tiene caldo»:|The sleeping bag keeps you warm.|The sleeping bag maintains you hot.|The sleeping bag holds warm to you.|Il sacco a pelo tiene caldo.|«Keep somebody warm».
+s|«Il sacco a pelo tiene caldo»:|The sleeping bag keeps you warm.|The sleeping bag maintains you hot.|The sleeping bag holds warm to you.|Il sacco a pelo tiene caldo.|«Keep someone warm» = tenere al caldo.
 e|Bring a spare pair of dry socks in a bag waterproof whatever the forecast says.|waterproof|Bring a spare pair of dry socks in a waterproof bag whatever the forecast says.|Calzini asciutti di scorta in sacca stagna.|Aggettivo prima.
 v|A «harness» is a set of straps that holds you safely.|Un «harness» è un’imbracatura.|V|A «harness» is a set of straps that holds you safely.
 d|The most useful object I packed turned out to be a humble roll of sticking tape.|L’oggetto più utile si rivelò un umile rotolo di nastro adesivo.
 t|Dobbiamo portare da mangiare?|Do we need to bring food?|at does has|«Need to».|bring=portare
 p|Good equipment does not make you brave, but it does make you comfortable.|L’attrezzatura buona non ti rende coraggioso ma ti fa stare comodo.
 ##LEZ xb|Attività
-s|«Hai mai provato il rafting?»:|Have you ever tried rafting?|Did you ever tried rafting?|Are you ever try to raft?|Mai provato il rafting?|«Have you ever».
+s|«Hai mai provato il rafting?»:|Have you ever tried rafting?|Did you ever tried rafting?|Are you ever try to raft?|Mai provato il rafting?|«Have you ever» + participio (tried).
 c|abseil=calarsi in corda;gorge=gola;rapids=rapide;trail=sentiero;cave=grotta
 w|I find the idea of caving very frightening.|TERRIFIES|The idea of caving terrifies me|L’idea delle grotte mi terrorizza.|«Terrify».
 z|We went [canoeing/to canoe/for canoe] in the morning and [did/made/played] some climbing later.|Canoa al mattino e arrampicata dopo.|«Go» + -ing; «do».
@@ -190,18 +190,18 @@ v|«Abseiling» means coming down a rock on a rope.|«Abseiling» è calarsi con
 d|Halfway through the cave our torches went out and we all fell silent at once.|A metà grotta le torce si spensero e ammutolimmo tutti.
 p|The thrill lasts a few seconds and the story of it lasts for years.|Il brivido dura secondi, il racconto anni.
 ##LEZ xc|Paura e sfida
-s|«Ne vale la pena, anche se fa paura»:|It’s worth it, even though it’s scary.|It worths, even if scare you.|It is worthy, although of the fear.|Vale la pena anche se fa paura.|«Even though».
+s|«Ne vale la pena, anche se fa paura»:|It’s worth it, even though it’s scary.|It worths, even if scare you.|It is worthy, although of the fear.|Vale la pena anche se fa paura.|«It’s worth it» = ne vale la pena; «even though» = anche se.
 c|scary=che fa paura;brave=coraggioso;nervous=nervoso;relieved=sollevato;proud=orgoglioso
 a|I was so relieved to feel solid ground under my boots that I nearly kissed it.|at has is do|Sentii la terra ferma con tale sollievo che quasi la baciai.|«Relieved to».|solid=ferma
 t|Non c’è niente di cui vergognarsi.|There is nothing to be ashamed of.|at do does|«Ashamed of».|ashamed=vergognarsi
-s|«Preferirei guardare»:|I’d rather just watch.|I’d rather to just watch.|I’d prefer just watching to do.|Preferisco guardare.|«Would rather».
+s|«Preferirei guardare»:|I’d rather just watch.|I’d rather to just watch.|I’d prefer just watching to do.|Preferisco guardare.|«I’d rather» + verbo base, senza «to».
 e|The instructor encouraged me try again, and the second time it was much easier.|try|The instructor encouraged me to try again, and the second time it was much easier.|L’istruttore mi incoraggiò a riprovare.|«Encourage somebody to».
 v|«Relieved» describes how we feel when a worry ends.|«Relieved» è sentirsi sollevati.|V|«Relieved» describes how we feel when a worry ends.
 d|Fear of this kind shrinks the moment you have something practical to do with your hands.|Questa paura si riduce appena hai qualcosa di pratico da fare.
 t|Sono contento di averlo fatto.|I am glad I did it.|at has does|«Glad» + frase.|glad=contento
 p|Nobody should be pushed further than they have freely chosen to go.|Nessuno va spinto oltre quello che ha scelto liberamente.
 ##LEZ xd|Raccontare
-s|«Alla fine ce l’ho fatta»:|In the end I managed it.|At the end I succeeded to do.|In final I was able of it.|Alla fine ci sono riuscito.|«In the end».
+s|«Alla fine ce l’ho fatta»:|In the end I managed it.|At the end I succeeded to do.|In final I was able of it.|Alla fine ci sono riuscito.|«Manage it» = farcela; «in the end» = alla fine.
 c|challenge=sfida;achievement=conquista;blister=vescica;campfire=falò;team=squadra
 a|Around the campfire that night everyone claimed to have enjoyed every minute.|at has is do|Quella sera al falò tutti giurarono di aver amato ogni minuto.|«Claim to have».|claimed=giurarono
 t|Ci siamo aiutati a vicenda.|We helped each other.|at have does|«Each other».|other=vicenda
@@ -212,8 +212,8 @@ d|We parted on Sunday with sore arms, wet shoes and vague plans for next year.|C
 p|An adventure is mostly discomfort seen from a safe distance.|L’avventura è perlopiù disagio visto da lontano.
 t|È stata dura ma divertente.|It was tough but fun.|at has does|Aggettivi contrari.|tough=dura
 ##ASC
-k|Cosa non riceve premi secondo l’istruttore?|Suffering in silence|Being the fastest|Falling in the river|Nobody will be rewarded for keeping quiet when they are scared.|Soffrire in silenzio.|«Keeping quiet when scared».
-k|Come si sentiva dopo la discesa?|Very proud|Ashamed|Bored|The writer felt enormous satisfaction, even though the technique was poor.|Fiero.|«Enormous satisfaction».
+k|Cosa non riceve premi secondo l’istruttore?|Suffering in silence|Being the fastest|Falling in the river|Nobody will be rewarded for keeping quiet when they are scared.|Soffrire in silenzio.|«Nobody will be rewarded for keeping quiet»: soffrire in silenzio.
+k|Come si sentiva dopo la discesa?|Very proud|Ashamed|Bored|The writer felt enormous satisfaction, even though the technique was poor.|Fiero.|«Enormous satisfaction»: molto orgoglio.
 a|The centre lends wetsuits to anyone who has not brought one of their own.|at has was do|Il centro presta la muta a chi non ne ha una.|«Lend».|wetsuits=mute
 v|«Keen» means enthusiastic.|«Keen» vuol dire appassionato.|V|«Keen» means enthusiastic.
 d|If I could do it shaking like that, I suspect that almost anybody could.|Se ce l’ho fatta tremando così, ce la fa quasi chiunque.
@@ -264,11 +264,11 @@ e|A limit on new holiday homes is be discussed by the council this month.|be|A l
 d|A village cannot be run for strangers in August and left empty in February.|Un paese non può vivere per gli estranei ad agosto e restare vuoto a febbraio.
 p|Most arguments about tourism are really arguments about who gets the money.|Molte liti sul turismo sono liti su chi incassa.
 ##LEZ lez1|Il passivo
-s|«Si dovrebbe fare di più»:|More ought to be done.|More ought to done.|It ought be more done.|Bisognerebbe fare di più.|«Ought to be done».
+s|«Si dovrebbe fare di più»:|More ought to be done.|More ought to done.|It ought be more done.|Bisognerebbe fare di più.|«Ought to» nel passivo: ought to be done.
 z|New flats [are being built/are building/being build] while old houses [are bought/buy/are buying] as holiday homes.|Si costruisce mentre le case vecchie diventano seconde case.|Passivo presente.
 w|The council must repair the footpath.|REPAIRED|The footpath must be repaired by the council|Il comune deve riparare il sentiero.|«Must be repaired».
 t|La spiaggia viene pulita ogni mattina.|The beach is cleaned every morning.|at has does|Passivo presente.|cleaned=pulita
-s|«I rifiuti non dovrebbero essere lasciati»:|Litter should not be left behind.|Litter should not leave behind.|Litter should not to be left.|Non si lasciano rifiuti.|«Should not be left».
+s|«I rifiuti non dovrebbero essere lasciati»:|Litter should not be left behind.|Litter should not leave behind.|Litter should not to be left.|Non si lasciano rifiuti.|Passivo con modale: should be + participio (left).
 e|Thousands of photographs are took on that bridge every single day.|took|Thousands of photographs are taken on that bridge every single day.|Migliaia di foto al giorno su quel ponte.|Participio «taken».
 a|The money raised by the new tax will be spent on repairing the sea wall.|at has was do|I soldi della tassa andranno al muro sul mare.|«Spend on» + -ing.|raised=raccolti
 v|«Overtourism» means too many visitors for a place to cope with.|«Overtourism» è troppo turismo per un luogo.|V|«Overtourism» means too many visitors for a place to cope with.
@@ -277,7 +277,7 @@ p|Rules that are explained politely are far more likely to be obeyed.|Le regole 
 ##LEZ lez3|La lettera
 r|@t149b|Cosa critica chi scrive?|Money spent attracting people but none looking after them|The weather|The café prices|Soldi per attirare, niente per gestire.|«None looking after them».
 r|@t149b|Quanti bagni ci sono in spiaggia?|Only a pair|Twenty|None|Due.|Nel testo c’è «Two».
-s|«Non sono contro i visitatori»:|I am not against visitors.|I am not contrary to the visitors.|I don’t be against visitors.|Non sono contro i turisti.|«Be against».
+s|«Non sono contro i visitatori»:|I am not against visitors.|I am not contrary to the visitors.|I don’t be against visitors.|Non sono contro i turisti.|«Against» regge il nome senza «to».
 z|Before residents [are asked/ask/are asking] to pay, the money [should be accounted/should account/should be accounting] for.|Prima di far pagare si renda conto dei soldi.|Due passivi.
 w|People have attracted visitors here for thirty years.|BEEN|Visitors have been attracted here for thirty years|Da trent’anni si attirano turisti.|Present perfect passivo.
 a|It would be fairer if those who profit most also paid the most.|at has is do|Sarebbe più giusto che pagasse di più chi guadagna di più.|«If» + passato.|profit=guadagna
@@ -286,18 +286,18 @@ e|The writer argues that nothing has been done for look after the people who com
 d|A sharp letter in the local paper has been known to move a council faster than any report.|Una lettera pungente sul giornale locale smuove il comune più di un rapporto.
 p|Complaining about visitors is easy when one does not sell them anything.|È facile lamentarsi dei turisti se non gli vendi niente.
 ##LEZ xa|Problemi
-s|«La città è invasa in estate»:|The town is overrun in summer.|The town is overran in the summer.|The town invades itself in summer.|La città è invasa.|«Be overrun».
+s|«La città è invasa in estate»:|The town is overrun in summer.|The town is overran in the summer.|The town invades itself in summer.|La città è invasa.|Passivo: is overrun; il participio è «overrun».
 c|erosion=erosione;litter=rifiuti;noise=rumore;rent=affitto;resident=residente
 a|Rents have risen so sharply that young people are being forced to move away.|at has is do|Gli affitti sono saliti tanto che i giovani devono andarsene.|«Be forced to».|sharply=bruscamente
 t|I vicoli sono intasati di gente.|The alleys are clogged with people.|at has does|«Clogged with».|alleys=vicoli
-s|«Il rumore non fa dormire»:|The noise keeps people awake.|The noise maintains people woke.|The noise does not let people to sleep.|Il rumore tiene svegli.|«Keep somebody awake».
+s|«Il rumore non fa dormire»:|The noise keeps people awake.|The noise maintains people woke.|The noise does not let people to sleep.|Il rumore tiene svegli.|«Keep someone awake» = non far dormire.
 e|The coral is slowly being destroyed by the sun cream that swimmers are wearing on.|on|The coral is slowly being destroyed by the sun cream that swimmers are wearing.|Il corallo è rovinato dalle creme.|«Wear sun cream».
 v|«Erosion» is the slow wearing away of land or stone.|L’«erosion» è il consumarsi di terra o pietra.|V|«Erosion» is the slow wearing away of land or stone.
 d|Where there used to be a baker there are now three shops selling identical magnets.|Dove c’era un fornaio ora tre negozi vendono le stesse calamite.
 t|Il problema sta peggiorando.|The problem is getting worse.|at has does|«Get» + comparativo.|worse=peggio
 p|A place loved too much can lose the very thing that made people love it.|Un posto troppo amato può perdere proprio ciò che lo faceva amare.
 ##LEZ xb|Soluzioni
-s|«Una soluzione sarebbe far pagare un ingresso»:|One solution would be to charge for entry.|One solution would be charge for entry.|A solution should to charge the entry.|Si potrebbe far pagare l’ingresso.|«Would be to».
+s|«Una soluzione sarebbe far pagare un ingresso»:|One solution would be to charge for entry.|One solution would be charge for entry.|A solution should to charge the entry.|Si potrebbe far pagare l’ingresso.|«Would be to» + verbo; «charge» = far pagare.
 c|fee=contributo;quota=tetto;ban=divieto;off peak=fuori punta;grant=finanziamento
 w|I propose that we limit coaches.|SHOULD|Coaches should be limited|I pullman andrebbero limitati.|Passivo con «should».
 z|It would be better if the buses [ran/would run/run] more often, so that drivers [could/can to/would can] leave their cars.|Meglio se i bus passassero più spesso.|«If» + passato.
@@ -308,7 +308,7 @@ v|To «ban» something is to forbid it officially.|«Ban» è vietare ufficialme
 d|Encouraging people to come in October does more good than scolding those who come in August.|Invogliare a venire a ottobre fa più bene che sgridare chi viene ad agosto.
 p|No single measure works, but several small ones together often do.|Nessuna misura da sola basta, ma tante piccole insieme sì.
 ##LEZ xc|Il viaggiatore
-s|«Cerco di comprare prodotti locali»:|I try to buy local products.|I try buying to local products.|I search to buy local products.|Cerco di comprare locale.|«Try to».
+s|«Cerco di comprare prodotti locali»:|I try to buy local products.|I try buying to local products.|I search to buy local products.|Cerco di comprare locale.|«Try to» + verbo; «search» serve per cercare cose.
 c|sustainable=sostenibile;footprint=impronta;reusable=riutilizzabile;respect=rispetto;support=sostenere
 a|Travelling by train leaves a much smaller footprint than flying the same distance.|at has was do|Il treno lascia un’impronta molto minore dell’aereo.|«Much smaller».|footprint=impronta
 t|Porto sempre una borraccia.|I always carry a reusable bottle.|at do does|Abitudine.|reusable=riutilizzabile
@@ -319,7 +319,7 @@ d|Spending a week in one place is gentler than rushing through seven in the same
 t|Sosteniamo le botteghe del paese.|We support the village shops.|at has does|«Support».|support=sosteniamo
 p|The visitor who learns three words of the language is usually welcomed.|Il visitatore che impara tre parole di solito è il benvenuto.
 ##LEZ xd|Scrivere un’opinione
-s|«Da un lato porta lavoro»:|On the one hand, it creates jobs.|From one hand, it creates jobs.|In one side, it creates the works.|Da un lato dà lavoro.|«On the one hand».
+s|«Da un lato porta lavoro»:|On the one hand, it creates jobs.|From one hand, it creates jobs.|In one side, it creates the works.|Da un lato dà lavoro.|«On the one hand» = da un lato.
 c|whereas=mentre;moreover=inoltre;nevertheless=tuttavia;therefore=quindi;overall=nel complesso
 a|Tourism brings money; nevertheless, the cost to those who live here is considerable.|at has is do|Il turismo porta soldi, tuttavia il costo per chi ci vive è notevole.|«Nevertheless».|considerable=notevole
 t|Nel complesso i vantaggi sono maggiori.|Overall the benefits are greater.|at has does|«Overall».|greater=maggiori
@@ -330,8 +330,8 @@ d|A fair essay gives the other side its strongest argument before answering it.|
 p|Readers trust an opinion more when its author admits what can be said against it.|Ci si fida di più di chi ammette cosa gli si può obiettare.
 t|Secondo me serve un equilibrio.|In my view a balance is needed.|at do does|Passivo breve.|balance=equilibrio
 ##ASC
-k|Perché il piano potrebbe essere giusto?|Because nobody is entirely happy with it|Because everybody loves it|Because it is free|The writer suggests that general mild discontent might show the proposal is balanced.|Perché nessuno è del tutto contento.|«General mild discontent».
-k|Chi ha sposato l’autore della lettera?|A visitor|A councillor|A café owner|The person who wrote admits that their own spouse first came here as a tourist.|Un turista.|«First came here as a tourist».
+k|Perché il piano potrebbe essere giusto?|Because nobody is entirely happy with it|Because everybody loves it|Because it is free|The writer suggests that general mild discontent might show the proposal is balanced.|Perché nessuno è del tutto contento.|«General mild discontent»: nessuno è del tutto contento.
+k|Chi ha sposato l’autore della lettera?|A visitor|A councillor|A café owner|The person who wrote admits that their own spouse first came here as a tourist.|Un turista.|«Their own spouse first came here as a tourist»: un visitatore.
 a|The dunes will take twenty years to recover, provided that they are left alone.|at has is do|Le dune si riprenderanno in vent’anni, se lasciate in pace.|«Provided that».|recover=riprendersi
 v|A «resident» is someone who lives in a place.|Un «resident» è chi ci abita.|V|A «resident» is someone who lives in a place.
 d|The shuttle bus is free, frequent and, to general astonishment, rather popular.|La navetta è gratis, frequente e, tra lo stupore generale, piuttosto usata.
@@ -375,18 +375,18 @@ r|@t150a|Cosa voleva chiedere al fornaio?|A soft loaf|A bed|A cake|Un pane morbi
 r|@t150a|Cosa capì la padrona di casa?|A baby was coming|A new job was starting|The rent was late|Che aspettasse un figlio.|«Expecting a baby».
 r|@t150a|Cosa fa perdonare quasi tutto?|Laughing first|Speaking loudly|Paying more|Ridere per primi.|«If you laugh first».
 c|baker=fornaio;landlady=padrona di casa;embarrassed=imbarazzato;false friend=falso amico;forgive=perdonare
-s|«Intendevo un’altra cosa»:|I meant something else.|I mean another one thing.|I was meaning other thing.|Intendevo altro.|«Meant something else».
+s|«Intendevo un’altra cosa»:|I meant something else.|I mean another one thing.|I was meaning other thing.|Intendevo altro.|«I meant» = intendevo; «something else» = altro.
 a|The word looked so much like ours that I never thought of checking it.|at has is do|La parola somigliava tanto alla nostra che non pensai di controllare.|«Think of» + -ing.|checking=controllare
 t|Si è congratulata con me calorosamente.|She congratulated me warmly.|at has does|«Congratulate somebody».|warmly=calorosamente
 e|I asked the baker a soft loaf and he looked at me in great surprise.|asked|I asked the baker for a soft loaf and he looked at me in great surprise.|Chiesi un pane morbido e mi guardò stupito.|«Ask for».
 d|Every learner has a story of this kind, usually told at their own expense.|Ogni studente ha una storia così, di solito a proprie spese.
 p|The mistakes we are most ashamed of are the ones we never make twice.|Gli errori di cui ci vergogniamo di più non li ripetiamo mai.
 ##LEZ lez1|Chiedere di ripetere
-s|«Può parlare più lentamente?»:|Could you speak more slowly?|Could you speak more slow?|Could you to speak slowlier?|Più piano, per favore.|«More slowly».
+s|«Può parlare più lentamente?»:|Could you speak more slowly?|Could you speak more slow?|Could you to speak slowlier?|Più piano, per favore.|Comparativo dell’avverbio: more slowly.
 z|Sorry, I didn’t [catch/take/get to] that. What does «queue» [mean/means/meaning]?|Non ho capito. Che vuol dire «queue»?|«Catch»; «mean».
 w|«Are you waiting for someone?» the porter asked me.|IF|The porter asked me if I was waiting for someone|Il portiere mi chiese se aspettavo qualcuno.|Domanda indiretta.
 t|Come si scrive?|How do you spell it?|at does has|«Spell».|spell=scrive
-s|«È una specie di zuppa fredda»:|It’s a kind of cold soup.|It’s a kind of a soup of cold.|It’s kind a soup cold.|Una specie di zuppa fredda.|«A kind of».
+s|«È una specie di zuppa fredda»:|It’s a kind of cold soup.|It’s a kind of a soup of cold.|It’s kind a soup cold.|Una specie di zuppa fredda.|«A kind of» + nome, senza altro articolo.
 e|Do you mean that the museum is closed or is it only the café who is shut?|who|Do you mean that the museum is closed or is it only the café that is shut?|Chiuso il museo o solo il bar?|Per le cose «that».
 a|Would you mind writing the address down on this scrap of paper for me?|at has is do|Mi scriverebbe l’indirizzo su questo foglietto?|«Would you mind» + -ing.|scrap=foglietto
 v|«I didn’t catch that» means «I didn’t hear or understand».|«I didn’t catch that» = non ho capito.|V|«I didn’t catch that» means «I didn’t hear or understand».
@@ -395,7 +395,7 @@ p|Admitting that you are lost in a conversation takes less courage than pretendi
 ##LEZ lez3|La guida
 r|@t150b|Cosa rischi se annuisci soltanto?|A second portion of something you didn’t like|A fine|A lost ticket|Il bis di ciò che non ti piace.|«A second portion».
 r|@t150b|Dove l’app è poco utile?|When people are eating together|With menus|With medicines|A tavola.|Nel testo c’è «At a dinner table».
-s|«Chiedi di rallentare, non di urlare»:|Ask them to slow down, not to shout.|Ask them slowing down, not shouting to.|Ask to them to slow, no shout.|Chiedi di rallentare.|«Ask somebody to».
+s|«Chiedi di rallentare, non di urlare»:|Ask them to slow down, not to shout.|Ask them slowing down, not shouting to.|Ask to them to slow, no shout.|Chiedi di rallentare.|«Ask someone to…, not to…».
 z|When a word [escapes/leaves to/goes from] you, go [round/over to/from] it by describing it.|Quando ti sfugge una parola, aggirala.|«Go round».
 w|You should repeat the times so that you are sure.|BACK|Repeat the times back to them to be sure|Ripeti gli orari per conferma.|«Repeat back».
 a|Pointing at a picture has saved more travellers than any phrase book.|at has is do|Indicare un disegno ha salvato più viaggiatori di qualsiasi frasario.|«Point at».|phrase book=frasario
@@ -404,18 +404,18 @@ e|The waiter explained me that the fish had run out an hour earlier.|me|The wait
 d|A nod is a dangerous thing in a country whose questions you only half follow.|Un cenno è pericoloso dove capisci le domande a metà.
 p|Numbers are where even confident speakers most often come to grief.|È sui numeri che anche i più sicuri inciampano.
 ##LEZ xa|Descrivere oggetti
-s|«È quello che si usa per stirare»:|It’s what you use for ironing.|It’s that you use for to iron.|It’s the which you use ironing.|Serve per stirare.|«What you use for».
+s|«È quello che si usa per stirare»:|It’s what you use for ironing.|It’s that you use for to iron.|It’s the which you use ironing.|Serve per stirare.|«What you use for» + -ing.
 c|corkscrew=cavatappi;plug=spina;tweezers=pinzette;ladle=mestolo;hanger=gruccia
 a|I am looking for one of those little things that stop a door from banging.|at has was do|Cerco quei cosini che non fanno sbattere la porta.|«Stop … from» + -ing.|banging=sbattere
 t|È fatto di gomma.|It is made of rubber.|at has does|«Be made of».|rubber=gomma
-s|«Ha la forma di un cuneo»:|It’s shaped like a wedge.|It has the shape as a wedge one.|It’s formed as wedge.|A forma di cuneo.|«Shaped like».
+s|«Ha la forma di un cuneo»:|It’s shaped like a wedge.|It has the shape as a wedge one.|It’s formed as wedge.|A forma di cuneo.|«Shaped like» = a forma di.
 e|It is a thing for to hold the pages of a book open while you cook.|for|It is a thing to hold the pages of a book open while you cook.|Serve a tenere aperto il libro mentre cucini.|Scopo con «to».
 v|A «plug» can be what you put in a socket or in a sink.|«Plug» è la spina o il tappo del lavandino.|V|A «plug» can be what you put in a socket or in a sink.
 d|After five minutes of gestures the man disappeared and came back with a fishing net.|Dopo cinque minuti di gesti l’uomo tornò con un retino.
 t|Somiglia a un cucchiaio grande.|It looks like a big spoon.|at do does|«Look like».|spoon=cucchiaio
 p|Describing a thing well is more useful than knowing its name in isolation.|Saper descrivere è più utile che sapere il nome e basta.
 ##LEZ xb|Equivoci
-s|«Credo ci sia stato un malinteso»:|I think there’s been a misunderstanding.|I think it has been a misunderstand.|I think there is been a misunderstanding of.|C’è stato un equivoco.|«There’s been».
+s|«Credo ci sia stato un malinteso»:|I think there’s been a misunderstanding.|I think it has been a misunderstand.|I think there is been a misunderstanding of.|C’è stato un equivoco.|«There’s been a misunderstanding»: there has been.
 c|misunderstanding=equivoco;apologise=scusarsi;confuse=confondere;assume=dare per scontato;clarify=chiarire
 w|He confused the two dates.|MIXED|He mixed up the two dates|Ha confuso le date.|«Mix up».
 z|I [assumed/pretended/attended] you meant this Friday, so I [was/am/have] waiting for an hour.|Pensavo questo venerdì e ho aspettato un’ora.|«Assume» = supporre.
@@ -426,18 +426,18 @@ v|To «mix up» two things is to take one for the other.|«Mix up» è scambiare
 d|Next time let us put the date in writing, with the month spelt out in full.|La prossima volta scriviamo la data col mese per esteso.
 p|Most quarrels between nations of speakers begin with a small word and a wrong guess.|Molti litigi tra lingue nascono da una parolina e un’ipotesi sbagliata.
 ##LEZ xc|Accenti e registri
-s|«Faccio fatica con l’accento»:|I find the accent hard to follow.|I find hard the accent following.|I have difficulty at the accent to follow it.|L’accento è difficile.|«Find something hard to».
+s|«Faccio fatica con l’accento»:|I find the accent hard to follow.|I find hard the accent following.|I have difficulty at the accent to follow it.|L’accento è difficile.|«Find something hard to» + verbo.
 c|accent=accento;slang=gergo;polite=cortese;rude=sgarbato;idiom=modo di dire
 a|People here drop the ends of their words, so it takes a while to tune in.|at has is do|Qui si mangiano le finali: ci vuole un po’ per abituarsi.|«Tune in».|tune in=abituarsi
 t|Ciò che dici è cortese o sgarbato?|Is that polite or rude?|at does has|Domanda con «be».|rude=sgarbato
-s|«Non prenderla alla lettera»:|Don’t take it literally.|Don’t catch it at letter.|Not take it on the word.|Non alla lettera.|«Take literally».
+s|«Non prenderla alla lettera»:|Don’t take it literally.|Don’t catch it at letter.|Not take it on the word.|Non alla lettera.|«Take literally» = prendere alla lettera.
 e|In Britain people often say sorry when it is not them fault at all.|them|In Britain people often say sorry when it is not their fault at all.|In Gran Bretagna si chiede scusa anche senza colpa.|Possessivo «their».
 v|An «idiom» means more than the words in it seem to say.|Un «idiom» va oltre il senso letterale.|V|An «idiom» means more than the words in it seem to say.
 d|«Not bad» from an elderly Yorkshireman may be the highest praise you will ever receive.|Un «non male» di un anziano dello Yorkshire può essere la lode suprema.
 t|Qui lo dicono in un altro modo.|They say it differently here.|at do does|Avverbio.|differently=altro modo
 p|Understanding a joke is often the last thing a learner manages to do.|Capire una battuta è spesso l’ultima conquista.
 ##LEZ xd|Raccontare un equivoco
-s|«Mi ha detto di girare a sinistra»:|She told me to turn left.|She said me to turn left.|She told to me that turn left.|Mi disse di girare a sinistra.|«Tell somebody to».
+s|«Mi ha detto di girare a sinistra»:|She told me to turn left.|She said me to turn left.|She told to me that turn left.|Mi disse di girare a sinistra.|«Tell someone to»; «say» non regge la persona.
 c|translate=tradurre;pronounce=pronunciare;guess=indovinare;nod=annuire;gesture=gesto
 a|It was only when the bill arrived that I understood what I had agreed to.|at has is do|Solo col conto capii a cosa avevo detto sì.|«It was only when».|agreed=detto sì
 t|Ho annuito senza capire.|I nodded without understanding.|at have does|«Without» + -ing.|nodded=annuito
@@ -448,8 +448,8 @@ d|We parted the best of friends, neither of us any the wiser about what the othe
 p|A shared laugh repairs what grammar cannot.|Una risata insieme ripara ciò che la grammatica non può.
 t|Ora lo so pronunciare.|Now I know how to pronounce it.|at does has|«Know how to».|pronounce=pronunciare
 ##ASC
-k|Che errore fece la seconda settimana?|Used an Italian word the wrong way|Broke a window|Forgot the rent|She borrowed a term from home and gave it an English look, with surprising results.|Un falso amico.|«A term from home».
-k|Cosa consiglia la guida per i numeri?|Repeat them back|Guess them|Write them in Italian|Say the figures and hours again to the speaker to check them.|Ripeterli.|«Say them again to the speaker».
+k|Che errore fece la seconda settimana?|Used an Italian word the wrong way|Broke a window|Forgot the rent|She borrowed a term from home and gave it an English look, with surprising results.|Un falso amico.|«A term from home with an English look»: una parola italiana «inglesizzata».
+k|Cosa consiglia la guida per i numeri?|Repeat them back|Guess them|Write them in Italian|Say the figures and hours again to the speaker to check them.|Ripeterli.|«Say the figures and hours again»: ripetili.
 a|If the meaning still escapes you, ask them to put it another way.|at has is do|Se il senso ti sfugge ancora, chiedi di dirlo in altro modo.|«Put it another way».|meaning=senso
 v|«Slang» words are the ones you rarely meet in a school book.|Lo «slang» di rado si trova nei libri di scuola.|V|«Slang» words are the ones you rarely meet in a school book.
 d|My accent amused them as much as theirs had puzzled me.|Il mio accento li divertiva quanto il loro mi aveva confuso.
@@ -513,7 +513,7 @@ p|Plans are made to be changed, preferably before the money has been paid.|I pro
 ##LEZ lez3|Un anno in viaggio
 r|@t151b|Da chi viene ritrovato di solito?|An elderly relative of one of the players|The police|A guide|Dalla nonna di qualcuno.|Nel testo c’è «Somebody’s grandmother».
 r|@t151b|Cosa cambierebbe?|Take one pair of shoes and ring home more|Travel less far|Sleep in hotels|Meno scarpe e più telefonate.|«One pair of shoes».
-s|«Lo rifarei domani»:|I would do it again tomorrow.|I would make it again tomorrow.|I will have done it again tomorrow.|Lo rifarei subito.|«Do it again».
+s|«Lo rifarei domani»:|I would do it again tomorrow.|I would make it again tomorrow.|I will have done it again tomorrow.|Lo rifarei subito.|Un’azione si «fa» di nuovo con «do».
 z|I have [been lost/lost been/being lost] in six countries and [found/find/finding] in all of them.|Perso in sei paesi e ritrovato in tutti.|Passivo.
 w|A year of travel taught me less than people expect.|LEARNT|I have learnt less than people expect|Ho imparato meno di quanto si creda.|«Learn».
 a|You can sleep almost anywhere once you are tired enough and it is not raining.|at has is do|Si dorme quasi ovunque se si è abbastanza stanchi e non piove.|«Tired enough».|anywhere=ovunque
@@ -522,18 +522,18 @@ e|The second bus is usually the one right in my experience.|right|The second bus
 d|What I miss most is not a place but the habit of looking carefully at things.|Più di un luogo mi manca l’abitudine di guardare con attenzione.
 p|A year on the road teaches you chiefly how little you need to carry.|Un anno in giro insegna soprattutto quanto poco serva portare.
 ##LEZ xa|Trasporti e alloggio
-s|«A che ora parte il prossimo treno?»:|What time does the next train leave?|At what hour leaves the next train?|What time the next train does leave?|A che ora parte?|«What time does».
+s|«A che ora parte il prossimo treno?»:|What time does the next train leave?|At what hour leaves the next train?|What time the next train does leave?|A che ora parte?|Ordine: What time does + soggetto + verbo?
 c|platform=binario;fare=biglietto (prezzo);vacancy=camera libera;gate=uscita d’imbarco;timetable=orario
 a|There are no vacancies tonight, but we could put you on the waiting list.|at has was do|Stasera niente camere, ma possiamo metterla in lista.|«Waiting list».|waiting list=lista d’attesa
 t|Si cambia alla prossima stazione.|You change at the next station.|at do does|«Change».|change=cambia
-s|«Il biglietto di andata e ritorno costa meno»:|A return is cheaper.|A come and go is more cheap.|The return ticket costs minor.|Andata e ritorno conviene.|«A return».
+s|«Il biglietto di andata e ritorno costa meno»:|A return is cheaper.|A come and go is more cheap.|The return ticket costs minor.|Andata e ritorno conviene.|«A return» = andata e ritorno; «cheaper» = meno caro.
 e|We managed getting the last two seats on the night ferry to the island.|getting|We managed to get the last two seats on the night ferry to the island.|Prendemmo gli ultimi due posti sul traghetto.|«Manage to».
 v|The «fare» is the money you pay for a journey.|La «fare» è il prezzo del viaggio.|V|The «fare» is the money you pay for a journey.
 d|The timetable on the wall turned out to be last winter’s, faded and entirely fictional.|L’orario al muro era dell’inverno prima, sbiadito e del tutto inventato.
 t|Il volo è in ritardo di due ore.|The flight is delayed by two hours.|at has does|«Delayed by».|delayed=ritardo
 p|Asking the driver is worth more than reading three signs that disagree.|Chiedere all’autista vale più di tre cartelli in disaccordo.
 ##LEZ xb|Salute e sicurezza
-s|«Mi hanno rubato il portafoglio»:|I’ve had my wallet stolen.|I have been stolen my wallet by.|They have robbed me the wallet.|Mi hanno rubato il portafoglio.|«Have something stolen».
+s|«Mi hanno rubato il portafoglio»:|I’ve had my wallet stolen.|I have been stolen my wallet by.|They have robbed me the wallet.|Mi hanno rubato il portafoglio.|«Have something stolen» = subire un furto.
 c|wallet=portafoglio;embassy=ambasciata;sunburn=scottatura;sting=puntura;emergency=emergenza
 w|You ought to report the theft to the police.|BETTER|You had better report the theft to the police|Meglio denunciare il furto.|«Had better».
 z|You [can’t have/mustn’t have/shouldn’t] left it on the plane, so it [must be/can be to/has to been] in the taxi.|Non può essere sull’aereo, sarà nel taxi.|Deduzioni.
@@ -548,7 +548,7 @@ s|«Che ne dici di restare un giorno in più?»:|How about staying an extra day?
 c|recommend=consigliare;prefer=preferire;suggest=suggerire;avoid=evitare;enjoy=godersi
 a|I would rather see one valley properly than drive through five in an afternoon.|at has is do|Meglio una valle per bene che cinque in un pomeriggio.|«Would rather … than».|properly=per bene
 t|Vale la pena alzarsi per l’alba.|It is worth getting up for the sunrise.|at has does|«Worth» + -ing.|sunrise=alba
-s|«Nonostante il prezzo, è valsa la pena»:|Despite the price, it was worth it.|Despite of the price, it was worth.|Although the price, it worthed it.|Malgrado il prezzo ne valeva la pena.|«Despite».
+s|«Nonostante il prezzo, è valsa la pena»:|Despite the price, it was worth it.|Despite of the price, it was worth.|Although the price, it worthed it.|Malgrado il prezzo ne valeva la pena.|«Despite» senza «of», seguito da un nome.
 e|The guide suggested to visit the caves early, before the coaches arrived.|to|The guide suggested visiting the caves early, before the coaches arrived.|La guida suggerì di andare alle grotte presto.|«Suggest» + -ing.
 v|«I’d rather» is followed by the verb without «to».|Dopo «I’d rather» il verbo senza «to».|V|«I’d rather» is followed by the verb without «to».
 d|The more slowly we travelled, the more people seemed willing to talk to us.|Più viaggiavamo piano, più la gente sembrava disposta a parlarci.
@@ -566,8 +566,8 @@ d|In the end we brought home no souvenirs at all, only a stone from the beach.|A
 p|Every journey ends at a front door that looks smaller than you remembered.|Ogni viaggio finisce a una porta di casa che pare più piccola.
 t|Buon viaggio e mandami una cartolina.|Have a good trip and send me a postcard.|at has does|Augurio e imperativo.|trip=viaggio
 ##ASC
-k|Quale camera hanno ricevuto?|One above the kitchen|One facing the garden|A suite on the top floor|They ended up sleeping directly over the place where the meals were cooked.|Sopra la cucina.|«Over the place where meals were cooked».
-k|Quante scarpe porterebbe la prossima volta?|One pair|Three pairs|None|The blogger says that a single pair would have been plenty.|Un paio.|«A single pair».
+k|Quale camera hanno ricevuto?|One above the kitchen|One facing the garden|A suite on the top floor|They ended up sleeping directly over the place where the meals were cooked.|Sopra la cucina.|«Directly over the place where the meals were cooked»: sopra la cucina.
+k|Quante scarpe porterebbe la prossima volta?|One pair|Three pairs|None|The blogger says that a single pair would have been plenty.|Un paio.|«A single pair would have been plenty»: un paio bastava.
 a|The border was quiet, and our papers were handed back almost before we had offered them.|at has was do|Alla frontiera calma i documenti tornarono quasi prima di porgerli.|Passivo e past perfect.|border=frontiera
 v|A «vacancy» in a hotel is a free room.|Una «vacancy» è una camera libera.|V|A «vacancy» in a hotel is a free room.
 d|Somewhere between the second ferry and the third, I stopped counting the days.|Tra il secondo e il terzo traghetto smisi di contare i giorni.

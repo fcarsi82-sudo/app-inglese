@@ -32,7 +32,7 @@ s|«La doccia va riparata»:|The shower needs to be fixed.|The shower needs to f
 z|The gate [needs/need/needing] painting, and we [need to/need/needing to] buy a new lock.|Il cancello va verniciato e dobbiamo comprare una serratura nuova.|Cose: «need» + -ing; persone: «need to».
 w|Somebody should check the gas cooker.|CHECKING|The gas cooker needs checking|La cucina a gas va controllata.|«Need» + -ing.
 t|Bisogna sostituire la lampadina.|The light bulb needs changing.|at do is|«Need» + -ing.|bulb=lampadina
-s|«Dobbiamo fare un po’ di spesa»:|We need to do some shopping.|We need doing some shopping.|We need to make some shoppings.|Dobbiamo fare un po’ di spesa.|«Do the shopping».
+s|«Dobbiamo fare un po’ di spesa»:|We need to do some shopping.|We need doing some shopping.|We need to make some shoppings.|Dobbiamo fare un po’ di spesa.|«Do some shopping» = fare la spesa.
 e|The windows of the caravan need cleaned before we go.|cleaned|The windows of the caravan need cleaning before we go.|I vetri della roulotte vanno puliti prima di partire.|«Need cleaning».
 a|There is a small hole in the tent that needs mending before the next storm.|at on is do|C’è un piccolo buco nella tenda da rammendare prima del prossimo temporale.|«Mend» = riparare.|mending=riparare
 v|«The car needs washing» means the same as «The car needs to be washed».|«The car needs washing» equivale a «The car needs to be washed».|V|«The car needs washing» means the same as «The car needs to be washed».
@@ -50,7 +50,7 @@ e|We were already planning to meeting again the following summer.|meeting|We wer
 d|Although they were beginners, they soon learnt where not to pitch a tent.|Pur essendo principianti, impararono presto dove non piantare la tenda.
 p|Some of the best friendships begin when somebody offers help without being asked.|Alcune delle amicizie più belle nascono quando qualcuno offre aiuto senza che glielo chiedano.
 ##LEZ xa|Affittare
-s|«Affittiamo una casa sul lago»:|We are renting a house on the lake.|We are renting a house at the lake of.|We rent currently a house in lake.|Affittiamo una casa sul lago.|«On the lake».
+s|«Affittiamo una casa sul lago»:|We are renting a house on the lake.|We are renting a house at the lake of.|We rent currently a house in lake.|Affittiamo una casa sul lago.|«On the lake» = sul lago.
 c|rent=affittare;landlord=padrone di casa;deposit=cauzione;contract=contratto;damage=danno
 a|The landlord will give the deposit back if nothing has been damaged.|at on is do|Il padrone di casa restituirà la cauzione se non ci sono danni.|«Give back».|damaged=danneggiato
 t|La cauzione è di duecento euro.|The deposit is two hundred euros.|at do are|«Euros» al plurale.|deposit=cauzione
@@ -76,14 +76,14 @@ s|«Si prega di lasciare la casa in ordine»:|Please leave the house tidy.|Pleas
 c|tidy=in ordine;sheets=lenzuola;mattress=materasso;washing machine=lavatrice;dryer=asciugatrice
 a|The washing machine may be used during the day, but not after ten in the evening.|at on is do|La lavatrice si può usare di giorno, ma non dopo le dieci di sera.|«May be used».|machine=lavatrice
 t|Abbiamo trovato le lenzuola nell’armadio.|We found the sheets in the wardrobe.|at do is|Past simple.|wardrobe=armadio
-s|«Non dovremmo parcheggiare davanti al cancello»:|We are not supposed to park in front of the gate.|We are not suppose to park in front of the gate.|We do not supposed to park in front the gate.|Non dovremmo parcheggiare davanti al cancello.|«Be supposed to».
+s|«Non dovremmo parcheggiare davanti al cancello»:|We are not supposed to park in front of the gate.|We are not suppose to park in front of the gate.|We do not supposed to park in front the gate.|Non dovremmo parcheggiare davanti al cancello.|«Be supposed to», con la -d finale.
 e|All the guests are ask to separate glass from paper.|ask|All the guests are asked to separate glass from paper.|Si chiede agli ospiti di separare vetro e carta.|Passivo: «are asked».
 v|If a room is «tidy», everything is in its place.|Se una stanza è «tidy», è tutto al suo posto.|V|If a room is «tidy», everything is in its place.
 d|Whoever uses the last of the gas is expected to buy a new bottle for the next guests.|Chi finisce il gas è tenuto a comprare una bombola nuova per i prossimi ospiti.
 t|Il materasso era troppo morbido per me.|The mattress was too soft for me.|at do is|«Too» + aggettivo.|soft=morbido
 p|Most rules make sense once you imagine that the house belongs to you.|Quasi tutte le regole hanno senso se immagini che la casa sia tua.
 ##LEZ xd|Scrivere al proprietario
-s|«C’è un problema con il riscaldamento»:|There is a problem with the heating.|There is a problem to the heating of.|It has a problem with the heating.|C’è un problema col riscaldamento.|«A problem with».
+s|«C’è un problema con il riscaldamento»:|There is a problem with the heating.|There is a problem to the heating of.|It has a problem with the heating.|C’è un problema col riscaldamento.|«A problem with» + cosa; «there is» = c’è.
 c|repair=riparare;broken=rotto;missing=mancante;replace=sostituire;as soon as possible=al più presto
 a|Two of the plates are missing and one of the glasses is cracked.|at on is do|Mancano due piatti e un bicchiere è incrinato.|«Be missing».|cracked=incrinato
 t|Qualcuno può venire domattina?|Could somebody come tomorrow morning?|at do is|«Could» di richiesta.|somebody=qualcuno
@@ -94,8 +94,8 @@ d|The owner answered within an hour and sent her brother round with a box of too
 p|A friendly tone usually gets a quicker answer than a list of complaints.|Un tono cordiale di solito ottiene risposta prima di un elenco di lamentele.
 t|Il frigorifero fa troppo rumore.|The fridge is making too much noise.|at do is|«Too much» + non numerabile.|noise=rumore
 ##ASC
-k|Quando ritirano la spazzatura?|On Mondays|On Saturdays|Every morning|The note says that the bins are emptied at the start of the week, on Monday.|Il lunedì.|«At the start of the week».
-k|Cosa portò il vicino di tenda oltre al telo?|A flask of soup|A new tent|Some towels|Besides the plastic cover, the man next door arrived with something hot to drink in a flask.|Un thermos di zuppa.|«Something hot in a flask».
+k|Quando ritirano la spazzatura?|On Mondays|On Saturdays|Every morning|The note says that the bins are emptied at the start of the week, on Monday.|Il lunedì.|«At the start of the week, on Monday»: il lunedì.
+k|Cosa portò il vicino di tenda oltre al telo?|A flask of soup|A new tent|Some towels|Besides the plastic cover, the man next door arrived with something hot to drink in a flask.|Un thermos di zuppa.|«Something hot to drink in a flask»: una bevanda calda nel thermos.
 a|The beds need to be made before the next family arrives on Saturday afternoon.|at on is do|I letti vanno rifatti prima che arrivi la prossima famiglia sabato pomeriggio.|«Need to be made».|made=rifatti
 v|To «rent» a house is to pay in order to use it for a time.|«Rent» una casa è pagare per usarla per un periodo.|V|To «rent» a house is to pay in order to use it for a time.
 d|If the weather holds, we are going to sleep outside and look at the stars.|Se il tempo regge, dormiremo fuori a guardare le stelle.
@@ -139,7 +139,7 @@ r|@t128a|Cosa c’è per i vegetariani come secondo?|A dish with mushrooms in pa
 r|@t128a|Cosa contiene il pane?|Different kinds of nuts, and seeds|Lemon and potatoes|Cream and apple|Frutta a guscio e semi.|Nel testo c’è «Nuts and seeds».
 r|@t128a|Il servizio è compreso?|No, it is not included|Yes, it is included|Only for groups|No.|«A service charge is not included».
 c|starter=antipasto;trout=trota;mushroom=fungo;cream=panna;seeds=semi
-s|«Prendo la torta di funghi»:|I’ll have the mushroom pie.|I take the mushroom pie.|I’ll to have the mushroom pie.|Prendo la torta di funghi.|«I’ll have».
+s|«Prendo la torta di funghi»:|I’ll have the mushroom pie.|I take the mushroom pie.|I’ll to have the mushroom pie.|Prendo la torta di funghi.|Ordinando si dice «I’ll have».
 a|Please tell the waiter if anybody at the table is allergic to something.|at on is do|Dite al cameriere se qualcuno al tavolo è allergico a qualcosa.|«Allergic to».|allergic=allergico
 t|Il servizio non è compreso.|Service is not included.|at do are|Passivo.|included=compreso
 e|Tables by the window can to be reserved for small groups.|to|Tables by the window can be reserved for small groups.|I tavoli alla finestra si prenotano per piccoli gruppi.|Dopo «can» niente «to».
@@ -150,7 +150,7 @@ s|«Ordino io per tutti?»:|Shall I order for everybody?|Do I shall order for ev
 z|How about [sharing/to share/share] a starter? Then I [will get/get will/am get] the drinks.|Che ne dite di dividere un antipasto? Poi prendo io da bere.|«How about» + -ing; offerta con «will».
 w|Let us sit on the terrace.|DON’T|Why don’t we sit on the terrace|Perché non ci sediamo in terrazza?|«Why don’t we».
 t|Ti verso un po’ di vino?|Shall I pour you some wine?|at do is|«Pour» = versare.|pour=versare
-s|«Cosa ci consiglia?»:|What would you recommend?|What would you to recommend us?|What do you would recommend?|Cosa ci consiglia?|«Would recommend».
+s|«Cosa ci consiglia?»:|What would you recommend?|What would you to recommend us?|What do you would recommend?|Cosa ci consiglia?|«What would you recommend?»: domanda cortese.
 e|Why do not we try the dish that the people at the next table are having?|do|Why don’t we try the dish that the people at the next table are having?|Perché non proviamo il piatto del tavolo accanto?|«Why don’t we».
 a|I’ll pay for the meal today if you let me choose the restaurant tomorrow.|at on is do|Oggi offro io se domani mi lasci scegliere il ristorante.|«Let me» + base.|meal=pasto
 v|«Shall we…?» is used to make a suggestion.|«Shall we…?» si usa per fare una proposta.|V|«Shall we…?» is used to make a suggestion.
@@ -159,7 +159,7 @@ p|Sharing several small dishes is a pleasant way of trying unfamiliar food.|Divi
 ##LEZ lez3|Un pranzo a Kyoto
 r|@t128b|Come ha ordinato?|By pointing at a model|By reading the menu|By phone|Indicando un modellino.|«Pointed at a bowl of noodles».
 r|@t128b|Perché la proprietaria gli è corsa dietro?|To give back the tip|He had not paid|He forgot his bag|Per ridargli la mancia.|«To give the coins back».
-s|«Mi ha portato una cosa del tutto diversa»:|She brought me something completely different.|She bringed me something completely different.|She brought to me something complete different.|Mi portò tutt’altro.|«Bring, brought».
+s|«Mi ha portato una cosa del tutto diversa»:|She brought me something completely different.|She bringed me something completely different.|She brought to me something complete different.|Mi portò tutt’altro.|Passato di «bring»: brought; «completely» è un avverbio.
 z|He tried [to leave/leave/left] a tip, but the owner [ran/runned/was run] after him.|Provò a lasciare la mancia ma la proprietaria lo rincorse.|«Try to»; «run, ran».
 w|You should find out the custom before paying.|BETTER|You had better find out the custom before paying|Conviene informarsi sull’usanza prima di pagare.|«Had better».
 a|There was no menu in a language that he was able to understand.|at on is do|Non c’era un menù in una lingua che potesse capire.|«Be able to».|able=in grado
@@ -168,11 +168,11 @@ e|Since that day he is always checking the local custom before he pays.|is|Since
 d|What he received was not what he had pointed at, but he finished every bit of it.|Ciò che arrivò non era ciò che aveva indicato, ma lo finì tutto.
 p|A smile and a little patience can replace a great many words.|Un sorriso e un po’ di pazienza sostituiscono moltissime parole.
 ##LEZ xa|Prenotare un tavolo
-s|«Vorrei un tavolo per due alle otto»:|I’d like a table for two at eight.|I’d like a table of two at eight.|I like a table for two at the eight.|Un tavolo per due alle otto.|«A table for».
+s|«Vorrei un tavolo per due alle otto»:|I’d like a table for two at eight.|I’d like a table of two at eight.|I like a table for two at the eight.|Un tavolo per due alle otto.|«A table for two» = un tavolo per due.
 c|reserve=prenotare;available=libero;indoors=dentro;outdoors=fuori;fully booked=al completo
 a|I am afraid we are fully booked on Friday, but we could seat you on Sunday.|at on is do|Temo che venerdì siamo al completo, ma domenica potremmo farvi accomodare.|«Fully booked».|seat=far sedere
 t|Avete qualcosa fuori?|Have you got anything outdoors?|at is are|«Anything» nelle domande.|outdoors=fuori
-s|«Arriveremo un po’ in ritardo»:|We are going to be a bit late.|We are going to be a bit in late.|We go to be a few late.|Arriveremo un po’ in ritardo.|«Be late».
+s|«Arriveremo un po’ in ritardo»:|We are going to be a bit late.|We are going to be a bit in late.|We go to be a few late.|Arriveremo un po’ in ritardo.|«A bit late» = un po’ in ritardo; «late» non vuole «in».
 e|Could we have a table away of the door, please?|of|Could we have a table away from the door, please?|Possiamo avere un tavolo lontano dalla porta?|«Away from».
 v|If a restaurant is «fully booked», there are no free tables.|Se un ristorante è «fully booked» non ci sono tavoli liberi.|V|If a restaurant is «fully booked», there are no free tables.
 d|In some countries people have dinner so late that the kitchen opens at nine.|In alcuni paesi si cena così tardi che la cucina apre alle nove.
@@ -190,11 +190,11 @@ v|«Dairy» products are made from milk.|I prodotti «dairy» sono fatti col lat
 d|The chef offered to prepare the same dish without the cheese and with more herbs.|Lo chef si offrì di preparare lo stesso piatto senza formaggio e con più erbe.
 p|Carrying a card that explains your allergy in the local language is a clever idea.|Portare un biglietto che spiega l’allergia nella lingua locale è un’idea furba.
 ##LEZ xc|A tavola
-s|«Mi avvicina il pepe, per favore?»:|Could you pass me the pepper, please?|Could you pass to me the pepper please of?|Do you could pass me the pepper, please?|Mi passa il pepe?|«Pass me».
+s|«Mi avvicina il pepe, per favore?»:|Could you pass me the pepper, please?|Could you pass to me the pepper please of?|Do you could pass me the pepper, please?|Mi passa il pepe?|«Pass me» + cosa.
 c|fork=forchetta;knife=coltello;spoon=cucchiaio;napkin=tovagliolo;jug=caraffa
 a|Excuse me, we have been waiting for our main course for nearly forty minutes.|at on is do|Scusi, aspettiamo il secondo da quasi quaranta minuti.|«Have been waiting».|nearly=quasi
 t|Potremmo avere una caraffa d’acqua?|Could we have a jug of water?|at do is|«A jug of».|jug=caraffa
-s|«Credo che questo non sia quello che ho ordinato»:|I don’t think this is what I ordered.|I think this is not that I ordered.|I don’t think this is what did I order.|Credo non sia ciò che ho ordinato.|«I don’t think».
+s|«Credo che questo non sia quello che ho ordinato»:|I don’t think this is what I ordered.|I think this is not that I ordered.|I don’t think this is what did I order.|Credo non sia ciò che ho ordinato.|«This is what I ordered»; la negazione va su «think».
 e|This knife is not enough sharp to cut the meat.|enough|This knife is not sharp enough to cut the meat.|Questo coltello non è abbastanza affilato.|«Enough» dopo l’aggettivo.
 v|A «napkin» is used to wipe your mouth at the table.|Un «napkin» serve a pulirsi la bocca a tavola.|V|A «napkin» is used to wipe your mouth at the table.
 d|The waiter apologised for the delay and brought us some olives while we waited.|Il cameriere si scusò per l’attesa e ci portò delle olive.
@@ -212,8 +212,8 @@ d|It was not until we got back to the flat that we noticed the mistake on the re
 p|Leaving a few kind words costs nothing and means a lot to a small business.|Lasciare due parole gentili non costa nulla e conta molto per un piccolo locale.
 t|Teniamo il resto come mancia.|Let us leave the change as a tip.|at do is|«As a tip».|change=resto
 ##ASC
-k|Quante persone al massimo al tavolo vicino alla finestra?|Four|Six|Two|A table next to the window is only for parties of up to four.|Quattro.|«Up to four».
-k|Cosa c’era in vetrina a Kyoto?|Plastic models of food|A menu in English|Fresh fish|There was nothing to read, but in the window there were copies of the dishes made of plastic.|Modellini di piatti.|«Copies of the dishes».
+k|Quante persone al massimo al tavolo vicino alla finestra?|Four|Six|Two|A table next to the window is only for parties of up to four.|Quattro.|«Parties of up to four»: al massimo quattro.
+k|Cosa c’era in vetrina a Kyoto?|Plastic models of food|A menu in English|Fresh fish|There was nothing to read, but in the window there were copies of the dishes made of plastic.|Modellini di piatti.|«Copies of the dishes made of plastic»: piatti finti.
 a|The starter arrived so quickly that we had hardly sat down.|at on is do|L’antipasto arrivò così in fretta che ci eravamo appena seduti.|«Hardly» = appena.|hardly=appena
 v|A «starter» is the small dish that comes before the main course.|Uno «starter» è il piattino prima del secondo.|V|A «starter» is the small dish that comes before the main course.
 d|Neither of us could finish the dessert, so they wrapped it up for us to take home.|Nessuno dei due riusciva a finire il dolce, così ce lo incartarono.
@@ -268,7 +268,7 @@ s|«Se il bancomat mi trattiene la carta, chiamo subito»:|If the machine keeps 
 z|If you [change/will change/changing] money in a hotel, you usually [get/will to get/getting] less.|Se cambi in albergo di solito ricevi meno.|Condizionale zero.
 w|If you do not show your passport, they will not change the money.|UNLESS|They will not change the money unless you show your passport|Non cambiano i soldi se non mostri il passaporto.|«Unless».
 t|Porto dei contanti nel caso la carta non funzioni.|I will take some cash in case the card does not work.|at am is|«In case».|cash=contanti
-s|«Se non ti fidi, chiedi la ricevuta»:|If in doubt, ask for a receipt.|If in doubt, ask a receipt for of.|If you in doubt, ask for the receipt.|Nel dubbio, chiedi la ricevuta.|«If in doubt».
+s|«Se non ti fidi, chiedi la ricevuta»:|If in doubt, ask for a receipt.|If in doubt, ask a receipt for of.|If you in doubt, ask for the receipt.|Nel dubbio, chiedi la ricevuta.|«If in doubt» = nel dubbio; «ask for» = chiedere.
 e|Unless you do not have small notes, the driver cannot give you change.|do|Unless you have small notes, the driver cannot give you change.|Se non hai banconote piccole, l’autista non può darti il resto.|«Unless» già negativo.
 a|The shop will not accept the card if the signature on the back is missing.|at on is do|Il negozio non accetta la carta se manca la firma sul retro.|«Accept».|signature=firma
 v|In the first conditional we do not use «will» after «if».|Nel primo condizionale non si usa «will» dopo «if».|V|In the first conditional we do not use «will» after «if».
@@ -290,14 +290,14 @@ s|«Inserisci la carta e digita il PIN»:|Insert your card and enter your PIN.|I
 c|insert=inserire;enter=digitare;amount=importo;balance=saldo;cash machine=bancomat
 a|The machine would not give me any money, although my balance was fine.|at on is do|Il bancomat non mi dava soldi, anche se il saldo era a posto.|«Would not» = si rifiutava.|balance=saldo
 t|Scelga l’importo.|Choose the amount.|at do is|Imperativo.|amount=importo
-s|«Ho dimenticato il codice»:|I have forgotten my PIN.|I have forget my PIN.|I am forgotten my PIN.|Ho dimenticato il PIN.|«Forget, forgot, forgotten».
+s|«Ho dimenticato il codice»:|I have forgotten my PIN.|I have forget my PIN.|I am forgotten my PIN.|Ho dimenticato il PIN.|Participio di «forget»: forgotten.
 e|The cash machine swallowed my card after I typed the wrong number three time.|time|The cash machine swallowed my card after I typed the wrong number three times.|Il bancomat ha trattenuto la carta dopo tre codici sbagliati.|Plurale.
 v|Your «balance» is the money that is in your account.|Il «balance» è il denaro sul tuo conto.|V|Your «balance» is the money that is in your account.
 d|Always cover the keys with your hand while you are typing your number.|Copri sempre i tasti con la mano mentre digiti.
 t|Vuole la ricevuta?|Would you like a receipt?|at do is|«Would you like».|receipt=ricevuta
 p|If somebody stands too close to you at a machine, it is better to walk away.|Se qualcuno ti sta troppo addosso al bancomat, meglio andare via.
 ##LEZ xb|Allo sportello
-s|«Quant’è il cambio oggi?»:|What is the exchange rate today?|How much is the change rate today?|What is the exchange of rate today?|Qual è il cambio oggi?|«Exchange rate».
+s|«Quant’è il cambio oggi?»:|What is the exchange rate today?|How much is the change rate today?|What is the exchange of rate today?|Qual è il cambio oggi?|«Exchange rate» = tasso di cambio.
 c|fee=commissione;notes=banconote;coins=monete;commission=provvigione;total=totale
 a|They charge a fixed fee of five euros, however small the amount may be.|at on is do|Applicano una commissione fissa di cinque euro, per piccola che sia la somma.|«However small».|fixed=fissa
 w|I need smaller notes than these.|COULD|Could you give me some smaller notes|Potrebbe darmi banconote più piccole?|«Could you».
@@ -319,7 +319,7 @@ d|You should report the loss to the police as well, since your insurance may ask
 t|La banca sta indagando.|The bank is looking into it.|at do is|«Look into» = indagare.|looking into=indagando
 p|Keep a note of the bank’s number somewhere other than on your card.|Annota il numero della banca da qualche parte che non sia la carta.
 ##LEZ xd|Denunciare un problema
-s|«Vorrei segnalare una carta smarrita»:|I would like to report a lost card.|I would like reporting a lost card.|I would like to report one card losed.|Vorrei segnalare una carta smarrita.|«Report».
+s|«Vorrei segnalare una carta smarrita»:|I would like to report a lost card.|I would like reporting a lost card.|I would like to report one card losed.|Vorrei segnalare una carta smarrita.|«Report a lost card» = denunciare una carta smarrita.
 c|report=segnalare;identity=identità;block=bloccare;replacement=sostituzione;abroad=all’estero
 a|The new card will be sent to your home address within a week.|at on is do|La nuova carta sarà spedita a casa entro una settimana.|Passivo futuro.|sent=spedita
 t|Mi trovo all’estero fino a domenica.|I am abroad until Sunday.|at do is|«Abroad» senza «in».|abroad=all’estero
@@ -330,8 +330,8 @@ d|As soon as the card had been blocked, nobody could use it, not even its owner.
 p|Staying calm helps you to remember the details that the bank will ask for.|Restare calmi aiuta a ricordare i dettagli che la banca chiederà.
 t|Ho ancora la ricevuta del prelievo.|I still have the withdrawal slip.|at do is|«Still» prima del verbo.|withdrawal=prelievo
 ##ASC
-k|Dove conviene tenere un po’ di contanti?|In a separate place|In the same wallet|At the airport|The guide suggests keeping some notes apart from your wallet.|In un posto separato.|«Apart from your wallet».
-k|Cosa succede se i pagamenti non sono tuoi?|You pay nothing|You pay half|The card is thrown away|According to the message, payments that are not yours will cost you nothing.|Non paghi nulla.|«Cost you nothing».
+k|Dove conviene tenere un po’ di contanti?|In a separate place|In the same wallet|At the airport|The guide suggests keeping some notes apart from your wallet.|In un posto separato.|«Apart from your wallet»: separati dal portafoglio.
+k|Cosa succede se i pagamenti non sono tuoi?|You pay nothing|You pay half|The card is thrown away|According to the message, payments that are not yours will cost you nothing.|Non paghi nulla.|«Will cost you nothing»: non paghi.
 a|The exchange rate changes every day, sometimes more than once.|at on is do|Il cambio cambia ogni giorno, a volte più di una volta.|«More than once».|once=una volta
 v|«Abroad» means in or to a foreign country.|«Abroad» significa all’estero.|V|«Abroad» means in or to a foreign country.
 d|Paying by phone is so convenient that some travellers hardly carry any cash at all.|Pagare col telefono è così comodo che alcuni viaggiatori quasi non portano contanti.
@@ -404,7 +404,7 @@ e|The farmer’s wife brought him in the shade and gave him something to drink.|
 d|Had nobody seen them from the window, the afternoon might have ended quite differently.|Se nessuno li avesse visti, il pomeriggio poteva finire ben diversamente.
 p|On a hot day it is far easier to prevent the problem than to treat it.|In una giornata calda è molto più facile prevenire che curare.
 ##LEZ xa|In farmacia
-s|«Ha qualcosa contro le punture d’insetto?»:|Have you got anything for insect bites?|Have you got something of insects bite?|Do you got anything for insect bites?|Ha qualcosa per le punture?|«Anything for».
+s|«Ha qualcosa contro le punture d’insetto?»:|Have you got anything for insect bites?|Have you got something of insects bite?|Do you got anything for insect bites?|Ha qualcosa per le punture?|«Anything for insect bites» = qualcosa contro le punture.
 c|prescription=ricetta;cream=crema;tablets=compresse;painkiller=antidolorifico;dose=dose
 a|Take one tablet after meals and do not drive if it makes you feel sleepy.|at on is do|Prenda una compressa dopo i pasti e non guidi se le dà sonnolenza.|«Make you feel».|sleepy=assonnato
 t|Per queste compresse serve la ricetta?|Do these tablets need a prescription?|at is are|«Need».|prescription=ricetta
@@ -415,7 +415,7 @@ d|The chemist asked whether I was already taking any other medicine before givin
 t|Non superare la dose indicata.|Do not take more than the stated dose.|at is are|«More than».|stated=indicata
 p|Carry the leaflet of your usual medicine, because brand names differ abroad.|Porta il foglietto del tuo farmaco abituale, all’estero i nomi commerciali cambiano.
 ##LEZ xb|Dal dottore
-s|«Mi fa male quando respiro a fondo»:|It hurts when I breathe deeply.|It hurts when I breath deep of.|Me hurts when I breathe deeply.|Mi fa male quando respiro a fondo.|«It hurts when».
+s|«Mi fa male quando respiro a fondo»:|It hurts when I breathe deeply.|It hurts when I breath deep of.|Me hurts when I breathe deeply.|Mi fa male quando respiro a fondo.|«Breathe» è il verbo; «breath» il nome.
 c|temperature=febbre;cough=tosse;sore=dolorante;swollen=gonfio;bruise=livido
 a|His wrist is so swollen that the doctor wants to have it examined at the hospital.|at on is do|Il polso è così gonfio che il medico vuole farlo esaminare in ospedale.|«Have something examined».|swollen=gonfio
 w|I advise you not to swim for a week.|BETTER|You had better not swim for a week|È meglio che non nuoti per una settimana.|«Had better not».
@@ -426,11 +426,11 @@ v|If something is «swollen», it is bigger than usual because of an injury.|Se 
 d|If the pain gets worse during the night, you must come back without waiting for morning.|Se il dolore peggiora di notte, torni senza aspettare il mattino.
 p|Do not be afraid to ask the doctor to repeat what you have not understood.|Non aver paura di chiedere al medico di ripetere ciò che non hai capito.
 ##LEZ xc|Assicurazione
-s|«La mia assicurazione copre le cure?»:|Does my insurance cover the treatment?|Is my insurance cover the treatment?|Does my assurance covers the treatment?|La mia assicurazione copre le cure?|«Cover».
+s|«La mia assicurazione copre le cure?»:|Does my insurance cover the treatment?|Is my insurance cover the treatment?|Does my assurance covers the treatment?|La mia assicurazione copre le cure?|Domanda: Does + soggetto + verbo base.
 c|cover=coprire;treatment=cura;policy=polizza;invoice=fattura;excess=franchigia
 a|Ask for a detailed invoice, or the company may refuse to pay you back.|at on is do|Chieda una fattura dettagliata, o la compagnia può rifiutare il rimborso.|«Pay back».|invoice=fattura
 t|Devo pagare subito?|Do I have to pay straight away?|at is are|«Have to».|straight away=subito
-s|«Ci hanno detto di chiamare l’assicurazione prima»:|They told us to ring the insurer first.|They said us to ring the insurer first.|They told us ringing the insurer first.|Ci dissero di chiamare prima l’assicurazione.|«Tell somebody to».
+s|«Ci hanno detto di chiamare l’assicurazione prima»:|They told us to ring the insurer first.|They said us to ring the insurer first.|They told us ringing the insurer first.|Ci dissero di chiamare prima l’assicurazione.|«Tell us to» + verbo; in britannico «ring» = telefonare.
 e|The policy does not cover injuries that happen during you are skiing.|during|The policy does not cover injuries that happen while you are skiing.|La polizza non copre gli infortuni mentre scii.|«While» + frase.
 v|The «excess» is the part of the cost that you pay yourself.|La «excess» è la parte del costo a tuo carico.|V|The «excess» is the part of the cost that you pay yourself.
 d|Having paid the bill ourselves, we sent copies of everything to the company a week later.|Pagato il conto, una settimana dopo mandammo le copie di tutto alla compagnia.
@@ -448,8 +448,8 @@ d|By the time help arrived, the bleeding had stopped and the child was asking fo
 p|Most holiday accidents are small, but it pays to know what to do.|Quasi tutti gli incidenti in vacanza sono piccoli, ma conviene sapere cosa fare.
 t|La ferita non era profonda.|The cut was not deep.|at do is|«Cut» = taglio.|deep=profonda
 ##ASC
-k|Quando si può spostare chi si è fatto male alla schiena?|Only if they are in danger|Always|Never at all|The leaflet allows you to move such a person just in one case, when staying there is dangerous.|Solo in caso di pericolo.|«Staying there is dangerous».
-k|Cosa mise la donna nell’acqua?|Salt and sugar|Lemon and ice|A tablet|The water that the woman prepared had a pinch of salt and some sugar in it.|Sale e zucchero.|«A pinch of salt».
+k|Quando si può spostare chi si è fatto male alla schiena?|Only if they are in danger|Always|Never at all|The leaflet allows you to move such a person just in one case, when staying there is dangerous.|Solo in caso di pericolo.|«Just in one case, when staying there is dangerous»: solo se è in pericolo.
+k|Cosa mise la donna nell’acqua?|Salt and sugar|Lemon and ice|A tablet|The water that the woman prepared had a pinch of salt and some sugar in it.|Sale e zucchero.|«A pinch of salt and some sugar»: sale e zucchero.
 a|The ambulance took less than ten minutes to reach the little square.|at on is do|L’ambulanza impiegò meno di dieci minuti per raggiungere la piazzetta.|«Take time to».|reach=raggiungere
 v|To «breathe» is to take air into your body and let it out.|«Breathe» è inspirare ed espirare.|V|To «breathe» is to take air into your body and let it out.
 d|Luckily the hotel manager spoke both languages and translated everything the nurse said.|Per fortuna il direttore parlava entrambe le lingue e tradusse tutto.

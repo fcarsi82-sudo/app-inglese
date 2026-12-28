@@ -21,7 +21,7 @@ r|@t119a|Perché la signora Rossi vuole l’apertura?|Many workers are free only
 r|@t119a|Che cosa preoccupa il signor Bell?|Paying the staff|The noise in the building|The number of books|Pagare il personale.|«Pay the staff».
 r|@t119a|Quale accordo hanno trovato?|A trial of one Sunday a month|Opening every Sunday|Never opening on Sundays|Una prova di una domenica al mese.|«One Sunday a month for six months».
 c|debate=dibattito;chair=chi presiede;staff=personale;cost=costo;trial=prova
-s|«Capisco il suo punto, ma qualcuno deve pagare»:|I take your point, but somebody has to pay.|I take your point, but somebody have to pay.|I catch your point, but somebody must to pay.|Capisco, ma qualcuno deve pagare.|«Take your point».
+s|«Capisco il suo punto, ma qualcuno deve pagare»:|I take your point, but somebody has to pay.|I take your point, but somebody have to pay.|I catch your point, but somebody must to pay.|Capisco, ma qualcuno deve pagare.|«I take your point» = capisco; «somebody» è singolare.
 a|They agreed to try the new opening hours for six months before deciding.|at on is do|Accettarono di provare il nuovo orario per sei mesi prima di decidere.|«Agree to».|hours=orario
 t|Sta dicendo che la cultura costa troppo?|Are you saying that culture costs too much?|at do is|«Are you saying that».|culture=cultura
 e|Mr Bell replied that he simply wanted know how much it would cost.|know|Mr Bell replied that he simply wanted to know how much it would cost.|Il signor Bell rispose che voleva solo sapere quanto sarebbe costato.|«Want to».
@@ -32,7 +32,7 @@ s|«Sono d’accordo.» «Anch’io.»:|I agree. So do I.|I agree. So am I.|I ag
 z|I have never liked arguments, and [neither/so/either] [has/does/is] my brother.|Non mi sono mai piaciute le liti, e nemmeno a mio fratello.|«Neither has».
 w|I was not convinced, and Laura was not convinced.|NEITHER|I was not convinced and neither was Laura|Non ero convinto, e nemmeno Laura.|«Neither was».
 t|Lei può venire domani, e anch’io.|She can come tomorrow, and so can I.|at do is|«So can I».|tomorrow=domani
-s|«Non ci sono andato.» «Neanch’io.»:|I did not go. Neither did I.|I did not go. Neither I did.|I did not go. So did I.|Non ci sono andato. Neanch’io.|«Neither did I».
+s|«Non ci sono andato.» «Neanch’io.»:|I did not go. Neither did I.|I did not go. Neither I did.|I did not go. So did I.|Non ci sono andato. Neanch’io.|«Neither did I» = neanch’io, dopo una negativa.
 e|My father would vote for the plan, and so will my mother.|will|My father would vote for the plan, and so would my mother.|Mio padre voterebbe il piano, e anche mia madre.|L’ausiliare resta «would».
 a|I have been waiting for an answer for a week, and so has my neighbour.|at on is do|Aspetto una risposta da una settimana, e anche il mio vicino.|«So has».|answer=risposta
 v|After a negative sentence we agree by saying «Neither do I».|Dopo una frase negativa si concorda con «Neither do I».|V|After a negative sentence we agree by saying «Neither do I».
@@ -50,11 +50,11 @@ e|I enjoyed our discussion, even we did not agree about everything.|even|I enjoy
 d|Paolo does not try to win the argument, but to find something that both of them can accept.|Paolo non cerca di vincere, ma di trovare qualcosa che entrambi possano accettare.
 p|It is easier to disagree politely when you have first shown that you were listening.|È più facile dissentire con garbo se prima hai mostrato di ascoltare.
 ##LEZ xa|Obiettare con garbo
-s|«Temo di non essere d’accordo»:|I am afraid I disagree.|I am fear I disagree.|I have afraid that I am disagree.|Temo di non essere d’accordo.|«I am afraid».
+s|«Temo di non essere d’accordo»:|I am afraid I disagree.|I am fear I disagree.|I have afraid that I am disagree.|Temo di non essere d’accordo.|«I’m afraid I disagree»: modo gentile di dissentire.
 c|disagree=non essere d’accordo;objection=obiezione;convince=convincere;interrupt=interrompere;turn=turno
 a|Please let me finish my sentence before you tell me that I am wrong.|at on is do|Per favore fammi finire la frase prima di dirmi che ho torto.|«Let me finish».|sentence=frase
 t|Scusa se ti interrompo.|Sorry to interrupt you.|at do is|«Sorry to».|interrupt=interrompere
-s|«Non è quello che intendevo»:|That is not what I meant.|That is not that I meant.|That is not what I was mean.|Non è quello che intendevo.|«What I meant».
+s|«Non è quello che intendevo»:|That is not what I meant.|That is not that I meant.|That is not what I was mean.|Non è quello che intendevo.|«What I meant» = quello che intendevo.
 e|I see what you mean, but I cannot to accept that conclusion.|to|I see what you mean, but I cannot accept that conclusion.|Capisco cosa intende, ma non posso accettare quella conclusione.|Dopo «cannot» niente «to».
 v|To «interrupt» is to speak while somebody else is still talking.|«Interrupt» è parlare mentre un altro sta ancora parlando.|V|To «interrupt» is to speak while somebody else is still talking.
 d|You have made an interesting point, but I do not think it applies to small towns.|Hai detto una cosa interessante, ma non credo valga per i piccoli paesi.
@@ -72,18 +72,18 @@ v|In a «compromise» each side accepts less than it first wanted.|In un «compr
 d|I would be willing to change my mind if somebody showed me better evidence.|Sarei disposto a cambiare idea se qualcuno mi mostrasse prove migliori.
 p|Sometimes the fairest solution is the one that leaves everybody slightly unhappy.|A volte la soluzione più giusta è quella che lascia tutti un po’ scontenti.
 ##LEZ xc|Fare domande di chiarimento
-s|«Cosa intendi con “troppo”?»:|What do you mean by “too much”?|What do you mean with “too much” by?|What mean you by “too much”?|Cosa intendi con «troppo»?|«Mean by».
+s|«Cosa intendi con “troppo”?»:|What do you mean by “too much”?|What do you mean with “too much” by?|What mean you by “too much”?|Cosa intendi con «troppo»?|«What do you mean by…?»
 c|clarify=chiarire;meaning=significato;example=esempio;misunderstand=fraintendere;summary=riassunto
 a|Could you explain why you think that the old rule was better than this one?|at on is do|Potrebbe spiegare perché pensa che la vecchia regola fosse migliore di questa?|«Could you explain why».|rule=regola
 t|Quindi, se ho capito bene, siete contrari.|So, if I have understood correctly, you are against it.|at do is|«Be against».|against=contrari
-s|«Credo di averti frainteso»:|I think I have misunderstood you.|I think I have misunderstand you.|I think I am misunderstood to you.|Credo di averti frainteso.|«Misunderstand, misunderstood».
+s|«Credo di averti frainteso»:|I think I have misunderstood you.|I think I have misunderstand you.|I think I am misunderstood to you.|Credo di averti frainteso.|Present perfect: have + participio (misunderstood).
 e|Let me to summarise what we have said so far.|to|Let me summarise what we have said so far.|Fatemi riassumere ciò che abbiamo detto finora.|«Let me» + base.
 v|If you «clarify» something, you make it easier to understand.|Se «clarify» qualcosa lo rendi più chiaro.|V|If you «clarify» something, you make it easier to understand.
 d|Before answering, she repeated the question in her own words to make sure she had it right.|Prima di rispondere ripeté la domanda con parole sue per essere sicura di averla capita.
 t|Puoi farmi un esempio concreto?|Can you give me a concrete example?|at do is|«Give an example».|concrete=concreto
 p|Many quarrels begin because two people use the same word with different meanings.|Molti litigi nascono perché due persone usano la stessa parola con significati diversi.
 ##LEZ xd|Scrivere un intervento
-s|«Da un lato capisco, dall’altro no»:|On the one hand I understand, on the other I do not.|In one hand I understand, in the other I do not.|On the one side I understand, in another I do not.|Da un lato capisco, dall’altro no.|«On the one hand… on the other».
+s|«Da un lato capisco, dall’altro no»:|On the one hand I understand, on the other I do not.|In one hand I understand, in the other I do not.|On the one side I understand, in another I do not.|Da un lato capisco, dall’altro no.|«On the one hand…, on the other» = da un lato…, dall’altro.
 c|in favour=a favore;against=contro;besides=inoltre;nevertheless=ciò nonostante;therefore=quindi
 a|The plan is expensive; nevertheless, I believe that it is worth trying.|at on is do|Il piano è costoso; ciò nonostante credo valga la pena provarlo.|«Worth» + -ing.|worth=valere la pena
 t|Sono favorevole, a una condizione.|I am in favour, on one condition.|at do is|«On one condition».|condition=condizione
@@ -94,8 +94,8 @@ d|Whatever your opinion may be, you are welcome to come to the meeting and expre
 p|Changing your mind after hearing a good reason is not a sign of weakness.|Cambiare idea dopo una buona ragione non è segno di debolezza.
 t|Ci sono due obiezioni principali.|There are two main objections.|at do is|«There are».|main=principali
 ##ASC
-k|Per quanto tempo proveranno l’apertura domenicale?|Six months|One week|A whole year|The library will test the Sunday opening for half a year.|Sei mesi.|«Half a year».
-k|Cosa propone Paolo la sera?|No phones after nine|No phones at all|Phones only for school|Paolo’s idea is that the children should put their phones away when it is nine o’clock.|Niente telefoni dopo le nove.|«Put their phones away».
+k|Per quanto tempo proveranno l’apertura domenicale?|Six months|One week|A whole year|The library will test the Sunday opening for half a year.|Sei mesi.|«For half a year»: sei mesi.
+k|Cosa propone Paolo la sera?|No phones after nine|No phones at all|Phones only for school|Paolo’s idea is that the children should put their phones away when it is nine o’clock.|Niente telefoni dopo le nove.|«Put their phones away when it is nine»: niente telefono dopo le nove.
 a|She does not believe the figures, and to be honest neither do I.|at on is do|Lei non crede ai dati, e a dire il vero nemmeno io.|«To be honest».|honest=sincero
 v|An «objection» is a reason against something.|Un’«objection» è una ragione contraria a qualcosa.|V|An «objection» is a reason against something.
 d|The discussion went on for two hours, but nobody lost their temper.|La discussione durò due ore, ma nessuno perse la pazienza.
@@ -139,14 +139,14 @@ r|@t120a|Quale vantaggio di casa viene citato?|You save the journey|It is very q
 r|@t120a|Che distrazioni ci sono a casa?|The TV and food in the kitchen|Other students|Loud traffic|Televisione e frigo.|Nel testo c’è «The television and the fridge».
 r|@t120a|Qual è la conclusione?|Library for difficult work, home for lighter tasks|Home is always better|Students should not study|Biblioteca per i compiti difficili, casa per quelli leggeri.|«The library is better for difficult work».
 c|essay=saggio;comfortable=comodo;distraction=distrazione;task=compito;concentration=concentrazione
-s|«In primo luogo, a casa non si perde tempo»:|First of all, at home no time is wasted.|First at all, at home no time is wasted.|For first, at home no time is wasted.|In primo luogo, a casa non si perde tempo.|«First of all».
+s|«In primo luogo, a casa non si perde tempo»:|First of all, at home no time is wasted.|First at all, at home no time is wasted.|For first, at home no time is wasted.|In primo luogo, a casa non si perde tempo.|«First of all» = in primo luogo.
 a|A library encourages concentration because the people around you are working too.|at on is do|La biblioteca favorisce la concentrazione perché anche chi ti sta intorno lavora.|«Encourage».|around=intorno
 t|D’altra parte, chiude presto.|On the other hand, it closes early.|at do is|«On the other hand».|early=presto
 e|In addiction you can have a rest whenever you like.|addiction|In addition, you can have a rest whenever you like.|Inoltre puoi riposare quando vuoi.|«In addition»; «addiction» è dipendenza.
 d|The writer compares two places and then gives a clear opinion at the end.|L’autore confronta due posti e alla fine dà un’opinione chiara.
 p|A question in the first line is a simple way to catch the attention of the reader.|Una domanda nella prima riga è un modo semplice per attirare l’attenzione.
 ##LEZ lez1|Connettivi
-s|«Inoltre è più economico»:|Moreover, it is cheaper.|More over that, it is cheaper.|Moreover, it is more cheap.|Inoltre è più economico.|«Moreover».
+s|«Inoltre è più economico»:|Moreover, it is cheaper.|More over that, it is cheaper.|Moreover, it is more cheap.|Inoltre è più economico.|«Moreover» = inoltre; comparativo: cheaper.
 z|Cities offer many things, [such as/such like/as such] museums. [However/Moreover not/Despite], they are noisy.|Le città offrono molto, come i musei. Però sono rumorose.|«Such as»; «however».
 w|Although it is cheap, it is not comfortable.|DESPITE|It is not comfortable despite being cheap|Non è comodo pur essendo economico.|«Despite being».
 t|Per esempio, molti studenti lavorano la sera.|For instance, many students work in the evening.|at do is|«For instance».|instance=esempio
@@ -172,7 +172,7 @@ s|«Al giorno d’oggi quasi tutti hanno un telefono»:|Nowadays almost everybod
 c|introduction=introduzione;topic=argomento;issue=questione;reader=lettore;nowadays=oggigiorno
 a|The number of people who work from home has grown rapidly in recent years.|at on is do|Il numero di chi lavora da casa è cresciuto rapidamente negli ultimi anni.|«The number of … has».|rapidly=rapidamente
 t|Questo è un tema che riguarda tutti.|This is an issue that concerns everybody.|at do are|«Concern» = riguardare.|concerns=riguarda
-s|«Si discute molto se sia giusto»:|There is a lot of discussion about whether it is right.|There is much discussions about if is it right.|It has a lot of discussion about whether is it right.|Si discute molto se sia giusto.|«Discussion about whether».
+s|«Si discute molto se sia giusto»:|There is a lot of discussion about whether it is right.|There is much discussions about if is it right.|It has a lot of discussion about whether is it right.|Si discute molto se sia giusto.|«A lot of discussion»: non si conta.
 e|In the recent years many shops have disappeared from our streets.|the|In recent years many shops have disappeared from our streets.|Negli ultimi anni molti negozi sono spariti dalle strade.|«In recent years» senza articolo.
 v|The «topic» of an essay is what it is about.|Il «topic» di un saggio è ciò di cui parla.|V|The «topic» of an essay is what it is about.
 d|Some people consider it a great opportunity, while others see it as a serious risk.|Alcuni la considerano una grande occasione, altri un serio rischio.
@@ -212,8 +212,8 @@ d|Do not start the last paragraph with a completely new argument that you have n
 p|The last sentence is often what the reader remembers, so choose it with care.|L’ultima frase è spesso quella che il lettore ricorda, quindi sceglila con cura.
 t|Ho scritto tre bozze prima di essere soddisfatto.|I wrote three drafts before I was satisfied.|at do is|Past simple.|satisfied=soddisfatto
 ##ASC
-k|Secondo il testo, quando è meglio la biblioteca?|For difficult work|For eating and resting|For watching television|The writer thinks that hard study goes better in the library.|Per il lavoro difficile.|«Hard study».
-k|Come si trovano meglio gli errori?|By reading slowly aloud|By writing faster|By adding more words|The advice is to go through the text again at a slow pace and to say it out loud.|Rileggendo piano a voce alta.|«Say it out loud».
+k|Secondo il testo, quando è meglio la biblioteca?|For difficult work|For eating and resting|For watching television|The writer thinks that hard study goes better in the library.|Per il lavoro difficile.|«Hard study goes better in the library»: per lo studio impegnativo.
+k|Come si trovano meglio gli errori?|By reading slowly aloud|By writing faster|By adding more words|The advice is to go through the text again at a slow pace and to say it out loud.|Rileggendo piano a voce alta.|«At a slow pace and… out loud»: piano e ad alta voce.
 a|The second paragraph should not simply repeat what the first one has said.|at on is do|Il secondo paragrafo non deve ripetere quello che ha detto il primo.|«Repeat».|simply=semplicemente
 v|A «paragraph» is a group of sentences about one idea.|Un «paragraph» è un gruppo di frasi su un’idea.|V|A «paragraph» is a group of sentences about one idea.
 d|Our teacher gave us forty minutes to write the essay and ten to check it.|L’insegnante ci ha dato quaranta minuti per scrivere il saggio e dieci per controllarlo.
@@ -257,7 +257,7 @@ r|@t121a|A cosa risponde Carla?|An article about a new supermarket|A letter from
 r|@t121a|Cosa sostituirà l’edificio?|The last park area|The old factory|A primary school|L’unico spazio verde.|Nel testo c’è «The only green space».
 r|@t121a|Dove propone di costruire?|In the empty factory by the river|In the town square|Next to her house|Nella fabbrica vuota vicino al fiume.|«The empty factory by the river».
 c|district=quartiere;replace=sostituire;factory=fabbrica;urge=esortare;meeting=riunione
-s|«Scrivo in risposta al vostro articolo»:|I am writing in response to your article.|I write in response of your article.|I am writing for response at your article.|Scrivo in risposta al vostro articolo.|«In response to».
+s|«Scrivo in risposta al vostro articolo»:|I am writing in response to your article.|I write in response of your article.|I am writing for response at your article.|Scrivo in risposta al vostro articolo.|«In response to» = in risposta a.
 a|The new building will take away the place where the children of the district play.|at on is do|Il nuovo edificio toglierà il posto dove giocano i bambini del quartiere.|«Take away».|district=quartiere
 t|Temo di non poter essere d’accordo.|I am afraid that I cannot agree.|at do is|«I am afraid».|afraid=temo
 e|I suggest that the council should to use the old factory.|to|I suggest that the council should use the old factory.|Propongo che il comune usi la vecchia fabbrica.|Dopo «should» niente «to».
@@ -268,7 +268,7 @@ s|«Era ora che qualcuno facesse qualcosa»:|It is high time somebody did someth
 z|I [look forward to/look forward for/am looking forward] [receiving/receive/to receive] your reply.|Attendo con interesse la sua risposta.|«Look forward to» + -ing.
 w|“The council should repair the road,” the residents proposed.|THAT|The residents proposed that the council should repair the road|I residenti proposero che il comune riparasse la strada.|«Propose that» + «should».
 t|Insisto perché le luci vengano sostituite.|I insist that the lamps should be replaced.|at do is|«Insist that» + passivo.|lamps=lampioni
-s|«Vorrei richiamare l’attenzione su un problema»:|I would like to draw your attention to a problem.|I would like to draw your attention on a problem.|I would like draw your attention to a problem.|Vorrei richiamare l’attenzione su un problema.|«Draw attention to».
+s|«Vorrei richiamare l’attenzione su un problema»:|I would like to draw your attention to a problem.|I would like to draw your attention on a problem.|I would like draw your attention to a problem.|Vorrei richiamare l’attenzione su un problema.|«Draw attention to» = richiamare l’attenzione su.
 e|The neighbours recommend that the park closes should at night.|closes|The neighbours recommend that the park should be closed at night.|I vicini raccomandano che il parco sia chiuso di notte.|«Should be closed».
 a|I am concerned that nobody has replied to the letters that we sent in May.|at on is do|Mi preoccupa che nessuno abbia risposto alle lettere che abbiamo mandato a maggio.|«I am concerned that».|concerned=preoccupato
 v|To «urge» somebody means to ask them strongly to do something.|«Urge» qualcuno significa esortarlo con forza.|V|To «urge» somebody means to ask them strongly to do something.
@@ -277,7 +277,7 @@ p|We would be grateful if the person responsible could give us a clear date.|Sar
 ##LEZ lez3|La risposta del direttore
 r|@t121b|Tutti i lettori sono d’accordo con Carla?|No, some say the district needs jobs|Yes, all of them|Nobody else has written|No, alcuni dicono che servono posti di lavoro.|«Not all of them share your view».
 r|@t121b|Cosa vuole mandare il giornale?|Someone to take pictures|A lawyer|A cheque|Un fotografo.|Nel testo c’è «A photographer».
-s|«Saremo lieti di pubblicarla»:|We are happy to publish it.|We are happy publishing to it.|We are happy for publish it.|Siamo lieti di pubblicarla.|«Happy to».
+s|«Saremo lieti di pubblicarla»:|We are happy to publish it.|We are happy publishing to it.|We are happy for publish it.|Siamo lieti di pubblicarla.|«Happy to» + verbo.
 z|Several readers [have written/has written/have wrote] about the matter, and we [expect/are expect/expecting] an answer soon.|Diversi lettori hanno scritto sulla questione e aspettiamo presto una risposta.|Present perfect; present simple.
 w|Please tell us when you are free.|KNOW|Could you let us know when you are free|Può farci sapere quando è libera?|«Let somebody know».
 a|We have asked the council to explain why that particular place was chosen.|at on is do|Abbiamo chiesto al comune di spiegare perché è stato scelto proprio quel posto.|«Ask somebody to».|particular=proprio quello
@@ -290,14 +290,14 @@ s|«Gentile Direttore, le scrivo per la prima volta»:|Dear Editor, this is the 
 c|faithfully=in fede;sincerely=cordialmente;sir=signore;madam=signora;enclose=allegare
 a|I enclose two photographs which show the present state of the playground.|at on is do|Allego due foto che mostrano lo stato attuale del parco giochi.|«Enclose» = allegare.|present=attuale
 t|La ringrazio in anticipo per l’attenzione.|Thank you in advance for your attention.|at do are|«In advance».|advance=anticipo
-s|«Ho letto con interesse il vostro servizio»:|I read your report with great interest.|I read your report with big interesting.|I have readed your report with interest.|Ho letto con molto interesse il vostro servizio.|«With great interest».
+s|«Ho letto con interesse il vostro servizio»:|I read your report with great interest.|I read your report with big interesting.|I have readed your report with interest.|Ho letto con molto interesse il vostro servizio.|«With great interest»; «report» = servizio, articolo.
 e|I am writing for to complain about the noise at night.|for|I am writing to complain about the noise at night.|Scrivo per lamentarmi del rumore notturno.|«To» + verbo per lo scopo.
 v|We use «Yours faithfully» when we do not know the name of the person.|«Yours faithfully» si usa quando non si conosce il nome.|V|We use «Yours faithfully» when we do not know the name of the person.
 d|If you would like further details, I should be pleased to provide them.|Se desidera altri particolari, sarò lieto di fornirli.
 t|In allegato trova la petizione.|Please find the petition attached.|at do is|«Please find … attached».|petition=petizione
 p|A polite opening makes the reader more willing to consider what comes after it.|Un’apertura cortese rende il lettore più disposto a considerare ciò che segue.
 ##LEZ xb|Reclami dei residenti
-s|«Siamo stufi dei rifiuti per strada»:|We are fed up with the rubbish in the street.|We are fed up of with the rubbish in the street.|We are feed up with the rubbish in the street.|Siamo stufi dei rifiuti per strada.|«Be fed up with».
+s|«Siamo stufi dei rifiuti per strada»:|We are fed up with the rubbish in the street.|We are fed up of with the rubbish in the street.|We are feed up with the rubbish in the street.|Siamo stufi dei rifiuti per strada.|«Fed up with» = stufo di.
 c|complaint=reclamo;pavement=marciapiede;street lamp=lampione;petition=petizione;signature=firma
 a|More than two hundred residents have already signed the petition in only a week.|at on is do|Oltre duecento residenti hanno già firmato la petizione in una sola settimana.|«Already» + participio.|signed=firmato
 w|The council has ignored our complaints for months.|BEEN|Our complaints have been ignored for months|I nostri reclami sono ignorati da mesi.|Passivo del present perfect.
@@ -308,11 +308,11 @@ v|A «petition» is a written request signed by many people.|Una «petition» è
 d|We were told that the work would begin in spring, but nothing has happened so far.|Ci dissero che i lavori sarebbero iniziati in primavera, ma finora non è successo nulla.
 p|Complaining to friends is easy, but writing down the problem is what gets results.|Lamentarsi con gli amici è facile, ma è mettere il problema per iscritto che porta risultati.
 ##LEZ xc|Notizie dal quartiere
-s|«Il comune ha promesso di intervenire»:|The council has promised to take action.|The council has promised taking action.|The council has promised to make an action.|Il comune ha promesso di intervenire.|«Take action».
+s|«Il comune ha promesso di intervenire»:|The council has promised to take action.|The council has promised taking action.|The council has promised to make an action.|Il comune ha promesso di intervenire.|«Take action» = intervenire.
 c|council=consiglio comunale;funds=fondi;mayor=sindaco;proposal=progetto;deadline=scadenza
 a|The mayor said that there were not enough funds to finish the work this year.|at on is do|Il sindaco ha detto che non c’erano fondi sufficienti per finire i lavori quest’anno.|Discorso riportato.|funds=fondi
 t|La scadenza per le osservazioni è il dieci marzo.|The deadline for comments is the tenth of March.|at do are|«Deadline for».|comments=osservazioni
-s|«Quanto altro dobbiamo aspettare?»:|How much longer must we wait?|How long more must we to wait?|How much long must we wait?|Quanto ancora dobbiamo aspettare?|«How much longer».
+s|«Quanto altro dobbiamo aspettare?»:|How much longer must we wait?|How long more must we to wait?|How much long must we wait?|Quanto ancora dobbiamo aspettare?|«How much longer» = quanto altro tempo.
 e|The plan was discussed at the last meeting but no decision was did.|did|The plan was discussed at the last meeting but no decision was made.|Il piano è stato discusso ma non si è deciso nulla.|«Make a decision».
 v|A «deadline» is the latest time by which something must be done.|Una «deadline» è il termine ultimo per fare qualcosa.|V|A «deadline» is the latest time by which something must be done.
 d|According to the newspaper, the project has been delayed for the third time.|Secondo il giornale il progetto è stato rinviato per la terza volta.
@@ -330,8 +330,8 @@ d|A reader who signs a letter with a real name is usually taken more seriously.|
 p|Keep your letter short, because editors rarely print one that goes on for pages.|Tieni breve la lettera, perché di rado si pubblica una lunga pagine.
 t|Spero che qualcuno risponda presto.|I hope that somebody will reply soon.|at do is|«Hope that» + will.|soon=presto
 ##ASC
-k|Quanti negozi rischiano di chiudere secondo Carla?|Three|Ten|One|Carla fears that a trio of small shops close to the site may not survive.|Tre.|«A trio».
-k|Quando aspetta una risposta il giornale?|Next week|Tomorrow morning|Next year|The newspaper thinks the council will explain its decision during the coming week.|La prossima settimana.|«The coming week».
+k|Quanti negozi rischiano di chiudere secondo Carla?|Three|Ten|One|Carla fears that a trio of small shops close to the site may not survive.|Tre.|«A trio of small shops»: tre negozi.
+k|Quando aspetta una risposta il giornale?|Next week|Tomorrow morning|Next year|The newspaper thinks the council will explain its decision during the coming week.|La prossima settimana.|«During the coming week»: la prossima settimana.
 a|The residents have been asking for a safe crossing for more than two years.|at on is do|I residenti chiedono un attraversamento sicuro da più di due anni.|«Have been asking for».|crossing=attraversamento
 v|A «complaint» says that you are not satisfied with something.|Un «complaint» dice che non sei soddisfatto di qualcosa.|V|A «complaint» says that you are not satisfied with something.
 d|We suggest that readers who have had the same problem should write to us.|Proponiamo che i lettori con lo stesso problema ci scrivano.
@@ -375,7 +375,7 @@ r|@t122a|Da quanto è chiuso il cinema?|For over a decade|Two years|Forty years|
 r|@t122a|Cosa avrebbero voluto alcuni residenti?|A place to leave their vehicles|A supermarket|A school|Un parcheggio.|Nel testo c’è «A car park».
 r|@t122a|Quando potrebbe aprire solo?|If volunteers are not found|If it rains|If the mayor leaves|Se non si trovano volontari.|«Unless the association finds volunteers».
 c|cultural=culturale;association=associazione;volunteer=volontario;attend=partecipare;insist=insistere
-s|«Si dice che i lavori costeranno due milioni»:|It is said that the work will cost two million euros.|It says that the work will cost two millions euros.|It is told that the work will cost two millions of euros.|Si dice che i lavori costeranno due milioni.|«It is said that».
+s|«Si dice che i lavori costeranno due milioni»:|It is said that the work will cost two million euros.|It says that the work will cost two millions euros.|It is told that the work will cost two millions of euros.|Si dice che i lavori costeranno due milioni.|«It is said that»; «million» dopo un numero non ha la s.
 a|The mayor admits that very few young people attended the public meetings.|at on is do|La sindaca ammette che pochissimi giovani hanno partecipato agli incontri pubblici.|«Admit that».|attended=partecipato
 t|Quaranta persone si sono offerte di aiutare.|Forty people have offered to help.|at do is|«Offer to».|forty=quaranta
 e|The building may only open at weekends unless the association will find help.|will|The building may only open at weekends unless the association finds help.|L’edificio potrebbe aprire solo nel fine settimana se non si trova aiuto.|Dopo «unless» niente «will».
@@ -408,7 +408,7 @@ s|«Secondo una fonte vicina al sindaco»:|According to a source close to the ma
 c|source=fonte;headline=titolo;figure=dato;report=servizio;rumour=diceria
 a|The report does not say how many people were asked or how they were chosen.|at on is do|Il servizio non dice quante persone sono state interpellate né come sono state scelte.|Passivo nelle domande indirette.|chosen=scelte
 t|La cifra non è stata confermata.|The figure has not been confirmed.|at do is|Passivo.|confirmed=confermata
-s|«È probabile che la notizia sia falsa»:|The story is likely to be false.|The story is likely that it is false.|The story likely will to be false.|È probabile che la notizia sia falsa.|«Be likely to be».
+s|«È probabile che la notizia sia falsa»:|The story is likely to be false.|The story is likely that it is false.|The story likely will to be false.|È probabile che la notizia sia falsa.|«Is likely to be» = è probabile che sia.
 e|The number of visitors have doubled since the museum reopened.|have|The number of visitors has doubled since the museum reopened.|I visitatori sono raddoppiati da quando il museo ha riaperto.|«The number of» + singolare.
 v|A «source» is the person or document that information comes from.|Una «source» è la persona o il documento da cui viene l’informazione.|V|A «source» is the person or document that information comes from.
 d|Check whether other newspapers are reporting the same thing before you share it.|Controlla se altri giornali riportano la stessa cosa prima di condividerla.
@@ -430,14 +430,14 @@ s|«Vale la pena vedere quella mostra»:|That exhibition is worth visiting.|That
 c|exhibition=mostra;performance=spettacolo;novelist=romanziere;orchestra=orchestra;amateur=dilettante
 a|The amateur actors rehearsed for months before they performed for the public.|at on is do|Gli attori dilettanti hanno provato per mesi prima di esibirsi per il pubblico.|«Before they performed».|amateur=dilettanti
 t|Lo spettacolo è stato commovente.|The performance was very moving.|at do is|«-ing» per la cosa.|moving=commovente
-s|«L’ho sentita leggere le sue poesie»:|I heard her read her poems.|I heard her to read her poems.|I heard that she read to her poems.|L’ho sentita leggere le sue poesie.|«Hear somebody do».
+s|«L’ho sentita leggere le sue poesie»:|I heard her read her poems.|I heard her to read her poems.|I heard that she read to her poems.|L’ho sentita leggere le sue poesie.|«Hear someone» + verbo base.
 e|If you are interesting in theatre, come to our meetings on Monday.|interesting|If you are interested in theatre, come to our meetings on Monday.|Se ti interessa il teatro, vieni agli incontri del lunedì.|«Interested in».
 v|An «amateur» does something for pleasure and not for money.|Un «amateur» fa una cosa per piacere e non per soldi.|V|An «amateur» does something for pleasure and not for money.
 d|Had the tickets been cheaper, far more students would have come to the show.|Se i biglietti fossero costati meno, molti più studenti sarebbero venuti.
 t|La mostra resterà aperta fino ad aprile.|The exhibition will remain open until April.|at do are|«Until».|remain=restare
 p|A town without places where people can meet slowly becomes only a place to sleep.|Un paese senza luoghi d’incontro diventa piano piano solo un posto per dormire.
 ##LEZ xd|La tua opinione, completa
-s|«Tutto considerato, sono favorevole»:|All things considered, I am in favour.|All things considering, I am in favour.|All the thing considered, I am in favor of it yes.|Tutto considerato, sono favorevole.|«All things considered».
+s|«Tutto considerato, sono favorevole»:|All things considered, I am in favour.|All things considering, I am in favour.|All the thing considered, I am in favor of it yes.|Tutto considerato, sono favorevole.|«All things considered» = tutto considerato.
 c|viewpoint=punto di vista;in short=in breve;provided=purché;whether=se;so far=finora
 a|So far nobody has explained where the money for the repairs will come from.|at on is do|Finora nessuno ha spiegato da dove verranno i soldi per le riparazioni.|«So far» + present perfect.|repairs=riparazioni
 t|In breve, è un’occasione da non perdere.|In short, it is an opportunity not to be missed.|at do is|«Not to be missed».|missed=persa
@@ -449,7 +449,7 @@ p|The next step is to use these expressions in conversations until they come nat
 t|Hai fatto molta strada.|You have come a long way.|at do is|Present perfect.|way=strada
 ##ASC
 k|Quante persone si sono offerte di aiutare?|Forty|Fourteen|Two hundred|The article says that two score of people are ready to help at the centre.|Quaranta.|«Two score» = quaranta.
-k|Cosa fece cambiare il clima della riunione?|An old man’s memory|A new figure|The mayor’s speech|What calmed the room was the story of an elderly man about his childhood in the cinema.|Il ricordo di un anziano.|«The story of an elderly man».
+k|Cosa fece cambiare il clima della riunione?|An old man’s memory|A new figure|The mayor’s speech|What calmed the room was the story of an elderly man about his childhood in the cinema.|Il ricordo di un anziano.|«The story of an elderly man about his childhood»: un ricordo.
 a|If I had not gone to that meeting, I would never have become a volunteer.|at on is do|Se non fossi andato a quella riunione, non sarei mai diventato volontario.|Terzo condizionale.|become=diventare
 v|If you «attend» a meeting, you are there.|Se «attend» una riunione, ci sei.|V|If you «attend» a meeting, you are there.
 d|Neither the mayor nor the residents had expected such a large number of people.|Né la sindaca né i residenti si aspettavano così tanta gente.

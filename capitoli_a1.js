@@ -54,7 +54,7 @@ s|Come si dice «Ho trent’anni»?|I am thirty.|I have thirty.|I have thirty ye
 c|age=età;address=indirizzo;phone number=numero di telefono;surname=cognome;name=nome
 a|How old is your brother?|many has have years|Quanti anni ha tuo fratello?|«How old» per l’età.|how old=quanti anni
 t|Il mio cognome è Bianchi.|My surname is Bianchi.|name are I|«Surname» = cognome.|surname=cognome
-s|Chiedi il numero di telefono.|What is your phone number?|Which is your telephone?|How is your number?|Qual è il tuo numero?|«What is your…?»
+s|Chiedi il numero di telefono.|What is your phone number?|Which is your telephone?|How is your number?|Qual è il tuo numero?|Per chiedere un dato si usa «What is your…?»; «which» serve a scegliere tra pochi e «how» chiede il modo.
 e|I have twenty years.|have|I am twenty years old.|Ho vent’anni.|Età con «be».
 v|My address is ten King Street.|Il mio indirizzo è King Street dieci.|V|Il mio indirizzo è King Street dieci.
 d|Can you spell your name?|Puoi fare lo spelling del tuo nome?
@@ -76,7 +76,7 @@ s|Chiedi se parla italiano.|Do you speak Italian?|Are you speak Italian?|You spe
 c|English=inglese;Italian=italiano;French=francese;Spanish=spagnolo;German=tedesco
 a|I speak a little English.|few small the talk|Parlo un po’ di inglese.|«A little» = un po’.|a little=un po’
 t|Non parlo francese.|I don’t speak French.|not no the|Si nega con «don’t».|don’t speak=non parlo
-s|Non hai capito. Cosa dici?|Sorry, I don’t understand.|Sorry, I not understand.|Excuse, I don’t capish.|Scusa, non capisco.|«I don’t understand».
+s|Non hai capito. Cosa dici?|Sorry, I don’t understand.|Sorry, I not understand.|Excuse, I don’t capish.|Scusa, non capisco.|La negazione vuole l’ausiliare: I don’t understand, mai «I not understand».
 e|Can you speak more slow?|slow|Can you speak more slowly?|Puoi parlare più lentamente?|L’avverbio è «slowly».
 v|Can you repeat that, please?|Puoi ripetere, per favore?|V|Puoi ripetere, per favore?
 d|I am learning English.|Sto imparando l’inglese.
@@ -87,7 +87,7 @@ s|Entri in un ufficio nel pomeriggio.|Good afternoon.|Good night.|Goodbye.|Buon 
 c|see you=a presto;welcome=benvenuto;excuse me=mi scusi;cheers=salute;good luck=buona fortuna
 a|Excuse me, are you Mr Green?|is your you’re do|Mi scusi, è lei il signor Green?|«Mr» + cognome.|excuse me=mi scusi
 t|Benvenuto in Italia.|Welcome to Italy.|in at of|«Welcome to».|welcome=benvenuto
-s|Ti dicono «Have a nice day!».|Thanks, you too.|Yes, I have.|Me also day.|Grazie, anche a te.|«You too».
+s|Ti dicono «Have a nice day!».|Thanks, you too.|Yes, I have.|Me also day.|Grazie, anche a te.|«You too» ricambia un augurio: letteralmente «anche a te».
 e|Nice to meet to you.|to|Nice to meet you.|Piacere di conoscerti.|«Meet» senza «to».
 v|It was nice talking to you.|È stato un piacere parlare con te.|V|È stato un piacere parlare con te.
 d|Have a nice weekend.|Buon fine settimana.
@@ -134,7 +134,7 @@ X|This are my books.|These are my books.|Plurale: «these».
 ##SCENA c18a|🎒|Oggetti smarriti|a clerk at a lost property office|say you lost your bag, describe it and say what is inside|di’ che hai perso la borsa, descrivila e di’ cosa c’è dentro|l’impiegato dell’ufficio oggetti smarriti|david
 ##SCENA c18b|🐶|Parliamo di casa tua|a friendly colleague at lunch|say what pets and things you have, ask what they have got|di’ che animali e cose hai, chiedi cosa ha lui|una collega a pranzo|margaret
 ##LEZ lez0|Gli oggetti
-s|Come si chiama «la chiave»?|key|keyboard|kettle|La chiave.|«Key».
+s|Come si chiama «la chiave»?|key|keyboard|kettle|La chiave.|«Key» è la chiave; «keyboard» è la tastiera e «kettle» il bollitore.
 c|bag=borsa;key=chiave;phone=telefono;book=libro;pen=penna
 a|I have got a new phone.|has am the an|Ho un telefono nuovo.|«Have got» = avere.|have got=avere;new=nuovo
 t|Questa è la mia borsa.|This is my bag.|these are me|«This» per una cosa vicina.|this is=questo è
@@ -145,7 +145,7 @@ d|Where are my keys?|Dove sono le mie chiavi?
 t|Ho tre penne.|I have got three pens.|has pen of|Il plurale prende «-s».|pens=penne
 p|This is my new book.|Questo è il mio libro nuovo.
 ##LEZ lez1|I colori
-s|Di che colore è l’erba?|green|grey|gold|Verde.|«Green».
+s|Di che colore è l’erba?|green|grey|gold|Verde.|«Green» è verde; «grey» è grigio e «gold» è oro.
 c|red=rosso;blue=blu;yellow=giallo;black=nero;white=bianco
 a|My car is small and red.|a the cars read|La mia macchina è piccola e rossa.|Gli aggettivi non hanno plurale.|small=piccola
 t|Ho una borsa nera.|I have got a black bag.|bag’s an blacks|L’aggettivo va prima del nome.|black bag=borsa nera
@@ -262,18 +262,18 @@ d|Count from one to ten.|Conta da uno a dieci.
 t|Sono in venti.|There are twenty of us.|we twelve in|«Of us» = di noi.|twenty=venti
 p|Thirteen, thirty, fifteen, fifty.|Tredici, trenta, quindici, cinquanta.
 ##LEZ lez1|L’ora
-s|Sono le 7:30.|It is half past seven.|It is seven and half.|It is half to seven.|Sono le sette e mezza.|«Half past».
+s|Sono le 7:30.|It is half past seven.|It is seven and half.|It is half to seven.|Sono le sette e mezza.|«Half past seven» = mezz’ora dopo le sette: in inglese si dice quanto è passato.
 c|o’clock=in punto;half past=e mezza;quarter past=e un quarto;quarter to=meno un quarto;midnight=mezzanotte
 a|The film starts at eight o’clock.|in on hours clock|Il film comincia alle otto.|«At» con l’ora.|at=alle
 t|Che ore sono adesso?|What time is it now?|hours are how|«What time…?»|what time=che ora
-s|Sono le 9:45.|It is quarter to ten.|It is quarter past nine.|It is ten less quarter.|Sono le dieci meno un quarto.|«Quarter to».
+s|Sono le 9:45.|It is quarter to ten.|It is quarter past nine.|It is ten less quarter.|Sono le dieci meno un quarto.|«Quarter to ten» = un quarto alle dieci; «to» si usa per i minuti che mancano.
 e|The shop opens in nine o’clock.|in|The shop opens at nine o’clock.|Il negozio apre alle nove.|Con le ore «at».
 v|It is quarter past two.|Sono le due e un quarto.|V|Sono le due e un quarto.
 d|It is nearly midnight.|È quasi mezzanotte.
 t|La lezione finisce a mezzogiorno.|The lesson finishes at noon.|in midday’s on|«Noon» = mezzogiorno.|noon=mezzogiorno
 p|It is twenty past six.|Sono le sei e venti.
 ##LEZ lez3|I prezzi
-s|Chiedi quanto costano le scarpe.|How much are the shoes?|How many are the shoes?|What cost the shoes?|Quanto costano le scarpe?|«How much».
+s|Chiedi quanto costano le scarpe.|How much are the shoes?|How many are the shoes?|What cost the shoes?|Quanto costano le scarpe?|«How much» per il prezzo; il verbo è «are» perché «shoes» è plurale.
 c|pound=sterlina;penny=centesimo;coin=moneta;note=banconota;price=prezzo
 a|That is seven pounds fifty, please.|seventy pound are the|Sono sette sterline e cinquanta.|«Pounds» al plurale.|pounds=sterline
 t|Quel cappotto costa troppo.|That coat is too expensive.|very much are|«Too» = troppo.|that coat=quel cappotto;expensive=caro
@@ -295,11 +295,11 @@ d|Just a little, please.|Solo un po’, per favore.
 t|Un pacchetto di biscotti.|A packet of biscuits.|pack from biscuit|«Packet of».|biscuits=biscotti
 p|Two bananas and a kilo of potatoes.|Due banane e un chilo di patate.
 ##LEZ xb|Orari di apertura
-s|«Open from nine to five» vuol dire:|aperto dalle nove alle cinque|aperto da nove giorni|chiuso alle nove|Aperto dalle nove alle cinque.|«From… to…».
+s|«Open from nine to five» vuol dire:|aperto dalle nove alle cinque|aperto da nove giorni|chiuso alle nove|Aperto dalle nove alle cinque.|«From… to…» indica da un’ora (o giorno) a un’altra: dalle… alle…
 c|open=aperto;closed=chiuso;from=dalle;until=fino a;lunch break=pausa pranzo
 a|The bank is closed on Sunday.|in close at are|La banca è chiusa la domenica.|Con i giorni «on».|closed=chiusa
 t|Siamo aperti fino alle sei.|We are open until six.|to opened at|«Until» = fino a.|until=fino a
-s|Chiedi a che ora chiude.|What time do you close?|What hour you close?|When o’clock closing?|A che ora chiudete?|«What time do you…?»
+s|Chiedi a che ora chiude.|What time do you close?|What hour you close?|When o’clock closing?|A che ora chiudete?|Nelle domande al presente serve «do» prima del soggetto: What time do you close?
 e|The museum is open every days.|days|The museum is open every day.|Il museo è aperto tutti i giorni.|«Every» + singolare.
 v|The pharmacy opens at half past eight.|La farmacia apre alle otto e mezza.|V|La farmacia apre alle otto e mezza.
 d|We close for lunch.|Chiudiamo per pranzo.
@@ -317,7 +317,7 @@ d|My number is double five, three.|Il mio numero è cinque cinque tre.
 t|Oggi è il primo giorno.|Today is the first day.|one a days|«The first».|first=primo
 p|She lives on the fourth floor.|Abita al quarto piano.
 ##LEZ xd|Ore e appuntamenti
-s|Proponi di vedervi alle cinque.|Shall we meet at five?|We see us to five?|Meet we in five?|Ci vediamo alle cinque?|«Shall we meet…?»
+s|Proponi di vedervi alle cinque.|Shall we meet at five?|We see us to five?|Meet we in five?|Ci vediamo alle cinque?|«Shall we…?» è il modo tipico per proporre di fare qualcosa insieme.
 c|early=presto;late=tardi;on time=in orario;minute=minuto;hour=ora
 a|The train leaves in ten minutes.|at minute hours for|Il treno parte fra dieci minuti.|«In» = fra.|in ten minutes=fra dieci minuti
 t|Sono in ritardo di cinque minuti.|I am five minutes late.|of in delay|Prima i minuti, poi «late».|late=in ritardo
@@ -329,7 +329,7 @@ t|Aspetta un’ora.|Wait for an hour.|a of one|«An hour»: la «h» è muta.|wa
 p|I will be there in a quarter of an hour.|Sarò lì fra un quarto d’ora.
 ##ASC
 k|A che ora parte il treno?|Alle 9:15|Alle 9:50|Alle 5:19|The train to York leaves at quarter past nine.|Il treno parte alle nove e un quarto.|«Quarter past» = e un quarto.
-k|Quanto costa il panino?|Tre sterline e cinquanta|Tredici sterline|Cinque sterline|The cheese sandwich is three pounds fifty.|Costa tre sterline e cinquanta.|«Three pounds fifty».
+k|Quanto costa il panino?|Tre sterline e cinquanta|Tredici sterline|Cinque sterline|The cheese sandwich is three pounds fifty.|Costa tre sterline e cinquanta.|«Three pounds fifty» = 3 sterline e 50; «thirteen» (13) ha l’accento sulla seconda sillaba.
 a|The library opens at ten o’clock.|open in clocks the|La biblioteca apre alle dieci.|«Opens» con la «s».|library=biblioteca
 v|There are thirty students here.|Qui ci sono tredici studenti.|F|Qui ci sono trenta studenti.
 d|What time is the meeting?|A che ora è la riunione?
@@ -390,7 +390,7 @@ d|What does he look like?|Che aspetto ha?
 t|Mio padre porta la barba.|My father has got a beard.|have the beards|«A beard» = la barba.|beard=barba
 p|She is tall and she has got dark hair.|È alta e ha i capelli scuri.
 ##LEZ lez3|Il carattere
-s|Una persona che ride e fa ridere è:|funny|shy|lazy|Divertente.|«Funny».
+s|Una persona che ride e fa ridere è:|funny|shy|lazy|Divertente.|«Funny» è divertente; «shy» è timido e «lazy» pigro.
 c|kind=gentile;shy=timido;funny=divertente;lazy=pigro;clever=intelligente
 a|Our neighbours are very kind people.|is neighbour a persons|I nostri vicini sono persone molto gentili.|«People» è il plurale di «person».|kind=gentili
 t|Il mio capo è simpatico.|My boss is nice.|sympathetic are the|«Sympathetic» è un falso amico: comprensivo.|nice=simpatico
@@ -416,7 +416,7 @@ s|«Sono divorziato» si dice:|I am divorced.|I have divorced me.|I am divorce.|
 c|married=sposato;single=celibe;divorced=divorziato;husband=marito;wife=moglie
 a|They have got a son and a daughter.|has sons the are|Hanno un figlio e una figlia.|«Son» figlio, «daughter» figlia.|daughter=figlia
 t|Mia moglie si chiama Laura.|My wife is called Laura.|calls name’s woman|«Is called» = si chiama.|wife=moglie
-s|Chiedi se ha figli.|Have you got any children?|Do you have some sons?|Are you with children?|Hai figli?|«Any children».
+s|Chiedi se ha figli.|Have you got any children?|Do you have some sons?|Are you with children?|Hai figli?|«Figli» in generale è «children»; «sons» sono solo i figli maschi. «Any» si usa nelle domande.
 e|My husband has forty years.|has|My husband is forty.|Mio marito ha quarant’anni.|Età con «be».
 v|He is an only child.|Ha molti fratelli.|F|È figlio unico.
 d|Are you married or single?|Sei sposato o celibe?
@@ -438,7 +438,7 @@ s|Di’ che a tua madre piace ballare.|My mother likes dancing.|My mother like t
 c|likes=piace (a lui/lei);loves=adora;hates=detesta;plays=gioca;watches=guarda
 a|My father loves football and cooking.|love foot cooks the|Mio padre adora il calcio e cucinare.|«Loves» + nome o -ing.|loves=adora
 t|A mio fratello non piace leggere.|My brother doesn’t like reading.|don’t read’s to|Soggetto: mio fratello.|doesn’t like=non piace
-s|«Ti piace il calcio?»|Do you like football?|Does it like you football?|Are you like football?|Ti piace il calcio?|«Do you like…?»
+s|«Ti piace il calcio?»|Do you like football?|Does it like you football?|Are you like football?|Ti piace il calcio?|Con «like» il soggetto è chi prova piacere: Do you like…? (non «ti piace» al contrario).
 e|To my sister likes music.|To|My sister likes music.|A mia sorella piace la musica.|Niente «to»: è lei il soggetto.
 v|We all watch films on Sunday.|La domenica guardiamo tutti dei film.|V|La domenica guardiamo tutti dei film.
 d|Our family is very big.|La nostra famiglia è molto grande.
@@ -446,7 +446,7 @@ t|Giochiamo a carte insieme.|We play cards together.|play’s at card|Niente pre
 p|Everybody in my family likes pizza.|A tutti in famiglia piace la pizza.
 ##ASC
 k|Chi è il signore nella foto?|Il nonno|Lo zio|Il padre|The man in this photo is my grandfather.|È il nonno.|«Grandfather» = nonno.
-k|Quanti figli ha Kate?|Due|Tre|Nessuno|Kate has got two children, a boy and a girl.|Ne ha due.|«A boy and a girl».
+k|Quanti figli ha Kate?|Due|Tre|Nessuno|Kate has got two children, a boy and a girl.|Ne ha due.|«A boy and a girl» sono un maschio e una femmina: due figli.
 a|My cousin is tall and very funny.|high are the fun|Mio cugino è alto e molto divertente.|«Funny» = divertente.|cousin=cugino
 v|Her brother has got short black hair.|Suo fratello ha i capelli lunghi.|F|Suo fratello ha i capelli corti.
 d|This is a photo of my parents.|Questa è una foto dei miei genitori.

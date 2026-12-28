@@ -21,7 +21,7 @@ r|@t135a|Quanto hanno aspettato i bagagli?|Almost sixty minutes|A few minutes|Al
 r|@t135a|Per cosa si è scusato l’autista?|The heavy traffic on the road|The price|His English|Per il traffico.|Nel testo c’è «The traffic».
 r|@t135a|Da cosa dipende la visita ai giardini?|How warm it is|The money|The owner|Dal caldo.|Nel testo c’è «The heat».
 c|apologise for=scusarsi per;wait for=aspettare;look for=cercare;ask for=chiedere;depend on=dipendere da
-s|«Dipende dal caldo»:|It depends on the heat.|It depends of the heat.|It is depend from the heat.|Dipende dal caldo.|«Depend on».
+s|«Dipende dal caldo»:|It depends on the heat.|It depends of the heat.|It is depend from the heat.|Dipende dal caldo.|«Depend on» = dipendere da.
 a|We spent almost an hour waiting for our suitcases at the small airport.|at on is do|Passammo quasi un’ora ad aspettare le valigie nel piccolo aeroporto.|«Wait for».|suitcases=valigie
 t|Cercammo un taxi fuori.|We looked for a taxi outside.|at do is|«Look for» = cercare.|outside=fuori
 e|The owner asked our passports and offered us a cup of tea.|asked|The owner requested our passports and offered us a cup of tea.|Il proprietario chiese i passaporti e ci offrì un tè.|«Request» senza preposizione; con «ask» serve «for».
@@ -41,7 +41,7 @@ p|If you borrow something from your host, remember to give it back before you go
 ##LEZ lez3|Le abitudini del buon viaggiatore
 r|@t135b|Quando chiede aiuto un buon viaggiatore?|Before being completely lost|Only at night|Never|Prima di essersi perso del tutto.|«Before they are completely lost».
 r|@t135b|Cosa non fa se è ospite?|Fight to pay the bill|Say thank you|Listen to the answer|Non insiste per pagare.|Nel testo c’è «Insist on paying».
-s|«Non si lamentano di tutto»:|They do not complain about everything.|They do not complain of about everything.|They do not complain for everything.|Non si lamentano di tutto.|«Complain about».
+s|«Non si lamentano di tutto»:|They do not complain about everything.|They do not complain of about everything.|They do not complain for everything.|Non si lamentano di tutto.|«Complain about» = lamentarsi di.
 z|A good guest [thanks them for/thanks to them for/thanks them of] the welcome and does not [insist on/insist to/insist in] paying.|Un buon ospite ringrazia dell’accoglienza e non insiste per pagare.|«Thank somebody for»; «insist on».
 w|Travellers need these habits.|RELY|Good travellers rely on these habits|I buoni viaggiatori contano su queste abitudini.|«Rely on».
 a|Most people are happy to forgive a stranger who is honestly doing their best.|at on is do|Quasi tutti perdonano volentieri uno straniero che fa del suo meglio.|«Do one’s best».|best=meglio
@@ -61,7 +61,7 @@ d|She searched through every pocket before remembering that the key was in her s
 t|Di chi è la colpa?|Whose fault is it?|at do are|«Whose».|fault=colpa
 p|Allow for delays when you are planning a connection between two different companies.|Metti in conto i ritardi quando pianifichi una coincidenza fra due compagnie.
 ##LEZ xb|Pagare e ringraziare
-s|«Ti ringrazio per il passaggio»:|Thank you for the lift.|Thank you of the lift.|I thank to you the lift.|Grazie del passaggio.|«Thank for».
+s|«Ti ringrazio per il passaggio»:|Thank you for the lift.|Thank you of the lift.|I thank to you the lift.|Grazie del passaggio.|«Thank you for» + cosa; «a lift» è un passaggio.
 c|pay for=pagare;charge for=far pagare;borrow from=prendere in prestito da;lend to=prestare a;share with=condividere con
 a|We shared the cost of the petrol with the couple who had given us a lift.|at on is do|Dividemmo la benzina con la coppia che ci aveva dato un passaggio.|«Share with».|petrol=benzina
 w|The hotel does not ask for money for parking.|CHARGE|The hotel does not charge for parking|L’albergo non fa pagare il parcheggio.|«Charge for».
@@ -72,7 +72,7 @@ v|You «borrow from» somebody and you «lend to» somebody.|Si prende «from» 
 d|Whoever paid for the last round is certainly not expected to pay for this one.|Chi ha offerto l’ultimo giro non deve certo pagare questo.
 p|A small present from your own town is a graceful way of saying thank you.|Un piccolo regalo della tua città è un modo elegante di ringraziare.
 ##LEZ xc|Pensare e parlare
-s|«Stavo pensando a te»:|I was thinking about you.|I was thinking to you.|I was think of about you.|Stavo pensando a te.|«Think about».
+s|«Stavo pensando a te»:|I was thinking about you.|I was thinking to you.|I was think of about you.|Stavo pensando a te.|«Think about» = pensare a.
 c|talk about=parlare di;dream of=sognare;remind of=ricordare;agree with=essere d’accordo con;worry about=preoccuparsi per
 a|This narrow street reminds me of the village where my parents grew up.|at on is do|Questa stradina mi ricorda il paese dove sono cresciuti i miei.|«Remind of».|grew up=cresciuti
 t|Ho sempre sognato di vedere il deserto.|I have always dreamt of seeing the desert.|at do is|«Dream of» + -ing.|desert=deserto
@@ -83,7 +83,7 @@ d|We talked about everything except the one thing that we had meant to decide.|P
 t|Non sono abituato a questo cibo.|I am not used to this food.|at do does|«Be used to».|used=abituato
 p|Thinking about home now and then does not mean that you are not enjoying yourself.|Pensare ogni tanto a casa non vuol dire che non ti stai divertendo.
 ##LEZ xd|Scrivere da lontano
-s|«Ti scriverò del viaggio»:|I will write to you about the trip.|I will write you of the trip to.|I will write to you of about the trip.|Ti scriverò del viaggio.|«Write to … about».
+s|«Ti scriverò del viaggio»:|I will write to you about the trip.|I will write you of the trip to.|I will write to you of about the trip.|Ti scriverò del viaggio.|«Write to someone about something».
 c|succeed in=riuscire a;be interested in=interessarsi di;be fond of=essere affezionato a;be tired of=essere stufo di;be good at=essere bravo in
 a|My husband has become very fond of the old man who sells oranges outside.|at on is do|Mio marito si è affezionato al vecchio che vende arance qui fuori.|«Fond of».|oranges=arance
 t|Siamo riusciti a trovare una stanza.|We succeeded in finding a room.|at do is|«Succeed in» + -ing.|succeeded=riusciti
@@ -94,8 +94,8 @@ d|He insisted on carrying both bags up the stairs, although one of them was mine
 p|It is surprising how quickly one gets used to eating dinner at ten o’clock.|È sorprendente quanto presto ci si abitui a cenare alle dieci.
 t|Ci congratulammo con il cuoco.|We congratulated the cook on the meal.|at do is|«Congratulate somebody on».|cook=cuoco
 ##ASC
-k|Cosa ha offerto il proprietario dell’albergo?|Mint tea|A free room|A map|On arrival the man who runs the hotel served them a hot drink made with mint.|Tè alla menta.|«A hot drink made with mint».
-k|Cosa perdona la gente?|A visitor who is trying|Any rudeness|A late payment|According to the text, a guest who makes an effort will usually be excused.|Un ospite che ci prova.|«Makes an effort».
+k|Cosa ha offerto il proprietario dell’albergo?|Mint tea|A free room|A map|On arrival the man who runs the hotel served them a hot drink made with mint.|Tè alla menta.|«A hot drink made with mint»: tè alla menta.
+k|Cosa perdona la gente?|A visitor who is trying|Any rudeness|A late payment|According to the text, a guest who makes an effort will usually be excused.|Un ospite che ci prova.|«A guest who makes an effort»: chi si impegna.
 a|Passengers who are waiting for the night service should stand under the clock.|at on is do|Chi aspetta la corsa notturna stia sotto l’orologio.|«Wait for».|clock=orologio
 v|If you «rely on» somebody, you trust them to help you.|Se «rely on» qualcuno, conti sul suo aiuto.|V|If you «rely on» somebody, you trust them to help you.
 d|The waitress laughed at my accent and then corrected it very patiently.|La cameriera rise del mio accento e poi lo corresse con molta pazienza.
@@ -139,14 +139,14 @@ r|@t136a|Dove si lasciano le scarpe?|By the door|Under the table|In the garden|A
 r|@t136a|Che regalo è ideale?|Something to eat|Money|A knife|Qualcosa da mangiare.|«Something that can be eaten».
 r|@t136a|Cosa non fare con le bacchette?|Leave them standing in rice|Use them for soup|Hold them in the right hand|Lasciarle piantate nel riso.|«Never leave your chopsticks standing».
 c|custom=usanza;slippers=pantofole;host=padrone di casa;chopsticks=bacchette;effort=sforzo
-s|«Si usa portare un piccolo dono»:|It is customary to bring a small present.|It is customary bringing a small present.|It is custom to bring a small present.|Si usa portare un regalino.|«It is customary to».
+s|«Si usa portare un piccolo dono»:|It is customary to bring a small present.|It is customary bringing a small present.|It is custom to bring a small present.|Si usa portare un regalino.|«It is customary to» + verbo.
 a|Your host may say no once or twice before finally accepting what you have brought.|at on is do|Chi ti ospita può dire di no un paio di volte prima di accettare.|«May» + base.|finally=alla fine
 t|Di solito vengono offerte delle pantofole.|Slippers are usually offered.|at do is|Passivo.|slippers=pantofole
 e|Shoes are leave at the door before you step inside.|leave|Shoes are left at the door before you step inside.|Le scarpe si lasciano alla porta prima di entrare.|Passivo: «left».
 d|A gift is often wrapped with as much care as is taken in choosing it.|Il regalo si incarta con la stessa cura con cui si sceglie.
 p|Watching what your host does first is the safest way to avoid a mistake.|Guardare prima cosa fa il padrone di casa è il modo più sicuro di non sbagliare.
 ##LEZ lez1|Usanze e abitudini
-s|«Mi sto abituando al clima»:|I am getting used to the weather.|I am getting used of the weather.|I am get use to the weather.|Mi sto abituando al clima.|«Get used to».
+s|«Mi sto abituando al clima»:|I am getting used to the weather.|I am getting used of the weather.|I am get use to the weather.|Mi sto abituando al clima.|«Get used to» + nome o -ing.
 z|I [used to/am used to/use to] live in the north, so I [am used to/used to/am use] cold winters.|Vivevo al nord, quindi sono abituato al freddo.|Passato contro abitudine acquisita.
 w|People normally take a gift when they visit.|EXPECTED|Visitors are expected to take a gift|Ci si aspetta che i visitatori portino un regalo.|«Be expected to».
 t|È considerato maleducato indicare.|It is considered rude to point.|at do is|«It is considered» + aggettivo.|rude=maleducato
@@ -159,7 +159,7 @@ p|What seems odd during the first week often seems perfectly sensible by the fou
 ##LEZ lez3|Gli orari spagnoli
 r|@t136b|A che ora cenava prima?|Early in the evening, around seven|At ten|At midnight|Alle sette.|Nel testo c’è «At seven».
 r|@t136b|Cosa ha imparato ad apprezzare?|Staying out late on light evenings|The cold mornings|The empty squares|Le lunghe serate.|Nel testo c’è «The long evenings».
-s|«Non riuscivo ad abituarmi agli orari»:|I could not get used to the timetable.|I could not be use to the timetable.|I did not could get used to the timetable.|Non mi abituavo agli orari.|«Could not get used to».
+s|«Non riuscivo ad abituarmi agli orari»:|I could not get used to the timetable.|I could not be use to the timetable.|I did not could get used to the timetable.|Non mi abituavo agli orari.|«Get used to» = abituarsi a; dopo «could not» il verbo base.
 z|My neighbours [used to laugh/were used to laugh/use to laughing] when they [saw/see/have seen] me cooking.|I vicini ridevano vedendomi cucinare.|«Used to» + base; past simple.
 w|Eating so late is no longer strange to me.|USED|I am used to eating so late now|Ormai sono abituato a cenare tardi.|«Be used to» + -ing.
 a|Children were still running about the square long after I would have sent mine to bed.|at on is do|I bambini correvano in piazza ben dopo l’ora in cui avrei messo a letto i miei.|«Long after».|bed=letto
@@ -168,7 +168,7 @@ e|I began to enjoying the slow walk that everybody takes before supper.|enjoying
 d|When I go back to my own country, the streets seem strangely quiet after nine.|Quando torno nel mio paese, dopo le nove le strade sembrano stranamente silenziose.
 p|Living somewhere changes your idea of what is a normal time to do anything.|Vivere in un posto cambia l’idea di quale sia l’ora normale per fare qualunque cosa.
 ##LEZ xa|Saluti e presentazioni
-s|«Ci si stringe la mano»:|People shake hands.|People shake their the hand.|People are shake hands.|Ci si stringe la mano.|«Shake hands».
+s|«Ci si stringe la mano»:|People shake hands.|People shake their the hand.|People are shake hands.|Ci si stringe la mano.|«Shake hands», senza articolo né possessivo.
 c|greet=salutare;bow=inchinarsi;shake hands=stringersi la mano;hug=abbracciare;nod=annuire
 a|In some places a slight nod is enough, and anything more would seem odd.|at on is do|In certi posti basta un cenno del capo e di più parrebbe strano.|«Anything more».|slight=leggero
 t|Non sapevo se abbracciarlo.|I did not know whether to hug him.|at do is|«Whether to» + base.|hug=abbracciare
@@ -179,7 +179,7 @@ d|Three kisses took me by surprise, and our noses met somewhere in the middle.|T
 t|Come ci si deve rivolgere a lei?|How should I address her?|at do is|«Address» = rivolgersi a.|address=rivolgersi
 p|If you are unsure how to greet somebody, wait half a second and follow their lead.|Se non sai come salutare, aspetta mezzo secondo e segui l’altro.
 ##LEZ xb|A tavola e in visita
-s|«È scortese rifiutare»:|It is rude to refuse.|It is rude refusing of.|It is rudeness to refuse.|È scortese rifiutare.|«It is rude to».
+s|«È scortese rifiutare»:|It is rude to refuse.|It is rude refusing of.|It is rudeness to refuse.|È scortese rifiutare.|Aggettivo + «to» + verbo: rude to refuse.
 c|gift=regalo;helping=porzione;toast=brindisi;refuse=rifiutare;offend=offendere
 a|The eldest member of the family usually proposes the first toast of the evening.|at on is do|Di solito il più anziano della famiglia propone il primo brindisi.|«Propose a toast».|toast=brindisi
 w|You should not refuse, or they will feel hurt.|OFFEND|You will offend them if you refuse|Li offenderai se rifiuti.|Primo condizionale.
@@ -190,7 +190,7 @@ v|A «helping» is the amount of food that you take on your plate.|Una «helping
 d|Leaving a little on your plate may be a compliment in one house and an insult in the next.|Lasciare qualcosa nel piatto può essere un complimento in una casa e un’offesa nell’altra.
 p|Asking your host to teach you the right word for thank you is never a bad idea.|Chiedere all’ospite di insegnarti il modo giusto di ringraziare non è mai male.
 ##LEZ xc|Tradizioni di casa
-s|«Questa usanza sta scomparendo»:|This custom is dying out.|This custom is dying off of.|This custom is die out.|L’usanza sta scomparendo.|«Die out».
+s|«Questa usanza sta scomparendo»:|This custom is dying out.|This custom is dying off of.|This custom is die out.|L’usanza sta scomparendo.|«Die out» = scomparire.
 c|tradition=tradizione;generation=generazione;hand down=tramandare;die out=scomparire;keep up=mantenere viva
 a|The recipe has been handed down through five generations of women in the family.|at on is do|La ricetta è tramandata da cinque generazioni di donne.|«Hand down».|recipe=ricetta
 t|I giovani la tengono viva.|Young people keep it up.|at do is|«Keep up».|young=giovani
@@ -212,8 +212,8 @@ d|Some customs that visitors find charming are regarded by the locals as a great
 p|Curiosity is welcome almost everywhere, provided that it does not sound like criticism.|La curiosità è gradita quasi ovunque, purché non sembri critica.
 t|Ogni famiglia festeggia a modo suo.|Every family celebrates in its own way.|at do are|Terza persona.|way=modo
 ##ASC
-k|Come si porge il regalo?|With both hands|With the left hand|On the floor|The guide explains that a present should be given using two hands.|Con entrambe le mani.|«Using two hands».
-k|Cosa sembrano oggi le sette a chi è tornato a casa?|Tea time|Dinner time|Bedtime|Back in the old country, seven now seems an hour for a cup of tea and no more.|L’ora del tè.|«An hour for a cup of tea».
+k|Come si porge il regalo?|With both hands|With the left hand|On the floor|The guide explains that a present should be given using two hands.|Con entrambe le mani.|«Using two hands»: con due mani.
+k|Cosa sembrano oggi le sette a chi è tornato a casa?|Tea time|Dinner time|Bedtime|Back in the old country, seven now seems an hour for a cup of tea and no more.|L’ora del tè.|«An hour for a cup of tea and no more»: l’ora del tè.
 a|The grandparents insisted that we should stay until the last dance was over.|at on is do|I nonni insistettero perché restassimo fino all’ultimo ballo.|«Insist that … should».|over=finito
 v|If something is «customary», people normally do it.|Se una cosa è «customary», si fa normalmente.|V|If something is «customary», people normally do it.
 d|Our hosts were far too polite to mention that I had walked in with my shoes on.|I padroni di casa furono troppo educati per notare che ero entrato con le scarpe.
@@ -277,7 +277,7 @@ p|Everything that looks effortless on the day has been prepared for most of the 
 ##LEZ lez3|Il Palio
 r|@t137b|Quanto è durata la corsa?|Just over sixty seconds|Four hours|A whole day|Poco più di un minuto.|Nel testo c’è «Little more than a minute».
 r|@t137b|Da quanto aspettava la famiglia?|Two decades|Two weeks|One summer|Vent’anni.|Nel testo c’è «Twenty years».
-s|«La piazza era coperta di sabbia»:|The square was covered in sand.|The square was cover of sand.|The square has covered with the sand.|La piazza era coperta di sabbia.|«Covered in».
+s|«La piazza era coperta di sabbia»:|The square was covered in sand.|The square was cover of sand.|The square has covered with the sand.|La piazza era coperta di sabbia.|«Covered in» = coperto di.
 z|We stood [for/since/during] four hours, and some men [were crying/cried were/was crying] at the end.|Stemmo in piedi quattro ore e alla fine alcuni uomini piangevano.|«For» durata; past continuous.
 w|We did not know anything about the race when we arrived.|WITHOUT|We arrived without knowing anything about the race|Arrivammo senza saper nulla della corsa.|«Without» + -ing.
 a|Her family had been waiting for such a victory since before she was married.|at on is do|La sua famiglia aspettava una vittoria così da prima che si sposasse.|Past perfect continuous.|victory=vittoria
@@ -308,7 +308,7 @@ v|A «feast» is a large and special meal for many people.|Un «feast» è un gr
 d|Nothing is thrown away: whatever is left over is taken to those who could not come.|Non si butta nulla: ciò che avanza va a chi non è potuto venire.
 p|The taste of a festival is often what people remember longest.|Il sapore di una festa è spesso ciò che si ricorda più a lungo.
 ##LEZ xc|Partecipare
-s|«I visitatori possono partecipare»:|Visitors are allowed to take part.|Visitors are allowed taking part.|Visitors allow to take the part.|I visitatori possono partecipare.|«Take part».
+s|«I visitatori possono partecipare»:|Visitors are allowed to take part.|Visitors are allowed taking part.|Visitors allow to take the part.|I visitatori possono partecipare.|«Be allowed to» + verbo; «take part» = partecipare.
 c|take part=partecipare;join in=unirsi;costume=costume;mask=maschera;volunteer=volontario
 a|Anyone who arrives in a mask is immediately invited to join in the dancing.|at on is do|Chi arriva in maschera è subito invitato a unirsi alle danze.|«Join in».|mask=maschera
 t|Possiamo affittare un costume?|Can we hire a costume?|at do is|«Hire».|hire=affittare
@@ -319,7 +319,7 @@ d|I had meant only to watch, but within ten minutes I was holding one end of a b
 t|Sono state fatte migliaia di foto.|Thousands of photos were taken.|at do is|Passivo plurale.|thousands=migliaia
 p|Being given something to do makes a stranger feel part of the town at once.|Avere qualcosa da fare fa sentire subito uno straniero parte del paese.
 ##LEZ xd|Raccontare una festa
-s|«La festa risale al Medioevo»:|The festival dates back to the Middle Ages.|The festival is dated back from Middle Ages.|The festival dates back at the Middle Age.|La festa risale al Medioevo.|«Date back to».
+s|«La festa risale al Medioevo»:|The festival dates back to the Middle Ages.|The festival is dated back from Middle Ages.|The festival dates back at the Middle Age.|La festa risale al Medioevo.|«Date back to» = risalire a.
 c|origin=origine;legend=leggenda;century=secolo;revive=far rinascere;attract=attirare
 a|According to legend, the first bonfire was lit to keep a terrible winter away.|at on is do|Secondo la leggenda il primo falò fu acceso per scacciare un inverno terribile.|«According to».|winter=inverno
 t|La tradizione è stata fatta rinascere di recente.|The tradition has been revived recently.|at do is|Present perfect passivo.|revived=rinata
@@ -330,8 +330,8 @@ d|The custom was almost forgotten until an old schoolteacher began writing down 
 p|Every celebration has at least two histories: the one in books and the one told at home.|Ogni festa ha almeno due storie: quella dei libri e quella raccontata in casa.
 t|Nessuno conosce la vera origine.|Nobody knows the real origin.|at do is|«Nobody» + terza persona.|origin=origine
 ##ASC
-k|Dove si mettono i piatti preferiti?|Beside the photographs on the altar|In the street|In a shop window|The meals that the dead used to love are cooked and set down next to the altars.|Accanto agli altari.|«Next to the altars».
-k|Perché gli uomini piangevano?|Some for joy, some for despair|Because of the heat|Because it rained|After the race there were tears from those who had won and from those who had lost.|Di gioia o di disperazione.|«From those who had won and lost».
+k|Dove si mettono i piatti preferiti?|Beside the photographs on the altar|In the street|In a shop window|The meals that the dead used to love are cooked and set down next to the altars.|Accanto agli altari.|«Set down next to the altars»: vicino agli altari.
+k|Perché gli uomini piangevano?|Some for joy, some for despair|Because of the heat|Because it rained|After the race there were tears from those who had won and from those who had lost.|Di gioia o di disperazione.|«Those who had won and those who had lost»: gioia e disperazione.
 a|The church bells are rung for a full quarter of an hour before the procession.|at on is do|Le campane suonano per un quarto d’ora intero prima della processione.|Passivo: «are rung».|bells=campane
 v|If an event «takes place», it happens.|Se un evento «takes place», si svolge.|V|If an event «takes place», it happens.
 d|The last firework had hardly faded when the first sweepers appeared with their brooms.|L’ultimo fuoco era appena spento che comparvero gli spazzini con le scope.
@@ -386,7 +386,7 @@ s|«Sa di limone»:|It tastes of lemon.|It tastes to lemon.|It has taste like of
 z|The fruit [looks/looks like/is look] unripe, but it [tastes/tastes like/is taste] very sweet.|Il frutto sembra acerbo ma è molto dolce.|Aggettivo senza «like».
 w|The curry was extremely hot and I could not finish it.|SUCH|It was such a hot curry that I could not finish it|Il curry era così piccante che non l’ho finito.|«Such a» + nome.
 t|Questo formaggio puzza di piedi.|This cheese smells of feet.|at do is|«Smell of».|feet=piedi
-s|«È fatto con farina di ceci»:|It is made with chickpea flour.|It is made of with chickpea flour.|It is making with flour of chickpea.|È fatto con farina di ceci.|«Made with».
+s|«È fatto con farina di ceci»:|It is made with chickpea flour.|It is made of with chickpea flour.|It is making with flour of chickpea.|È fatto con farina di ceci.|«Made with» per un ingrediente.
 e|The olives were so bitter than I could not swallow them.|than|The olives were so bitter that I could not swallow them.|Le olive erano così amare che non le mandavo giù.|«So … that».
 a|Raw fish needs to be extremely fresh, otherwise it is not worth the risk.|at on is do|Il pesce crudo dev’essere freschissimo, altrimenti non vale il rischio.|«Worth the risk».|risk=rischio
 v|We say «tastes like» before a noun and «tastes» before an adjective.|Si dice «tastes like» davanti a un nome e «tastes» davanti a un aggettivo.|V|We say «tastes like» before a noun and «tastes» before an adjective.
@@ -404,7 +404,7 @@ e|There is a yellow soup with lentils who smells like winter.|who|There is a yel
 d|The woman next door showed me how long the onions should be left before anything else goes in.|La vicina mi ha mostrato quanto lasciare le cipolle prima di aggiungere altro.
 p|Learning one local dish is a way of taking a place home with you.|Imparare un piatto locale è un modo di portarsi a casa un luogo.
 ##LEZ xa|Come si cucina
-s|«È cotto alla griglia sul carbone»:|It is grilled over charcoal.|It is grilled on the coal of.|It grills over charcoal is.|È grigliato sulla brace.|«Over charcoal».
+s|«È cotto alla griglia sul carbone»:|It is grilled over charcoal.|It is grilled on the coal of.|It grills over charcoal is.|È grigliato sulla brace.|«Over charcoal» = sul carbone, alla brace.
 c|grilled=alla griglia;steamed=al vapore;fried=fritto;baked=al forno;raw=crudo
 a|The fish is wrapped in a leaf and steamed, so none of the flavour is lost.|at on is do|Il pesce si avvolge in una foglia e si cuoce al vapore, senza perdere sapore.|«None of».|leaf=foglia
 t|Le verdure sono saltate velocemente.|The vegetables are fried quickly.|at do is|Passivo.|quickly=velocemente
@@ -415,7 +415,7 @@ d|Chop the herbs at the last moment, or most of the perfume will be gone before 
 t|Aggiungi un pizzico di sale.|Add a pinch of salt.|at do is|«A pinch of».|pinch=pizzico
 p|Slow cooking was invented by people who could not afford the tender parts.|La cottura lenta l’ha inventata chi non poteva permettersi i tagli teneri.
 ##LEZ xb|Assaggiare
-s|«Non ho mai assaggiato niente di simile»:|I have never tasted anything like it.|I have never taste nothing like it.|I never have tasted something as like it.|Mai assaggiato nulla di simile.|«Anything like it».
+s|«Non ho mai assaggiato niente di simile»:|I have never tasted anything like it.|I have never taste nothing like it.|I never have tasted something as like it.|Mai assaggiato nulla di simile.|«Never» + participio (tasted) e «anything».
 c|sour=aspro;bitter=amaro;salty=salato;spicy=piccante;bland=insipido
 a|At first it seemed rather bland, but the flavour grows on you with every mouthful.|at on is do|All’inizio pare insipido, ma ti conquista a ogni boccone.|«Grow on you».|mouthful=boccone
 w|This is the best dumpling I have eaten.|NEVER|I have never eaten a better dumpling|Non ho mai mangiato un raviolo migliore.|«Never» + comparativo.
@@ -430,7 +430,7 @@ s|«Cosa c’è dentro?»:|What is it made with?|What is it made from with?|What
 c|ingredient=ingrediente;recipe=ricetta;flour=farina;herb=erba aromatica;sauce=salsa
 a|The same few ingredients are combined quite differently on the other side of the mountains.|at on is do|Gli stessi pochi ingredienti si combinano diversamente oltre le montagne.|Passivo.|differently=diversamente
 t|La salsa va preparata il giorno prima.|The sauce must be made the day before.|at do is|Passivo con «must».|before=prima
-s|«Ci vogliono tre ore»:|It takes three hours.|It wants three hours.|It takes for three hours of.|Ci vogliono tre ore.|«It takes».
+s|«Ci vogliono tre ore»:|It takes three hours.|It wants three hours.|It takes for three hours of.|Ci vogliono tre ore.|«It takes» + tempo.
 e|How many flour do you need for a dozen of these?|many|How much flour do you need for a dozen of these?|Quanta farina serve per una dozzina?|«Flour» non numerabile.
 v|A «recipe» tells you how to prepare a dish.|Una «recipe» spiega come preparare un piatto.|V|A «recipe» tells you how to prepare a dish.
 d|She measures nothing, which makes her recipe almost impossible to write down.|Non pesa niente, il che rende la ricetta quasi impossibile da scrivere.
@@ -448,8 +448,8 @@ d|It was the sort of meal at which nobody looks at the time until the candles gi
 p|People forget what a journey cost long before they forget what they ate.|Si dimentica quanto è costato un viaggio molto prima di ciò che si è mangiato.
 t|Ne prendemmo ancora, senza vergogna.|We had some more, without shame.|at do is|«Some more».|shame=vergogna
 ##ASC
-k|Cosa aggiungi tu alla ciotola?|Herbs, lime and chilli|Rice and sugar|Cheese and butter|The customer is the one who puts the green leaves, the lime and the hot pepper into the bowl.|Erbe, lime e peperoncino.|«Green leaves, lime and hot pepper».
-k|Quanto basta di dolce?|One for a whole afternoon|Three after lunch|A whole tray|The writer says that after a single sweet you need no other until evening.|Uno per tutto il pomeriggio.|«A single sweet».
+k|Cosa aggiungi tu alla ciotola?|Herbs, lime and chilli|Rice and sugar|Cheese and butter|The customer is the one who puts the green leaves, the lime and the hot pepper into the bowl.|Erbe, lime e peperoncino.|«Green leaves, lime and hot pepper»: erbe, lime e peperoncino.
+k|Quanto basta di dolce?|One for a whole afternoon|Three after lunch|A whole tray|The writer says that after a single sweet you need no other until evening.|Uno per tutto il pomeriggio.|«After a single sweet you need no other»: ne basta uno.
 a|The waiter advised us to squeeze the lemon over the dish just before eating it.|at on is do|Il cameriere ci consigliò di spremere il limone subito prima di mangiare.|«Advise somebody to».|squeeze=spremere
 v|A «stew» is meat or vegetables cooked slowly in liquid.|Uno «stew» è carne o verdura cotta piano in un liquido.|V|A «stew» is meat or vegetables cooked slowly in liquid.
 d|My sister photographed every plate and then complained that her food had gone cold.|Mia sorella fotografò ogni piatto e poi si lamentò che era freddo.

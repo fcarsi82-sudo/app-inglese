@@ -54,7 +54,7 @@ s|«Posso prendere in prestito questo libro?»:|May I borrow this book?|May I le
 c|borrow=prendere in prestito;lend=prestare;return=restituire;due=in scadenza;shelf life=durata
 a|You may keep the books for three weeks and then you have to return them.|at on is do|Puoi tenere i libri tre settimane e poi devi restituirli.|«Return» = restituire.|keep=tenere
 t|Questo libro va restituito entro venerdì.|This book is due back on Friday.|at do are|«Be due back».|due=in scadenza
-s|«Mi presti il tuo romanzo?»:|Will you lend me your novel?|Will you borrow me your novel?|Will you lend to me your novel to?|Mi presti il tuo romanzo?|«Lend somebody something».
+s|«Mi presti il tuo romanzo?»:|Will you lend me your novel?|Will you borrow me your novel?|Will you lend to me your novel to?|Mi presti il tuo romanzo?|«Lend» = dare in prestito; «borrow» = prendere in prestito.
 e|I borrowed him my dictionary last week and he still has it.|borrowed|I lent him my dictionary last week and he still has it.|Gli ho prestato il dizionario la settimana scorsa e ce l’ha ancora.|«Lend» = prestare.
 v|The person who writes a book is its «author».|Chi scrive un libro è il suo «author».|V|The person who writes a book is its «author».
 d|The library in our district is open late on Tuesdays so that workers can use it.|La biblioteca del quartiere il martedì chiude tardi così chi lavora può usarla.
@@ -83,7 +83,7 @@ d|Reading a few pages before going to sleep helps me to forget the worries of th
 t|Preferisco la carta allo schermo.|I would rather read on paper than on a screen.|at do is|«Would rather … than».|paper=carta
 p|Children who see their parents reading are more likely to open a book themselves.|I bambini che vedono i genitori leggere aprono più facilmente un libro.
 ##LEZ xd|Raccontare un libro
-s|«La storia si svolge in un paesino»:|The story takes place in a small village.|The story takes part in a small village.|The story has place in a small village.|La storia si svolge in un paesino.|«Take place».
+s|«La storia si svolge in un paesino»:|The story takes place in a small village.|The story takes part in a small village.|The story has place in a small village.|La storia si svolge in un paesino.|«Take place» = svolgersi; «take part» = partecipare.
 c|hero=eroe;setting=ambientazione;narrator=narratore;twist=colpo di scena;moral=morale
 a|The narrator is a ten year old boy who does not understand what the adults are hiding.|at on is do|Il narratore è un bambino di dieci anni che non capisce cosa nascondono gli adulti.|Relativa con «who».|hiding=nascondendo
 t|A metà libro c’è un colpo di scena.|There is a twist in the middle of the book.|at do are|«There is».|twist=colpo di scena
@@ -94,8 +94,8 @@ d|I did not expect the ending, because the writer had led me to think something 
 p|A good story stays with you long after you have closed the book.|Una bella storia ti resta dentro molto dopo che hai chiuso il libro.
 t|Consiglio questo romanzo a chi ha pazienza.|I recommend this novel to patient readers.|at do is|«Recommend something to».|patient=pazienti
 ##ASC
-k|Chi aiutò Peter alla stazione?|An old woman|A train driver|A police officer|A lady who lived opposite the station took Peter into her house.|Una vecchia signora.|«A lady who lived opposite».
-k|Cosa ha fatto il papà dopo quella sera?|He joined the library|He sold the novel|He bought a new phone|After the night without electricity, the writer became a member of the library.|Si è iscritto in biblioteca.|«A member of the library».
+k|Chi aiutò Peter alla stazione?|An old woman|A train driver|A police officer|A lady who lived opposite the station took Peter into her house.|Una vecchia signora.|«A lady… took Peter into her house»: lo aiutò una signora anziana.
+k|Cosa ha fatto il papà dopo quella sera?|He joined the library|He sold the novel|He bought a new phone|After the night without electricity, the writer became a member of the library.|Si è iscritto in biblioteca.|«Became a member of the library»: si iscrisse in biblioteca.
 a|The man had been waiting for half an hour before the bus finally appeared.|at on is do|L’uomo aspettava da mezz’ora quando finalmente comparve l’autobus.|«Had been waiting».|appeared=comparve
 v|To «borrow» is to take something that you will give back.|«Borrow» è prendere qualcosa che poi restituirai.|V|To «borrow» is to take something that you will give back.
 d|When I opened the window, I saw that it had snowed during the whole night.|Quando aprii la finestra vidi che aveva nevicato tutta la notte.
@@ -139,18 +139,18 @@ r|@t116a|Dove prova il coro?|Behind a shop that sells bread|In a school hall|In 
 r|@t116a|Perché la studentessa è entrata?|The girl she shared a flat with pushed her to|She is a professional singer|She works at the bakery|La coinquilina l’ha spinta a provare.|Nel testo c’è «Her flatmate made her try».
 r|@t116a|Cosa fanno i passanti a giugno?|They often stop to listen|They join the choir|They complain|Spesso si fermano ad ascoltare.|«Stop to listen».
 c|choir=coro;voice=voce;retired=in pensione;perform=esibirsi;square=piazza
-s|«Si sente un piccolo coro che canta»:|You can hear a small choir singing.|You can hear a small choir to sing.|You can listen a small choir sing to.|Si sente cantare un piccolo coro.|«Hear somebody doing».
+s|«Si sente un piccolo coro che canta»:|You can hear a small choir singing.|You can hear a small choir to sing.|You can listen a small choir sing to.|Si sente cantare un piccolo coro.|«Hear» + persona + -ing per un’azione in corso.
 a|Mr Osei does not let anybody say that they are not able to sing.|at on is do|Il signor Osei non permette a nessuno di dire che non sa cantare.|«Let somebody do».|able=capace
 t|Ogni voce può migliorare.|Every voice can improve.|at do is|«Can» + verbo base.|voice=voce
 e|Her flatmate made her to try one evening, and she stayed.|to|Her flatmate made her try one evening, and she stayed.|La coinquilina l’ha fatta provare una sera, e lei è rimasta.|«Make somebody do».
 d|The choir was started by a few neighbours who simply wanted to sing together.|Il coro fu avviato da alcuni vicini che volevano solo cantare insieme.
 p|Singing with other people makes you breathe better and feel less alone.|Cantare con altri fa respirare meglio e sentirsi meno soli.
 ##LEZ lez1|Hear, see, make, let
-s|«Ti ho visto attraversare la strada»:|I saw you cross the road.|I saw you to cross the road.|I saw you crossed the road.|Ti ho visto attraversare la strada.|«See somebody do».
+s|«Ti ho visto attraversare la strada»:|I saw you cross the road.|I saw you to cross the road.|I saw you crossed the road.|Ti ho visto attraversare la strada.|«See» + persona + verbo base per l’azione intera.
 z|When I walked past, I heard them [rehearsing/to rehearse/rehearsed] and the noise made me [stop/to stop/stopping].|Passando li ho sentiti provare e il rumore mi ha fatto fermare.|«Hear» + -ing; «make» + base.
 w|My mother allowed me to go to the festival.|LET|My mother let me go to the festival|Mia madre mi ha lasciato andare al festival.|«Let» + verbo base.
 t|Quella melodia mi fa venire in mente la scuola.|That tune makes me think of school.|at do is|«Make somebody think of».|tune=melodia
-s|«Non ho notato nessuno uscire»:|I did not notice anybody leaving.|I did not notice anybody to leave.|I did not notice nobody left.|Non ho notato nessuno uscire.|«Notice somebody doing».
+s|«Non ho notato nessuno uscire»:|I did not notice anybody leaving.|I did not notice anybody to leave.|I did not notice nobody left.|Non ho notato nessuno uscire.|«Notice anybody leaving»: nella negativa «anybody».
 e|We watched the technicians to set up the stage for an hour.|to|We watched the technicians set up the stage for an hour.|Abbiamo guardato i tecnici montare il palco per un’ora.|«Watch somebody do».
 a|She could feel the floor shaking under her feet when the drums started.|at on is do|Sentì il pavimento tremare sotto i piedi quando partì la batteria.|«Feel something doing».|drums=batteria
 v|After «make» and «let» we use the verb without «to».|Dopo «make» e «let» il verbo va senza «to».|V|After «make» and «let» we use the verb without «to».
@@ -159,7 +159,7 @@ p|I love listening to the rain falling on the roof while a quiet record is playi
 ##LEZ lez3|La violinista in metro
 r|@t116b|Dove si trovava Tom?|At a metro station|In the car|At the seaside|In una stazione della metro.|«Waiting for the metro».
 r|@t116b|Chi stava suonando?|A girl with a violin|A man with a guitar|His father|Una ragazzina con il violino.|«A girl … with a violin».
-s|«L’ho guardata suonare dall’inizio alla fine»:|I watched her play it from beginning to end.|I watched her to play it from beginning to end.|I watched she play it from beginning to end.|La guardai suonare dall’inizio alla fine.|«Watch her play».
+s|«L’ho guardata suonare dall’inizio alla fine»:|I watched her play it from beginning to end.|I watched her to play it from beginning to end.|I watched she play it from beginning to end.|La guardai suonare dall’inizio alla fine.|«Watch» + persona + verbo base.
 z|The song made Tom [think/to think/thinking] of the sea, and he let two trains [go/to go/going] past.|La canzone gli ha fatto pensare al mare e ha lasciato passare due treni.|«Make» e «let» + verbo base.
 w|Somebody was playing the song, and Tom heard it.|HEARD|Tom heard somebody playing the song|Tom ha sentito qualcuno suonare la canzone.|«Hear somebody doing».
 a|He nearly cried in front of all the people who were standing on the platform.|at on is do|Quasi piangeva davanti a tutta la gente sulla banchina.|«Nearly» = quasi.|platform=banchina
@@ -172,14 +172,14 @@ s|«Suono la chitarra da tre anni»:|I have been playing the guitar for three ye
 c|drums=batteria;violin=violino;keyboard=tastiera;string=corda;practise=esercitarsi
 a|One of the strings broke just as she was about to begin her solo.|at on is do|Una corda si ruppe proprio mentre stava per iniziare l’assolo.|«Be about to».|solo=assolo
 t|Devo esercitarmi almeno mezz’ora al giorno.|I have to practise for at least half an hour a day.|at do is|«At least».|least=meno
-s|«Non è mai troppo tardi per imparare uno strumento»:|It is never too late to learn an instrument.|It is never too much late to learn an instrument.|It is never late enough for learn an instrument.|Non è mai troppo tardi per imparare uno strumento.|«Too … to».
+s|«Non è mai troppo tardi per imparare uno strumento»:|It is never too late to learn an instrument.|It is never too much late to learn an instrument.|It is never late enough for learn an instrument.|Non è mai troppo tardi per imparare uno strumento.|«Too late to» + verbo.
 e|My sister is very good in playing the piano by ear.|in|My sister is very good at playing the piano by ear.|Mia sorella è bravissima a suonare il piano a orecchio.|«Good at».
 v|To play «by ear» means to play without reading the notes.|Suonare «by ear» significa senza leggere le note.|V|To play «by ear» means to play without reading the notes.
 d|The neighbours have asked us not to play the drums after nine in the evening.|I vicini ci hanno chiesto di non suonare la batteria dopo le nove di sera.
 t|Sto imparando a leggere le note.|I am learning to read music.|at do is|«Learn to».|learning=imparando
 p|A cheap instrument is enough for a beginner who is not sure about continuing.|Uno strumento economico basta a un principiante che non sa se continuerà.
 ##LEZ xb|Concerti
-s|«I biglietti sono andati esauriti in dieci minuti»:|The tickets sold out in ten minutes.|The tickets sold off in ten minutes ago.|The tickets were sell out in ten minutes.|I biglietti sono finiti in dieci minuti.|«Sell out».
+s|«I biglietti sono andati esauriti in dieci minuti»:|The tickets sold out in ten minutes.|The tickets sold off in ten minutes ago.|The tickets were sell out in ten minutes.|I biglietti sono finiti in dieci minuti.|«Sell out» = esaurirsi; passato «sold».
 c|stage=palco;crowd=folla;encore=bis;gig=serata dal vivo;queue=fila
 a|The crowd would not stop clapping, so the band came back for one more song.|at on is do|La folla non smetteva di applaudire, così il gruppo tornò per un altro brano.|«Would not stop».|clapping=applaudire
 w|We were not allowed to take photos by the guards.|LET|The guards did not let us take photos|Le guardie non ci hanno fatto fare foto.|«Did not let».
@@ -194,14 +194,14 @@ s|«Sono cresciuto ascoltando musica classica»:|I grew up listening to classica
 c|lyrics=testo;tune=melodia;rhythm=ritmo;classical=classico;folk=popolare
 a|I did not like jazz at all until a friend made me listen to the right record.|at on is do|Il jazz non mi piaceva affatto finché un amico non mi fece ascoltare il disco giusto.|«Make me listen».|record=disco
 t|Il testo è triste ma il ritmo è allegro.|The lyrics are sad but the rhythm is cheerful.|at do is|«Lyrics» è plurale.|cheerful=allegro
-s|«Questa canzone mi ricorda l’estate»:|This song reminds me of the summer.|This song remembers me the summer.|This song reminds to me the summer.|Questa canzone mi ricorda l’estate.|«Remind somebody of».
+s|«Questa canzone mi ricorda l’estate»:|This song reminds me of the summer.|This song remembers me the summer.|This song reminds to me the summer.|Questa canzone mi ricorda l’estate.|«Remind someone of» = far ricordare; «remember» = ricordarsi.
 e|I am not much into the music that my children listen.|listen|I am not much into the music that my children listen to.|La musica che ascoltano i miei figli non mi prende.|«Listen to» anche a fine frase.
 v|The «lyrics» are the words of a song.|Le «lyrics» sono le parole di una canzone.|V|The «lyrics» are the words of a song.
 d|People often go on loving the songs that they heard when they were about fifteen.|Spesso si continua ad amare le canzoni sentite intorno ai quindici anni.
 t|Non riesco a togliermi quel motivo dalla testa.|I cannot get that tune out of my head.|at do is|«Get something out of».|head=testa
 p|Tastes change with time, but a good melody rarely gets old.|I gusti cambiano col tempo, ma una bella melodia invecchia di rado.
 ##LEZ xd|Parlare di un musicista
-s|«È famosa per la sua voce»:|She is famous for her voice.|She is famous of her voice.|She is famous about her voice.|È famosa per la sua voce.|«Famous for».
+s|«È famosa per la sua voce»:|She is famous for her voice.|She is famous of her voice.|She is famous about her voice.|È famosa per la sua voce.|«Famous for» = famoso per.
 c|composer=compositore;conductor=direttore;album=album;charts=classifica;audience=pubblico
 a|The composer became deaf but he went on writing some of his greatest works.|at on is do|Il compositore divenne sordo ma continuò a scrivere alcune delle sue opere migliori.|«Go on» + -ing.|deaf=sordo
 t|Il suo ultimo album è primo in classifica.|Her latest album is at the top of the charts.|at do are|«At the top of».|charts=classifica
@@ -212,8 +212,8 @@ d|The audience stayed silent for several seconds before anybody began to applaud
 p|Behind a three minute song there may be months of patient work.|Dietro una canzone di tre minuti possono esserci mesi di lavoro paziente.
 t|Il gruppo sta registrando un nuovo disco.|The band is recording a new album.|at do are|Present continuous.|recording=registrando
 ##ASC
-k|Quando si riunisce il coro?|On Thursday evenings|On Sunday mornings|Every day|The singers meet behind the bakery once a week, on Thursday evening.|Il giovedì sera.|«Thursday evening».
-k|Perché Tom quasi piangeva?|The song reminded him of family trips|He had lost his coins|He had missed the last train|The music brought back the journeys to the sea with his father, and Tom was close to tears.|La canzone gli ricordava le gite al mare.|«Brought back the journeys».
+k|Quando si riunisce il coro?|On Thursday evenings|On Sunday mornings|Every day|The singers meet behind the bakery once a week, on Thursday evening.|Il giovedì sera.|«Once a week, on Thursday evening»: il giovedì sera.
+k|Perché Tom quasi piangeva?|The song reminded him of family trips|He had lost his coins|He had missed the last train|The music brought back the journeys to the sea with his father, and Tom was close to tears.|La canzone gli ricordava le gite al mare.|«Brought back the journeys… with his father»: ricordi di viaggi.
 a|I heard my neighbour playing the same four notes for the whole afternoon.|at on is do|Ho sentito il vicino suonare le stesse quattro note per tutto il pomeriggio.|«Hear somebody doing».|notes=note
 v|To «rehearse» is to practise before a performance.|«Rehearse» è provare prima di un’esibizione.|V|To «rehearse» is to practise before a performance.
 d|Her teacher never let her stop in the middle of a piece, even when she made a mistake.|L’insegnante non la lasciava mai fermarsi a metà brano, nemmeno se sbagliava.
@@ -290,7 +290,7 @@ s|«Ha firmato per due stagioni»:|He has signed for two seasons.|He has sign fo
 c|athlete=atleta;sponsor=sponsor;season=stagione;transfer=trasferimento;retire=ritirarsi
 a|A sponsor pays an athlete to wear its shoes or to appear in its adverts.|at on is do|Uno sponsor paga un atleta per indossare le sue scarpe o apparire nelle pubblicità.|«Pay somebody to».|adverts=pubblicità
 t|Si è ritirata a trentatré anni.|She retired at the age of thirty three.|at do is|«At the age of».|age=età
-s|«Il suo trasferimento è costato milioni»:|His transfer cost millions.|His transfer costed millions.|His transfer was cost millions.|Il suo trasferimento è costato milioni.|«Cost, cost, cost».
+s|«Il suo trasferimento è costato milioni»:|His transfer cost millions.|His transfer costed millions.|His transfer was cost millions.|Il suo trasferimento è costato milioni.|«Cost» al passato resta «cost».
 e|The team has not won a single match since the new coach has arrived.|has|The team has not won a single match since the new coach arrived.|La squadra non vince da quando è arrivato il nuovo allenatore.|Dopo «since» il past simple.
 v|To «retire» means to stop working or competing for good.|«Retire» significa smettere per sempre di lavorare o gareggiare.|V|To «retire» means to stop working or competing for good.
 d|Many athletes find it difficult to get used to an ordinary life after their last race.|Molti atleti faticano ad abituarsi a una vita normale dopo l’ultima gara.
@@ -312,14 +312,14 @@ s|«Lo hanno squalificato per doping»:|He was banned for doping.|He was banned 
 c|cheat=imbrogliare;doping=doping;fair play=sportività;ban=squalificare;scandal=scandalo
 a|The athlete admitted that he ought to have checked what was in the medicine.|at on is do|L’atleta ammise che avrebbe dovuto controllare cosa c’era nel medicinale.|«Admit that».|medicine=medicinale
 t|Imbrogliare rovina lo sport per tutti.|Cheating ruins sport for everybody.|at do is|Gerundio soggetto.|ruins=rovina
-s|«Non avrebbero mai dovuto coprire lo scandalo»:|They should never have hidden the scandal.|They should never have hid the scandal.|They never should had hidden the scandal.|Non avrebbero mai dovuto nascondere lo scandalo.|«Hide, hid, hidden».
+s|«Non avrebbero mai dovuto coprire lo scandalo»:|They should never have hidden the scandal.|They should never have hid the scandal.|They never should had hidden the scandal.|Non avrebbero mai dovuto nascondere lo scandalo.|«Should have» + participio; quello di «hide» è «hidden».
 e|Nobody would have knew the truth without that report.|knew|Nobody would have known the truth without that report.|Senza quel servizio nessuno avrebbe saputo la verità.|Participio: «known».
 v|If you «cheat», you break the rules in order to win.|Se «cheat» infrangi le regole per vincere.|V|If you «cheat», you break the rules in order to win.
 d|The federation decided to take back the medals that had been won unfairly.|La federazione decise di ritirare le medaglie vinte in modo scorretto.
 t|Lo scandalo ha danneggiato la sua reputazione.|The scandal damaged his reputation.|at do are|Past simple.|damaged=danneggiato
 p|Fair play means accepting a defeat without looking for somebody to blame.|La sportività è accettare una sconfitta senza cercare un colpevole.
 ##LEZ xd|Commentare una scelta
-s|«Avrei fatto la stessa cosa»:|I would have done the same.|I would have did the same.|I would had done the same.|Avrei fatto lo stesso.|«Would have done».
+s|«Avrei fatto la stessa cosa»:|I would have done the same.|I would have did the same.|I would had done the same.|Avrei fatto lo stesso.|«Would have» + participio: done.
 c|choice=scelta;regret=rimpiangere;opportunity cost=costo opportunità;talent=talento;effort=impegno
 a|She does not regret leaving the team, although she misses her old friends.|at on is do|Non rimpiange di aver lasciato la squadra, anche se le mancano i vecchi amici.|«Regret» + -ing.|misses=le mancano
 t|Il talento senza impegno non basta.|Talent without effort is not enough.|at do are|«Without» + nome.|effort=impegno
@@ -330,8 +330,8 @@ d|Whatever he decides now, he should not spend his whole life thinking about the
 p|A choice can look wrong today and have been perfectly reasonable at the time.|Una scelta può sembrare sbagliata oggi ed essere stata ragionevolissima allora.
 t|Avrebbero potuto chiedere consiglio a qualcuno.|They could have asked somebody for advice.|at do is|«Ask somebody for».|advice=consiglio
 ##ASC
-k|A che età Nadia era la più veloce della regione?|Nineteen|Twenty four|Thirty three|When she was nineteen, nobody in the region could run faster than Nadia.|A diciannove anni.|«Nineteen».
-k|Secondo l’articolo, cosa può chiudere una carriera?|One bad fall|A low salary|A new coach|The writer points out that a single serious fall may be the end for a player.|Una brutta caduta.|«A single serious fall».
+k|A che età Nadia era la più veloce della regione?|Nineteen|Twenty four|Thirty three|When she was nineteen, nobody in the region could run faster than Nadia.|A diciannove anni.|«When she was nineteen»: a diciannove anni.
+k|Secondo l’articolo, cosa può chiudere una carriera?|One bad fall|A low salary|A new coach|The writer points out that a single serious fall may be the end for a player.|Una brutta caduta.|«A single serious fall»: basta una brutta caduta.
 a|The captain should have spoken to the referee instead of shouting at him.|at on is do|Il capitano avrebbe dovuto parlare con l’arbitro invece di urlargli contro.|«Instead of» + -ing.|captain=capitano
 v|A «career» is the series of jobs that somebody does during their life.|La «career» è la serie dei lavori di una vita.|V|A «career» is the series of jobs that somebody does during their life.
 d|We could have avoided all this trouble if we had read the contract carefully.|Avremmo potuto evitare tutti questi guai leggendo bene il contratto.
@@ -382,11 +382,11 @@ e|They seem buy fewer magazines than their parents did.|buy|They seem to buy few
 d|The writer does not say that the article is completely wrong, only that it goes too far.|Chi scrive non dice che l’articolo sia del tutto sbagliato, solo che esagera.
 p|Before drawing conclusions about a whole generation, it is worth talking to a few of its members.|Prima di giudicare un’intera generazione vale la pena parlare con qualcuno che ne fa parte.
 ##LEZ lez1|Seem, tend, might, likely
-s|«È probabile che piova»:|It is likely to rain.|It is likely that rains.|It likely to raining.|È probabile che piova.|«Be likely to».
+s|«È probabile che piova»:|It is likely to rain.|It is likely that rains.|It likely to raining.|È probabile che piova.|«It is likely to» + verbo = è probabile.
 z|People [tend to/tend/are tend to] forget bad news, and this [might be/might is/may being] the reason.|La gente tende a dimenticare le brutte notizie, e può essere questo il motivo.|«Tend to»; «might» + base.
 w|Perhaps the shop is closed today.|MAY|The shop may be closed today|Può darsi che oggi il negozio sia chiuso.|«May» + verbo base.
 t|A quanto pare hanno cambiato idea.|Apparently they have changed their minds.|at do is|«Change your mind».|apparently=a quanto pare
-s|«Mi sembra un po’ troppo caro»:|It seems to me a bit too expensive.|It seems me a bit too expensive.|It is seeming for me a bit too expensive.|Mi sembra un po’ troppo caro.|«It seems to me».
+s|«Mi sembra un po’ troppo caro»:|It seems to me a bit too expensive.|It seems me a bit too expensive.|It is seeming for me a bit too expensive.|Mi sembra un po’ troppo caro.|«It seems to me» = mi sembra.
 e|He is unlikely that he will finish before Friday.|that|He is unlikely to finish before Friday.|È improbabile che finisca prima di venerdì.|«Be unlikely to».
 a|To some extent the results confirm what we had already assumed last spring.|at on is do|In una certa misura i risultati confermano ciò che avevamo presunto in primavera.|«To some extent».|assumed=presunto
 v|«Likely» means that something will probably happen.|«Likely» significa che qualcosa probabilmente accadrà.|V|«Likely» means that something will probably happen.
@@ -395,7 +395,7 @@ p|A careful speaker leaves the other person some room to think differently.|Chi 
 ##LEZ lez3|Il verbale della riunione
 r|@t118b|Di che cosa ha discusso la squadra?|Fewer Saturday customers|A new opening time|The weather forecast|Del calo di clienti il sabato.|«Fewer customers visit the shop».
 r|@t118b|Cosa hanno deciso?|To keep counting people for four more weeks|To close on Saturdays|To remove the charges|Contare i visitatori per un altro mese.|Nel testo c’è «To count visitors for another month».
-s|«Era troppo presto per esserne certi»:|It was too early to be certain.|It was too much early for be certain.|It was early enough to being certain.|Era troppo presto per esserne sicuri.|«Too … to».
+s|«Era troppo presto per esserne certi»:|It was too early to be certain.|It was too much early for be certain.|It was early enough to being certain.|Era troppo presto per esserne sicuri.|«Too early to» + verbo.
 z|Ana suggested that the charges [might be/might to be/may being] a reason, but Ben was not [convinced/convincing/convince].|Ana ipotizzò che le tariffe fossero un motivo, ma Ben non era convinto.|«Might» + base; «-ed».
 w|There is probably more than one cause.|LIKELY|There is likely to be more than one cause|È probabile che ci sia più di una causa.|«Be likely to be».
 a|According to Ben, the figures had begun to drop before the new charges arrived.|at on is do|Secondo Ben, i numeri erano già in calo prima delle nuove tariffe.|«According to».|drop=calare
@@ -415,7 +415,7 @@ d|Would it be possible to consider another solution before we make up our minds?
 t|Forse mi sbaglio, ma manca una pagina.|I might be wrong, but a page is missing.|at do are|«Might be wrong».|missing=mancante
 p|Saying that something is not quite right sounds much softer than saying it is wrong.|Dire che qualcosa non va del tutto suona molto più morbido che dire che è sbagliato.
 ##LEZ xb|Previsioni caute
-s|«Difficilmente i prezzi scenderanno»:|Prices are unlikely to fall.|Prices are unlikely that they fall.|Prices unlikely will to fall.|È improbabile che i prezzi scendano.|«Be unlikely to».
+s|«Difficilmente i prezzi scenderanno»:|Prices are unlikely to fall.|Prices are unlikely that they fall.|Prices unlikely will to fall.|È improbabile che i prezzi scendano.|«Unlikely to» + verbo = difficilmente.
 c|forecast=previsione;trend=tendenza;possibility=possibilità;expect=aspettarsi;doubt=dubitare
 a|There is a good chance that the weather will improve towards the weekend.|at on is do|È molto probabile che il tempo migliori verso il fine settimana.|«There is a good chance».|towards=verso
 w|I do not think that the shop will open again.|DOUBT|I doubt that the shop will open again|Dubito che il negozio riapra.|«Doubt that» + frase.
@@ -426,11 +426,11 @@ v|A «forecast» is a statement about what will probably happen.|Una «forecast�
 d|It is difficult to say for certain, but the situation will probably not change before spring.|Difficile dirlo con certezza, ma la situazione probabilmente non cambierà prima di primavera.
 p|Honest forecasts usually mention what could go differently from what is expected.|Le previsioni oneste di solito dicono cosa potrebbe andare diversamente dal previsto.
 ##LEZ xc|Parlare di studi e dati
-s|«I dati sembrano indicare il contrario»:|The data seem to suggest the opposite.|The data seems suggest the opposite.|The data are seeming that suggest opposite.|I dati sembrano indicare l’opposto.|«Seem to suggest».
+s|«I dati sembrano indicare il contrario»:|The data seem to suggest the opposite.|The data seems suggest the opposite.|The data are seeming that suggest opposite.|I dati sembrano indicare l’opposto.|«Seem to» + verbo; «data» si usa spesso al plurale.
 c|suggest=suggerire;indicate=indicare;proof=prova;claim=affermazione;assume=presumere
 a|The study suggests that short breaks may help people to concentrate for longer.|at on is do|Lo studio suggerisce che pause brevi possano aiutare a concentrarsi più a lungo.|«Suggests that».|breaks=pause
 t|Non ci sono prove certe di un legame.|There is no clear proof of a link.|at do are|«Proof of».|link=legame
-s|«Tenderei a non fidarmi»:|I would tend not to trust it.|I would tend to not trusting it.|I would tend don’t trust it.|Tenderei a non fidarmi.|«Tend not to».
+s|«Tenderei a non fidarmi»:|I would tend not to trust it.|I would tend to not trusting it.|I would tend don’t trust it.|Tenderei a non fidarmi.|«Tend not to» + verbo.
 e|This results should be treated with a certain amount of caution.|This|These results should be treated with a certain amount of caution.|Questi risultati vanno presi con una certa cautela.|Plurale: «these».
 v|If you «assume» something, you believe it without proof.|Se «assume» qualcosa lo credi senza averne prova.|V|If you «assume» something, you believe it without proof.
 d|The researchers themselves point out that only a few hundred people took part.|Gli stessi ricercatori fanno notare che hanno partecipato solo poche centinaia di persone.
@@ -448,8 +448,8 @@ d|Although I can see the advantages, I am inclined to think that the disadvantag
 p|Writing carefully does not mean that you have no opinion of your own.|Scrivere con cautela non significa non avere un’opinione propria.
 t|Le cose potrebbero essere più complicate di così.|Things may be more complicated than that.|at do is|«May be».|complicated=complicate
 ##ASC
-k|Cosa pensa chi scrive dei ragazzi di oggi?|They may read differently rather than less|They never read at all|They read only magazines|The author of the letter believes that young people perhaps read in another way, not less.|Forse leggono in modo diverso, non di meno.|«In another way».
-k|Che cosa ha proposto Ana come causa?|The new car park charges|The bad weather|A rival shop|Ana thought that having to pay to park could explain part of the problem.|Le nuove tariffe del parcheggio.|«Having to pay to park».
+k|Cosa pensa chi scrive dei ragazzi di oggi?|They may read differently rather than less|They never read at all|They read only magazines|The author of the letter believes that young people perhaps read in another way, not less.|Forse leggono in modo diverso, non di meno.|«Read in another way, not less»: in modo diverso.
+k|Che cosa ha proposto Ana come causa?|The new car park charges|The bad weather|A rival shop|Ana thought that having to pay to park could explain part of the problem.|Le nuove tariffe del parcheggio.|«Having to pay to park»: il parcheggio a pagamento.
 a|She is probably right, but I would like to see some figures before deciding.|at on is do|Probabilmente ha ragione, ma vorrei vedere qualche dato prima di decidere.|«Would like to».|figures=dati
 v|«Apparently» means that you have heard it but are not certain.|«Apparently» significa che l’hai sentito ma non ne sei certo.|V|«Apparently» means that you have heard it but are not certain.
 d|There seems to have been a misunderstanding about the time of our appointment.|Sembra che ci sia stato un malinteso sull’orario del nostro appuntamento.

@@ -85,7 +85,7 @@ s|«In frigo non c’è succo»:|There isn’t any juice in the fridge.|There ar
 c|clean=pulire;wash=lavare;tidy=mettere in ordine;cook=cucinare;sleep=dormire
 a|I tidy my room every Saturday.|am tidies at in|Metto in ordine la mia camera ogni sabato.|«Tidy» = mettere in ordine.|tidy=mettere in ordine
 t|Lavo i piatti dopo cena.|I wash the dishes after dinner.|do washes before|«Dishes» = piatti.|dishes=piatti
-s|«Abitiamo in un appartamento in centro»:|We live in a flat in the centre.|We live at a flat in centre.|We are living on flat in the centre.|Abitiamo in un appartamento in centro.|«Live in».
+s|«Abitiamo in un appartamento in centro»:|We live in a flat in the centre.|We live at a flat in centre.|We are living on flat in the centre.|Abitiamo in un appartamento in centro.|«In a flat», «in the centre»: per stare dentro un luogo si usa «in».
 e|My brother live in a small house.|live|My brother lives in a small house.|Mio fratello abita in una piccola casa.|Lui/lei + «-s».
 v|There is no hot water in the bathroom.|Nel bagno non c’è acqua calda.|V|Nel bagno non c’è acqua calda.
 d|Please turn off the light when you leave.|Per favore, spegni la luce quando esci.
@@ -165,22 +165,22 @@ d|Those oranges look delicious.|Quelle arance sembrano deliziose.
 t|Questo formaggio è troppo caro.|This cheese is too expensive.|these is much|«Too» = troppo.|expensive=caro
 p|It’s a good price. I’ll take them.|È un buon prezzo. Le prendo.
 ##LEZ xa|Al supermercato
-s|«Dove trovo il latte?»|Where can I find the milk?|Where I can find milk?|Where is finding the milk?|Dove trovo il latte?|«Where can I find…?».
+s|«Dove trovo il latte?»|Where can I find the milk?|Where I can find milk?|Where is finding the milk?|Dove trovo il latte?|Domanda: «Where can I find…?», con «can» prima del soggetto.
 c|basket=cestino;trolley=carrello;shelf=scaffale;till=cassa;receipt=scontrino
 a|The milk is in aisle number five.|are has at in|Il latte è nella corsia numero cinque.|«Aisle» = corsia.|aisle=corsia
 t|Hai un cestino?|Have you got a basket?|any trolley is|«Basket» = cestino.|basket=cestino
-s|«Pago alla cassa»:|I pay at the till.|I pay to the till.|I pay in the till.|Pago alla cassa.|«At the till».
+s|«Pago alla cassa»:|I pay at the till.|I pay to the till.|I pay in the till.|Pago alla cassa.|«At the till» = alla cassa; per il punto preciso si usa «at».
 e|The vegetables is on the left.|is|The vegetables are on the left.|Le verdure sono a sinistra.|«Vegetables» è plurale.
 v|You can pay by card or in cash.|Puoi pagare con la carta o in contanti.|V|Puoi pagare con la carta o in contanti.
 d|Do you need a bag?|Ti serve un sacchetto?
 t|Posso avere lo scontrino?|Can I have the receipt?|may to a|«Receipt» = scontrino.|receipt=scontrino
 p|The fruit and vegetables are at the back of the shop.|Frutta e verdura sono in fondo al negozio.
 ##LEZ xb|Prezzi e pagamenti
-s|«Costa dodici euro e cinquanta»:|It is twelve euros fifty.|It cost twelve euros and fifty.|It are twelve euro fifty.|Costa dodici euro e cinquanta.|«Euros fifty».
+s|«Costa dodici euro e cinquanta»:|It is twelve euros fifty.|It cost twelve euros and fifty.|It are twelve euro fifty.|Costa dodici euro e cinquanta.|Il prezzo si legge euro + centesimi, con «euros» al plurale: twelve euros fifty.
 c|cheap=economico;expensive=caro;free=gratis;change=resto;cash=contanti
 a|Here is your change, two euros.|are cost at in|Ecco il tuo resto, due euro.|«Change» = resto.|change=resto
 t|Sono quindici euro in tutto.|That’s fifteen euros altogether.|are costs for|«Altogether» = in tutto.|altogether=in tutto
-s|«Posso pagare con il telefono?»|Can I pay with my phone?|Can I pay by my phone?|May I paying with phone?|Posso pagare con il telefono?|«With my phone».
+s|«Posso pagare con il telefono?»|Can I pay with my phone?|Can I pay by my phone?|May I paying with phone?|Posso pagare con il telefono?|Il mezzo di pagamento vuole «with» o «by card»: pay with my phone.
 e|It cost five euros.|cost|It costs five euros.|Costa cinque euro.|Lui/lei/esso: «-s».
 v|This jacket is on sale. It is half price.|Questa giacca è in saldo. Costa metà prezzo.|V|Questa giacca è in saldo. Costa metà prezzo.
 d|Sorry, we don’t take cards.|Mi dispiace, non accettiamo carte.
@@ -191,7 +191,7 @@ s|«Devo comprare il pane»:|I need to buy bread.|I must buy the bread to.|I nee
 c|list=lista;shopping=spesa;fresh=fresco;frozen=surgelato;tin=scatoletta
 a|We need to buy some pasta and tomatoes.|any are at has|Dobbiamo comprare della pasta e dei pomodori.|«Need to buy».|pasta=pasta
 t|Ho scritto la lista della spesa.|I wrote the shopping list.|writed to on|«Wrote» = ho scritto.|shopping list=lista della spesa
-s|«Non ci sono più uova»:|There aren’t any more eggs.|There isn’t no more eggs.|It hasn’t more eggs.|Non ci sono più uova.|«Any more».
+s|«Non ci sono più uova»:|There aren’t any more eggs.|There isn’t no more eggs.|It hasn’t more eggs.|Non ci sono più uova.|«Any more» nelle negative = più; con un plurale il verbo è «aren’t».
 e|We need to buys some milk.|buys|We need to buy some milk.|Dobbiamo comprare del latte.|Verbo base dopo «to».
 v|Fresh fish is cheaper at the market than at the supermarket.|Il pesce fresco costa meno al mercato che al supermercato.|V|Il pesce fresco costa meno al mercato che al supermercato.
 d|Put the frozen food in the freezer.|Metti i surgelati nel congelatore.
@@ -264,29 +264,29 @@ s|«Gira a sinistra»:|Turn left.|Turns left.|You turn to the left.|Gira a sinis
 c|left=sinistra;right=destra;straight on=dritto;back=indietro;corner=angolo
 a|Go straight on for two hundred metres.|goes at in on|Vai dritto per duecento metri.|«Straight on».|metres=metri
 t|Alla rotonda gira a destra.|Turn right at the roundabout.|on to the|«Roundabout».|roundabout=rotonda
-s|«Prendi la prima strada a sinistra»:|Take the first street on the left.|Take the first street to left.|Takes the first road at the left.|Prendi la prima strada a sinistra.|«On the left».
+s|«Prendi la prima strada a sinistra»:|Take the first street on the left.|Take the first street to left.|Takes the first road at the left.|Prendi la prima strada a sinistra.|«On the left» = sulla sinistra; l’ordine usa il verbo base: take.
 e|Turns left at the bridge.|Turns|Turn left at the bridge.|Gira a sinistra al ponte.|Imperativo: verbo base.
 v|Go past the bank and turn left.|Passa davanti alla banca e gira a destra.|F|Passa davanti alla banca e gira a sinistra.
 d|Cross the bridge and keep going.|Attraversa il ponte e continua.
 t|Non girare a destra qui.|Don’t turn right here.|not to turns|«Don’t» + verbo base.|here=qui
 p|It’s the second building on the right.|È il secondo edificio a destra.
 ##LEZ lez3|Vicino o lontano
-s|«Ci vogliono cinque minuti a piedi»:|It’s five minutes on foot.|It makes five minutes at foot.|It is five minutes by feet.|Ci vogliono cinque minuti a piedi.|«On foot».
+s|«Ci vogliono cinque minuti a piedi»:|It’s five minutes on foot.|It makes five minutes at foot.|It is five minutes by feet.|Ci vogliono cinque minuti a piedi.|«It’s» + tempo + «on foot» indica la distanza a piedi.
 c|near=vicino;far=lontano;ten minutes=dieci minuti;by bus=in autobus;on foot=a piedi
 a|It is not far, only a few minutes by bus.|are has to at|Non è lontano, solo pochi minuti in autobus.|«By bus».|a few=pochi
 t|Quanto è lontano il centro?|How far is the centre?|how much is far|«How far».|centre=centro
-s|«È troppo lontano per andarci a piedi»:|It’s too far to walk.|It is much far to go on foot.|It’s so far for walking.|È troppo lontano per andarci a piedi.|«Too far».
+s|«È troppo lontano per andarci a piedi»:|It’s too far to walk.|It is much far to go on foot.|It’s so far for walking.|È troppo lontano per andarci a piedi.|«Too» + aggettivo + «to» = troppo… per: too far to walk.
 e|It is a five minutes walk.|minutes|It is a five-minute walk.|Sono cinque minuti a piedi.|Prima del nome: «five-minute».
 v|The station is five hundred metres from here.|La stazione è a cinquecento metri da qui.|V|La stazione è a cinquecento metri da qui.
 d|You can take a taxi if you are in a hurry.|Puoi prendere un taxi se hai fretta.
 t|Dov’è la fermata più vicina?|Where is the nearest stop?|near is closer|«Nearest».|nearest=più vicina
 p|The beach is about two kilometres away.|La spiaggia è a circa due chilometri.
 ##LEZ xa|Luoghi della città
-s|«Cerco un supermercato»:|I’m looking for a supermarket.|I look for a supermarket.|I’m searching a supermarket.|Cerco un supermercato.|«Look for».
+s|«Cerco un supermercato»:|I’m looking for a supermarket.|I look for a supermarket.|I’m searching a supermarket.|Cerco un supermercato.|«Look for» è cercare, al present continuous se lo stai facendo ora; vuole «for».
 c|bridge=ponte;street=strada;traffic lights=semaforo;park=parco;car park=parcheggio
 a|The car park is behind the cinema.|are has in at|Il parcheggio è dietro il cinema.|«Behind».|cinema=cinema
 t|Il ristorante è all’angolo.|The restaurant is on the corner.|at to in the|«On the corner».|corner=angolo
-s|«C’è una banca in questa via?»|Is there a bank in this street?|There is bank in this street?|Have a bank in this street?|C’è una banca in questa via?|«Is there».
+s|«C’è una banca in questa via?»|Is there a bank in this street?|There is bank in this street?|Have a bank in this street?|C’è una banca in questa via?|«Is there…?» è la forma interrogativa di «there is».
 e|The theatre are opposite the museum.|are|The theatre is opposite the museum.|Il teatro è di fronte al museo.|Singolare: «is».
 v|The tourist office is in the main square.|L’ufficio turistico è nella piazza principale.|V|L’ufficio turistico è nella piazza principale.
 d|Is there a hotel near the station?|C’è un albergo vicino alla stazione?
@@ -297,14 +297,14 @@ s|«Quale autobus va in centro?»|Which bus goes to the centre?|What bus go to c
 c|bus stop=fermata;ticket=biglietto;line=linea;platform=binario;change=cambiare
 a|You have to change at the next station.|has are in on|Devi cambiare alla prossima stazione.|«Next station».|change=cambiare
 t|Dove posso comprare un biglietto del treno?|Where can I buy a train ticket?|is to at|«Train ticket».|ticket=biglietto
-s|«Scendo alla prossima»:|I get off at the next stop.|I go down at the next stop.|I descend at next stop.|Scendo alla prossima.|«Get off».
+s|«Scendo alla prossima»:|I get off at the next stop.|I go down at the next stop.|I descend at next stop.|Scendo alla prossima.|«Get off» = scendere dai mezzi; per un’abitudine o intenzione si usa il present simple.
 e|The bus number ten go to the airport.|go|The number ten bus goes to the airport.|L’autobus numero dieci va all’aeroporto.|Terza persona: «goes».
 v|The last bus leaves at midnight.|L’ultimo autobus parte a mezzanotte.|V|L’ultimo autobus parte a mezzanotte.
 d|Does this train stop in Pisa?|Questo treno ferma a Pisa?
 t|Sali sull’autobus.|Get on the bus.|Go in to|«Get on».|get on=salire
 p|Get off at the stop after the bridge.|Scendi alla fermata dopo il ponte.
 ##LEZ xc|Capire le indicazioni
-s|«Continua dritto fino al semaforo»:|Keep going straight on until the traffic lights.|Continue to straight at the traffic lights.|Keep go straight until semaphore.|Continua dritto fino al semaforo.|«Until».
+s|«Continua dritto fino al semaforo»:|Keep going straight on until the traffic lights.|Continue to straight at the traffic lights.|Keep go straight until semaphore.|Continua dritto fino al semaforo.|«Keep» + verbo in -ing = continuare a: keep going.
 c|until=fino a;past=oltre, davanti a;across=dall’altra parte;along=lungo;through=attraverso
 a|Walk along the river for ten minutes.|are at walks on|Cammina lungo il fiume per dieci minuti.|«Along» = lungo.|river=fiume
 t|Poi attraversa la strada.|Then cross the street.|Than go on|«Cross».|cross=attraversare
@@ -319,14 +319,14 @@ s|«Può ripetere, per favore?»|Could you repeat that, please?|Can you to say a
 c|repeat=ripetere;slowly=piano;write=scrivere;map=mappa;lost=perso
 a|I’m sorry, I don’t understand. Could you speak more slowly?|are speak do at|Mi dispiace, non capisco. Può parlare più piano?|«More slowly».|slowly=piano
 t|Mi sono perso.|I am lost.|I lose I|«Lost» = perso.|lost=perso
-s|«Può disegnarmi una mappa?»|Could you draw me a map?|Can you drawing me map?|Do you draw map me?|Può disegnarmi una mappa?|«Draw me».
+s|«Può disegnarmi una mappa?»|Could you draw me a map?|Can you drawing me map?|Do you draw map me?|Può disegnarmi una mappa?|«Could you…?» + verbo base è una richiesta cortese.
 e|Can you show me in the map?|in|Can you show me on the map?|Può mostrarmelo sulla mappa?|«On the map».
 v|Thank you very much, you’ve been very kind.|Grazie mille, siete stati molto gentili.|V|Grazie mille, siete stati molto gentili.
 d|Excuse me, do you know where the chemist’s is?|Scusi, sa dove si trova la farmacia?
 t|Può scrivere l’indirizzo?|Could you write the address?|do to on|«Address».|address=indirizzo
 p|I’m sorry, I’m not from here.|Mi dispiace, non sono di qui.
 ##ASC
-k|Dov’è la banca?|Accanto alla farmacia|Davanti alla stazione|Dietro il museo|The bank is next to the pharmacy, on the right.|Accanto alla farmacia.|«Next to».
+k|Dov’è la banca?|Accanto alla farmacia|Davanti alla stazione|Dietro il museo|The bank is next to the pharmacy, on the right.|Accanto alla farmacia.|«Next to» = accanto a; «pharmacy» è la farmacia.
 k|Come arriva alla piscina?|Gira a sinistra|Va dritto|Gira a destra|Go along this road and turn left at the lights. The pool is on your right.|Gira a sinistra.|«Left» = sinistra.
 a|Is the station far from here?|are has at in|La stazione è lontana da qui?|«Far from».|far=lontano
 v|Turn left, then walk for two minutes.|Gira a sinistra, poi cammina due minuti.|V|Gira a sinistra, poi cammina due minuti.
@@ -370,14 +370,14 @@ s|«Vorrei una pizza, per favore»:|I’d like a pizza, please.|I want a pizza p
 c|starter=antipasto;main course=secondo;dessert=dolce;drink=bevanda;menu=menù
 a|Can I have a glass of water, please?|are has at to|Posso avere un bicchiere d’acqua, per favore?|«A glass of».|glass=bicchiere
 t|Per me la zuppa.|I’ll have the soup.|I have to|«I’ll have» per ordinare.|soup=zuppa
-s|«Che cosa mi consiglia?»|What do you recommend?|What do you advise me?|What recommend you?|Che cosa mi consiglia?|«Recommend».
+s|«Che cosa mi consiglia?»|What do you recommend?|What do you advise me?|What recommend you?|Che cosa mi consiglia?|«Recommend» = consigliare; la domanda vuole «do you» prima del verbo.
 e|I’d like eat the fish.|eat|I’d like to eat the fish.|Vorrei mangiare il pesce.|«Would like to».
 v|Can I have the menu, please?|Posso avere il menù, per favore?|V|Posso avere il menù, per favore?
 d|We would like a table by the window.|Vorremmo un tavolo vicino alla finestra.
 t|Vorrei un caffè.|I’d like a coffee.|I want to a|«Would like».|coffee=caffè
 p|I’ll have the chicken with chips, please.|Prendo il pollo con le patatine, per favore.
 ##LEZ lez1|Prenotare
-s|«Vorrei prenotare un tavolo»:|I’d like to book a table.|I want book a table.|I’d like booking a table.|Vorrei prenotare un tavolo.|«To book».
+s|«Vorrei prenotare un tavolo»:|I’d like to book a table.|I want book a table.|I’d like booking a table.|Vorrei prenotare un tavolo.|«I’d like to» + verbo base = vorrei; «book» qui è prenotare.
 c|tonight=stasera;tomorrow=domani;for two=per due;at eight=alle otto;name=nome
 a|A table for four people at eight o’clock, please.|are has in at|Un tavolo per quattro persone alle otto, per favore.|«For four».|o’clock=in punto
 t|Avete un tavolo libero?|Have you got a free table?|do any have|«Free» = libero.|free=libero
@@ -388,22 +388,22 @@ d|Sorry, we are full tonight.|Mi dispiace, stasera siamo al completo.
 t|Siamo in quattro.|There are four of us.|We are for four|«Four of us».|four of us=in quattro
 p|Could we have a table outside, please?|Potremmo avere un tavolo fuori, per favore?
 ##LEZ lez3|Cibo e bevande
-s|«Sono vegetariano»:|I’m a vegetarian.|I’m vegetarian one.|I am a vegetable.|Sono vegetariano.|«A vegetarian».
+s|«Sono vegetariano»:|I’m a vegetarian.|I’m vegetarian one.|I am a vegetable.|Sono vegetariano.|Le persone vogliono l’articolo: I’m a vegetarian; «vegetable» è una verdura.
 c|chicken=pollo;beef=manzo;pasta=pasta;salad=insalata;chips=patatine fritte
 a|The soup of the day is tomato and basil.|are has on at|La zuppa del giorno è pomodoro e basilico.|«Of the day» = del giorno.|basil=basilico
 t|Non mangio pesce.|I don’t eat fish.|not eat the|«Don’t eat».|fish=pesce
-s|«Sono allergico alle noci»:|I’m allergic to nuts.|I have allergic of nuts.|I am allergy to nuts.|Sono allergico alle noci.|«Allergic to».
+s|«Sono allergico alle noci»:|I’m allergic to nuts.|I have allergic of nuts.|I am allergy to nuts.|Sono allergico alle noci.|«Allergic to» + cosa; «allergy» è il sostantivo.
 e|I’m allergic at fish.|at|I’m allergic to fish.|Sono allergico al pesce.|«Allergic to».
 v|Is there any meat in this dish?|C’è della carne in questo piatto?|V|C’è della carne in questo piatto?
 d|I would like a green salad and some water.|Vorrei un’insalata verde e dell’acqua.
 t|Il pollo è fresco?|Is the chicken fresh?|are the fresh|«Fresh».|chicken=pollo
 p|Is this dish spicy?|Questo piatto è piccante?
 ##LEZ xa|Bere
-s|«Un bicchiere di vino rosso»:|a glass of red wine|a glass red of wine|a cup of red wine|Un bicchiere di vino rosso.|«A glass of».
+s|«Un bicchiere di vino rosso»:|a glass of red wine|a glass red of wine|a cup of red wine|Un bicchiere di vino rosso.|Il vino si serve in «glass», il tè in «cup»; ordine: a glass of red wine.
 c|water=acqua;wine=vino;beer=birra;juice=succo;tea=tè
 a|Would you like still or sparkling water?|are has any at|Vuoi acqua naturale o frizzante?|«Still or sparkling».|sparkling=frizzante
 t|Una birra piccola, per favore.|A small beer, please.|little a for|«Beer» = birra.|beer=birra
-s|«Ancora un po’ d’acqua?»|Some more water?|More any water?|A water more?|Ancora un po’ d’acqua?|«Some more».
+s|«Ancora un po’ d’acqua?»|Some more water?|More any water?|A water more?|Ancora un po’ d’acqua?|«Some more» = ancora un po’ di; va prima del nome.
 e|I would like a coffee with a milk.|a|I would like a coffee with milk.|Vorrei un caffè con latte.|«Milk» non si conta.
 v|We’d like a bottle of red wine and some bread.|Vorremmo una bottiglia di vino rosso e del pane.|V|Vorremmo una bottiglia di vino rosso e del pane.
 d|Can I have a cup of tea with lemon?|Posso avere una tazza di tè con limone?
@@ -414,7 +414,7 @@ s|«Buon appetito!»|Enjoy your meal!|Good appetite!|Eat good!|Buon appetito!|Si
 c|fork=forchetta;knife=coltello;spoon=cucchiaio;plate=piatto;napkin=tovagliolo
 a|Excuse me, could we have another fork?|are has at some|Scusi, potremmo avere un’altra forchetta?|«Another».|another=un altro
 t|Il piatto è molto buono.|The dish is very good.|are much to|«Very good».|dish=piatto
-s|«Questo non è quello che ho ordinato»:|This isn’t what I ordered.|This is not that I ordered.|It isn’t what I order.|Questo non è quello che ho ordinato.|«What I ordered».
+s|«Questo non è quello che ho ordinato»:|This isn’t what I ordered.|This is not that I ordered.|It isn’t what I order.|Questo non è quello che ho ordinato.|«What I ordered» = quello che ho ordinato; «what» vale «la cosa che».
 e|The soup is too much salty.|much|The soup is too salty.|La zuppa è troppo salata.|«Too salty».
 v|The pasta is delicious, I love it.|La pasta è deliziosa, mi piace moltissimo.|V|La pasta è deliziosa, mi piace moltissimo.
 d|Could I have some more bread, please?|Potrei avere ancora un po’ di pane, per favore?
@@ -432,7 +432,7 @@ d|I’ll pay for everything.|Pago io per tutto.
 t|Quanto fa in tutto?|How much is it altogether?|many to at|«Altogether».|altogether=in tutto
 p|Let’s split the bill.|Dividiamo il conto.
 ##LEZ xd|Un problema al tavolo
-s|«Scusi, c’è un errore nel conto»:|Excuse me, there is a mistake in the bill.|Sorry, there have a mistake in the bill.|Excuse, it is an error at the bill.|Scusi, c’è un errore nel conto.|«A mistake».
+s|«Scusi, c’è un errore nel conto»:|Excuse me, there is a mistake in the bill.|Sorry, there have a mistake in the bill.|Excuse, it is an error at the bill.|Scusi, c’è un errore nel conto.|«Excuse me» per richiamare l’attenzione; «there is» = c’è.
 c|mistake=errore;wrong=sbagliato;cold=freddo;late=in ritardo;waiting=in attesa
 a|We have been waiting for forty minutes.|are been at in|Aspettiamo da quaranta minuti.|«Waiting for».|waiting=in attesa
 t|Possiamo cambiare tavolo?|Can we change table?|may to at|«Change table».|change=cambiare

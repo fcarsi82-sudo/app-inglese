@@ -21,18 +21,18 @@ r|@t70a|Di cosa parlerà Laura?|Of a new mobile app|Of a new office|Of a holiday
 r|@t70a|Con cosa comincia la presentazione?|With the main problem of the customers|With the results|With the questions|Con il problema principale dei clienti.|«I will start with the main problem».
 r|@t70a|Quando ci sarà tempo per le domande?|After the talk has finished|At the beginning|In the middle|Alla fine.|Nel testo c’è «At the end».
 c|slide=diapositiva;chart=grafico;results=risultati;main=principale;improve=migliorare
-s|«Oggi parlerò della nostra nuova app»:|Today I am going to talk about our new app.|Today I speak about our new app.|Today I will talk of our new app to you.|Oggi parlerò della nostra nuova app.|«I am going to talk about».
+s|«Oggi parlerò della nostra nuova app»:|Today I am going to talk about our new app.|Today I speak about our new app.|Today I will talk of our new app to you.|Oggi parlerò della nostra nuova app.|«I am going to talk about» annuncia l’argomento.
 a|Good morning, everyone, and thank you all for being here today.|are at on is|Buongiorno a tutti e grazie di essere qui oggi.|«Thank you for being here».|everyone=tutti
 t|Comincio dalla prima diapositiva.|Let me begin with the first slide.|are at do|«Let me begin».|slide=diapositiva
 e|I will explain you the problem first.|you|I will explain the problem first.|Spiegherò prima il problema.|«Explain» non vuole il complemento di termine senza «to».
 d|There will be time for questions at the end of the presentation.|Ci sarà tempo per le domande alla fine della presentazione.
 p|My name is Laura, and I work in the marketing team of a small company.|Mi chiamo Laura e lavoro nel team marketing di una piccola azienda.
 ##LEZ lez1|Guidare chi ascolta
-s|«Passo al punto successivo»:|Let me move on to the next point.|Let me go to next point of me.|I pass to the following point.|Passo al punto successivo.|«Move on to».
+s|«Passo al punto successivo»:|Let me move on to the next point.|Let me go to next point of me.|I pass to the following point.|Passo al punto successivo.|«Move on to» = passare a; «let me» + verbo base.
 z|[First/Second/Final] I will explain the problem, [then/because/although] I will show our solution.|Prima spiegherò il problema, poi mostrerò la nostra soluzione.|«First… then».
 w|I will now talk about the results.|MOVE|Let me move on to the results;I will now move on to the results|Passo ai risultati.|«Move on to».
 t|Come potete vedere, le vendite sono aumentate.|As you can see, sales have increased.|are at will|«As you can see».|sales=vendite
-s|«Questo mi porta all’ultimo punto»:|That brings me to my final point.|That brings me at my last point.|This takes me in the last point.|Questo mi porta all’ultimo punto.|«That brings me to».
+s|«Questo mi porta all’ultimo punto»:|That brings me to my final point.|That brings me at my last point.|This takes me in the last point.|Questo mi porta all’ultimo punto.|«That brings me to…» introduce il punto seguente.
 e|The sales increased of ten per cent last year.|of|The sales increased by ten per cent last year.|Le vendite sono aumentate del dieci per cento l’anno scorso.|«Increase by».
 a|To sum up, our new product is simple, cheap and easy to use.|are at on is|Riassumendo, il nostro nuovo prodotto è semplice, economico e facile da usare.|«To sum up».|cheap=economico
 v|At the end of a presentation, it is usual to ask the audience if they have any questions.|Alla fine di una presentazione di solito si chiede al pubblico se ha domande.|V|At the end of a presentation, it is usual to ask the audience if they have any questions.
@@ -50,18 +50,18 @@ e|The number of users has risen at twenty per cent.|at|The number of users has r
 d|Sales remained stable during the summer, but rose again in September.|Le vendite sono rimaste stabili durante l’estate ma sono risalite a settembre.
 p|As you can see from the chart, our profits have grown steadily over the last three years.|Come si vede dal grafico, i nostri utili sono cresciuti con regolarità negli ultimi tre anni.
 ##LEZ xa|Aprire e presentarsi
-s|«Permettetemi di presentarmi»:|Let me introduce myself.|Let me present me.|Allow me to introduce to myself.|Permettetemi di presentarmi.|«Introduce myself».
+s|«Permettetemi di presentarmi»:|Let me introduce myself.|Let me present me.|Allow me to introduce to myself.|Permettetemi di presentarmi.|«Introduce myself» = presentarmi; «present» è per cose e progetti.
 c|audience=pubblico;topic=argomento;aim=obiettivo;handout=dispensa;speaker=relatore
 a|The aim of my talk is to show you how we can save time and money.|are at on is|L’obiettivo del mio intervento è mostrarvi come possiamo risparmiare tempo e denaro.|«The aim is to».|aim=obiettivo
 t|Il mio intervento dura circa dieci minuti.|My talk will last about ten minutes.|are at do|«Will last».|last=durare
-s|«Vi chiedo di fare domande alla fine»:|Please save your questions until the end.|Please keep your questions to the end of.|Please do the questions in the end.|Vi chiedo di fare domande alla fine.|«Save your questions».
+s|«Vi chiedo di fare domande alla fine»:|Please save your questions until the end.|Please keep your questions to the end of.|Please do the questions in the end.|Vi chiedo di fare domande alla fine.|«Save your questions until the end» = tenete le domande per la fine.
 e|I would like to talk you about our new project.|you|I would like to talk about our new project.|Vorrei parlare del nostro nuovo progetto.|«Talk about».
 v|In a short presentation it is a good idea to tell the audience how long you will speak.|In una presentazione breve è una buona idea dire al pubblico quanto parlerai.|V|In a short presentation it is a good idea to tell the audience how long you will speak.
 d|I will give you a handout at the end of the talk.|Vi darò una dispensa alla fine dell’intervento.
 t|Spero che l’argomento vi interessi.|I hope the topic will interest you.|are at do|«Interest».|topic=argomento
 p|Today I would like to give you a short overview of what we did last year.|Oggi vorrei darvi una breve panoramica di ciò che abbiamo fatto l’anno scorso.
 ##LEZ xb|Collegare i punti
-s|«In secondo luogo, parlerò dei costi»:|Secondly, I will talk about the costs.|In second, I will speak of the costs.|Second place, I talk about costs.|In secondo luogo, parlerò dei costi.|«Firstly, secondly, finally».
+s|«In secondo luogo, parlerò dei costi»:|Secondly, I will talk about the costs.|In second, I will speak of the costs.|Second place, I talk about costs.|In secondo luogo, parlerò dei costi.|«Secondly» = in secondo luogo.
 c|firstly=in primo luogo;secondly=in secondo luogo;next=poi;moreover=inoltre;in conclusion=in conclusione
 a|Firstly, I will describe the problem, and secondly I will suggest a solution.|are at on is|In primo luogo descriverò il problema e in secondo luogo suggerirò una soluzione.|«Firstly… secondly».|describe=descrivere
 w|I will also show you the prices.|ADDITION|In addition, I will show you the prices;In addition I will show you the prices|Inoltre vi mostrerò i prezzi.|«In addition».
@@ -90,12 +90,12 @@ t|Ho scritto alcuni appunti su un foglio.|I have written some notes on a sheet o
 e|I am nervous because I never done a presentation before.|done|I am nervous because I have never done a presentation before.|Sono nervoso perché non ho mai fatto una presentazione.|Present perfect: «have never done».
 v|Looking at the audience and speaking slowly will help you to look more confident.|Guardare il pubblico e parlare lentamente ti aiuterà a sembrare più sicuro.|V|Looking at the audience and speaking slowly will help you to look more confident.
 d|Speak clearly, use simple words and do not read everything from the slides.|Parla con chiarezza, usa parole semplici e non leggere tutto dalle diapositive.
-s|«Quale frase è un buon inizio?»|Good morning, everyone. Today I would like to talk about…|Hey you, listen, I speak now.|Today there is me with a talk.|Una frase di apertura chiara e cortese.|«I would like to talk about…».
+s|«Quale frase è un buon inizio?»|Good morning, everyone. Today I would like to talk about…|Hey you, listen, I speak now.|Today there is me with a talk.|Una frase di apertura chiara e cortese.|Saluto e annuncio del tema sono il modo standard di iniziare.
 x|Scrivi il testo di apertura di una presentazione di due minuti sul tuo lavoro o su un progetto: saluta, presentati, di’ di cosa parlerai e annuncia i punti principali.|45|Saluto e presentazione;Argomento annunciato;Almeno due punti principali con first e then;Cenno alle domande finali|Good morning, everyone. My name is…
 p|Take a deep breath, smile and begin with a clear sentence that everybody can hear.|Fai un respiro profondo, sorridi e comincia con una frase chiara che tutti possano sentire.
 ##ASC
-k|Quanto durerà l’intervento?|About ten minutes|About one hour|About two minutes|Good morning, everyone. My talk will last about ten minutes, and there will be time for questions at the end.|Circa dieci minuti.|«About ten minutes».
-k|Cosa è successo alle vendite?|They rose by ten per cent|They fell by ten per cent|They stayed the same|As you can see from this slide, our sales rose by ten per cent compared with last year.|Sono aumentate del dieci per cento.|«Rose by ten per cent».
+k|Quanto durerà l’intervento?|About ten minutes|About one hour|About two minutes|Good morning, everyone. My talk will last about ten minutes, and there will be time for questions at the end.|Circa dieci minuti.|«Will last about ten minutes»: durerà circa dieci minuti.
+k|Cosa è successo alle vendite?|They rose by ten per cent|They fell by ten per cent|They stayed the same|As you can see from this slide, our sales rose by ten per cent compared with last year.|Sono aumentate del dieci per cento.|«Our sales rose by ten per cent»: sono salite del 10%.
 a|I would like to thank you for your attention and wish you a pleasant afternoon.|are at on is|Vorrei ringraziarvi per l’attenzione e augurarvi un buon pomeriggio.|«Thank you for your attention».|attention=attenzione
 v|The word «overview» means a short description of the main points.|La parola «overview» significa una breve descrizione dei punti principali.|V|The word «overview» means a short description of the main points.
 d|Please feel free to interrupt me if something is not clear.|Sentitevi liberi di interrompermi se qualcosa non è chiaro.
@@ -159,7 +159,7 @@ p|We had to work late every night last week because the deadline was on Monday.|
 ##LEZ lez3|Chiedere un permesso
 r|@t71b|Che cosa chiede Elena?|To take Thursday off|To change office|To get a pay rise|Di avere giovedì libero.|«Take next Thursday off».
 r|@t71b|Perché vuole il permesso?|Her daughter has a school event|She is ill|She is moving house|Sua figlia ha un evento a scuola.|«My daughter has a school event».
-s|«Posso uscire prima oggi?»|Can I leave early today?|Can I to leave early today?|May I leaving early today?|Posso uscire prima oggi?|«Can I + verbo base».
+s|«Posso uscire prima oggi?»|Can I leave early today?|Can I to leave early today?|May I leaving early today?|Posso uscire prima oggi?|«Can I leave…?»: dopo «can» niente «to».
 z|Would it be [possible/able/capable] to leave early on Friday? I [could/must/will to] make up the hours on Saturday.|Sarebbe possibile uscire prima venerdì? Potrei recuperare le ore sabato.|«Would it be possible»; «I could».
 w|Is it all right if I take the day off?|MIND|Would you mind if I took the day off;Do you mind if I take the day off|Le dispiace se mi prendo la giornata libera?|«Mind if».
 a|I would like to ask if I could finish an hour earlier tomorrow.|are at on is|Vorrei chiedere se posso finire un’ora prima domani.|«I would like to ask if».|earlier=prima
@@ -168,18 +168,18 @@ e|May I to use your phone, please?|to|May I use your phone, please?|Posso usare 
 d|I will finish the report before I go, so you do not need to worry.|Finirò il rapporto prima di andare, quindi non deve preoccuparsi.
 p|If it is not possible, I could work on Saturday instead of Thursday.|Se non è possibile, potrei lavorare sabato invece di giovedì.
 ##LEZ xa|Regole in ufficio
-s|«Non puoi parcheggiare qui»:|You can’t park here.|You don’t can park here.|You are not park here.|Non puoi parcheggiare qui.|«Can’t».
+s|«Non puoi parcheggiare qui»:|You can’t park here.|You don’t can park here.|You are not park here.|Non puoi parcheggiare qui.|Divieto: can’t + verbo base.
 c|allowed=permesso;forbidden=vietato;compulsory=obbligatorio;optional=facoltativo;permission=permesso
 a|It is compulsory to wear a helmet on the building site.|are at on is|Sul cantiere è obbligatorio portare il casco.|«Compulsory».|helmet=casco
 t|Qui non si può mangiare.|You are not allowed to eat here.|do at must|«Not allowed to».|eat=mangiare
-s|«Dobbiamo timbrare il cartellino»:|We have to clock in.|We must to clock in.|We are have clock in.|Dobbiamo timbrare il cartellino.|«Have to».
+s|«Dobbiamo timbrare il cartellino»:|We have to clock in.|We must to clock in.|We are have clock in.|Dobbiamo timbrare il cartellino.|«Clock in» = timbrare l’entrata; «have to» = dovere.
 e|He doesn’t has to work on Sundays.|has|He doesn’t have to work on Sundays.|Non è obbligato a lavorare la domenica.|Dopo «doesn’t» il verbo base.
 v|In some jobs you must wear a uniform, and in other jobs it is optional.|In alcuni lavori devi indossare una divisa e in altri è facoltativo.|V|In some jobs you must wear a uniform, and in other jobs it is optional.
 d|Staff must wash their hands before returning to work.|Il personale deve lavarsi le mani prima di tornare al lavoro.
 t|Hai bisogno di una password per entrare.|You need a password to log in.|are at do|«Need».|password=password
 p|Employees are not allowed to take photographs inside the factory.|I dipendenti non possono fare fotografie dentro la fabbrica.
 ##LEZ xb|Dare un consiglio sul lavoro
-s|«Dovresti parlarne con il tuo capo»:|You should talk to your boss about it.|You should to talk with your boss for it.|You must talking to your boss.|Dovresti parlarne con il tuo capo.|«Should + verbo base».
+s|«Dovresti parlarne con il tuo capo»:|You should talk to your boss about it.|You should to talk with your boss for it.|You must talking to your boss.|Dovresti parlarne con il tuo capo.|«Talk to someone about something».
 c|should=dovresti;ought to=dovrebbe;had better=è meglio che;advice=consiglio;warn=avvertire
 a|You had better call the client today, or he will be angry.|are at on is|Faresti meglio a chiamare oggi il cliente, o si arrabbierà.|«Had better».|angry=arrabbiato
 w|It would be a good idea for you to rest.|SHOULD|You should rest;You should have a rest|Dovresti riposarti.|«Should».
@@ -190,7 +190,7 @@ v|«Had better» is used to give strong advice, and it often means there will be
 d|You ought to tell your manager before you accept a new job.|Dovresti dirlo al tuo capo prima di accettare un nuovo lavoro.
 p|I think you had better check the contract carefully before you sign it.|Penso che faresti meglio a controllare con attenzione il contratto prima di firmarlo.
 ##LEZ xc|Obbligo al passato
-s|«Ho dovuto chiamare il cliente»:|I had to call the client.|I must call the client yesterday.|I have must to call the client.|Ho dovuto chiamare il cliente.|«Had to».
+s|«Ho dovuto chiamare il cliente»:|I had to call the client.|I must call the client yesterday.|I have must to call the client.|Ho dovuto chiamare il cliente.|Il passato di «must» (obbligo) è «had to».
 c|had to=dovette;could=poté;was allowed to=gli fu permesso;needed to=aveva bisogno di;didn’t have to=non doveva
 a|We didn’t have to wear a uniform when I worked in the shop.|are at on is|Non dovevamo indossare la divisa quando lavoravo nel negozio.|«Didn’t have to».|uniform=divisa
 w|They did not let us use the telephone.|ALLOWED|We were not allowed to use the telephone|We weren’t allowed to use the telephone|Non ci era permesso usare il telefono.|«Allowed to».
@@ -201,7 +201,7 @@ v|«Had to» is the past form of «must» when we talk about obligations.|«Had 
 d|Did you have to show your passport at the entrance of the building?|Hai dovuto mostrare il passaporto all’ingresso dell’edificio?
 p|At my first job we had to wear a tie, but we were allowed to leave at four on Fridays.|Al mio primo lavoro dovevamo mettere la cravatta, ma ci era permesso uscire alle quattro il venerdì.
 ##LEZ xd|Un nuovo regolamento
-s|«Entrerà in vigore lunedì»:|It will come into effect on Monday.|It will enter in effect Monday.|It comes into effect for Monday.|Entrerà in vigore lunedì.|«Come into effect».
+s|«Entrerà in vigore lunedì»:|It will come into effect on Monday.|It will enter in effect Monday.|It comes into effect for Monday.|Entrerà in vigore lunedì.|«Come into effect» = entrare in vigore.
 c|policy=regolamento;rule=regola;apply=valere;staff=personale;fine=multa
 a|The new policy applies to all staff, including those who work part-time.|are at on is|Il nuovo regolamento vale per tutto il personale, compresi quelli a tempo parziale.|«Applies to».|applies=vale
 t|Chi arriva in ritardo deve avvisare l’ufficio.|Anyone who is late has to inform the office.|are at do|«Anyone who».|inform=informare
@@ -212,8 +212,8 @@ s|«Quale frase indica un permesso?»|You can leave early on Fridays.|You must l
 x|Scrivi un’e-mail al tuo capo per chiedere un giorno di permesso: spiega il motivo, di’ come svolgerai il tuo lavoro e proponi un’alternativa se non è possibile.|45|Saluto e richiesta cortese;Motivo del permesso;Come recuperi o svolgi il lavoro;Alternativa e chiusura|Dear Mr Davis, I would like to ask…
 p|If the rules change, we will have to explain them to all the new colleagues.|Se le regole cambiano, dovremo spiegarle a tutti i nuovi colleghi.
 ##ASC
-k|Cosa non è obbligatorio per Tom?|Wearing a tie|Wearing a badge|Arriving on time|You have to wear a badge and be here by nine, but you do not have to wear a tie.|Mettere la cravatta.|«Do not have to wear a tie».
-k|Perché Rosa chiede un permesso?|She has a doctor’s appointment|She is on holiday|She has a new job|Could I leave an hour earlier today? I have a doctor’s appointment at four o’clock.|Ha una visita medica.|«Doctor’s appointment».
+k|Cosa non è obbligatorio per Tom?|Wearing a tie|Wearing a badge|Arriving on time|You have to wear a badge and be here by nine, but you do not have to wear a tie.|Mettere la cravatta.|«You do not have to wear a tie»: la cravatta non è obbligatoria.
+k|Perché Rosa chiede un permesso?|She has a doctor’s appointment|She is on holiday|She has a new job|Could I leave an hour earlier today? I have a doctor’s appointment at four o’clock.|Ha una visita medica.|«I have a doctor’s appointment»: ha una visita medica.
 a|Visitors must sign the book at reception before they go in.|are at on is|I visitatori devono firmare il registro alla reception prima di entrare.|«Must sign».|visitors=visitatori
 v|When you say «You mustn’t», you are telling somebody that it is forbidden.|Quando dici «You mustn’t» stai dicendo a qualcuno che è vietato.|V|When you say «You mustn’t», you are telling somebody that it is forbidden.
 d|You are allowed to take a short break every two hours.|Ti è permesso fare una breve pausa ogni due ore.
@@ -308,7 +308,7 @@ v|«Free of charge» means that you do not have to pay.|«Free of charge» signi
 d|We would like to offer you a small gift to make up for the problem.|Vorremmo offrirle un piccolo regalo per compensare il disagio.
 p|If the repair takes longer than a week, we will lend you a new machine until yours is ready.|Se la riparazione richiede più di una settimana, le presteremo una macchina nuova finché la sua non sarà pronta.
 ##LEZ xc|Telefonare per un reclamo
-s|«Vorrei parlare con il responsabile del negozio»:|I would like to speak to the shop manager.|I want talk with the shop manager.|I would like speaking to shop manager.|Vorrei parlare con il responsabile del negozio.|«Would like to speak to».
+s|«Vorrei parlare con il responsabile del negozio»:|I would like to speak to the shop manager.|I want talk with the shop manager.|I would like speaking to shop manager.|Vorrei parlare con il responsabile del negozio.|«I would like to speak to…» è la richiesta cortese.
 c|manager=responsabile;supervisor=capo reparto;escalate=portare a un livello superiore;calm=calmo;patient=paziente
 a|I have been waiting for twenty minutes, and nobody has answered my question.|are at on is|Sto aspettando da venti minuti e nessuno ha risposto alla mia domanda.|«Have been waiting».|waiting=aspettando
 w|I am very annoyed about the delay.|COMPLAIN|I would like to complain about the delay;I want to complain about the delay|Vorrei lamentarmi del ritardo.|«Complain about».
@@ -319,7 +319,7 @@ v|If a customer is angry, it is useful to speak slowly and stay calm.|Se un clie
 d|Could I have your name and your order number, please?|Posso avere il suo nome e il numero d’ordine, per favore?
 p|I am very sorry that you have had this experience, and I would like to put it right.|Mi dispiace molto che abbia vissuto questa esperienza e vorrei rimediare.
 ##LEZ xd|Scrivere un reclamo
-s|«Scrivo per fare un reclamo»:|I am writing to make a complaint.|I write for complain.|I am writing to complain you.|Scrivo per fare un reclamo.|«To make a complaint».
+s|«Scrivo per fare un reclamo»:|I am writing to make a complaint.|I write for complain.|I am writing to complain you.|Scrivo per fare un reclamo.|«Make a complaint» = fare un reclamo.
 c|invoice=fattura;charge=addebito;mistake=errore;correct=corretto;compensation=risarcimento
 a|There seems to be a mistake on my invoice, and I would like it corrected.|are at on is|Sembra che ci sia un errore sulla mia fattura e vorrei che fosse corretta.|«Seems to be».|mistake=errore
 t|Allego la copia della fattura.|I enclose a copy of the invoice.|are at do|«Enclose».|enclose=allegare
@@ -330,8 +330,8 @@ s|«Quale frase è più adatta a un reclamo scritto?»|I am extremely disappoint
 x|Scrivi un’e-mail di reclamo a un negozio online: spiega cosa hai ordinato, cosa non va e cosa vuoi che facciano.|45|Saluto formale e motivo;Cosa hai ordinato e cosa è successo;Cosa chiedi (rimborso o sostituzione);Chiusura formale|Dear Sir or Madam, I am writing to complain about…
 p|I would appreciate it if you could reply within five working days.|Gradirei una risposta entro cinque giorni lavorativi.
 ##ASC
-k|Cosa vuole il cliente?|A refund|A new colour|A discount|The vacuum cleaner stopped working after one week, so I would like a refund, please.|Un rimborso.|«I would like a refund».
-k|Cosa propone l’impiegato?|To send a replacement|To repair it tomorrow|To cancel the order|I’m very sorry about that. We can send you a replacement today, and it will arrive tomorrow morning.|Di mandare una sostituzione.|«Send you a replacement».
+k|Cosa vuole il cliente?|A refund|A new colour|A discount|The vacuum cleaner stopped working after one week, so I would like a refund, please.|Un rimborso.|«I would like a refund»: vuole il rimborso.
+k|Cosa propone l’impiegato?|To send a replacement|To repair it tomorrow|To cancel the order|I’m very sorry about that. We can send you a replacement today, and it will arrive tomorrow morning.|Di mandare una sostituzione.|«We can send you a replacement»: propone un sostituto.
 a|I am afraid we cannot give you a refund without the receipt.|are at on is|Temo che non possiamo darle un rimborso senza lo scontrino.|«Without the receipt».|without=senza
 v|When a customer complains, it is a good idea to listen carefully before you answer.|Quando un cliente si lamenta è una buona idea ascoltare con attenzione prima di rispondere.|V|When a customer complains, it is a good idea to listen carefully before you answer.
 d|We take all complaints very seriously and we always try to improve our service.|Prendiamo molto sul serio tutti i reclami e cerchiamo sempre di migliorare il nostro servizio.
@@ -404,7 +404,7 @@ e|The goods has been damaged by the water.|has|The goods have been damaged by th
 d|A full list of the damaged items will be sent by the end of the week.|Un elenco completo degli articoli danneggiati sarà inviato entro la fine della settimana.
 p|The water was turned off immediately and the maintenance team was called.|L’acqua è stata chiusa subito e la squadra della manutenzione è stata chiamata.
 ##LEZ xa|Cosa è stato fatto
-s|«La fattura è già stata inviata»:|The invoice has already been sent.|The invoice already is sent.|The invoice has already sent.|La fattura è già stata inviata.|«Has already been sent».
+s|«La fattura è già stata inviata»:|The invoice has already been sent.|The invoice already is sent.|The invoice has already sent.|La fattura è già stata inviata.|Passivo al present perfect: has been sent.
 c|installed=installato;delivered=consegnato;repaired=riparato;delayed=ritardato;cancelled=annullato
 a|Your order has been delayed, but it will be delivered by Friday.|are at on is|Il suo ordine è stato ritardato, ma sarà consegnato entro venerdì.|«Has been delayed».|delayed=ritardato
 t|Il computer non è ancora stato riparato.|The computer has not been repaired yet.|did at is|«Has not been repaired».|repaired=riparato
@@ -415,7 +415,7 @@ d|All the documents have been signed and sent to the client.|Tutti i documenti s
 t|Il nuovo software è stato installato lunedì.|The new software was installed on Monday.|has at is|«Was installed».|software=software
 p|I am afraid the files have not been sent yet because the system was down.|Temo che i file non siano ancora stati inviati perché il sistema era fuori uso.
 ##LEZ xb|Cosa sarà fatto
-s|«La merce sarà consegnata lunedì»:|The goods will be delivered on Monday.|The goods will deliver on Monday.|The goods will been delivered on Monday.|La merce sarà consegnata lunedì.|«Will be delivered».
+s|«La merce sarà consegnata lunedì»:|The goods will be delivered on Monday.|The goods will deliver on Monday.|The goods will been delivered on Monday.|La merce sarà consegnata lunedì.|Passivo al futuro: will be + participio.
 c|will be done=sarà fatto;must be signed=deve essere firmato;can be used=può essere usato;should be checked=dovrebbe essere controllato;is being repaired=è in riparazione
 a|The new offices will be opened next year, and more staff will be hired.|are at on is|I nuovi uffici saranno aperti l’anno prossimo e verrà assunto più personale.|«Will be opened».|staff=personale
 w|You must sign this form.|BE|This form must be signed|Questo modulo deve essere firmato.|«Must be signed».
@@ -448,8 +448,8 @@ s|«Quale frase è tipica di un rapporto?»|The area was closed and the police w
 x|Scrivi un breve rapporto su un piccolo problema avvenuto al lavoro (vero o inventato): cosa è successo, cosa è stato fatto e cosa sarà fatto dopo. Usa il passivo.|50|Cosa è successo (passivo);Cosa è stato fatto;Cosa sarà fatto dopo;Almeno tre frasi al passivo|Last Tuesday a pipe was damaged…
 p|A report on the accident will be written by the safety officer and sent to the director.|Un rapporto sull’incidente sarà scritto dal responsabile della sicurezza e inviato al direttore.
 ##ASC
-k|Quando sarà consegnato l’ordine?|On Friday|On Monday|Next month|Your order has been packed and it will be delivered on Friday morning.|Venerdì.|«Will be delivered on Friday».
-k|Cosa è stato fatto al computer?|It was repaired|It was stolen|It was sold|The computer was broken, but it has been repaired and it can be used again.|È stato riparato.|«Has been repaired».
+k|Quando sarà consegnato l’ordine?|On Friday|On Monday|Next month|Your order has been packed and it will be delivered on Friday morning.|Venerdì.|«Will be delivered on Friday»: arriva venerdì.
+k|Cosa è stato fatto al computer?|It was repaired|It was stolen|It was sold|The computer was broken, but it has been repaired and it can be used again.|È stato riparato.|«It has been repaired»: è stato riparato.
 a|The office is cleaned every evening, and the rubbish is collected twice a week.|are at on is|L’ufficio è pulito ogni sera e la spazzatura è raccolta due volte alla settimana.|«Is cleaned».|rubbish=spazzatura
 v|The sentence «A letter was sent to the client» is in the passive.|La frase «A letter was sent to the client» è al passivo.|V|The sentence «A letter was sent to the client» is in the passive.
 d|The new rules were announced in an email which was sent to everybody.|Le nuove regole sono state annunciate in un’e-mail inviata a tutti.

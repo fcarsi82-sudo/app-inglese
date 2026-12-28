@@ -54,7 +54,7 @@ s|«Vorrei sapere il prezzo del corso di inglese»:|I would like to know the pri
 c|price=prezzo;discount=sconto;brochure=opuscolo;catalogue=catalogo;quote=preventivo
 a|Could you send me a brochure and a price list, please?|are at on is|Può mandarmi un opuscolo e un listino prezzi, per favore?|«Could you send».|brochure=opuscolo
 t|Potrebbe mandarmi un preventivo?|Could you send me a quote?|are on is|«Send me».|quote=preventivo
-s|«Vorrei prenotare una sala riunioni per martedì»:|I would like to book a meeting room for Tuesday.|I would like book a meeting room on Tuesday.|I want to booking a meeting room for Tuesday.|Vorrei prenotare una sala riunioni per martedì.|«Would like to book».
+s|«Vorrei prenotare una sala riunioni per martedì»:|I would like to book a meeting room for Tuesday.|I would like book a meeting room on Tuesday.|I want to booking a meeting room for Tuesday.|Vorrei prenotare una sala riunioni per martedì.|«I would like to book… for Tuesday»: «for» indica il giorno della prenotazione.
 e|We would be please if you could confirm the date.|please|We would be pleased if you could confirm the date.|Ci farebbe piacere se potesse confermare la data.|Si dice «pleased».
 v|The company is offering a discount of ten per cent on orders over five hundred euros.|L’azienda offre uno sconto del dieci per cento sugli ordini oltre cinquecento euro.|V|The company is offering a discount of ten per cent on orders over five hundred euros.
 d|Could you let me know if there are any rooms available next week?|Potrebbe farmi sapere se ci sono camere libere la prossima settimana?
@@ -87,7 +87,7 @@ s|«Cordiali saluti» alla fine di un’e-mail formale:|Kind regards,|See you la
 c|regards=saluti;sincerely=cordialmente;faithfully=distinti saluti;reply=risposta;sender=mittente
 a|Thank you for your help, and please give my regards to your colleagues.|are at on is|Grazie per l’aiuto, e saluti ai suoi colleghi.|«Give my regards».|regards=saluti
 t|Resto a sua disposizione per ogni ulteriore informazione.|I am at your disposal for any further information.|are will do|«At your disposal».|disposal=disposizione
-s|Quale frase è più formale?|I would be grateful if you could reply soon.|Reply me soon, please.|Can you answer fast?|La prima, cortese e formale.|«Would be grateful if you could».
+s|Quale frase è più formale?|I would be grateful if you could reply soon.|Reply me soon, please.|Can you answer fast?|La prima, cortese e formale.|«I would be grateful if you could…» è la formula cortese delle e-mail formali.
 e|We are writting to inform you of a change in the timetable.|writting|We are writing to inform you of a change in the timetable.|Le scriviamo per informarla di una modifica all’orario.|Si scrive «writing» con una t.
 v|«Yours sincerely» goes with «Dear Mr Evans», and «Yours faithfully» goes with «Dear Sir or Madam».|«Yours sincerely» va con «Dear Mr Evans» e «Yours faithfully» con «Dear Sir or Madam».|V|«Yours sincerely» goes with «Dear Mr Evans», and «Yours faithfully» goes with «Dear Sir or Madam».
 d|Please accept our apologies for the delay.|Ci scusiamo per il ritardo.
@@ -95,7 +95,7 @@ x|Scrivi un’e-mail formale all’ufficio informazioni di un museo: chiedi gli 
 p|I would be grateful if you could confirm the opening hours and the price of a group ticket.|Le sarei grato se potesse confermare gli orari di apertura e il prezzo del biglietto per un gruppo.
 ##ASC
 k|Cosa vuole sapere la donna?|The price and the starting date|The address of the school|The teacher’s name|I am writing to ask about the price of the course and about the starting date.|Il prezzo e la data di inizio.|«Price» e «starting date».
-k|Perché scrive Marco al direttore?|To apologise for being late|To ask for a day off|To say thank you for a gift|I am writing to apologise for arriving late at yesterday’s meeting. There was a problem with my train.|Per scusarsi del ritardo.|«Apologise».
+k|Perché scrive Marco al direttore?|To apologise for being late|To ask for a day off|To say thank you for a gift|I am writing to apologise for arriving late at yesterday’s meeting. There was a problem with my train.|Per scusarsi del ritardo.|«To apologise for arriving late»: scrive per scusarsi del ritardo.
 a|Please find attached the report you asked for, and let me know if you need anything else.|are at on is|Allego il rapporto che ha chiesto; mi faccia sapere se le serve altro.|«Let me know».|report=rapporto
 v|At the end of a formal email you can write «Best regards» or «Kind regards».|Alla fine di un’e-mail formale puoi scrivere «Best regards» o «Kind regards».|V|At the end of a formal email you can write «Best regards» or «Kind regards».
 d|Thank you for your quick reply to my message.|Grazie per la rapida risposta al mio messaggio.
@@ -159,7 +159,7 @@ p|Although the work is hard, I enjoy it because my colleagues are so friendly.|A
 ##LEZ lez3|Rispondere a un amico
 r|@t67b|Come si sentiva Sam quando ha iniziato l’ultimo lavoro?|Slightly worried|Very happy|Bored|Un po’ nervoso.|Nel testo c’è «A bit nervous».
 r|@t67b|Cosa propone Sam?|Meeting for a drink at the weekend|A phone call on Monday|A dinner on Friday|Un caffè sabato.|Nel testo c’è «A coffee on Saturday».
-s|«Congratulazioni per il nuovo lavoro!»|Congratulations on the new job!|Congratulations for the new job!|Congratulate on the new job!|Congratulazioni per il nuovo lavoro!|«Congratulations on».
+s|«Congratulazioni per il nuovo lavoro!»|Congratulations on the new job!|Congratulations for the new job!|Congratulate on the new job!|Congratulazioni per il nuovo lavoro!|«Congratulations on» + la cosa festeggiata.
 z|I was [nervous/boring/bored of] at first, [however/because/and] after two weeks everything felt easier.|All’inizio ero nervoso, tuttavia dopo due settimane tutto sembrava più facile.|«Nervous» (agitato); «however» per il contrasto.
 w|I was nervous, but I enjoyed it.|ALTHOUGH|Although I was nervous, I enjoyed it;I enjoyed it although I was nervous|Anche se ero nervoso, mi è piaciuto.|«Although» + soggetto e verbo.
 a|Why don’t we have lunch together on Friday?|are at on is|Perché non pranziamo insieme venerdì?|«Why don’t we».|lunch=pranzo
@@ -168,11 +168,11 @@ e|Thanks for your help, I am very gratefull.|gratefull|Thanks for your help, I a
 d|I was a bit nervous when I started my last job.|Ero un po’ nervoso quando ho iniziato l’ultimo lavoro.
 p|Congratulations on the new job, I am so happy for you.|Congratulazioni per il nuovo lavoro, sono così contento per te.
 ##LEZ xa|Aprire e chiudere tra amici
-s|«Spero che tu stia bene»:|I hope you are well.|I hope you are being well.|I hope you will well.|Spero che tu stia bene.|«I hope you are well».
+s|«Spero che tu stia bene»:|I hope you are well.|I hope you are being well.|I hope you will well.|Spero che tu stia bene.|«I hope you are well»: «be» di stato non va in -ing.
 c|talk soon=a presto;cheers=ciao, grazie;best wishes=i migliori auguri;by the way=a proposito;sorry=scusa
 a|Sorry for the late reply, I have been very busy this week.|are at on is|Scusa il ritardo nel rispondere, questa settimana sono stato molto occupato.|«Sorry for».|busy=occupato
 t|A proposito, hai visto il nuovo capo?|By the way, have you seen the new boss?|are at did|«By the way».|boss=capo
-s|«Ti scrivo per dirti che…» tra amici:|I am writing to tell you that…|I am writing for tell you that…|I write to say you that…|Ti scrivo per dirti che…|«To tell».
+s|«Ti scrivo per dirti che…» tra amici:|I am writing to tell you that…|I am writing for tell you that…|I write to say you that…|Ti scrivo per dirti che…|«Tell you that»: «tell» + persona; lo scopo della lettera è «to».
 e|I hope you will be fine.|will|I hope you are fine.|Spero che tu stia bene.|Dopo «I hope» si usa il presente.
 v|In an email to a friend you can write «Hi» and «See you soon».|In un’e-mail a un amico puoi scrivere «Hi» e «See you soon».|V|In an email to a friend you can write «Hi» and «See you soon».
 d|Thanks for your message, it was great to hear from you.|Grazie del messaggio, è stato bello avere tue notizie.
@@ -190,7 +190,7 @@ v|«Therefore» means the same as «so» but it sounds more formal.|«Therefore�
 d|I couldn’t come to the party because I had to work late.|Non sono potuto venire alla festa perché ho dovuto lavorare fino a tardi.
 p|The office is far from my house, but I like it, and the team is very helpful.|L’ufficio è lontano da casa mia, ma mi piace, e il team è molto disponibile.
 ##LEZ xc|Raccontare in ordine
-s|«Prima ho letto, poi ho risposto»:|First I read it, then I replied.|First I read it, after I replied.|At first I read it, and then replying.|Prima ho letto, poi ho risposto.|«First… then».
+s|«Prima ho letto, poi ho risposto»:|First I read it, then I replied.|First I read it, after I replied.|At first I read it, and then replying.|Prima ho letto, poi ho risposto.|«First… then…» mette in ordine le azioni.
 c|first=prima;then=poi;after that=dopo di che;finally=infine;meanwhile=nel frattempo
 a|After lunch, we had a long meeting about the new schedule.|are at on is|Dopo pranzo abbiamo avuto una lunga riunione sul nuovo orario.|«After lunch».|schedule=orario
 w|I finished my work and then I went home.|FINALLY|Finally I went home after I finished my work;Finally I went home after finishing my work|Finito il lavoro, alla fine sono andato a casa.|«Finally».
@@ -212,8 +212,8 @@ d|Write soon, and tell me how the new job is going.|Scrivimi presto e dimmi come
 x|Scrivi un’e-mail a un amico: racconta com’è andata la tua prima settimana in un nuovo lavoro, usando almeno tre connettivi (and, but, so, because, however…).|40|Saluto amichevole;Racconti la tua settimana;Usi almeno tre connettivi;Chiusura informale|Hi Sam, thanks for your email…
 p|I hope you are well, and I am sorry for not writing earlier.|Spero che tu stia bene e mi dispiace di non averti scritto prima.
 ##ASC
-k|Com’è andata la settimana di Luca?|Busy but interesting|Boring and quiet|Short and easy|My first week was very busy, but it was also really interesting, and I have learned a lot.|Intensa ma interessante.|«Busy… interesting».
-k|Perché Eva non è venuta alla festa?|She had to work late|She was on holiday|She was ill|I could not come to the party because I had to work late, so I am sorry.|Doveva lavorare fino a tardi.|«Because I had to work late».
+k|Com’è andata la settimana di Luca?|Busy but interesting|Boring and quiet|Short and easy|My first week was very busy, but it was also really interesting, and I have learned a lot.|Intensa ma interessante.|«Very busy, but also really interesting»: intensa ma interessante.
+k|Perché Eva non è venuta alla festa?|She had to work late|She was on holiday|She was ill|I could not come to the party because I had to work late, so I am sorry.|Doveva lavorare fino a tardi.|«I had to work late»: ha dovuto lavorare fino a tardi.
 a|We were late because the traffic was terrible, so we missed the beginning.|are at on is|Eravamo in ritardo perché il traffico era terribile, quindi abbiamo perso l’inizio.|«Because… so».|traffic=traffico
 v|You can start an email to a friend with «Dear Sir or Madam».|Puoi iniziare un’e-mail a un amico con «Dear Sir or Madam».|F|You can start an email to a friend with «Dear Sir or Madam».
 d|Although I was tired, I stayed until the end of the party.|Anche se ero stanco, sono rimasto fino alla fine della festa.
@@ -275,7 +275,7 @@ p|Hello, this is Anna Rossi from Blue Line. I am calling about your order.|Salve
 ##LEZ lez3|Il messaggio scritto
 r|@t68b|A che ora ha chiamato il signor Hill?|Shortly after eleven|At half past ten|At nine|Alle undici e dieci.|Nel testo c’è «At ten past eleven».
 r|@t68b|Perché vuole spostare la riunione?|Because he will arrive late|He is ill|He has a visit|Il suo treno è in ritardo.|Nel testo c’è «His train is late».
-s|«Gli dica di richiamarmi prima di pranzo»:|Please tell him to call me back before lunch.|Please say him to call me back before lunch.|Please tell him calling me back before lunch.|Gli dica di richiamarmi prima di pranzo.|«Tell him to».
+s|«Gli dica di richiamarmi prima di pranzo»:|Please tell him to call me back before lunch.|Please say him to call me back before lunch.|Please tell him calling me back before lunch.|Gli dica di richiamarmi prima di pranzo.|«Tell him to…»: «say» non regge direttamente la persona.
 z|Please [call/calling/to call] him back [on/at/in] 3347 5502 before lunch.|Lo richiami al 3347 5502 prima di pranzo.|«Call back on» + numero.
 w|He cannot come to the meeting on time.|LATE|He will be late for the meeting;He is going to be late for the meeting|Sarà in ritardo alla riunione.|«Be late for».
 a|He would like to move the meeting from nine to half past ten.|are at on is|Vorrebbe spostare la riunione dalle nove alle dieci e mezza.|«Move the meeting».|move=spostare
@@ -284,7 +284,7 @@ e|Message take by Jo.|take|Message taken by Jo.|Messaggio preso da Jo.|Participi
 d|Mr Hill called to change tomorrow’s appointment.|Il signor Hill ha chiamato per cambiare l’appuntamento di domani.
 p|Please tell Ms Clark that the documents will arrive tomorrow morning.|Dica alla signora Clark che i documenti arriveranno domani mattina.
 ##LEZ xa|Chiamate di lavoro
-s|«Può richiamarmi?»|Could you call me back?|Could you to call back me?|Can you calling me?|Può richiamarmi?|«Call back».
+s|«Può richiamarmi?»|Could you call me back?|Could you to call back me?|Can you calling me?|Può richiamarmi?|«Could you» + verbo base; «call me back»: il pronome sta in mezzo.
 c|hold on=attenda;put through=passare;connect=collegare;leave a message=lasciare un messaggio;hang up=riattaccare
 a|Sorry, I didn’t catch your name. Could you repeat it, please?|are at on is|Scusi, non ho capito il suo nome. Può ripeterlo, per favore?|«Didn’t catch».|catch=capire
 t|Un momento, per favore, resti in linea.|One moment, please, hold the line.|are at do|«Hold the line».|hold=tenere
@@ -306,7 +306,7 @@ v|If you cannot attend a meeting, it is polite to call and say so as soon as pos
 d|Could we postpone the meeting until next Monday?|Potremmo rimandare la riunione a lunedì prossimo?
 p|I will send you an email to confirm the date and the time of our meeting.|Le manderò un’e-mail per confermare la data e l’ora del nostro incontro.
 ##LEZ xc|Problemi al telefono
-s|«La linea è disturbata»:|The line is bad.|The line is broken me.|I have bad line.|La linea è disturbata.|«The line is bad».
+s|«La linea è disturbata»:|The line is bad.|The line is broken me.|I have bad line.|La linea è disturbata.|«The line is bad» = la linea è disturbata.
 c|signal=segnale;busy=occupato;voicemail=segreteria;extension=interno;switchboard=centralino
 a|You can reach me on extension two three four, or on my mobile.|are at on is|Può raggiungermi all’interno due-tre-quattro o sul mio cellulare.|«Extension».|reach=raggiungere
 w|Please repeat the number again.|SAY|Could you say the number again;Could you say that number again|Può dire di nuovo il numero?|«Say the number again».
@@ -317,7 +317,7 @@ v|A switchboard is the place where calls are received and sent to the right pers
 d|Please leave your name and number after the tone.|Lasci il suo nome e numero dopo il segnale.
 p|If you can’t reach me, please send me a text message or an email.|Se non riesce a raggiungermi, mi mandi un sms o un’e-mail.
 ##LEZ xd|Prendere appunti
-s|«Posso farle una domanda?»|May I ask you a question?|May I ask to you a question?|Can I ask you question?|Posso farle una domanda?|«May I ask…?».
+s|«Posso farle una domanda?»|May I ask you a question?|May I ask to you a question?|Can I ask you question?|Posso farle una domanda?|«Ask someone a question», senza «to» davanti alla persona.
 c|note=appunto;urgent=urgente;contact=contattare;detail=dettaglio;reply=risposta
 a|Could I just check the details with you before we hang up?|are at on is|Posso solo controllare i dettagli con lei prima di riattaccare?|«Check the details».|details=dettagli
 t|Ho scritto il suo numero su un foglio.|I wrote down her number on a piece of paper.|are at do|«Write down».|paper=carta
@@ -328,8 +328,8 @@ s|Come concludi cortesemente la chiamata?|Thank you for calling Blue Line. Goodb
 x|Scrivi il messaggio che lasceresti in segreteria a un cliente: dici chi sei, perché chiami, quando puoi essere richiamato e il tuo numero.|40|Dici chi sei;Spieghi il motivo;Dici quando puoi essere richiamato;Lasci il tuo numero|Hello, this is…
 p|Please call me back on my mobile number as soon as you receive this message.|Per favore mi richiami sul cellulare appena riceve questo messaggio.
 ##ASC
-k|Perché chiama la donna?|She wants to change the date|She wants to buy a car|She wants a job|Hello, I am calling about our appointment on Tuesday. I am afraid I cannot come, so could we change it to Thursday?|Vuole cambiare la data.|«Change it to Thursday».
-k|Cosa deve fare Mark?|Call back this afternoon|Send an email|Go to the office|Mark, Ms Smith called while you were out. Please call her back this afternoon on her mobile.|Richiamare nel pomeriggio.|«Call her back this afternoon».
+k|Perché chiama la donna?|She wants to change the date|She wants to buy a car|She wants a job|Hello, I am calling about our appointment on Tuesday. I am afraid I cannot come, so could we change it to Thursday?|Vuole cambiare la data.|«Could we change it to Thursday?»: vuole cambiare giorno.
+k|Cosa deve fare Mark?|Call back this afternoon|Send an email|Go to the office|Mark, Ms Smith called while you were out. Please call her back this afternoon on her mobile.|Richiamare nel pomeriggio.|«Please call her back this afternoon»: deve richiamare nel pomeriggio.
 a|Could you hold the line for a moment? I will see if she is available.|are at on is|Può restare in linea un momento? Vedo se è disponibile.|«Hold the line».|moment=momento
 v|If the line is bad, it is polite to say «Could you speak up, please?».|Se la linea è disturbata, è educato dire «Could you speak up, please?».|V|If the line is bad, it is polite to say «Could you speak up, please?».
 d|Thank you for your call, and goodbye for now.|Grazie per la chiamata, e arrivederci per ora.
@@ -373,14 +373,14 @@ r|@t69a|Su cosa chiede un parere il capo?|A shorter working week|Moving to a new
 r|@t69a|Cosa pensa Tom?|The clients will not like it|It will be good for everybody|It costs too much|Che i clienti saranno scontenti.|Nel testo c’è «Customers will be unhappy».
 r|@t69a|Cosa decide alla fine il team?|To test the new hours for a quarter of a year|To close the shop on Fridays|To work five days again|Di provare il nuovo orario per tre mesi.|Nel testo c’è «To try the new timetable for three months».
 c|opinion=opinione;agree=essere d’accordo;disagree=non essere d’accordo;suggest=suggerire;point=punto
-s|«Secondo me, dovremmo iniziare il mese prossimo»:|In my opinion, we should start next month.|According to my opinion, we should to start next month.|For me opinion, we start next month.|Secondo me, dovremmo iniziare il mese prossimo.|«In my opinion».
+s|«Secondo me, dovremmo iniziare il mese prossimo»:|In my opinion, we should start next month.|According to my opinion, we should to start next month.|For me opinion, we start next month.|Secondo me, dovremmo iniziare il mese prossimo.|«In my opinion» (e «according to» solo per opinioni altrui).
 a|What do you think about the new schedule for the team?|are at on is|Cosa ne pensi del nuovo orario per il team?|«What do you think about».|schedule=orario
 t|Sono completamente d’accordo con te.|I completely agree with you.|am at do|«Agree with».|completely=completamente
 e|I am agree with your idea.|am|I agree with your idea.|Sono d’accordo con la tua idea.|«Agree» è già un verbo.
 d|I see your point, but I am not sure it will work.|Capisco il tuo punto di vista, ma non sono sicuro che funzionerà.
 p|As far as I am concerned, the plan is too expensive for a small company.|Per quanto mi riguarda, il piano è troppo costoso per una piccola azienda.
 ##LEZ lez1|Dare e chiedere un parere
-s|Come chiedi il parere di un collega?|What do you think about the project?|What think you of the project?|You think what about the project?|Cosa pensi del progetto?|«What do you think about…?».
+s|Come chiedi il parere di un collega?|What do you think about the project?|What think you of the project?|You think what about the project?|Cosa pensi del progetto?|«What do you think about…?» chiede un parere.
 z|I [see/look/watch] your point, [but/so/because] I am not sure it is a good idea.|Capisco il tuo punto di vista, ma non sono sicuro che sia una buona idea.|«I see your point, but…» è il modo gentile di dissentire.
 w|I think that we should ask the clients.|OPINION|In my opinion, we should ask the clients;In my opinion we should ask the clients|Secondo me dovremmo chiedere ai clienti.|«In my opinion».
 t|Che ne pensi di questa idea?|How do you feel about this idea?|are at will|«How do you feel about».|feel=sentire
@@ -391,7 +391,7 @@ v|We say «I agree with you», not «I am agree with you».|Si dice «I agree wi
 d|I don’t think that this is the best solution for everybody.|Non credo che questa sia la soluzione migliore per tutti.
 p|Could I just say something? I think we are forgetting about the customers.|Posso dire una cosa? Penso che ci stiamo dimenticando dei clienti.
 ##LEZ lez3|Fare proposte
-s|«Perché non chiediamo ai clienti?»|Why don’t we ask the customers?|Why we don’t ask the customers?|Why not we asking the customers?|Perché non chiediamo ai clienti?|«Why don’t we + verbo base».
+s|«Perché non chiediamo ai clienti?»|Why don’t we ask the customers?|Why we don’t ask the customers?|Why not we asking the customers?|Perché non chiediamo ai clienti?|«Why don’t we…?» è il modo di proporre.
 c|propose=proporre;improve=migliorare;solve=risolvere;deadline=scadenza;budget=budget
 w|Let’s have a short break.|WHY|Why don’t we have a short break;Why do not we have a short break|Perché non facciamo una breve pausa?|«Why don’t we».
 z|How about [moving/to move/move] the meeting [to/at/in] Friday?|Che ne dici di spostare la riunione a venerdì?|«How about» + -ing; «to Friday».
@@ -402,11 +402,11 @@ v|«Let’s» is a short way of saying «let us» when we make a suggestion.|«L
 d|Why don’t we write down all the ideas and vote at the end?|Perché non scriviamo tutte le idee e votiamo alla fine?
 p|Let’s try the new timetable for three months and then decide what to do.|Proviamo il nuovo orario per tre mesi e poi decidiamo cosa fare.
 ##LEZ xa|Essere d’accordo o no
-s|«Hai ragione»:|You are right.|You have right.|You are reason.|Hai ragione.|«To be right».
+s|«Hai ragione»:|You are right.|You have right.|You are reason.|Hai ragione.|«Avere ragione» = be right.
 c|right=giusto;wrong=sbagliato;fair=giusto, equo;worry=preoccupazione;sure=sicuro
 a|I’m not sure that this is the right moment to change the timetable.|are at on is|Non sono sicuro che questo sia il momento giusto per cambiare l’orario.|«Not sure that».|moment=momento
 t|Non sono d’accordo con questa decisione.|I don’t agree with this decision.|am at will|«Don’t agree».|decision=decisione
-s|«Sono d’accordo in parte»:|I partly agree.|I am partly agree.|I agree partly of it.|Sono d’accordo in parte.|«Partly agree».
+s|«Sono d’accordo in parte»:|I partly agree.|I am partly agree.|I agree partly of it.|Sono d’accordo in parte.|«I partly agree»: «agree» è un verbo, senza «am».
 e|I am not agree with the manager.|am|I do not agree with the manager.|Non sono d’accordo con il direttore.|Si dice «I don’t agree».
 v|It is polite to say «I see your point» before you say that you disagree.|È educato dire «I see your point» prima di dire che non sei d’accordo.|V|It is polite to say «I see your point» before you say that you disagree.
 d|That is a fair point, and I would like to add something.|È un punto giusto e vorrei aggiungere qualcosa.
@@ -424,7 +424,7 @@ e|If you cannot come, please say me by Wednesday.|say|If you cannot come, please
 d|I think we should meet at ten to talk about the new project.|Penso che dovremmo incontrarci alle dieci per parlare del nuovo progetto.
 p|Hi everyone, I think we should meet on Friday to talk about the new project.|Ciao a tutti, penso che dovremmo vederci venerdì per parlare del nuovo progetto.
 ##LEZ xc|Dire «non lo so»
-s|«Non sono sicuro»:|I’m not sure.|I don’t sure.|I am not sure it.|Non sono sicuro.|«Not sure».
+s|«Non sono sicuro»:|I’m not sure.|I don’t sure.|I am not sure it.|Non sono sicuro.|«Sure» è un aggettivo: I’m not sure.
 c|maybe=forse;perhaps=forse;probably=probabilmente;definitely=sicuramente;doubt=dubitare
 a|I’m not sure what to think, so I would like to hear other opinions first.|are at on is|Non so cosa pensare, quindi vorrei sentire prima altre opinioni.|«Not sure».|opinions=opinioni
 w|Maybe we should wait until next month.|PERHAPS|Perhaps we should wait until next month|Forse dovremmo aspettare fino al mese prossimo.|«Perhaps» = forse.
@@ -435,19 +435,19 @@ v|If you do not have an opinion yet, you can say «I haven’t made up my mind»
 d|Let’s discuss it again next week and then make a decision.|Ne riparliamo la settimana prossima e poi decidiamo.
 p|It sounds like a good idea, but I would like to check the figures first.|Sembra una buona idea, ma vorrei prima controllare le cifre.
 ##LEZ xd|Riassumere la riunione
-s|«Riassumendo, abbiamo deciso di aspettare»:|To sum up, we have decided to wait.|To resume, we decided waiting.|Summing, we decide to wait.|Riassumendo, abbiamo deciso di aspettare.|«To sum up».
+s|«Riassumendo, abbiamo deciso di aspettare»:|To sum up, we have decided to wait.|To resume, we decided waiting.|Summing, we decide to wait.|Riassumendo, abbiamo deciso di aspettare.|«To sum up» = riassumendo; «decide to» + verbo.
 c|decide=decidere;agree=accordarsi;action=azione;minutes=verbale;item=punto all’ordine del giorno
 a|The meeting lasted two hours, and we agreed on three important points.|are at on is|La riunione è durata due ore e ci siamo accordati su tre punti importanti.|«Agreed on».|lasted=durò
 t|Il verbale della riunione è nella cartella.|The minutes of the meeting are in the folder.|is at do|«Minutes».|folder=cartella
 e|We discuss the budget in yesterday’s meeting.|discuss|We discussed the budget in yesterday’s meeting.|Abbiamo discusso il budget nella riunione di ieri.|Passato semplice.
 v|«Minutes» are the written record of what was said and decided in a meeting.|I «minutes» sono il verbale scritto di ciò che è stato detto e deciso in una riunione.|V|«Minutes» are the written record of what was said and decided in a meeting.
 d|Everybody agreed to send their ideas by email before the next meeting.|Tutti hanno accettato di mandare le idee via e-mail prima della prossima riunione.
-s|«Il prossimo passo è…»|The next step is to contact the supplier.|The next step it is contact the supplier.|The step next is to contacting the supplier.|Il prossimo passo è contattare il fornitore.|«The next step is to».
+s|«Il prossimo passo è…»|The next step is to contact the supplier.|The next step it is contact the supplier.|The step next is to contacting the supplier.|Il prossimo passo è contattare il fornitore.|«The next step is to» + verbo, senza ripetere il soggetto.
 x|Scrivi un’e-mail ai colleghi: proponi una riunione, dai la tua opinione su un progetto e fai un suggerimento.|45|Saluto e motivo;Proponi giorno e orario;Dai la tua opinione;Fai un suggerimento|Hi everyone, I think we should…
 p|To sum up, we have agreed to try the new plan for a month and then review it.|Riassumendo, abbiamo deciso di provare il nuovo piano per un mese e poi di rivederlo.
 ##ASC
-k|Cosa propone Anna?|To meet on Thursday|To cancel the meeting|To call the client|I think we should meet on Thursday, because on Friday most of us will be away.|Di vedersi giovedì.|«Meet on Thursday».
-k|Cosa pensa Marco del piano?|It is too expensive|It is perfect|It is too slow|In my opinion the plan is too expensive for us, and I would suggest a smaller test first.|Che costa troppo.|«Too expensive».
+k|Cosa propone Anna?|To meet on Thursday|To cancel the meeting|To call the client|I think we should meet on Thursday, because on Friday most of us will be away.|Di vedersi giovedì.|«I think we should meet on Thursday»: propone giovedì.
+k|Cosa pensa Marco del piano?|It is too expensive|It is perfect|It is too slow|In my opinion the plan is too expensive for us, and I would suggest a smaller test first.|Che costa troppo.|«The plan is too expensive»: costa troppo.
 a|Does anybody have any other opinions before we make the final decision?|are at on is|Qualcuno ha altri pareri prima di prendere la decisione finale?|«Final decision».|decision=decisione
 v|«How about meeting on Monday?» is a suggestion.|«How about meeting on Monday?» è un suggerimento.|V|«How about meeting on Monday?» is a suggestion.
 d|I agree with Tom, and I would like to add one more idea.|Sono d’accordo con Tom e vorrei aggiungere un’altra idea.

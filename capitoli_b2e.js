@@ -61,7 +61,7 @@ d|Children under a certain height are required to sit in a special seat in the c
 t|La patente gli è stata ritirata per un mese.|His licence was taken away for a month.|at do is|Passivo: «was taken away».|taken away=ritirata
 p|Road rules are different from country to country, so check them before you travel.|Le regole stradali cambiano da paese a paese, quindi controllale prima di partire.
 ##LEZ xb|Reati e processi
-s|«È contro la legge»:|It is against the law.|It is against of the law.|It goes against to the law.|È contro la legge.|«Against the law».
+s|«È contro la legge»:|It is against the law.|It is against of the law.|It goes against to the law.|È contro la legge.|«Against» non vuole «of».
 c|crime=reato;court=tribunale;judge=giudice;guilty=colpevole;punishment=punizione
 a|The judge decided that the man was not guilty because there was no evidence.|at on do am|Il giudice decise che l’uomo non era colpevole perché non c’erano prove.|«Not guilty».|guilty=colpevole
 w|Nobody may take a photo inside the court.|FORBIDDEN|It is forbidden to take photos inside the court|È vietato fare foto in tribunale.|«It is forbidden to».
@@ -83,7 +83,7 @@ d|In our flat everyone has to take turns to clean the kitchen and the bathroom.|
 t|Non c’è bisogno di togliersi le scarpe.|There is no need to take off your shoes.|at do are|«There is no need to».|take off=togliersi
 p|A rule that nobody understands is usually a rule that nobody follows.|Una regola che nessuno capisce di solito è una regola che nessuno segue.
 ##LEZ xd|Discutere una legge
-s|«La nuova legge entrerà in vigore a gennaio»:|The new law will come into force in January.|The new law will come in force at January.|The new law will enter in force on January.|La nuova legge entrerà in vigore a gennaio.|«Come into force».
+s|«La nuova legge entrerà in vigore a gennaio»:|The new law will come into force in January.|The new law will come in force at January.|The new law will enter in force on January.|La nuova legge entrerà in vigore a gennaio.|«Come into force» = entrare in vigore; «in» con i mesi.
 c|law=legge;illegal=illegale;government=governo;vote=votare;rights=diritti
 a|The government says that the new law will protect the rights of people who rent a flat.|at on do am|Il governo dice che la nuova legge tutelerà i diritti di chi affitta un appartamento.|«Protect the rights».|rights=diritti
 t|Secondo molti, la legge non è abbastanza chiara.|Many people think that the law is not clear enough.|at do are|«Enough» dopo l’aggettivo.|enough=abbastanza
@@ -94,8 +94,8 @@ d|Laws are useful only if people know about them and believe that they are fair.
 p|Every citizen has rights, but every citizen also has duties towards other people.|Ogni cittadino ha diritti, ma ha anche doveri verso gli altri.
 t|Non si può ignorare la legge perché non ci piace.|You cannot ignore a law because you do not like it.|at is are|«Cannot» + verbo base.|ignore=ignorare
 ##ASC
-k|Dove si può andare in bici nel parco?|On the main paths|On the grass|Nowhere|In the new rules, bicycles are still welcome as long as they stay on the big paths.|Sui sentieri principali.|«The big paths».
-k|Di quanto era la multa del vicino?|Five hundred euros|Fifty euros|Two hundred euros|The letter from the council asked my neighbour to pay five hundred euros.|Cinquecento euro.|«Five hundred euros».
+k|Dove si può andare in bici nel parco?|On the main paths|On the grass|Nowhere|In the new rules, bicycles are still welcome as long as they stay on the big paths.|Sui sentieri principali.|«Stay on the big paths»: sui vialetti principali.
+k|Di quanto era la multa del vicino?|Five hundred euros|Fifty euros|Two hundred euros|The letter from the council asked my neighbour to pay five hundred euros.|Cinquecento euro.|«Five hundred euros»: 500 euro.
 a|You are not required to show your passport when you buy a train ticket here.|at on do am|Non sei tenuto a mostrare il passaporto quando compri un biglietto del treno qui.|«Required to».|show=mostrare
 v|Something «illegal» is not allowed by the law.|Una cosa «illegal» non è permessa dalla legge.|V|Something «illegal» is not allowed by the law.
 d|The police officer told the driver that he need not pay the fine immediately.|L’agente disse all’automobilista che non doveva pagare subito la multa.
@@ -139,7 +139,7 @@ r|@t112a|Perché i giovani non possono vivere vicino al lavoro?|Rents are too hi
 r|@t112a|Quanto spendono alcuni per una stanza?|Over fifty per cent of what they earn|A tenth of their income|Almost nothing|Più di metà del reddito.|Nel testo c’è «More than half of their income».
 r|@t112a|Cosa pensano i critici?|The measures are not enough|The measures are perfect|Rents will fall alone|Le misure non bastano.|«Not enough».
 c|rent=affitto;income=reddito;council=comune;measure=misura;resident=residente
-s|«Gli affitti sono così alti che non riesco a risparmiare»:|Rents are so high that I cannot save.|Rents are such high that I cannot save.|Rents are so high than I cannot save.|Gli affitti sono così alti che non riesco a risparmiare.|«So … that».
+s|«Gli affitti sono così alti che non riesco a risparmiare»:|Rents are so high that I cannot save.|Rents are such high that I cannot save.|Rents are so high than I cannot save.|Gli affitti sono così alti che non riesco a risparmiare.|«So» + aggettivo + «that» = così… che.
 a|Some young workers spend so much on rent that they have nothing left at the end of the month.|at on do am|Alcuni giovani lavoratori spendono così tanto in affitto che a fine mese non resta niente.|«So much … that».|left=rimasto
 t|È un problema così serio che il comune deve intervenire.|It is such a serious problem that the council must act.|at do is|«Such a» + nome.|council=comune
 e|Holiday flats have taken so much homes away from local people.|much|Holiday flats have taken so many homes away from local people.|Gli appartamenti turistici hanno sottratto tantissime case ai residenti.|«Homes» è numerabile: «so many».
@@ -159,7 +159,7 @@ p|It was such an interesting discussion that nobody noticed how late it was.|Era
 ##LEZ lez3|I ricordi della nonna
 r|@t112b|Perché il pane veniva contato a fette?|The family was very large|Bread was too hard|They did not like it|La famiglia era molto numerosa.|«Such a large family».
 r|@t112b|Cosa facevano i vicini?|They helped each other|They never spoke|They sold bread|Si aiutavano a vicenda.|«The neighbours helped each other».
-s|«Guadagnava così poco che la moglie cuciva di notte»:|He earned so little that his wife sewed at night.|He earned so few that his wife sewed at night.|He earned such little that his wife sewed at night.|Guadagnava così poco che la moglie cuciva di notte.|«So little».
+s|«Guadagnava così poco che la moglie cuciva di notte»:|He earned so little that his wife sewed at night.|He earned so few that his wife sewed at night.|He earned such little that his wife sewed at night.|Guadagnava così poco che la moglie cuciva di notte.|«So little»: «little» con i non contabili, come i soldi guadagnati.
 z|They were [such a/so/so a] poor family that they [shared/share/were share] one bedroom.|Erano una famiglia così povera che condividevano una sola camera.|«Such a» + nome; past simple.
 w|People have a lot of things, and so they forget their neighbours.|SO|People have so many things that they forget their neighbours|La gente ha così tante cose che dimentica i vicini.|«So many … that».
 a|If one family had nothing to eat, another one shared what it had with them.|at on do am|Se una famiglia non aveva da mangiare, un’altra divideva con loro ciò che aveva.|«Share».|shared=divideva
@@ -172,14 +172,14 @@ s|«Non posso permettermi una macchina nuova»:|I cannot afford a new car.|I can
 c|afford=permettersi;save=risparmiare;owe=dovere;debt=debito;loan=prestito
 a|They took out a loan from the bank so that they could repair the roof.|at on do am|Hanno chiesto un prestito in banca per poter riparare il tetto.|«Take out a loan».|roof=tetto
 t|Ti devo ancora venti euro.|I still owe you twenty euros.|at do is|«Owe somebody money».|owe=dovere
-s|«Ha speso tutto in vestiti»:|She spent all her money on clothes.|She spent all her money for clothes.|She spent all her money in clothes.|Ha speso tutti i soldi in vestiti.|«Spend on».
+s|«Ha speso tutto in vestiti»:|She spent all her money on clothes.|She spent all her money for clothes.|She spent all her money in clothes.|Ha speso tutti i soldi in vestiti.|«Spend money on» qualcosa.
 e|He is saving for to buy a small flat near the station.|for|He is saving to buy a small flat near the station.|Sta risparmiando per comprare un piccolo appartamento vicino alla stazione.|«Save to» + verbo.
 v|If you are in «debt», you owe money to somebody.|Se sei in «debt» devi soldi a qualcuno.|V|If you are in «debt», you owe money to somebody.
 d|It took us three years to pay back the money that we had borrowed from her.|Ci sono voluti tre anni per restituire i soldi che avevamo preso in prestito da lei.
 t|La banca ci ha rifiutato il prestito.|The bank refused to give us the loan.|at do is|«Refuse to».|loan=prestito
 p|A good habit is to put some money aside as soon as your salary arrives.|Una buona abitudine è mettere da parte qualcosa appena arriva lo stipendio.
 ##LEZ xb|Ricchezza e povertà
-s|«Il divario tra ricchi e poveri sta crescendo»:|The gap between rich and poor is growing.|The gap among the rich and poor are growing.|The gap between rich and poor is grow.|Il divario tra ricchi e poveri sta crescendo.|«The gap between».
+s|«Il divario tra ricchi e poveri sta crescendo»:|The gap between rich and poor is growing.|The gap among the rich and poor are growing.|The gap between rich and poor is grow.|Il divario tra ricchi e poveri sta crescendo.|«Between» tra due gruppi; «the gap» è singolare: is growing.
 c|poverty=povertà;wealth=ricchezza;tax=tassa;charity=beneficenza;homeless=senzatetto
 a|The charity gives hot meals and a bed to homeless people during the winter.|at on do am|L’associazione offre pasti caldi e un letto ai senzatetto d’inverno.|«Homeless people».|meals=pasti
 w|He is very rich and he never needs to think about money.|SO|He is so rich that he never needs to think about money|È così ricco che non deve mai pensare ai soldi.|«So … that».
@@ -190,11 +190,11 @@ v|«Wealth» is a large amount of money and property.|La «wealth» è una grand
 d|Volunteers collect food from supermarkets and take it to families who are in need.|I volontari raccolgono cibo dai supermercati e lo portano alle famiglie bisognose.
 p|Some countries spend much more than others on schools and public health.|Alcuni paesi spendono molto più di altri per scuola e sanità.
 ##LEZ xc|Lavoro e stipendio
-s|«Lo stipendio non basta per vivere»:|The salary is not enough to live on.|The salary is not enough for live.|The salary does not enough to live on.|Lo stipendio non basta per vivere.|«Enough to live on».
+s|«Lo stipendio non basta per vivere»:|The salary is not enough to live on.|The salary is not enough for live.|The salary does not enough to live on.|Lo stipendio non basta per vivere.|«Enough to live on»: la preposizione resta in fondo.
 c|salary=stipendio;wage=paga;bonus=premio;raise=aumento;pension=pensione
 a|After ten years in the company she asked for a raise and finally got it.|at on do am|Dopo dieci anni in azienda ha chiesto un aumento e alla fine l’ha ottenuto.|«Ask for a raise».|raise=aumento
 t|Alcuni lavori importanti sono pagati molto poco.|Some important jobs are very badly paid.|at do is|«Badly paid».|badly=male
-s|«Lavora a tempo parziale per guadagnare qualcosa»:|He works part-time to earn some money.|He works part-time for earn some money.|He works at part-time to win some money.|Lavora part-time per guadagnare qualcosa.|«Earn money».
+s|«Lavora a tempo parziale per guadagnare qualcosa»:|He works part-time to earn some money.|He works part-time for earn some money.|He works at part-time to win some money.|Lavora part-time per guadagnare qualcosa.|«To earn» esprime lo scopo; «earn» è guadagnare, «win» vincere.
 e|The workers have not received their wages since three months.|since|The workers have not received their wages for three months.|Gli operai non ricevono la paga da tre mesi.|Durata: «for».
 v|A «pension» is money that you receive when you stop working.|La «pension» è il denaro che ricevi quando smetti di lavorare.|V|A «pension» is money that you receive when you stop working.
 d|Her salary is so low that she still lives with her parents at thirty.|Il suo stipendio è così basso che a trent’anni vive ancora con i genitori.
@@ -212,8 +212,8 @@ d|Public libraries are a simple way to give everybody access to books and comput
 p|Without any support from their families, some students would never finish their studies.|Senza il sostegno della famiglia alcuni studenti non finirebbero mai gli studi.
 t|Non tutti hanno le stesse possibilità di partenza.|Not everybody starts with the same chances.|at do is|«Not everybody» + verbo singolare.|chances=possibilità
 ##ASC
-k|Cosa hanno cominciato a fare alcuni comuni?|Build cheaper flats|Raise all the rents|Close the schools|To help young workers, a number of councils are now building homes that cost less.|Costruire alloggi più economici.|«Homes that cost less».
-k|Cosa faceva la bisnonna di notte?|She sewed|She baked bread|She worked in a shop|Because her husband did not earn much, the mother of the family did sewing at night.|Cuciva.|«Sewing at night».
+k|Cosa hanno cominciato a fare alcuni comuni?|Build cheaper flats|Raise all the rents|Close the schools|To help young workers, a number of councils are now building homes that cost less.|Costruire alloggi più economici.|«Building homes that cost less»: case meno care.
+k|Cosa faceva la bisnonna di notte?|She sewed|She baked bread|She worked in a shop|Because her husband did not earn much, the mother of the family did sewing at night.|Cuciva.|«Did sewing at night»: cuciva.
 a|The tickets were so cheap that they were all sold in less than an hour.|at on do am|I biglietti costavano così poco che sono andati esauriti in meno di un’ora.|«So cheap that».|cheap=economici
 v|Your «income» is all the money that you receive.|Il tuo «income» è tutto il denaro che ricevi.|V|Your «income» is all the money that you receive.
 d|He is such a careful person that he writes down every single coffee that he buys.|È una persona così attenta che annota ogni singolo caffè che compra.
@@ -286,11 +286,11 @@ e|The coach asked me if I wanted trying to play with them.|trying|The coach aske
 d|Since she started playing volleyball, she has been sleeping better and worrying less.|Da quando ha iniziato a giocare a pallavolo dorme meglio e si preoccupa meno.
 p|Joining a team is a good way of meeting people in a new place.|Entrare in una squadra è un buon modo per conoscere gente in un posto nuovo.
 ##LEZ xa|Allenarsi
-s|«Si allena tre volte a settimana»:|He trains three times a week.|He trains three times for week.|He is training three time a week.|Si allena tre volte a settimana.|«Three times a week».
+s|«Si allena tre volte a settimana»:|He trains three times a week.|He trains three times for week.|He is training three time a week.|Si allena tre volte a settimana.|«Three times a week»: tre volte a settimana.
 c|train=allenarsi;warm up=riscaldarsi;stretch=allungarsi;coach=allenatore;gym=palestra
 a|It is worth stretching your legs after a long ride on your bicycle.|at on do am|Vale la pena allungare le gambe dopo un lungo giro in bicicletta.|«It is worth» + gerundio.|ride=giro
 t|Mi sono iscritto in palestra per rimettermi in forma.|I joined a gym to get fit.|at do is|«Join a gym».|fit=in forma
-s|«Fatica a tenere il ritmo»:|She finds it hard to keep up.|She finds hard to keeping up.|She finds it hardly to keep up.|Fa fatica a tenere il ritmo.|«Find it hard to».
+s|«Fatica a tenere il ritmo»:|She finds it hard to keep up.|She finds hard to keeping up.|She finds it hardly to keep up.|Fa fatica a tenere il ritmo.|«Find it hard to» + verbo: serve «it».
 e|I am too much tired to go to the gym this evening.|much|I am too tired to go to the gym this evening.|Sono troppo stanco per andare in palestra stasera.|«Too» + aggettivo.
 v|To «warm up» means to prepare your body before exercise.|«Warm up» significa preparare il corpo prima dell’esercizio.|V|To «warm up» means to prepare your body before exercise.
 d|Our coach always makes us run around the field twice before the real training starts.|L’allenatore ci fa sempre fare due giri di campo prima dell’allenamento vero.
@@ -308,7 +308,7 @@ v|If you «recover» from an injury, you get well again.|Se «recover» da un in
 d|The physiotherapist showed me some exercises to do at home without using any machines.|Il fisioterapista mi ha mostrato esercizi da fare a casa senza attrezzi.
 p|Going back to sport too early is the most common way of getting hurt again.|Tornare allo sport troppo presto è il modo più comune di farsi male di nuovo.
 ##LEZ xc|Partite e tifo
-s|«La squadra di casa ha vinto due a uno»:|The home team won two one.|The home team win two one yesterday.|The home team has winned two one.|La squadra di casa ha vinto due a uno.|«Win, won, won».
+s|«La squadra di casa ha vinto due a uno»:|The home team won two one.|The home team win two one yesterday.|The home team has winned two one.|La squadra di casa ha vinto due a uno.|Passato di «win»: won.
 c|match=partita;score=punteggio;draw=pareggio;referee=arbitro;supporter=tifoso
 a|The referee stopped the match for ten minutes because of the heavy rain.|at on do am|L’arbitro ha sospeso la partita per dieci minuti a causa della forte pioggia.|«Because of» + nome.|referee=arbitro
 t|Anche la finale è terminata in pareggio.|Even the final ended in a draw.|at do is|«End in a draw».|draw=pareggio
@@ -319,7 +319,7 @@ d|Losing a match is never pleasant, but it can teach a team a great deal.|Perder
 t|Guardare lo sport in tv non ci tiene in forma.|Watching sport on television does not keep us fit.|at do are|Gerundio soggetto.|keep=tenere
 p|Good supporters cheer for their own team without insulting the other one.|I bravi tifosi incitano la propria squadra senza insultare l’altra.
 ##LEZ xd|Vita sana e sport
-s|«Fare sport aiuta a dormire meglio»:|Doing sport helps you to sleep better.|Do sport helps you sleeping better.|Making sport helps you to sleep better.|Fare sport aiuta a dormire meglio.|«Do sport».
+s|«Fare sport aiuta a dormire meglio»:|Doing sport helps you to sleep better.|Do sport helps you sleeping better.|Making sport helps you to sleep better.|Fare sport aiuta a dormire meglio.|«Help someone to» + verbo; lo sport si «fa» con «do».
 c|health=salute;fitness=forma fisica;benefit=beneficio;weight=peso;heart=cuore
 a|Regular exercise has many benefits for the heart, the bones and the mood.|at on do am|L’esercizio regolare fa bene a cuore, ossa e umore.|«Benefits for».|bones=ossa
 t|Non serve essere un campione per trarne beneficio.|You do not need to be a champion to benefit from it.|at is are|«Need to» + verbo base.|champion=campione
@@ -330,8 +330,8 @@ d|Children who play outside every day usually find it easier to concentrate at s
 p|The hardest part of any exercise is often putting on your shoes and going out.|La parte più difficile di qualsiasi esercizio spesso è mettersi le scarpe e uscire.
 t|Camminare è lo sport più semplice che ci sia.|Walking is the simplest sport there is.|at do are|Superlativo.|simplest=più semplice
 ##ASC
-k|Come va chiuso ogni allenamento di corsa?|By walking for five minutes|By running faster|By lying down|At the end of a run, spend five minutes going at walking pace.|Camminando cinque minuti.|«Walking pace».
-k|Quando gioca le partite la squadra di Sara?|On Sundays|On Fridays|Every evening|Sara and her team have their matches at the end of the week, on Sunday.|La domenica.|«On Sunday».
+k|Come va chiuso ogni allenamento di corsa?|By walking for five minutes|By running faster|By lying down|At the end of a run, spend five minutes going at walking pace.|Camminando cinque minuti.|«Going at walking pace»: camminando.
+k|Quando gioca le partite la squadra di Sara?|On Sundays|On Fridays|Every evening|Sara and her team have their matches at the end of the week, on Sunday.|La domenica.|«On Sunday»: la domenica.
 a|She improved her backhand by hitting the ball against a wall every afternoon.|at on do am|Ha migliorato il rovescio colpendo la palla contro un muro ogni pomeriggio.|«By» + gerundio.|backhand=rovescio
 v|An «injury» is damage to part of your body.|Un «injury» è un danno a una parte del corpo.|V|An «injury» is damage to part of your body.
 d|Without practising regularly, even a talented player soon loses confidence.|Senza allenarsi con regolarità anche un giocatore di talento perde presto sicurezza.
@@ -395,7 +395,7 @@ p|It was quite an amusing comedy, although some of the jokes were rather old.|Er
 ##LEZ lez3|La serie poliziesca
 r|@t114b|Quanti episodi ha visto Nina?|The whole series of half a dozen|Only one|Three|Tutti e sei.|Nel testo c’è «All six».
 r|@t114b|Di che cosa si lamenta?|The loud music|The slow plot|The bad acting|La musica troppo alta.|«My only complaint is the music».
-s|«All’inizio non ero molto interessata»:|I was not very interested at first.|I was not very interesting at first.|I did not very interested at first.|All’inizio non ero molto interessata.|«Interested».
+s|«All’inizio non ero molto interessata»:|I was not very interested at first.|I was not very interesting at first.|I did not very interested at first.|All’inizio non ero molto interessata.|«Interested» = interessato; «interesting» = interessante. «At first» = all’inizio.
 z|By the third episode she was completely [hooked/hook/hooking], and the ending [surprised/was surprise/surprising] her a lot.|Al terzo episodio era ormai presa e il finale l’ha molto sorpresa.|«Be hooked» = essere presi.
 w|The music is very loud, so you cannot hear the actors.|SO|The music is so loud that you cannot hear the actors|La musica è così alta che non si sentono gli attori.|«So … that».
 a|The main character seemed annoying at the beginning, but later I liked her.|at on do am|La protagonista all’inizio sembrava irritante, poi mi è piaciuta.|«Seem» + aggettivo.|annoying=irritante
@@ -408,14 +408,14 @@ s|«Preferisco le commedie ai gialli»:|I prefer comedies to detective films.|I 
 c|comedy=commedia;thriller=giallo;documentary=documentario;cartoon=cartone animato;horror=orrore
 a|My children could watch the same cartoon ten times without getting tired of it.|at on do am|I miei figli potrebbero guardare lo stesso cartone dieci volte senza stancarsi.|«Get tired of».|cartoon=cartone
 t|I documentari sulla natura mi rilassano.|I find nature documentaries relaxing.|at do is|«Find something» + «-ing».|relaxing=rilassanti
-s|«È un giallo pieno di colpi di scena»:|It is a thriller full of surprises.|It is a thriller full with surprises.|It is a thriller fill of surprises.|È un giallo pieno di sorprese.|«Full of».
+s|«È un giallo pieno di colpi di scena»:|It is a thriller full of surprises.|It is a thriller full with surprises.|It is a thriller fill of surprises.|È un giallo pieno di sorprese.|«Full of» = pieno di.
 e|I am not very keen in films with a lot of violence.|in|I am not very keen on films with a lot of violence.|Non amo molto i film con molta violenza.|Si dice «keen on».
 v|A «documentary» shows real events and facts.|Un «documentary» mostra fatti veri.|V|A «documentary» shows real events and facts.
 d|Some people watch films in the original language in order to improve their English.|Alcuni guardano i film in lingua originale per migliorare l’inglese.
 t|Quel film è adatto a tutta la famiglia.|That film is suitable for the whole family.|at do are|«Suitable for».|suitable=adatto
 p|A good comedy can make you forget a bad day at work for a couple of hours.|Una buona commedia può farti dimenticare una brutta giornata per un paio d’ore.
 ##LEZ xb|Fare un film
-s|«Il film è ambientato a Napoli»:|The film is set in Naples.|The film is settled in Naples.|The film sets to Naples.|Il film è ambientato a Napoli.|«Be set in».
+s|«Il film è ambientato a Napoli»:|The film is set in Naples.|The film is settled in Naples.|The film sets to Naples.|Il film è ambientato a Napoli.|«Be set in» = essere ambientato a.
 c|director=regista;cast=cast;script=sceneggiatura;scene=scena;soundtrack=colonna sonora
 a|The director chose unknown actors because she wanted the story to feel real.|at on do am|La regista ha scelto attori sconosciuti perché voleva che la storia sembrasse vera.|«Want something to».|unknown=sconosciuti
 w|Somebody adapted the film from a famous novel.|BASED|The film is based on a famous novel|Il film è tratto da un romanzo famoso.|«Be based on».
@@ -426,11 +426,11 @@ v|The «cast» is all the actors in a film or play.|Il «cast» è l’insieme d
 d|It took the team almost two years to finish the film because of money problems.|Ci sono voluti quasi due anni per finire il film per problemi di soldi.
 p|Behind every short scene there are hours of work that nobody ever sees.|Dietro ogni breve scena ci sono ore di lavoro che nessuno vede.
 ##LEZ xc|Cinema o divano
-s|«Niente è meglio di un grande schermo»:|Nothing is better than a big screen.|Nothing is more better than a big screen.|Anything is better that a big screen.|Niente è meglio di un grande schermo.|«Better than».
+s|«Niente è meglio di un grande schermo»:|Nothing is better than a big screen.|Nothing is more better than a big screen.|Anything is better that a big screen.|Niente è meglio di un grande schermo.|«Nothing is better than»: un solo negativo.
 c|screen=schermo;seat=posto;ticket=biglietto;subtitles=sottotitoli;streaming=in streaming
 a|Watching films at home is cheaper, but you are often interrupted by your phone.|at on do am|Guardare film a casa costa meno, ma spesso il telefono ti interrompe.|Passivo: «are interrupted».|interrupted=interrotto
 t|Ho prenotato due posti in terza fila.|I have booked two seats in the third row.|at do is|Present perfect.|row=fila
-s|«Lo spettacolo era tutto esaurito»:|The show was completely sold out.|The show was completely sell out.|The show was complete sold off.|Lo spettacolo era tutto esaurito.|«Sold out».
+s|«Lo spettacolo era tutto esaurito»:|The show was completely sold out.|The show was completely sell out.|The show was complete sold off.|Lo spettacolo era tutto esaurito.|«Sold out» = tutto esaurito.
 e|The cinema near my house have closed down last year.|have|The cinema near my house closed down last year.|Il cinema vicino a casa ha chiuso l’anno scorso.|Con «last year» si usa il past simple.
 v|With «streaming» you watch films on the internet.|Con lo «streaming» si guardano i film su internet.|V|With «streaming» you watch films on the internet.
 d|Since we bought a projector, our friends come round to watch films on Saturdays.|Da quando abbiamo comprato un proiettore, gli amici vengono il sabato a vedere film.
@@ -448,8 +448,8 @@ d|A good review helps you to decide without telling you what happens at the end.
 p|Everybody has a different taste, so do not trust the number of stars too much.|Ognuno ha i suoi gusti, quindi non fidarti troppo del numero di stelle.
 t|Il pubblico ha applaudito a lungo.|The audience clapped for a long time.|at do is|Past simple.|clapped=applaudito
 ##ASC
-k|Perché la donna arriva sull’isola?|Her boat has broken down|She is on holiday|She is looking for work|The woman in the film gets to the island because there is a problem with her boat.|La barca si è guastata.|«A problem with her boat».
-k|Che cosa consiglia Nina?|Putting the subtitles on|Turning the volume up|Stopping at episode three|Because of the loud music, Nina thinks it is a good idea to use subtitles.|Di mettere i sottotitoli.|«Use subtitles».
+k|Perché la donna arriva sull’isola?|Her boat has broken down|She is on holiday|She is looking for work|The woman in the film gets to the island because there is a problem with her boat.|La barca si è guastata.|«A problem with her boat»: la barca è guasta.
+k|Che cosa consiglia Nina?|Putting the subtitles on|Turning the volume up|Stopping at episode three|Because of the loud music, Nina thinks it is a good idea to use subtitles.|Di mettere i sottotitoli.|«Use subtitles»: mettere i sottotitoli.
 a|The film was so disappointing that we left before the end of the second half.|at on do am|Il film era così deludente che ce ne siamo andati prima della fine.|«So … that».|left=andati via
 v|If you are «moved», a story makes you feel strong emotions.|Se sei «moved» una storia ti emoziona molto.|V|If you are «moved», a story makes you feel strong emotions.
 d|I have never been so frightened as I was during the final scene of that film.|Non sono mai stato così spaventato come durante la scena finale di quel film.

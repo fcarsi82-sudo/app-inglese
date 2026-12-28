@@ -28,7 +28,7 @@ e|When we reached the desk, the staff already gone home for the night.|gone|When
 d|My sister had packed enough clothes for a family of six.|Mia sorella aveva messo in valigia vestiti per sei persone.
 p|The trips we remember best are rarely the ones that went smoothly.|I viaggi che ricordiamo meglio raramente sono quelli filati lisci.
 ##LEZ lez1|Prima e dopo
-s|«Non avevo mai visto la neve prima»:|I had never seen snow before.|I never had saw snow before.|I have never seen snow before that day.|Non avevo mai visto la neve.|«Had never».
+s|«Non avevo mai visto la neve prima»:|I had never seen snow before.|I never had saw snow before.|I have never seen snow before that day.|Non avevo mai visto la neve.|Prima di un momento passato: had + participio (seen).
 z|By the time we [got/had got/were get] to the station, the last train [had left/leaves/has leaved].|Quando arrivammo in stazione l’ultimo treno era partito.|Past simple + past perfect.
 w|First the shop closed; then we arrived.|HAD|The shop had closed when we arrived|Il negozio aveva chiuso quando arrivammo.|«Had closed».
 t|Alla fine trovammo un taxi.|Eventually we found a taxi.|at has does|«Eventually» = alla fine.|eventually=alla fine
@@ -50,18 +50,18 @@ e|After we had ate the last sandwich we sat on the old wall until dusk.|ate|Afte
 d|It is odd how the final morning of a holiday can colour one’s memory of all the rest.|È strano come l’ultima mattina colori il ricordo di tutto il resto.
 p|Silence shared on top of a hill is worth a great many photographs.|Un silenzio condiviso in cima a un colle vale molte fotografie.
 ##LEZ xa|Partenza
-s|«Siamo partiti all’alba»:|We set off at dawn.|We set out of at the dawn.|We setted off in dawn.|Partimmo all’alba.|«Set off at dawn».
+s|«Siamo partiti all’alba»:|We set off at dawn.|We set out of at the dawn.|We setted off in dawn.|Partimmo all’alba.|«Set off» = mettersi in viaggio; al passato non cambia.
 c|set off=partire;dawn=alba;luggage=bagagli;delay=ritardo;check in=registrarsi
 a|We had barely fastened our seatbelts when the captain announced a problem.|at has is do|Avevamo appena allacciato le cinture quando il comandante annunciò un problema.|«Barely … when».|barely=appena
 t|Il taxi non si presentò.|The taxi did not turn up.|at has does|«Turn up».|turn up=presentarsi
-s|«Avevo dimenticato di stampare il biglietto»:|I had forgotten to print the ticket.|I had forgot printing the ticket.|I have forgotten to print the ticket then.|Mi ero scordato il biglietto.|«Forget to».
+s|«Avevo dimenticato di stampare il biglietto»:|I had forgotten to print the ticket.|I had forgot printing the ticket.|I have forgotten to print the ticket then.|Mi ero scordato il biglietto.|Past perfect: had forgotten; «forget to» = dimenticare di fare.
 e|We checked in online the night before, so we had not to queue.|had|We checked in online the night before, so we did not have to queue.|Check-in la sera prima, niente coda.|Passato di «have to».
 v|To «set off» means to begin a journey.|«Set off» significa mettersi in viaggio.|V|To «set off» means to begin a journey.
 d|There was nothing for it but to wait, so we played cards on top of a suitcase.|Non restava che aspettare, così giocammo a carte su una valigia.
 t|Era già buio quando atterrammo.|It was already dark when we landed.|at has does|Sfondo + evento.|dark=buio
 p|An early start seems a splendid idea until the alarm actually goes.|Partire presto pare un’ottima idea finché non suona la sveglia.
 ##LEZ xb|Imprevisti
-s|«Ci eravamo persi senza saperlo»:|We had got lost without realising it.|We had lost us without to realise it.|We were got lost without realise it.|Ci eravamo persi senza accorgercene.|«Get lost».
+s|«Ci eravamo persi senza saperlo»:|We had got lost without realising it.|We had lost us without to realise it.|We were got lost without realise it.|Ci eravamo persi senza accorgercene.|«Had got lost without realising»: dopo «without» va -ing.
 c|strike=sciopero;breakdown=guasto;mix-up=equivoco;cancellation=cancellazione;detour=deviazione
 a|Because of a strike we had to make a long detour through the mountains.|at has is do|Per uno sciopero dovemmo fare una lunga deviazione sui monti.|«Make a detour».|strike=sciopero
 w|The bus broke down before we could get to the border.|REACHED|The bus broke down before we reached the border|Il bus si guastò prima del confine.|«Before» + past simple.
@@ -72,18 +72,18 @@ v|A «detour» is a longer way round.|Una «detour» è una deviazione.|V|A «de
 d|What had looked like a disaster at noon had become our favourite story by supper.|Ciò che a mezzogiorno pareva un disastro a cena era la storia preferita.
 p|Keeping your temper is the only piece of luggage that never gets lost.|La calma è l’unico bagaglio che non si perde mai.
 ##LEZ xc|Incontri
-s|«Una coppia ci invitò a cena»:|A couple invited us to supper.|A couple invited us for to dine.|A couple has invited us at supper then.|Una coppia ci invitò a cena.|«Invite to».
+s|«Una coppia ci invitò a cena»:|A couple invited us to supper.|A couple invited us for to dine.|A couple has invited us at supper then.|Una coppia ci invitò a cena.|«Invite someone to supper».
 c|stranger=sconosciuto;local=abitante del posto;host=padrone di casa;fellow traveller=compagno di viaggio;guide=guida
 a|A fisherman we had asked for directions ended up showing us round all day.|at has is do|Un pescatore a cui avevamo chiesto la strada finì per farci da guida.|«End up» + -ing.|directions=indicazioni
 t|Ci siamo tenuti in contatto da allora.|We have kept in touch since then.|at had does|Present perfect fino a ora.|touch=contatto
-s|«Parlava meglio italiano di quanto pensassimo»:|He spoke better Italian than we had expected.|He spoke more better Italian that we expected.|He talked a better Italian as we had expected.|Parlava meglio del previsto.|«Than we had expected».
+s|«Parlava meglio italiano di quanto pensassimo»:|He spoke better Italian than we had expected.|He spoke more better Italian that we expected.|He talked a better Italian as we had expected.|Parlava meglio del previsto.|«Better… than we had expected»: comparativo + than.
 e|The woman at the bakery remembered us although we only met her once.|met|The woman at the bakery remembered us although we had only seen her once.|La fornaia si ricordò di noi pur avendoci visto una volta.|Prima del passato.
 v|A «host» is someone who receives guests.|Un «host» è chi ospita.|V|A «host» is someone who receives guests.
 d|We had not a word in common, yet we managed to discuss football until midnight.|Non avevamo una parola in comune, eppure parlammo di calcio fino a mezzanotte.
 t|Non dimenticherò mai la loro ospitalità.|I will never forget their hospitality.|at had does|Futuro con «will».|forget=dimenticare
 p|The kindness of strangers is the part of a journey that no leaflet can promise.|La gentilezza degli sconosciuti è ciò che nessun volantino può promettere.
 ##LEZ xd|Ritorno
-s|«È bello essere a casa»:|It is good to be back.|It is good being to back.|Is good be back.|Che bello essere tornati.|«Be back».
+s|«È bello essere a casa»:|It is good to be back.|It is good being to back.|Is good be back.|Che bello essere tornati.|«Good to be back» = bello essere tornati.
 c|jet lag=fuso;souvenir=ricordino;unpack=disfare le valigie;sunburn=scottatura;homesick=nostalgico
 a|I had not unpacked my case before my mother was asking when we would go again.|at has is do|Non avevo ancora disfatto la valigia e mia madre chiedeva quando saremmo ripartiti.|«Unpack».|case=valigia
 t|Ho portato a tutti un ricordino.|I brought everyone a souvenir.|at had does|Due oggetti.|everyone=a tutti
@@ -94,8 +94,8 @@ d|The photographs never show what the place smelled like or how tired our feet w
 p|A journey is only really finished once the last sock has been washed.|Un viaggio finisce davvero quando è lavato l’ultimo calzino.
 t|Non mi ero reso conto di quanto fossi stanco.|I had not realised how tired I was.|at has does|Past perfect.|realised=reso conto
 ##ASC
-k|Che cosa aveva chi scrive come bagaglio?|A small rucksack|Three suitcases|A trunk|The writer travelled light, carrying just one little bag on the back.|Un piccolo zaino.|«One little bag on the back».
-k|Quando salirono al castello?|Before the crowds arrived|At sunset|After lunch|They went up early, while there was still hardly anyone about.|Prima della folla.|«Hardly anyone about».
+k|Che cosa aveva chi scrive come bagaglio?|A small rucksack|Three suitcases|A trunk|The writer travelled light, carrying just one little bag on the back.|Un piccolo zaino.|«Just one little bag on the back»: uno zainetto.
+k|Quando salirono al castello?|Before the crowds arrived|At sunset|After lunch|They went up early, while there was still hardly anyone about.|Prima della folla.|«While there was still hardly anyone about»: prima della folla.
 a|Nobody had told us that the road over the pass closes at the first snow.|at has is do|Nessuno ci aveva detto che la strada del passo chiude alla prima neve.|«Had told».|pass=passo
 v|The «past perfect» is formed with «had» and a past participle.|Il «past perfect» si forma con «had» + participio.|V|The «past perfect» is formed with «had» and a past participle.
 d|We came home with less money, more friends and a recipe written on a napkin.|Tornammo con meno soldi, più amici e una ricetta su un tovagliolo.
@@ -150,7 +150,7 @@ s|«Eravamo davvero sfiniti»:|We were absolutely exhausted.|We were very exhaus
 z|The room was [rather/absolutely/very much] small, but the view was [absolutely/very/a lot] breathtaking.|La stanza era piccolina ma la vista mozzafiato.|Attenuato e forte.
 w|The soup was very good indeed.|ABSOLUTELY|The soup was absolutely delicious|La zuppa era squisita.|«Delicious».
 t|Lascia perdere il menù turistico.|Don’t bother with the tourist menu.|at has does|«Don’t bother with».|bother=disturbarsi
-s|«Non costa quasi niente»:|It costs next to nothing.|It costs near to anything.|It costs next of nothing.|Costa quasi niente.|«Next to nothing».
+s|«Non costa quasi niente»:|It costs next to nothing.|It costs near to anything.|It costs next of nothing.|Costa quasi niente.|«Next to nothing» = quasi niente.
 e|The square was absolutely crowded of people taking the same picture.|of|The square was absolutely packed with people taking the same picture.|La piazza era gremita di gente che faceva la stessa foto.|«Packed with».
 a|The first night was a bit of a disaster, but things soon looked up.|at has is do|La prima notte fu un mezzo disastro, poi andò meglio.|«Look up» = migliorare.|soon=presto
 v|We can say «very big» and «absolutely huge».|Si dice «very big» e «absolutely huge».|V|We can say «very big» and «absolutely huge».
@@ -159,7 +159,7 @@ p|One precise detail persuades better than a row of enthusiastic adjectives.|Un 
 ##LEZ lez3|Il commento
 r|@t144b|Perché il battello è stato utile?|The father can’t walk far|It was raining|It was free|Il padre cammina poco.|«My father can’t walk far».
 r|@t144b|Che succede a luglio?|A big festival fills every bed|The boats stop|The market closes|C’è un festival e tutto è pieno.|«Every bed is taken months ahead».
-s|«Devo dissentire sul battello»:|I have to disagree about the boat.|I must to disagree on the boat.|I am disagree with the boat.|Non sono d’accordo sul battello.|«Disagree about».
+s|«Devo dissentire sul battello»:|I have to disagree about the boat.|I must to disagree on the boat.|I am disagree with the boat.|Non sono d’accordo sul battello.|«I have to disagree about»: «disagree» è un verbo.
 z|Every bed [is taken/takes/is taking] months [ahead/before of/in front], so we [ended up/finished to/ended at] far away.|I letti sono presi con mesi di anticipo e finimmo lontano.|«End up».
 w|The festival organisers fill the city every July.|HELD|A big festival is held there every July|Ogni luglio vi si tiene un festival.|Passivo «is held».
 a|The captain kept us laughing from the moment we stepped on board.|at has is do|Il capitano ci fece ridere dal momento in cui salimmo.|«Keep somebody doing».|on board=a bordo
@@ -168,7 +168,7 @@ e|That was not quite the experience magical that you promised us.|magical|That w
 d|To be fair, the blogger did admit that the hostel was not for light sleepers.|A onor del vero, aveva ammesso che l’ostello non era per chi dorme leggero.
 p|A polite disagreement in the comments often teaches more than the post itself.|Un dissenso educato nei commenti spesso insegna più del post.
 ##LEZ xa|Titoli e apertura
-s|«Se vi state chiedendo se ne vale la pena»:|If you’re wondering whether it’s worth it.|If you wonder is it worth of it.|If you are asking you if it worths.|Se vi chiedete se ne vale.|«Wonder whether».
+s|«Se vi state chiedendo se ne vale la pena»:|If you’re wondering whether it’s worth it.|If you wonder is it worth of it.|If you are asking you if it worths.|Se vi chiedete se ne vale.|«Whether it’s worth it» = se ne vale la pena.
 c|headline=titolo;reader=lettore;hidden gem=perla nascosta;tip=dritta;caption=didascalia
 a|A good headline tells the reader exactly what they are going to get.|at has is do|Un buon titolo dice esattamente cosa si troverà.|«Going to».|headline=titolo
 t|Ho scoperto una perla nascosta.|I came across a hidden gem.|at has does|«Come across».|gem=gemma
@@ -179,7 +179,7 @@ d|Start with the moment that surprised you, not with the hour your plane left.|C
 t|Non crederete a quanto è economico.|You won’t believe how cheap it is.|at has does|«How» + aggettivo.|cheap=economico
 p|The first two lines decide whether anybody will read the other twenty.|Le prime due righe decidono se qualcuno leggerà le altre venti.
 ##LEZ xb|Cibo e alloggi
-s|«La colazione era abbondante»:|The breakfast was generous.|The breakfast was abundant very.|The breakfast had much generosity.|La colazione era abbondante.|«Generous».
+s|«La colazione era abbondante»:|The breakfast was generous.|The breakfast was abundant very.|The breakfast had much generosity.|La colazione era abbondante.|Di un pasto abbondante si dice «generous».
 c|stall=bancarella;portion=porzione;dorm=camerata;linen=biancheria;booking=prenotazione
 a|The stall with the longest queue is usually the one you should join.|at has is do|La bancarella con la fila più lunga è di solito quella giusta.|«Join a queue».|queue=fila
 w|There was no need to book, so we did not.|BOTHER|We did not bother to book|Non ci siamo presi la briga di prenotare.|«Bother to».
@@ -194,14 +194,14 @@ s|«Non partite senza scarpe comode»:|Don’t set off without comfortable shoes
 c|pack=mettere in valigia;budget=budget;pass=abbonamento;queue=coda;off season=bassa stagione
 a|Buy the two day pass if you intend to visit more than three places.|at has is do|Comprate il pass di due giorni se volete vedere più di tre posti.|«Intend to».|intend=intendete
 t|In bassa stagione è tutto più tranquillo.|Off season everything is much quieter.|at has does|«Off season».|quieter=più tranquillo
-s|«Vale la pena alzarsi presto»:|It pays to get up early.|It pays getting early up.|It is paying to get early.|Conviene alzarsi presto.|«It pays to».
+s|«Vale la pena alzarsi presto»:|It pays to get up early.|It pays getting early up.|It is paying to get early.|Conviene alzarsi presto.|«It pays to» + verbo = conviene.
 e|Make sure you will have some cash, because the small bars rarely take cards.|will|Make sure you have some cash, because the small bars rarely take cards.|Portate contanti: nei bar piccoli di rado prendono le carte.|Dopo «make sure» presente.
 v|To do something «on a shoestring» is to do it with very little money.|«On a shoestring» = con pochissimi soldi.|V|To do something «on a shoestring» is to do it with very little money.
 d|Ignore anyone who tells you that a single afternoon is enough.|Ignorate chi vi dice che basta un pomeriggio.
 t|Chiedete agli abitanti dove mangiano loro.|Ask the locals where they eat themselves.|at has does|Domanda indiretta.|locals=abitanti
 p|The best tip is often the one the writer learned by getting it wrong.|La dritta migliore è spesso quella imparata sbagliando.
 ##LEZ xd|Chiudere il post
-s|«Ci siete stati anche voi?»:|Have you been there too?|Did you ever be there too?|Are you been there also?|Ci siete stati anche voi?|«Have you been».
+s|«Ci siete stati anche voi?»:|Have you been there too?|Did you ever be there too?|Are you been there also?|Ci siete stati anche voi?|«Have you been there?»: present perfect per le esperienze.
 c|comment=commento;follow=seguire;share=condividere;subscribe=iscriversi;next time=la prossima volta
 a|Let me know in the comments if I have missed anything you loved.|at has is do|Fatemi sapere nei commenti se ho saltato qualcosa che avete amato.|«Let me know».|missed=saltato
 t|La settimana prossima vi parlerò di Bruges.|Next week I will be writing about Bruges.|at has does|Futuro continuo.|writing=scrivendo
@@ -212,8 +212,8 @@ d|That is all for now; my feet and my notebook both need a rest.|Per ora è tutt
 p|Ending with a question invites the reader to stay and join in.|Chiudere con una domanda invita il lettore a restare e partecipare.
 t|Grazie per avermi letto fino in fondo.|Thank you for reading to the very end.|at has does|«For» + -ing.|end=fondo
 ##ASC
-k|Quanto costa la zuppa al mercato?|Next to nothing|A small fortune|It is free for guests|A very large serving of soup can be had for hardly any money at all.|Pochissimo.|«Hardly any money».
-k|Dove dormirono i commentatori?|Twenty kilometres away|In the hostel|On the boat|Because the town was full, they had to find a bed a fair distance outside it.|A venti chilometri.|«A fair distance outside».
+k|Quanto costa la zuppa al mercato?|Next to nothing|A small fortune|It is free for guests|A very large serving of soup can be had for hardly any money at all.|Pochissimo.|«For hardly any money at all»: quasi niente.
+k|Dove dormirono i commentatori?|Twenty kilometres away|In the hostel|On the boat|Because the town was full, they had to find a bed a fair distance outside it.|A venti chilometri.|«A fair distance outside it»: fuori città.
 a|If you have only one evening, spend it wandering along the old waterfront.|at has is do|Se avete una sola sera, passatela girando sul vecchio lungacqua.|«Spend it» + -ing.|waterfront=lungacqua
 v|«Stunning» is a strong adjective.|«Stunning» è un aggettivo forte.|V|«Stunning» is a strong adjective.
 d|I went for the paintings and came home raving about the waffles.|Andai per i quadri e tornai entusiasta delle cialde.
@@ -257,14 +257,14 @@ r|@t145a|Che tempo c’è a Skye?|No sun since Monday|Hot and sunny|Snow every d
 r|@t145a|Cosa è entrato in macchina?|A farm animal|A dog|A seagull|Una pecora.|Nel testo c’è «A sheep».
 r|@t145a|Quando torna Megan?|The ninth day of the month|On Monday|Next month|Il nove.|Nel testo c’è «On the ninth».
 c|greetings=saluti;kettle=bollitore;scarf=sciarpa;bargain=contrattare;biscuit=biscotto
-s|«Ci stiamo divertendo un mondo»:|We’re having a brilliant time.|We’re passing a brilliant time.|We make a brilliant time.|Ci divertiamo un sacco.|«Have a good time».
+s|«Ci stiamo divertendo un mondo»:|We’re having a brilliant time.|We’re passing a brilliant time.|We make a brilliant time.|Ci divertiamo un sacco.|«Have a brilliant time» = divertirsi un mondo.
 a|You would have laughed to see my father trying to reason with a sheep.|at has is do|Avresti riso a vedere mio padre ragionare con una pecora.|«Reason with».|sheep=pecora
 t|Indovina chi ha vinto?|Guess who won?|at has does|Domanda sul soggetto, senza «did».|guess=indovina
 e|We have been on the island since five days and I have run out of dry socks.|since|We have been on the island for five days and I have run out of dry socks.|Siamo sull’isola da cinque giorni e ho finito i calzini asciutti.|Durata: «for».
 d|I picked you up a little something, and no, it is not another tea towel.|Ti ho preso un pensierino e no, non è un altro strofinaccio.
 p|A postcard usually arrives home a week after the person who sent it.|La cartolina di solito arriva una settimana dopo chi l’ha spedita.
 ##LEZ lez1|Informale
-s|«Non vedo l’ora di vederti»:|Can’t wait to see you.|Can’t wait for see you.|Not can wait seeing you.|Non vedo l’ora.|«Can’t wait to».
+s|«Non vedo l’ora di vederti»:|Can’t wait to see you.|Can’t wait for see you.|Not can wait seeing you.|Non vedo l’ora.|«Can’t wait to» + verbo = non vedo l’ora.
 z|[Been/Being/Be] to the castle today. [Wish/Hope/Want] you [were/are/will be] here!|Stati al castello oggi. Vorrei fossi qui.|Soggetto sottinteso.
 w|Would you like to have a coffee on Saturday?|FANCY|Do you fancy a coffee on Saturday|Ti va un caffè sabato?|Informale.
 t|Abbi cura di te.|Take care of yourself.|at has does|Chiusura informale.|care=cura
@@ -277,7 +277,7 @@ p|Friends rarely mind a missing pronoun as long as the news is good.|Agli amici 
 ##LEZ lez3|La vicina
 r|@t145b|Cosa è arrivato?|A large parcel|A letter from the bank|A new cat|Un grosso pacco.|«A parcel came for you».
 r|@t145b|Chi ha riparato il rubinetto?|Jo’s nephew|A plumber|Jo’s husband|Il nipote di Jo.|«I got my nephew to fix it».
-s|«Ho fatto riparare il rubinetto da mio nipote»:|I got my nephew to fix the tap.|I got my nephew fix the tap.|I made my nephew to fix the tap.|L’ho fatto riparare a mio nipote.|«Get somebody to do».
+s|«Ho fatto riparare il rubinetto da mio nipote»:|I got my nephew to fix the tap.|I got my nephew fix the tap.|I made my nephew to fix the tap.|L’ho fatto riparare a mio nipote.|«Get someone to do something» = far fare qualcosa a qualcuno.
 z|The tap [was dripping/is drip/dripped been], so I [had/made to/let to] it [seen to/see to/saw].|Il rubinetto gocciolava e l’ho fatto vedere.|«Have something done».
 w|I am sure he would accept some chocolate.|SAY|He won’t say no to chocolate|La cioccolata non la rifiuta.|«Won’t say no to».
 a|I will pop round on Friday morning with a pint of milk and a loaf.|at has is do|Venerdì mattina passo con il latte e una pagnotta.|«Pop round».|loaf=pagnotta
@@ -286,11 +286,11 @@ e|The cat has been eating like if it had never seen food before.|like|The cat ha
 d|Please don’t worry about the noise; I have put the thing in your shed.|Non preoccuparti del rumore: l’ho messo nel tuo capanno.
 p|Good neighbours tell you the bad news gently and the good news twice.|I buoni vicini danno le brutte notizie piano e le belle due volte.
 ##LEZ xa|Saluti e auguri
-s|«Buon compleanno, anche se in ritardo»:|Happy belated birthday.|Happy late of birthday.|Good birthday in delay.|Auguri in ritardo.|«Belated».
+s|«Buon compleanno, anche se in ritardo»:|Happy belated birthday.|Happy late of birthday.|Good birthday in delay.|Auguri in ritardo.|«Belated» = in ritardo, detto di auguri.
 c|wishes=auguri;congratulations=congratulazioni;condolences=condoglianze;cheers=grazie/salute;miss=mancare
 a|Sending you all our love from a very wet corner of Wales.|at has is do|Vi mandiamo tanto affetto da un angolo bagnatissimo del Galles.|«Send love».|wet=bagnato
 t|Ci mancate tanto.|We miss you lots.|at has does|Informale: «lots».|miss=mancare
-s|«Fai i miei auguri a Paolo»:|Give Paolo my best wishes.|Make my best wishes to Paolo.|Do to Paolo my good wishes.|Auguri a Paolo.|«Give somebody my wishes».
+s|«Fai i miei auguri a Paolo»:|Give Paolo my best wishes.|Make my best wishes to Paolo.|Do to Paolo my good wishes.|Auguri a Paolo.|«Give someone my best wishes».
 e|Congratulations for your new job, you clever thing!|for|Congratulations on your new job, you clever thing!|Congratulazioni per il nuovo lavoro, che bravura!|«Congratulations on».
 v|«Cheers» can mean «thank you» in informal British English.|«Cheers» può voler dire «grazie».|V|«Cheers» can mean «thank you» in informal British English.
 d|Thinking of you today and wishing we could be there with you.|Vi pensiamo oggi e vorremmo essere lì.
@@ -308,11 +308,11 @@ v|«I can’t make it» means «I am not able to come».|«I can’t make it» v
 d|Count me in, provided nobody expects me to sing.|Ci sto, purché nessuno si aspetti che canti.
 p|A prompt answer is the kindest present you can give a host.|Una risposta pronta è il regalo più gentile per chi invita.
 ##LEZ xc|Piccoli guai
-s|«Il mio telefono è quasi scarico»:|My phone’s about to die.|My phone is near to dead itself.|My phone goes for dying.|Ho il telefono scarico.|«About to».
+s|«Il mio telefono è quasi scarico»:|My phone’s about to die.|My phone is near to dead itself.|My phone goes for dying.|Ho il telefono scarico.|«About to» = sta per; del telefono si dice «die».
 c|signal=campo;battery=batteria;charger=caricatore;voicemail=segreteria;top up=ricaricare
 a|If you do not hear from me, it is only because there is no signal up here.|at has was do|Se non mi senti è solo perché quassù non c’è campo.|«Hear from».|signal=campo
 t|Ho lasciato il caricatore a casa.|I have left my charger at home.|at had does|«Leave», non «forget at».|charger=caricatore
-s|«Puoi richiamarmi tra un’ora?»:|Can you ring me back in an hour?|Can you ring back me after one hour?|Can you me recall in an hour?|Richiamami fra un’ora.|«Ring back».
+s|«Puoi richiamarmi tra un’ora?»:|Can you ring me back in an hour?|Can you ring back me after one hour?|Can you me recall in an hour?|Richiamami fra un’ora.|«Ring me back in an hour»: il pronome sta in mezzo; «in» = tra.
 e|I tried to call you but it went straight on your voicemail.|on|I tried to call you but it went straight to your voicemail.|È partita subito la segreteria.|«Go to voicemail».
 v|To «top up» a phone is to add money to it.|«Top up» è ricaricare il credito.|V|To «top up» a phone is to add money to it.
 d|Typing this with one finger while the ferry rolls about, so forgive the mistakes.|Scrivo con un dito mentre il traghetto rolla: scusa gli errori.
@@ -330,8 +330,8 @@ d|What sounds friendly in a text may sound careless in a letter to a stranger.|C
 p|Choosing the right tone is half the job of writing anything at all.|Scegliere il tono giusto è metà del lavoro di ogni scritto.
 t|La ringrazio per la pronta risposta.|Thank you for your prompt reply.|at has does|Formale.|prompt=pronta
 ##ASC
-k|Cosa ha usato il papà per convincere la pecora?|A biscuit|A carrot|A rope|He held out something sweet and crunchy from the packet, without success.|Un biscotto.|«Something sweet and crunchy».
-k|Che rumore fa il pacco?|A ticking noise|A buzzing noise|No noise at all|Jo can hear a regular tick coming from inside the box.|Un ticchettio.|«A regular tick».
+k|Cosa ha usato il papà per convincere la pecora?|A biscuit|A carrot|A rope|He held out something sweet and crunchy from the packet, without success.|Un biscotto.|«Something sweet and crunchy from the packet»: un biscotto.
+k|Che rumore fa il pacco?|A ticking noise|A buzzing noise|No noise at all|Jo can hear a regular tick coming from inside the box.|Un ticchettio.|«A regular tick»: un ticchettio.
 a|Just a quick note to say that we arrived safely and the bed is enormous.|at has was do|Due righe per dire che siamo arrivati e il letto è enorme.|«Just a quick note».|note=riga
 v|A «parcel» is something wrapped and sent by post.|Un «parcel» è un pacco.|V|A «parcel» is something wrapped and sent by post.
 d|Save us a seat on Saturday, as we are sure to be late.|Tienici un posto sabato: faremo tardi di sicuro.
@@ -386,7 +386,7 @@ s|«Non è necessario pagare la domenica»:|You don’t have to pay on Sundays.|
 z|You [mustn’t/don’t have to/needn’t to] park on the double yellow lines, but you [can/must to/allow] stop on the single one in the evening.|Sulle doppie righe gialle vietato, sulla singola la sera si può.|Divieto e permesso.
 w|It is forbidden to smoke in the vehicle.|ALLOWED|You are not allowed to smoke in the vehicle|Non si può fumare.|«Not allowed to».
 t|Si guida a sinistra.|You have to drive on the left.|at has does|Obbligo esterno.|left=sinistra
-s|«Possiamo parcheggiare qui?»:|Are we allowed to park here?|Do we allowed to park here?|Is it allowed us parking here?|Si può parcheggiare?|«Be allowed to».
+s|«Possiamo parcheggiare qui?»:|Are we allowed to park here?|Do we allowed to park here?|Is it allowed us parking here?|Si può parcheggiare?|«Are we allowed to…?» chiede il permesso.
 e|Everyone in the car must to wear a seat belt, including those in the back.|to|Everyone in the car must wear a seat belt, including those in the back.|Tutti con la cintura, anche dietro.|«Must» + base.
 a|At a roundabout you should give way to traffic coming from the right.|at has was do|Alla rotonda precedenza a chi viene da destra.|«Give way to».|traffic=traffico
 v|«You mustn’t» and «you don’t have to» mean different things.|«Mustn’t» e «don’t have to» sono diversi.|V|«You mustn’t» and «you don’t have to» mean different things.
@@ -404,7 +404,7 @@ e|There was a loud bang and the car began pulling into one side.|into|There was 
 d|It is humbling to be rescued by somebody who does not even take off his gloves.|È una lezione essere salvati da uno che non si toglie neanche i guanti.
 p|The warning light you ignore is seldom the one that did not matter.|La spia ignorata raramente era quella che non contava.
 ##LEZ xa|Al noleggio
-s|«L’assicurazione completa quanto costa?»:|How much is full insurance?|How much does cost the full insurance?|How many is the full insurance?|Quanto costa la kasko?|«How much is».
+s|«L’assicurazione completa quanto costa?»:|How much is full insurance?|How much does cost the full insurance?|How many is the full insurance?|Quanto costa la kasko?|«How much is…?» per il prezzo.
 c|insurance=assicurazione;excess=franchigia;automatic=cambio automatico;manual=cambio manuale;mileage=chilometraggio
 a|The price includes unlimited mileage but not the charge for a second driver.|at has was do|Il prezzo include chilometri illimitati ma non il secondo guidatore.|«Unlimited».|charge=costo
 t|C’è già un graffio sulla portiera.|There is already a scratch on the door.|at has does|Segnalalo subito.|scratch=graffio
@@ -415,7 +415,7 @@ d|Photograph every mark on the bodywork before you drive out of the car park.|Fo
 t|Dove si riconsegna l’auto?|Where do we drop off the car?|at has does|«Drop off».|drop off=riconsegnare
 p|The cheapest price on the screen is seldom the price at the counter.|Il prezzo più basso a schermo di rado è quello al banco.
 ##LEZ xb|Indicazioni
-s|«Segua i cartelli per il centro»:|Follow the signs for the centre.|Go after the signals to the centre.|Follow to the signs of centre.|Segua le indicazioni per il centro.|«Follow the signs».
+s|«Segua i cartelli per il centro»:|Follow the signs for the centre.|Go after the signals to the centre.|Follow to the signs of centre.|Segua le indicazioni per il centro.|«Follow the signs for» = seguire i cartelli per.
 c|roundabout=rotonda;junction=incrocio;motorway=autostrada;petrol station=distributore;lane=corsia
 a|Stay in the middle lane until you have gone past the second junction.|at has was do|Resti nella corsia centrale fin oltre il secondo svincolo.|«Go past».|middle=centrale
 w|You cannot miss the petrol station.|IMPOSSIBLE|It is impossible to miss the petrol station|È impossibile non vedere il distributore.|«Impossible to».
@@ -437,7 +437,7 @@ d|We paid the fine at once, since waiting would only have doubled it.|Pagammo su
 t|La batteria è completamente scarica.|The battery is completely flat.|at has does|«Flat battery».|flat=scarica
 p|Keeping calm on the hard shoulder is easier in theory than in the rain.|Restare calmi sulla corsia d’emergenza è più facile in teoria che sotto la pioggia.
 ##LEZ xd|Riconsegnare
-s|«Ho fatto il pieno poco fa»:|I filled up a little while ago.|I have made the full just now ago.|I filled it in few time ago.|Ho appena fatto il pieno.|«Fill up».
+s|«Ho fatto il pieno poco fa»:|I filled up a little while ago.|I have made the full just now ago.|I filled it in few time ago.|Ho appena fatto il pieno.|«Fill up» = fare il pieno.
 c|fill up=fare il pieno;receipt=ricevuta;damage=danno;refund=rimborso;mileage=chilometri
 a|Keep the fuel receipt in case they claim that the tank was not full.|at has was do|Tieni lo scontrino se dicono che il serbatoio non era pieno.|«In case».|claim=sostengono
 t|Non abbiamo avuto alcun problema.|We haven’t had any problems.|at has does|Present perfect.|problems=problemi
@@ -448,8 +448,8 @@ d|Nobody was at the desk, so we posted the keys through a slot in the wall.|Al b
 p|A signature on the return form is worth more than any amount of friendly reassurance.|Una firma sul modulo di riconsegna vale più di mille rassicurazioni.
 t|Può darmi una ricevuta?|Could you give me a receipt?|at has does|Richiesta cortese.|receipt=ricevuta
 ##ASC
-k|Quando torna la cauzione?|Within ten days|Immediately|After a month|The money held on your card comes back in no more than a week and a half.|Entro dieci giorni.|«A week and a half».
-k|Cosa notò il trattorista?|The handbrake was partly on|The lights were off|The tank was empty|He pointed out that the hand brake had not been fully released.|Freno a mano tirato.|«Not been fully released».
+k|Quando torna la cauzione?|Within ten days|Immediately|After a month|The money held on your card comes back in no more than a week and a half.|Entro dieci giorni.|«No more than a week and a half»: entro dieci giorni.
+k|Cosa notò il trattorista?|The handbrake was partly on|The lights were off|The tank was empty|He pointed out that the hand brake had not been fully released.|Freno a mano tirato.|«The hand brake had not been fully released»: freno a mano un po’ tirato.
 a|The speed limit in towns here is thirty miles an hour unless a sign says otherwise.|at has was do|Il limite in paese è trenta miglia salvo diverso cartello.|«Unless».|otherwise=diversamente
 v|A «spare» wheel is an extra one for emergencies.|Una ruota «spare» è di scorta.|V|A «spare» wheel is an extra one for emergencies.
 d|I have driven on three continents and I still cannot park between two vans.|Ho guidato in tre continenti e ancora non so parcheggiare tra due furgoni.

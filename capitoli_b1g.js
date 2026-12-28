@@ -21,14 +21,14 @@ r|@t90a|Chi terrà un intervento alle 11.30?|A woman on the team, late in the mo
 r|@t90a|Cosa avranno ricevuto tutti entro pranzo?|Something with their name and some documents|A prize|A phone|Un cartellino e una cartellina.|Nel testo c’è «A badge and a folder».
 r|@t90a|Cosa faranno il secondo giorno?|Visit two companies in the city|Stay in the hotel|Fly home|Visiteranno due aziende in città.|«We will be visiting two companies».
 c|programme=programma;registration=registrazione;speech=discorso;delegate=partecipante;folder=cartellina
-s|«Alle undici sarò in riunione»:|At eleven I will be sitting in a meeting.|At eleven I will sitting in a meeting.|At eleven I will be sit in a meeting.|Alle undici sarò in riunione.|«Will be + -ing».
+s|«Alle undici sarò in riunione»:|At eleven I will be sitting in a meeting.|At eleven I will sitting in a meeting.|At eleven I will be sit in a meeting.|Alle undici sarò in riunione.|Azione in corso in un momento futuro: will be + -ing.
 a|By lunchtime, everybody will have received a badge and a folder.|are at on is|Entro l’ora di pranzo tutti avranno ricevuto un cartellino e una cartellina.|«Will have received».|badge=cartellino
 t|Domani a quest’ora sarò in volo per Berlino.|This time tomorrow I will be flying to Berlin.|are at do|«Will be flying».|flying=in volo
 e|By six o’clock the groups will have finish their work.|finish|By six o’clock the groups will have finished their work.|Entro le sei i gruppi avranno finito il lavoro.|«Will have» + participio.
 d|In the afternoon, the delegates will be working in small groups, and the director will be visiting them.|Nel pomeriggio i partecipanti lavoreranno in piccoli gruppi e il direttore farà loro visita.
 p|At the end of the first day we will have heard five talks and met many new people.|Alla fine del primo giorno avremo ascoltato cinque interventi e conosciuto molte persone nuove.
 ##LEZ lez1|Future continuous e future perfect
-s|«Domani alle nove starò viaggiando»:|At nine tomorrow I will be travelling.|At nine tomorrow I will travelling.|At nine tomorrow I am travel.|Domani alle nove starò viaggiando.|«Will be + -ing».
+s|«Domani alle nove starò viaggiando»:|At nine tomorrow I will be travelling.|At nine tomorrow I will travelling.|At nine tomorrow I am travel.|Domani alle nove starò viaggiando.|«I will be travelling»: sarò in viaggio a quell’ora.
 z|By the end of the month we [will have/will be/are] completed the project, and then we [will be/will have/have] enjoying a holiday.|Entro la fine del mese avremo completato il progetto e poi ci godremo una vacanza.|«Will have completed»; «will be enjoying».
 w|I start work at nine and finish at five, so at noon I am in the office.|WORKING|At noon I will be working in the office|A mezzogiorno sarò al lavoro in ufficio.|«Will be working».
 t|Entro domani avrò finito la presentazione.|By tomorrow I will have finished the presentation.|are at do|«Will have finished».|presentation=presentazione
@@ -41,7 +41,7 @@ p|Don’t phone me at eight tomorrow morning, because I will be flying to Madrid
 ##LEZ lez3|Una mail sul viaggio
 r|@t90b|Dove va Marco?|To the capital of Spain|To Paris|To Rome|A Madrid.|Nel testo c’è «To Madrid».
 r|@t90b|Cosa si suggerisce di fare all’arrivo?|Head directly to where the event takes place|Go to the hotel|Call the office|Andare subito al centro congressi.|Nel testo c’è «Go straight to the conference centre».
-s|«Il mio volo parte alle sette e un quarto»:|My flight leaves at a quarter past seven.|My flight leave at seven and quarter.|My flight is leaving in seven quarter.|Il mio volo parte alle sette e un quarto.|«Leaves».
+s|«Il mio volo parte alle sette e un quarto»:|My flight leaves at a quarter past seven.|My flight leave at seven and quarter.|My flight is leaving in seven quarter.|Il mio volo parte alle sette e un quarto.|Per gli orari fissi si usa il present simple: leaves.
 z|By the time you [arrive/will arrive/arrived] at the hotel, the meeting [will have/will be/has] started.|Quando arriverai in albergo la riunione sarà già cominciata.|«By the time» + presente; «will have started».
 w|I will be at the entrance when you arrive, and I will have your badge.|WAITING|I will be waiting for you at the entrance|Ti aspetterò all’ingresso.|«Will be waiting».
 a|Don’t forget your passport and your charger, because you will need them at the airport.|are at on is|Non dimenticare il passaporto e il caricatore, perché ti serviranno all’aeroporto.|«Don’t forget».|passport=passaporto
@@ -50,18 +50,18 @@ e|At eight o’clock tomorrow I will be wait for you at the entrance.|wait|At ei
 d|Your trip is booked, and the hotel confirmed the room by email this morning.|Il tuo viaggio è prenotato e l’albergo ha confermato la camera questa mattina per e-mail.
 p|When you get there, please send me a message to let me know that everything is fine.|Quando arrivi, mandami un messaggio per farmi sapere che va tutto bene.
 ##LEZ xa|In aeroporto
-s|«Il suo volo è in ritardo»:|Your flight is delayed.|Your flight is delay.|Your flight has delay.|Il suo volo è in ritardo.|«Delayed».
+s|«Il suo volo è in ritardo»:|Your flight is delayed.|Your flight is delay.|Your flight has delay.|Il suo volo è in ritardo.|«Delayed» = in ritardo.
 c|flight=volo;boarding pass=carta d’imbarco;luggage=bagaglio;gate=uscita;delay=ritardo
 a|Please go to gate twelve with your boarding pass and your passport.|are at on is|Per favore vada all’uscita dodici con la carta d’imbarco e il passaporto.|«Boarding pass».|gate=uscita
 t|Il mio bagaglio è arrivato con un giorno di ritardo.|My luggage arrived a day late.|are at do|«Luggage».|luggage=bagaglio
-s|«Domani a quest’ora sarò già a casa»:|This time tomorrow I will already be at home.|This time tomorrow I will already at home.|This time tomorrow I already will being home.|Domani a quest’ora sarò già a casa.|«Will be».
+s|«Domani a quest’ora sarò già a casa»:|This time tomorrow I will already be at home.|This time tomorrow I will already at home.|This time tomorrow I already will being home.|Domani a quest’ora sarò già a casa.|«I will already be»: «already» tra «will» e «be».
 e|We will arriving at the airport at eight.|arriving|We will be arriving at the airport at eight.|Arriveremo all’aeroporto alle otto.|«Will be + -ing».
 v|«Luggage» is all the bags and cases that you take on a journey.|«Luggage» è l’insieme delle borse e delle valigie che porti in viaggio.|V|«Luggage» is all the bags and cases that you take on a journey.
 d|The plane will take off at six, so we will have to check in by four.|L’aereo decollerà alle sei, quindi dovremo fare il check-in entro le quattro.
 t|Il volo atterrerà tra mezz’ora.|The flight will land in half an hour.|are at do|«Land».|land=atterrare
 p|When we get to the airport, we will check in our luggage and go through security.|Quando arriveremo all’aeroporto, consegneremo il bagaglio e passeremo ai controlli.
 ##LEZ xb|Albergo e riunioni
-s|«Vorrei prenotare una camera per due notti»:|I would like to book a room for two nights.|I would like to book a room since two nights.|I would like to booking a room for two nights.|Vorrei prenotare una camera per due notti.|«For two nights».
+s|«Vorrei prenotare una camera per due notti»:|I would like to book a room for two nights.|I would like to book a room since two nights.|I would like to booking a room for two nights.|Vorrei prenotare una camera per due notti.|«For two nights»: la durata vuole «for».
 c|book=prenotare;single room=camera singola;reception=reception;check-in=arrivo;checkout=partenza
 a|The hotel has a conference room where we will be holding the meeting on Tuesday.|are at on is|L’albergo ha una sala conferenze dove terremo la riunione martedì.|«Will be holding».|hold=tenere
 w|The meeting finishes at five, and I leave the hotel at six.|LEFT|By half past six I will have left the hotel|Alle sei e mezza avrò lasciato l’albergo.|«Will have left».
@@ -72,18 +72,18 @@ v|At a hotel, «check-in» is the moment when you arrive and get your room.|In u
 d|I will be staying in the hotel next to the station, so we can meet for breakfast.|Alloggerò nell’albergo vicino alla stazione, così possiamo incontrarci per colazione.
 p|Could you tell me if the hotel has a shuttle bus to the conference centre?|Può dirmi se l’albergo ha una navetta per il centro congressi?
 ##LEZ xc|Presentarsi a una conferenza
-s|«Piacere di conoscerla, lavoro nelle vendite»:|Nice to meet you, I work in sales.|Nice to meeting you, I am working in sale.|Nice to meet you, I work at sales.|Piacere di conoscerla, lavoro nelle vendite.|«Work in sales».
+s|«Piacere di conoscerla, lavoro nelle vendite»:|Nice to meet you, I work in sales.|Nice to meeting you, I am working in sale.|Nice to meet you, I work at sales.|Piacere di conoscerla, lavoro nelle vendite.|«Nice to meet you»; «work in» + settore.
 c|badge=cartellino;colleague=collega;speaker=relatore;audience=pubblico;handout=dispensa
 a|The speaker will be answering questions from the audience after the talk.|are at on is|Il relatore risponderà alle domande del pubblico dopo l’intervento.|«Will be answering».|audience=pubblico
 t|Posso presentarle il mio collega, che lavora nel reparto tecnico?|May I introduce my colleague, who works in the technical department?|are at do|«Introduce».|technical=tecnico
-s|«Fra un po’ avrà finito di parlare»:|He will have finished speaking soon.|He will be finish speaking soon.|He will has finished speaking soon.|Fra un po’ avrà finito di parlare.|«Will have finished».
+s|«Fra un po’ avrà finito di parlare»:|He will have finished speaking soon.|He will be finish speaking soon.|He will has finished speaking soon.|Fra un po’ avrà finito di parlare.|Azione finita prima di un momento futuro: will have + participio.
 e|The handouts will have given out at the end of the talk.|have|The handouts will be given out at the end of the talk.|Le dispense saranno distribuite alla fine dell’intervento.|Passivo futuro.
 v|The «audience» is the group of people who listen to a talk.|L’«audience» è il gruppo di persone che ascolta un intervento.|V|The «audience» is the group of people who listen to a talk.
 d|After the talk, we will exchange business cards and keep in touch by email.|Dopo l’intervento ci scambieremo i biglietti da visita e resteremo in contatto per e-mail.
 t|Dove sarà la pausa caffè?|Where will the coffee break be?|are at do|«Coffee break».|break=pausa
 p|If you are at the conference next week, perhaps we can have lunch together.|Se sei alla conferenza la settimana prossima, magari possiamo pranzare insieme.
 ##LEZ xd|Scrivere sul viaggio di lavoro
-s|«Sono lieto di confermare la mia presenza»:|I am pleased to confirm my attendance.|I am pleased confirm my attendance.|I am pleasing to confirm my attendance.|Sono lieto di confermare la mia presenza.|«Pleased to».
+s|«Sono lieto di confermare la mia presenza»:|I am pleased to confirm my attendance.|I am pleased confirm my attendance.|I am pleasing to confirm my attendance.|Sono lieto di confermare la mia presenza.|«Pleased to» + verbo = lieto di.
 c|attendance=presenza;programme=programma;confirm=confermare;register=iscriversi;fee=quota
 a|The registration fee includes lunch, coffee breaks and a folder with all the documents.|are at on is|La quota di iscrizione comprende il pranzo, le pause caffè e una cartellina con tutti i documenti.|«Fee».|fee=quota
 t|Mi sono già iscritto alla conferenza di maggio.|I have already registered for the May conference.|are at do|«Register for».|register=iscriversi
@@ -94,8 +94,8 @@ d|By the end of the conference I will have collected about fifty business cards.
 p|I will be giving a short talk on Thursday afternoon, and I hope that many people will come.|Terrò un breve intervento giovedì pomeriggio e spero che venga molta gente.
 t|Ci vediamo alla stazione domani alle otto.|See you at the station tomorrow at eight.|are at will|«See you».|station=stazione
 ##ASC
-k|Quando parte il volo?|At 7.15|At 9.00|At noon|The flight leaves at 7.15, so you will be getting up very early tomorrow.|Alle 7.15.|«Leaves at 7.15».
-k|Cosa farà Anna alle undici e mezza?|A talk about software|A tour|A lunch|At 11.30 Anna will be giving a talk about new software, so don’t be late.|Un intervento sul software.|«Will be giving a talk».
+k|Quando parte il volo?|At 7.15|At 9.00|At noon|The flight leaves at 7.15, so you will be getting up very early tomorrow.|Alle 7.15.|«The flight leaves at 7.15»: alle 7:15.
+k|Cosa farà Anna alle undici e mezza?|A talk about software|A tour|A lunch|At 11.30 Anna will be giving a talk about new software, so don’t be late.|Un intervento sul software.|«Will be giving a talk»: terrà una presentazione.
 a|By Friday I will have finished the report and sent it to the whole team.|are at on is|Entro venerdì avrò finito il rapporto e l’avrò mandato a tutta la squadra.|«Will have finished».|report=rapporto
 v|«Will be + -ing» describes an action that will be in progress at a time in the future.|«Will be + -ing» descrive un’azione che sarà in corso in un momento futuro.|V|«Will be + -ing» describes an action that will be in progress at a time in the future.
 d|This time next week I will be lying on a beach and thinking about nothing.|Fra una settimana a quest’ora sarò sdraiato su una spiaggia senza pensare a niente.
@@ -172,14 +172,14 @@ s|«Posso fare un esempio?»|Can I give an example?|Can I to give an example?|Ca
 c|language=lingua;grammar=grammatica;vocabulary=vocabolario;pronunciation=pronuncia;practise=esercitarsi
 a|I practise my pronunciation every day by repeating sentences after the teacher.|are at on is|Esercito la pronuncia ogni giorno ripetendo le frasi dopo l’insegnante.|«Practise».|pronunciation=pronuncia
 t|Studio la grammatica, ma il vocabolario mi sembra più difficile.|I study grammar, but vocabulary seems harder to me.|are at do|«Vocabulary».|harder=più difficile
-s|«Ieri sono riuscito a parlare con un cliente inglese»:|Yesterday I managed to talk to an English client.|Yesterday I could to talk to an English client.|Yesterday I can talk to an English client.|Ieri sono riuscito a parlare con un cliente inglese.|«Managed to».
+s|«Ieri sono riuscito a parlare con un cliente inglese»:|Yesterday I managed to talk to an English client.|Yesterday I could to talk to an English client.|Yesterday I can talk to an English client.|Ieri sono riuscito a parlare con un cliente inglese.|«Manage to» = riuscire a, per un successo concreto.
 e|I am able speak three languages.|speak|I am able to speak three languages.|So parlare tre lingue.|«Be able to».
 v|If you «practise» something, you do it again and again to improve.|Se «practise» qualcosa, la fai più volte per migliorare.|V|If you «practise» something, you do it again and again to improve.
 d|With a good teacher and a lot of practice, anybody can learn a new language.|Con un buon insegnante e molta pratica chiunque può imparare una nuova lingua.
 t|Il mio inglese è migliorato molto quest’anno.|My English has improved a lot this year.|are at do|«Improved».|improved=migliorato
 p|When I started, I could say only a few words, but now I can have a simple conversation.|Quando ho cominciato sapevo dire solo poche parole, ma ora riesco a fare una semplice conversazione.
 ##LEZ xb|Esami e certificati
-s|«Ho superato l’esame»:|I passed the exam.|I have passed an exam yesterday.|I passed on the exam.|Ho superato l’esame.|«Pass an exam».
+s|«Ho superato l’esame»:|I passed the exam.|I have passed an exam yesterday.|I passed on the exam.|Ho superato l’esame.|«Pass an exam» = superare un esame.
 c|exam=esame;certificate=certificato;result=risultato;mark=voto;pass=superare
 a|If you pass the exam, you will receive a certificate that is valid for life.|are at on is|Se superi l’esame riceverai un certificato valido a vita.|«Certificate».|valid=valido
 w|She did well in the test and was very happy.|SUCCEEDED|She succeeded in passing the test|È riuscita a superare il test.|«Succeeded in».
@@ -190,11 +190,11 @@ v|A «certificate» is an official document that shows that you have passed an e
 d|I was able to get a good mark because I studied every evening for two months.|Sono riuscito a prendere un buon voto perché ho studiato ogni sera per due mesi.
 p|Many students could not finish the test in time, because the questions were very long.|Molti studenti non sono riusciti a finire il test in tempo perché le domande erano molto lunghe.
 ##LEZ xc|Imparare sul lavoro
-s|«Puoi mostrarmi come si fa?»|Can you show me how to do it?|Can you show me how do it?|Can you to show me how to do it?|Puoi mostrarmi come si fa?|«How to».
+s|«Puoi mostrarmi come si fa?»|Can you show me how to do it?|Can you show me how do it?|Can you to show me how to do it?|Puoi mostrarmi come si fa?|«How to do it» = come si fa.
 c|training=formazione;trainer=formatore;workshop=laboratorio;skill=competenza;experience=esperienza
 a|The new employees attend a short training course to learn how to use the software.|are at on is|I nuovi dipendenti partecipano a un breve corso di formazione per imparare a usare il programma.|«Training course».|attend=partecipare
 t|Imparo meglio quando posso provare io stesso.|I learn better when I can try it myself.|are at do|«Try it myself».|myself=io stesso
-s|«Sa usare questo programma?»|Are you able to use this program?|Are you able use this program?|Do you able to use this program?|Sa usare questo programma?|«Be able to».
+s|«Sa usare questo programma?»|Are you able to use this program?|Are you able use this program?|Do you able to use this program?|Sa usare questo programma?|«Be able to» + verbo.
 e|We were able to finished the training on time.|finished|We were able to finish the training on time.|Siamo riusciti a finire la formazione in tempo.|«Able to» + verbo base.
 v|«Experience» is the knowledge that you get from doing something for a long time.|«Experience» è la conoscenza che si ottiene facendo qualcosa a lungo.|V|«Experience» is the knowledge that you get from doing something for a long time.
 d|I learnt more from my first year at work than from three years at school.|Ho imparato di più dal mio primo anno di lavoro che da tre anni di scuola.
@@ -212,8 +212,8 @@ d|I think that my biggest weakness is that I get nervous when I have to speak in
 p|If I keep studying every day, I will be able to take the exam next spring.|Se continuo a studiare ogni giorno potrò sostenere l’esame la prossima primavera.
 t|Faccio progressi ogni settimana, anche se lentamente.|I make progress every week, even if slowly.|are at do|«Make progress».|progress=progresso
 ##ASC
-k|Quante persone hanno superato l’esame?|Ten|Three|Twenty|Last year ten people managed to pass the exam, and three of them got a better job.|Dieci.|«Ten people managed to pass».
-k|Perché non è venuto a lezione?|He missed the bus|He was ill|He was on holiday|I am sorry that I could not come to the lesson, because I missed the bus.|Ha perso l’autobus.|«I missed the bus».
+k|Quante persone hanno superato l’esame?|Ten|Three|Twenty|Last year ten people managed to pass the exam, and three of them got a better job.|Dieci.|«Ten people managed to pass»: dieci.
+k|Perché non è venuto a lezione?|He missed the bus|He was ill|He was on holiday|I am sorry that I could not come to the lesson, because I missed the bus.|Ha perso l’autobus.|«Because I missed the bus»: ha perso l’autobus.
 a|After a few months, you will be able to take part in a conversation without any problem.|are at on is|Dopo qualche mese sarete in grado di partecipare a una conversazione senza alcun problema.|«Will be able to».|conversation=conversazione
 v|«Be good at» is followed by a noun or by a verb in the -ing form.|«Be good at» è seguito da un nome o da un verbo in forma -ing.|V|«Be good at» is followed by a noun or by a verb in the -ing form.
 d|She was able to pass the exam although she had studied for only two weeks.|È riuscita a superare l’esame anche se aveva studiato solo due settimane.
@@ -264,7 +264,7 @@ e|My family advised me accepting a new offer.|accepting|My family advised me to 
 d|I would like you to allow me to finish my notice period earlier than planned.|Vorrei che mi permettesse di finire il preavviso prima del previsto.
 p|I promise to help the new person who will take my place in the company.|Prometto di aiutare la persona nuova che prenderà il mio posto nell’azienda.
 ##LEZ lez1|Verbo + persona + to
-s|«Mi ha detto di non preoccuparmi»:|He told me not to worry.|He told me don’t worry.|He told to me not worry.|Mi ha detto di non preoccuparmi.|«Told me not to».
+s|«Mi ha detto di non preoccuparmi»:|He told me not to worry.|He told me don’t worry.|He told to me not worry.|Mi ha detto di non preoccuparmi.|«Told me not to» + verbo.
 z|They [made/wanted/asked] us work late, and they didn’t [allow/let/make] us to take a break.|Ci hanno fatto lavorare fino a tardi e non ci hanno permesso di fare una pausa.|«Made us work»; «allow us to».
 w|I would like you to send me the report by Friday.|WANT|I want you to send me the report by Friday|Voglio che tu mi mandi il rapporto entro venerdì.|«Want somebody to».
 t|Mi hanno invitato a pranzo con la squadra.|They invited me to have lunch with the team.|are at do|«Invite somebody to».|invited=invitato
@@ -277,7 +277,7 @@ p|Please remind me to send the contract to the lawyer before the end of the day.
 ##LEZ lez3|Consigli di un amico
 r|@t92b|Chi ha convinto l’autore a prendere qualche giorno libero?|His wife|His boss|His brother|Sua moglie.|«My wife persuaded me».
 r|@t92b|Cosa gli ha detto il nuovo capo?|That he should relax during his first days|To work more|To stay at home|Di non preoccuparsi della prima settimana.|Nel testo c’è «Not to worry about the first week».
-s|«Mi hanno invitato a pranzo»:|They invited me to have lunch.|They invited me have lunch.|They invited to me to have lunch.|Mi hanno invitato a pranzo.|«Invite somebody to».
+s|«Mi hanno invitato a pranzo»:|They invited me to have lunch.|They invited me have lunch.|They invited to me to have lunch.|Mi hanno invitato a pranzo.|«Invite someone to» + verbo.
 z|I advise you [to/for/that] ask a lot of questions and [to/for/not] say what you would like your boss to do.|Ti consiglio di fare molte domande e di dire cosa vorresti che il tuo capo facesse.|«Advise somebody to».
 w|My old boss said that I could leave early on my last day.|LET|My old boss let me leave early on my last day|Il mio vecchio capo mi ha lasciato uscire presto l’ultimo giorno.|«Let me leave».
 a|The new manager told me not to worry about the first week, and he invited me to lunch.|are at on is|Il nuovo capo mi ha detto di non preoccuparmi della prima settimana e mi ha invitato a pranzo.|«Told me not to»; «invited me to».|manager=capo
@@ -286,18 +286,18 @@ e|They didn’t let me to leave early on Friday.|to|They didn’t let me leave e
 d|Moving to a new company is stressful, but a friendly team makes you feel at home.|Cambiare azienda è stressante, ma una squadra cordiale ti fa sentire a casa.
 p|He asked me to tell him what I would like the company to do for me.|Mi ha chiesto di dirgli cosa vorrei che l’azienda facesse per me.
 ##LEZ xa|Un nuovo lavoro
-s|«Vorrei che tu mi aiutassi»:|I would like you to help me.|I would like that you help me.|I would like you helping me.|Vorrei che tu mi aiutassi.|«Would like somebody to».
+s|«Vorrei che tu mi aiutassi»:|I would like you to help me.|I would like that you help me.|I would like you helping me.|Vorrei che tu mi aiutassi.|«Would like someone to» + verbo, non «that».
 c|job=lavoro;salary=stipendio;contract=contratto;probation=periodo di prova;benefits=benefit
 a|The company offers a good salary and a contract for two years, with six months of probation.|are at on is|L’azienda offre un buon stipendio e un contratto di due anni, con sei mesi di prova.|«Probation».|probation=periodo di prova
 t|Mi hanno chiesto di portare i documenti il primo giorno.|They asked me to bring the documents on the first day.|are at do|«Ask somebody to».|documents=documenti
-s|«Non mi hanno permesso di usare il telefono»:|They didn’t allow me to use the phone.|They didn’t allow me use the phone.|They didn’t allowed me to use the phone.|Non mi hanno permesso di usare il telefono.|«Allow somebody to».
+s|«Non mi hanno permesso di usare il telefono»:|They didn’t allow me to use the phone.|They didn’t allow me use the phone.|They didn’t allowed me to use the phone.|Non mi hanno permesso di usare il telefono.|«Allow someone to»; dopo «didn’t» il verbo base.
 e|The company expected me working on Saturdays.|working|The company expected me to work on Saturdays.|L’azienda si aspettava che lavorassi di sabato.|«Expect somebody to».
 v|When you are on «probation», the company can still decide not to keep you.|Quando sei in «probation» l’azienda può ancora decidere di non tenerti.|V|When you are on «probation», the company can still decide not to keep you.
 d|My new boss wants me to start on Monday and to attend a short training course.|Il mio nuovo capo vuole che cominci lunedì e che partecipi a un breve corso di formazione.
 t|Voglio che tu sappia che sono molto contento.|I want you to know that I am very happy.|are at do|«Want you to».|happy=contento
 p|The contract says that the company will let me work from home two days a week.|Il contratto dice che l’azienda mi lascerà lavorare da casa due giorni a settimana.
 ##LEZ xb|Perché cambiare
-s|«Mi sono licenziato perché volevo una nuova sfida»:|I resigned because I wanted a new challenge.|I resigned because I wanted a new challenging.|I resigned because wanted a challenge new.|Mi sono licenziato perché volevo una nuova sfida.|«Challenge».
+s|«Mi sono licenziato perché volevo una nuova sfida»:|I resigned because I wanted a new challenge.|I resigned because I wanted a new challenging.|I resigned because wanted a challenge new.|Mi sono licenziato perché volevo una nuova sfida.|«A new challenge» è il nome; «challenging» è un aggettivo.
 c|resign=licenziarsi;challenge=sfida;opportunity=opportunità;promotion=promozione;pay=paga
 a|My boss refused to give me a promotion, so I looked for a better opportunity.|are at on is|Il mio capo ha rifiutato di darmi una promozione, quindi ho cercato un’opportunità migliore.|«Promotion».|promotion=promozione
 w|They said I should not ask for more money.|TOLD|They told me not to ask for more money|Mi hanno detto di non chiedere più soldi.|«Told me not to».
@@ -308,18 +308,18 @@ v|If somebody gives you a «promotion», you get a better job in the same compan
 d|My sister encouraged me to apply, and she helped me to prepare for the interview.|Mia sorella mi ha incoraggiato a candidarmi e mi ha aiutato a prepararmi per il colloquio.
 p|I would like my future employer to offer me some training and a flexible timetable.|Vorrei che il mio futuro datore di lavoro mi offrisse un po’ di formazione e un orario flessibile.
 ##LEZ xc|Il primo giorno
-s|«Ci hanno detto di arrivare alle nove»:|They told us to arrive at nine.|They told us arrive at nine.|They told to us to arrive at nine.|Ci hanno detto di arrivare alle nove.|«Tell somebody to».
+s|«Ci hanno detto di arrivare alle nove»:|They told us to arrive at nine.|They told us arrive at nine.|They told to us to arrive at nine.|Ci hanno detto di arrivare alle nove.|«Tell someone to», senza «to» prima della persona.
 c|colleague=collega;introduce=presentare;tour=giro;badge=cartellino;password=password
 a|A colleague showed me around the building and introduced me to all the staff.|are at on is|Un collega mi ha fatto fare il giro dell’edificio e mi ha presentato a tutto il personale.|«Show around».|building=edificio
 t|Mi hanno dato un cartellino e mi hanno chiesto di firmare il registro.|They gave me a badge and asked me to sign the book.|are at do|«Ask me to».|sign=firmare
-s|«Ricordami di chiamare il cliente»:|Remind me to call the client.|Remind me calling the client.|Remind to me call the client.|Ricordami di chiamare il cliente.|«Remind somebody to».
+s|«Ricordami di chiamare il cliente»:|Remind me to call the client.|Remind me calling the client.|Remind to me call the client.|Ricordami di chiamare il cliente.|«Remind someone to» + verbo.
 e|My boss let me to choose my own desk.|to|My boss let me choose my own desk.|Il mio capo mi ha lasciato scegliere la scrivania.|Dopo «let» il verbo base.
 v|If somebody «shows you around», they take you to see a place.|Se qualcuno «shows you around», ti porta a vedere un posto.|V|If somebody «shows you around», they take you to see a place.
 d|They wanted me to feel comfortable, so they invited me to join the team for coffee.|Volevano che mi sentissi a mio agio, così mi hanno invitato a unirmi alla squadra per il caffè.
 t|Voglio che tutti si sentano benvenuti.|I want everybody to feel welcome.|are at do|«Want everybody to».|welcome=benvenuto
 p|On my first day, nobody expected me to do anything difficult, so I spent the morning reading the manual.|Il primo giorno nessuno si aspettava che facessi qualcosa di difficile, così ho passato la mattina a leggere il manuale.
 ##LEZ xd|Scrivere le dimissioni
-s|«Con la presente le comunico le mie dimissioni»:|I am writing to give you my notice.|I write for giving you my notice.|I am writing for give you my notice.|Con la presente le comunico le mie dimissioni.|«Give notice».
+s|«Con la presente le comunico le mie dimissioni»:|I am writing to give you my notice.|I write for giving you my notice.|I am writing for give you my notice.|Con la presente le comunico le mie dimissioni.|«Give notice» = dare le dimissioni con preavviso.
 c|notice=preavviso;thank=ringraziare;opportunity=opportunità;handover=passaggio di consegne;sincerely=cordialmente
 a|I would like to thank you for all the opportunities that you have given me in these years.|are at on is|Vorrei ringraziarla per tutte le opportunità che mi ha dato in questi anni.|«Opportunities».|opportunities=opportunità
 t|Vorrei che mi permettesse di lasciare l’azienda a fine mese.|I would like you to let me leave the company at the end of the month.|are at do|«Let me leave».|leave=lasciare
@@ -330,8 +330,8 @@ d|Please let me know if you want me to prepare a written report before I leave.|
 p|I would be grateful if you could tell me what you would like me to do in the last weeks.|Le sarei grato se potesse dirmi cosa vorrebbe che io facessi nelle ultime settimane.
 t|Il mio capo mi ha chiesto di scrivere una lettera.|My boss asked me to write a letter.|are at do|«Asked me to».|letter=lettera
 ##ASC
-k|Quando comincia il nuovo lavoro?|On 1 April|On 31 March|In May|The new company expects me to start on 1 April, so I will leave on 31 March.|Il primo aprile.|«Start on 1 April».
-k|Cosa ha detto il capo di non fare?|Not to worry|Not to come|Not to ask|My new boss told me not to worry about the first week at the company.|Di non preoccuparsi.|«Told me not to worry».
+k|Quando comincia il nuovo lavoro?|On 1 April|On 31 March|In May|The new company expects me to start on 1 April, so I will leave on 31 March.|Il primo aprile.|«To start on 1 April»: comincia il 1° aprile.
+k|Cosa ha detto il capo di non fare?|Not to worry|Not to come|Not to ask|My new boss told me not to worry about the first week at the company.|Di non preoccuparsi.|«Not to worry»: di non preoccuparsi.
 a|My manager advised me to take a few days off before starting the new job.|are at on is|Il mio responsabile mi ha consigliato di prendere qualche giorno libero prima di cominciare il nuovo lavoro.|«Advised me to».|manager=responsabile
 v|After «let» and «make» we use the base verb without «to».|Dopo «let» e «make» si usa il verbo base senza «to».|V|After «let» and «make» we use the base verb without «to».
 d|They made us wait for an hour because the manager was in a meeting.|Ci hanno fatto aspettare un’ora perché il direttore era in riunione.
@@ -404,11 +404,11 @@ e|The old people who they live alone need our help.|they|The old people who live
 d|Our volunteers, who are mostly students and retired workers, are the heart of the charity.|I nostri volontari, che sono per lo più studenti e lavoratori in pensione, sono il cuore dell’associazione.
 p|If you know someone who has some free time, please tell them about our charity.|Se conosci qualcuno che ha un po’ di tempo libero, parlagli per favore della nostra associazione.
 ##LEZ xa|Andare in pensione
-s|«Andrò in pensione a sessantasette anni»:|I will retire at the age of sixty-seven.|I will retire to sixty-seven years.|I will retire in sixty-seven.|Andrò in pensione a sessantasette anni.|«At the age of».
+s|«Andrò in pensione a sessantasette anni»:|I will retire at the age of sixty-seven.|I will retire to sixty-seven years.|I will retire in sixty-seven.|Andrò in pensione a sessantasette anni.|«At the age of» = all’età di.
 c|retire=andare in pensione;pension=pensione;savings=risparmi;hobby=hobby;garden=giardino
 a|When I retire, I will have more time for my hobbies and for my grandchildren.|are at on is|Quando andrò in pensione avrò più tempo per i miei hobby e per i nipoti.|«Retire».|grandchildren=nipoti
 t|Mio nonno, che ha settant’anni, cura il giardino ogni giorno.|My grandfather, who is seventy, looks after the garden every day.|are at do|«Who» tra virgole.|garden=giardino
-s|«Il giardino dove mio padre lavora è enorme»:|The garden where my father works is huge.|The garden what my father works is huge.|The garden which my father works is huge.|Il giardino dove mio padre lavora è enorme.|«Where».
+s|«Il giardino dove mio padre lavora è enorme»:|The garden where my father works is huge.|The garden what my father works is huge.|The garden which my father works is huge.|Il giardino dove mio padre lavora è enorme.|Per un luogo «where»: il giardino in cui lavora.
 e|My grandmother, which is eighty, still drives.|which|My grandmother, who is eighty, still drives.|Mia nonna, che ha ottant’anni, guida ancora.|Per le persone: «who».
 v|Your «pension» is the money that you receive every month when you stop working.|La tua «pension» è il denaro che ricevi ogni mese quando smetti di lavorare.|V|Your «pension» is the money that you receive every month when you stop working.
 d|People whose pension is low often have to find a part-time job.|Le persone la cui pensione è bassa spesso devono trovare un lavoro part-time.
@@ -426,18 +426,18 @@ v|A «charity» is an organisation that gives help and money to people who need 
 d|People who give their time to help others are often happier than people who think only of themselves.|Le persone che dedicano il loro tempo per aiutare gli altri sono spesso più felici di quelle che pensano solo a se stesse.
 p|Volunteers, whose work is not paid, usually do it because they want to feel useful to the community.|I volontari, il cui lavoro non è pagato, di solito lo fanno perché vogliono sentirsi utili alla comunità.
 ##LEZ xc|Il tempo libero dopo il lavoro
-s|«Mi piace il club dove vado il giovedì»:|I like the club where I go on Thursdays.|I like the club where I go there on Thursdays.|I like the club which I go on Thursdays.|Mi piace il club dove vado il giovedì.|«Where».
+s|«Mi piace il club dove vado il giovedì»:|I like the club where I go on Thursdays.|I like the club where I go there on Thursdays.|I like the club which I go on Thursdays.|Mi piace il club dove vado il giovedì.|Dopo «where» non si ripete «there».
 c|hobby=hobby;club=circolo;garden=giardino;travel=viaggiare;choir=coro
 a|I have joined a choir, which meets twice a week in the old school.|are at on is|Mi sono iscritto a un coro, che si riunisce due volte a settimana nella vecchia scuola.|«Choir».|choir=coro
 t|Mio marito, che ama viaggiare, vuole visitare l’Asia.|My husband, who loves travelling, wants to visit Asia.|are at do|«Who» tra virgole.|loves=ama
-s|«Ho incontrato un uomo il cui cane parla»:|I met a man whose dog can talk.|I met a man who his dog can talk.|I met a man which dog can talk.|Ho incontrato un uomo il cui cane parla.|«Whose».
+s|«Ho incontrato un uomo il cui cane parla»:|I met a man whose dog can talk.|I met a man who his dog can talk.|I met a man which dog can talk.|Ho incontrato un uomo il cui cane parla.|«Whose» indica possesso: il cui cane.
 e|The friends which I play cards with are all retired.|which|The friends that I play cards with are all retired.|Gli amici con cui gioco a carte sono tutti in pensione.|Per le persone: «that» o «who».
 v|When you «retire», you stop working because of your age.|Quando vai in «retire» smetti di lavorare a causa dell’età.|V|When you «retire», you stop working because of your age.
 d|My hobbies, which include painting and cooking, take up most of my free time.|I miei hobby, che comprendono la pittura e la cucina, occupano la maggior parte del mio tempo libero.
 t|Questo è il posto dove ci incontriamo ogni martedì.|This is the place where we meet every Tuesday.|are at do|«Where».|meet=incontrarsi
 p|My neighbour, whose husband is retired, has just started a course that teaches how to paint.|La mia vicina, il cui marito è in pensione, ha appena cominciato un corso che insegna a dipingere.
 ##LEZ xd|Scrivere un discorso o un annuncio
-s|«Oggi salutiamo una collega che ha lavorato qui per vent’anni»:|Today we say goodbye to a colleague who has worked here for twenty years.|Today we say goodbye to a colleague which has worked here for twenty years.|Today we say goodbye to a colleague whose worked here for twenty years.|Oggi salutiamo una collega che ha lavorato qui per vent’anni.|«Who».
+s|«Oggi salutiamo una collega che ha lavorato qui per vent’anni»:|Today we say goodbye to a colleague who has worked here for twenty years.|Today we say goodbye to a colleague which has worked here for twenty years.|Today we say goodbye to a colleague whose worked here for twenty years.|Oggi salutiamo una collega che ha lavorato qui per vent’anni.|Per le persone «who»; «whose» serve per il possesso.
 c|farewell=addio;speech=discorso;memory=ricordo;gift=regalo;toast=brindisi
 a|We have bought a small gift, which we hope that you will enjoy.|are at on is|Abbiamo comprato un piccolo regalo, che speriamo ti piaccia.|«Which» tra virgole.|gift=regalo
 t|Il brindisi che faremo è per te.|The toast that we will make is for you.|are at do|«That».|toast=brindisi
@@ -448,8 +448,8 @@ d|I will always remember the people who helped me during my first years in this 
 p|We wish you a long, happy and healthy retirement, and we hope that you will come and visit us often.|Ti auguriamo una pensione lunga, felice e in salute e speriamo che verrai spesso a trovarci.
 t|Quando ripenso a questi anni, sorrido.|When I think about these years, I smile.|are at do|«Think about».|smile=sorridere
 ##ASC
-k|Chi aiuta l’associazione?|Old people who live alone|Children|Animals|Our charity helps old people who live alone, and our volunteers visit them twice a week.|Gli anziani che vivono soli.|«Old people who live alone».
-k|Dove andrà a vivere il signor Rossi?|By the sea|In the mountains|In a big city|Mr Rossi will go and live in a village by the sea, where he has a small house.|In un paese sul mare.|«A village by the sea».
+k|Chi aiuta l’associazione?|Old people who live alone|Children|Animals|Our charity helps old people who live alone, and our volunteers visit them twice a week.|Gli anziani che vivono soli.|«Old people who live alone»: anziani che vivono soli.
+k|Dove andrà a vivere il signor Rossi?|By the sea|In the mountains|In a big city|Mr Rossi will go and live in a village by the sea, where he has a small house.|In un paese sul mare.|«In a village by the sea» = in un paese sul mare.
 a|The person who answered the phone said that the manager was not available.|are at on is|La persona che ha risposto al telefono ha detto che il direttore non era disponibile.|«Who».|available=disponibile
 v|We use «where» for places and «whose» for belonging.|Usiamo «where» per i luoghi e «whose» per l’appartenenza.|V|We use «where» for places and «whose» for belonging.
 d|My grandmother, who is eighty-five, goes to the same café every morning for her coffee.|Mia nonna, che ha ottantacinque anni, va ogni mattina nello stesso bar per il caffè.
@@ -500,7 +500,7 @@ e|By December we will be hiring fifty new people.|hiring|By December we will hav
 d|The director, whose first job was in a small shop, now leads a company with five offices.|La direttrice, il cui primo lavoro era in un piccolo negozio, ora guida un’azienda con cinque uffici.
 p|If the results keep improving, the company will open a fifth office next year.|Se i risultati continuano a migliorare, l’azienda aprirà un quinto ufficio l’anno prossimo.
 ##LEZ lez1|Obblighi, passivo e present perfect continuous
-s|«Non devi venire domani»:|You don’t have to come tomorrow.|You mustn’t to come tomorrow.|You haven’t to come tomorrow.|Non devi venire domani.|«Don’t have to».
+s|«Non devi venire domani»:|You don’t have to come tomorrow.|You mustn’t to come tomorrow.|You haven’t to come tomorrow.|Non devi venire domani.|«Don’t have to» = non è necessario; «mustn’t» vieta.
 z|The report [was/is/has] written by Anna, who [has been/is/was] working here since June.|Il rapporto è stato scritto da Anna, che lavora qui da giugno.|Passivo; present perfect continuous.
 w|It started raining two hours ago and it is still raining.|BEEN|It has been raining for two hours|Piove da due ore.|«Has been raining».
 t|I nuovi computer sono stati consegnati ieri.|The new computers were delivered yesterday.|are at do|Passivo passato.|delivered=consegnati
@@ -522,11 +522,11 @@ e|He asked me sending the contract to you.|sending|He asked me to send the contr
 d|You don’t have to come to the office tomorrow, because the meeting has been moved online.|Non devi venire in ufficio domani perché la riunione è stata spostata online.
 p|Could you call the client and thank him for his visit, if you have a moment?|Potresti chiamare il cliente e ringraziarlo per la visita, se hai un momento?
 ##LEZ xa|E-mail e telefonate
-s|«Le scrivo in merito al suo ordine»:|I am writing about your order.|I write for about your order.|I am writing on about your order.|Le scrivo in merito al suo ordine.|«Writing about».
+s|«Le scrivo in merito al suo ordine»:|I am writing about your order.|I write for about your order.|I am writing on about your order.|Le scrivo in merito al suo ordine.|«I am writing about» = le scrivo riguardo a.
 c|order=ordine;invoice=fattura;delivery=consegna;refund=rimborso;complaint=reclamo
 a|I would like to complain about the delivery, because the products were damaged when they arrived.|are at on is|Vorrei lamentarmi della consegna, perché i prodotti erano rovinati quando sono arrivati.|«Complain about».|damaged=rovinati
 t|Abbiamo ricevuto il suo reclamo e le manderemo un rimborso.|We have received your complaint and we will send you a refund.|are at do|«Refund».|refund=rimborso
-s|«Mi scuso per il ritardo»:|I apologise for the delay.|I am apologise for the delay.|I apologise of the delay.|Mi scuso per il ritardo.|«Apologise for».
+s|«Mi scuso per il ritardo»:|I apologise for the delay.|I am apologise for the delay.|I apologise of the delay.|Mi scuso per il ritardo.|«Apologise for»: è un verbo, senza «am».
 e|Could you tell me where is the invoice?|is|Could you tell me where the invoice is?|Può dirmi dov’è la fattura?|Domanda indiretta.
 v|An «invoice» is a document that says how much money you must pay for something.|Una «invoice» è un documento che dice quanto devi pagare per qualcosa.|V|An «invoice» is a document that says how much money you must pay for something.
 d|Your order will be sent tomorrow morning, and you will receive an email with the tracking number.|Il suo ordine sarà spedito domani mattina e riceverà una e-mail con il numero di tracciamento.
@@ -544,18 +544,18 @@ v|The «deadline» is the last moment when something must be finished.|La «dead
 d|Neither of us can attend the meeting on Tuesday, so we suggest that you move it to Wednesday.|Nessuno dei due può partecipare alla riunione di martedì, quindi suggeriamo di spostarla a mercoledì.
 p|I would like each member of the team to bring their ideas to the next meeting.|Vorrei che ogni membro della squadra portasse le proprie idee alla prossima riunione.
 ##LEZ xc|Colloqui e carriera
-s|«Lavoro in questo campo da cinque anni»:|I have been working in this field for five years.|I am working in this field since five years.|I work in this field for five years ago.|Lavoro in questo campo da cinque anni.|«Have been working… for».
+s|«Lavoro in questo campo da cinque anni»:|I have been working in this field for five years.|I am working in this field since five years.|I work in this field for five years ago.|Lavoro in questo campo da cinque anni.|Dura ancora: have been working + for.
 c|experience=esperienza;skill=competenza;career=carriera;goal=obiettivo;strength=punto di forza
 a|If I got the job, I would start by meeting every member of the team and learning how they work.|are at on is|Se ottenessi il lavoro comincerei incontrando ogni membro della squadra e imparando come lavorano.|Secondo condizionale.|meeting=incontrando
 t|Sono riuscito a finire il corso nonostante il lavoro.|I managed to finish the course in spite of my job.|are at do|«Managed to».|spite=nonostante
-s|«Mi hanno chiesto di portare il curriculum»:|They asked me to bring my CV.|They asked me bring my CV.|They asked to me to bring my CV.|Mi hanno chiesto di portare il curriculum.|«Ask somebody to».
+s|«Mi hanno chiesto di portare il curriculum»:|They asked me to bring my CV.|They asked me bring my CV.|They asked to me to bring my CV.|Mi hanno chiesto di portare il curriculum.|«Ask someone to» + verbo.
 e|I am good in explain difficult things.|explain|I am good at explaining difficult things.|Sono bravo a spiegare cose difficili.|«Good at» + -ing.
 v|Your «career» is the series of jobs that you do during your working life.|La tua «career» è la serie di lavori che fai durante la vita lavorativa.|V|Your «career» is the series of jobs that you do during your working life.
 d|In five years I would like to be the manager of a small team, but I know that I will have to learn a lot.|Fra cinque anni vorrei essere responsabile di una piccola squadra, ma so che dovrò imparare molto.
 t|Il mio obiettivo è diventare responsabile entro i trent’anni.|My goal is to become a manager before I am thirty.|are at do|«Goal».|become=diventare
 p|When I was asked about my weaknesses, I explained that I get nervous when I speak in public.|Quando mi hanno chiesto dei miei punti deboli ho spiegato che mi agito quando parlo in pubblico.
 ##LEZ xd|Scrivere un rapporto sul lavoro
-s|«Scrivo per fare un rapporto sulla mia giornata»:|I am writing to report on my working day.|I write for reporting on my working day.|I am writing for report my working day.|Scrivo per fare un rapporto sulla mia giornata.|«Report on».
+s|«Scrivo per fare un rapporto sulla mia giornata»:|I am writing to report on my working day.|I write for reporting on my working day.|I am writing for report my working day.|Scrivo per fare un rapporto sulla mia giornata.|«Report on» = fare un rapporto su; lo scopo con «to».
 c|report=rapporto;result=risultato;progress=progresso;problem=problema;solution=soluzione
 a|Because of the delay in delivery, the project has been stopped for two weeks.|are at on is|A causa del ritardo nella consegna il progetto è fermo da due settimane.|«Because of».|delay=ritardo
 t|Come risultato, abbiamo deciso di cambiare fornitore.|As a result, we decided to change supplier.|are at do|«As a result».|supplier=fornitore
@@ -566,8 +566,8 @@ d|The committee, which met on Monday, has decided that the project will be appro
 p|By the time the new manager arrives, we will have finished the report and sent it to everybody.|Quando arriverà il nuovo responsabile avremo finito il rapporto e l’avremo mandato a tutti.
 t|Spero di poter partecipare alla riunione la prossima settimana.|I hope that I will be able to attend the meeting next week.|are at do|«Be able to».|attend=partecipare
 ##ASC
-k|Cosa è stato aperto in Spagna?|Three new offices|Two shops|A factory|Three new offices were opened in Spain last year, and many employees have been trained.|Tre nuovi uffici.|«Three new offices were opened».
-k|Perché Sara non deve venire in ufficio?|The meeting is online|It is closed|It is a holiday|You don’t have to come, because the meeting has been moved online.|Perché la riunione è online.|«Moved online».
+k|Cosa è stato aperto in Spagna?|Three new offices|Two shops|A factory|Three new offices were opened in Spain last year, and many employees have been trained.|Tre nuovi uffici.|«Three new offices were opened»: tre nuovi uffici.
+k|Perché Sara non deve venire in ufficio?|The meeting is online|It is closed|It is a holiday|You don’t have to come, because the meeting has been moved online.|Perché la riunione è online.|«The meeting has been moved online»: si fa in rete.
 a|If I had a bigger salary, I would buy a house near the sea and work less.|are at on is|Se avessi uno stipendio più alto comprerei una casa vicino al mare e lavorerei meno.|Secondo condizionale.|salary=stipendio
 v|The passive voice is used when the action is more important than the person who does it.|Il passivo si usa quando l’azione è più importante di chi la compie.|V|The passive voice is used when the action is more important than the person who does it.
 d|By the end of the year the company will have opened its fifth office and hired fifty new people.|Entro la fine dell’anno l’azienda avrà aperto il quinto ufficio e assunto cinquanta nuove persone.

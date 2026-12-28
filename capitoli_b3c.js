@@ -32,7 +32,7 @@ s|«Mi hanno rubato la bici»:|I had my bike stolen.|I had stolen my bike yester
 z|The shop [was robbed/robbed/was rob] last night and a lot of jewellery [was stolen/stole/has stole].|Ieri notte il negozio è stato rapinato e rubati molti gioielli.|«Rob» un luogo; «steal» una cosa.
 w|Somebody has taken my umbrella.|BEEN|My umbrella has been taken|Hanno preso il mio ombrello.|Passivo del present perfect.
 t|È una piccola borsa nera di pelle.|It is a small black leather bag.|at do are|Ordine degli aggettivi.|leather=pelle
-s|«Il mio nome era scritto dentro»:|My name was written inside.|My name was wrote inside.|My name was writing inside.|Il mio nome era scritto dentro.|«Write, wrote, written».
+s|«Il mio nome era scritto dentro»:|My name was written inside.|My name was wrote inside.|My name was writing inside.|Il mio nome era scritto dentro.|Passivo: was + participio (written).
 e|The thief run away before anybody could stop him.|run|The thief ran away before anybody could stop him.|Il ladro scappò prima che qualcuno lo fermasse.|Passato di «run»: «ran».
 a|A pickpocket took my wallet from my back pocket while I was getting on.|at on is do|Un borseggiatore mi ha preso il portafoglio dalla tasca dietro mentre salivo.|«While» + past continuous.|pocket=tasca
 v|«Steal» is used for things and «rob» for people or places.|«Steal» si usa per le cose e «rob» per persone o luoghi.|V|«Steal» is used for things and «rob» for people or places.
@@ -50,18 +50,18 @@ e|She asked me to describe of the mark on the side of the camera.|of|She asked m
 d|Had the cleaner kept it, there would have been no way of proving that it was mine.|Se l’avesse tenuta, non ci sarebbe stato modo di provare che era mia.
 p|It is amazing how often honest strangers return what we were sure had gone for ever.|È incredibile quante volte sconosciuti onesti restituiscono ciò che credevamo perso.
 ##LEZ xa|Descrivere un oggetto
-s|«Di che colore è?»:|What colour is it?|Which colour has it?|What colour has it got to?|Di che colore è?|«What colour is».
+s|«Di che colore è?»:|What colour is it?|Which colour has it?|What colour has it got to?|Di che colore è?|Il colore si chiede con «to be»: What colour is it?
 c|strap=tracolla;zip=cerniera;handle=manico;pocket=tasca;scratch=graffio
 a|It has two outside pockets and a broken zip on the left hand side.|at on is do|Ha due tasche esterne e una cerniera rotta a sinistra.|«On the left».|zip=cerniera
 t|Che marca è?|What make is it?|at are do|«Make» = marca.|make=marca
-s|«È di plastica trasparente»:|It is made of clear plastic.|It is made in clear plastic of.|It is making of clear plastic.|È di plastica trasparente.|«Made of».
+s|«È di plastica trasparente»:|It is made of clear plastic.|It is made in clear plastic of.|It is making of clear plastic.|È di plastica trasparente.|«Made of» + materiale.
 e|The case is made from the leather and has a brass lock.|the|The case is made from leather and has a brass lock.|La custodia è di pelle con una serratura d’ottone.|Materiali senza articolo.
 v|The «strap» is the part of a bag that goes over your shoulder.|La «strap» è la tracolla.|V|The «strap» is the part of a bag that goes over your shoulder.
 d|It is about the size of a paperback book, only rather heavier than you would expect.|È grande come un tascabile, solo più pesante di quanto pensi.
 t|Ha le mie iniziali sul davanti.|It has my initials on the front.|at do is|«On the front».|initials=iniziali
 p|A detail that only the owner knows is the best proof that something is yours.|Un dettaglio noto solo al proprietario è la prova migliore che una cosa è tua.
 ##LEZ xb|Al commissariato
-s|«Vorrei denunciare un furto»:|I want to report a theft.|I want to denounce a thief.|I want reporting a theft.|Vorrei denunciare un furto.|«Report a theft».
+s|«Vorrei denunciare un furto»:|I want to report a theft.|I want to denounce a thief.|I want reporting a theft.|Vorrei denunciare un furto.|«Report a theft» = denunciare un furto.
 c|theft=furto;thief=ladro;witness=testimone;officer=agente;evidence=prova
 a|The officer asked whether there had been any witnesses in the square.|at on is do|L’agente chiese se ci fossero stati testimoni in piazza.|Domanda indiretta.|witnesses=testimoni
 w|The last time I saw it was at ten o’clock.|SINCE|I have not seen it since ten o’clock|Non la vedo dalle dieci.|«Since» + momento.
@@ -76,14 +76,14 @@ s|«Stavo pagando quando è sparita»:|I was paying when it disappeared.|I paid 
 c|snatch=scippare;disappear=sparire;chase=inseguire;shout=gridare;realise=rendersi conto
 a|By the time I realised what had happened, the two boys had turned the corner.|at on is do|Quando capii cos’era successo, i due ragazzi avevano girato l’angolo.|Past perfect.|corner=angolo
 t|Un passante lo ha inseguito.|A passer by chased him.|at do is|«Chase».|chased=inseguito
-s|«Non mi sono accorto di niente»:|I did not notice anything.|I did not noticed nothing.|I have not notice anything yesterday.|Non mi sono accorto di niente.|«Not … anything».
+s|«Non mi sono accorto di niente»:|I did not notice anything.|I did not noticed nothing.|I have not notice anything yesterday.|Non mi sono accorto di niente.|Con «did not» il verbo base e «anything».
 e|While we were take photographs, one of the bags vanished.|take|While we were taking photographs, one of the bags vanished.|Mentre facevamo foto, una borsa è sparita.|«Were» + -ing.
 v|To «chase» somebody is to run after them in order to catch them.|«Chase» è inseguire per prendere.|V|To «chase» somebody is to run after them in order to catch them.
 d|She shouted so loudly that the man dropped the purse and kept on running.|Gridò così forte che l’uomo lasciò cadere il borsellino e continuò a correre.
 t|Per fortuna non mancava nessun documento.|Luckily no documents were missing.|at do is|Plurale con «no».|missing=mancante
 p|Most thieves choose people who look lost, tired or too busy to notice.|Quasi tutti i ladri scelgono chi sembra smarrito, stanco o troppo indaffarato.
 ##LEZ xd|Scrivere la denuncia
-s|«Il valore è di circa trecento euro»:|It is worth about three hundred euros.|It costs of about three hundred euros.|Its worth is of three hundreds euros.|Vale circa trecento euro.|«Be worth».
+s|«Il valore è di circa trecento euro»:|It is worth about three hundred euros.|It costs of about three hundred euros.|Its worth is of three hundreds euros.|Vale circa trecento euro.|«Be worth» = valere; senza «of».
 c|value=valore;serial number=numero di serie;report=denuncia;recover=recuperare;missing=scomparso
 a|I would be grateful if you could let me know as soon as anything turns up.|at on is do|Le sarei grato se mi avvisasse appena salta fuori qualcosa.|«Turn up» = ricomparire.|turns up=salta fuori
 t|Allego una foto dell’orologio.|I attach a photo of the watch.|at do is|«Attach» = allegare.|watch=orologio
@@ -94,8 +94,8 @@ d|The keys were never recovered, so we had to have all the locks changed at home
 p|A clear description saves the staff from opening every bag on the shelf.|Una descrizione chiara risparmia al personale di aprire ogni borsa sullo scaffale.
 t|Nessuno l’ha ancora trovata.|Nobody has found it yet.|at do is|«Yet» in fondo.|found=trovata
 ##ASC
-k|Che ora era quando sparì la borsa?|About half past seven|Noon|Nine in the morning|The report says that the theft happened in the evening, around seven thirty.|Verso le sette e mezza.|«Around seven thirty».
-k|Cosa ha dovuto descrivere per riavere la macchina?|A scratch|The lens|The photos|To prove the camera was theirs, the writer had to talk about a mark on its side.|Un graffio.|«A mark on its side».
+k|Che ora era quando sparì la borsa?|About half past seven|Noon|Nine in the morning|The report says that the theft happened in the evening, around seven thirty.|Verso le sette e mezza.|«Around seven thirty»: verso le sette e mezza di sera.
+k|Cosa ha dovuto descrivere per riavere la macchina?|A scratch|The lens|The photos|To prove the camera was theirs, the writer had to talk about a mark on its side.|Un graffio.|«A mark on its side»: un segno sul fianco.
 a|Visitors are advised not to leave their belongings on the backs of chairs.|at on is do|Si consiglia ai visitatori di non lasciare le cose sugli schienali.|«Be advised not to».|backs=schienali
 v|A «pickpocket» steals from people’s pockets or bags.|Un «pickpocket» ruba da tasche o borse.|V|A «pickpocket» steals from people’s pockets or bags.
 d|Fortunately the driver had seen everything and was able to describe the man clearly.|Per fortuna l’autista aveva visto tutto e poté descrivere bene l’uomo.
@@ -150,7 +150,7 @@ s|«Non serve il visto»:|You don’t have to get a visa.|You mustn’t get a vi
 z|You [mustn’t/don’t have to/needn’t to] carry knives on board, but you [don’t have to/mustn’t/haven’t] remove your watch.|Vietato portare coltelli a bordo, ma non serve togliere l’orologio.|Divieto contro non necessità.
 w|It was a mistake not to check the date of my passport.|SHOULD|I should have checked my passport|Avrei dovuto controllare il passaporto.|«Should have» + participio.
 t|Il mio passaporto scade a giugno.|My passport expires in June.|at do is|Orario/scadenza: present simple.|expires=scade
-s|«Non ti è permesso filmare qui»:|You are not allowed to film here.|You are not allow to film here.|You do not allowed filming here.|Non è permesso filmare.|«Be allowed to».
+s|«Non ti è permesso filmare qui»:|You are not allowed to film here.|You are not allow to film here.|You do not allowed filming here.|Non è permesso filmare.|«Be allowed to» = avere il permesso di.
 e|Travellers have to showing their documents at the border.|showing|Travellers have to show their documents at the border.|I viaggiatori devono mostrare i documenti al confine.|«Have to» + base.
 a|Children need their own passport, however young they may be.|at on is do|I bambini hanno bisogno del proprio passaporto, per piccoli che siano.|«However» + aggettivo.|own=proprio
 v|«Mustn’t» means that something is forbidden.|«Mustn’t» significa che è vietato.|V|«Mustn’t» means that something is forbidden.
@@ -168,7 +168,7 @@ e|He wrote down the name of the village where was it made.|was|He wrote down the
 d|She still maintains that the young man took it home and had it for supper.|Sostiene ancora che il giovanotto se lo sia portato a casa per cena.
 p|Rules about food exist to stop diseases from crossing borders, not to spoil a visit.|Le regole sul cibo servono a fermare le malattie, non a rovinare una visita.
 ##LEZ xa|Controllo documenti
-s|«Qual è lo scopo del viaggio?»:|What is the purpose of your visit?|Which is the scope of your visit?|What is for your visit purpose?|Qual è lo scopo della visita?|«Purpose».
+s|«Qual è lo scopo del viaggio?»:|What is the purpose of your visit?|Which is the scope of your visit?|What is for your visit purpose?|Qual è lo scopo della visita?|«Purpose» = scopo; «scope» vuol dire ambito.
 c|border=confine;visa=visto;purpose=scopo;stay=soggiorno;holder=titolare
 a|I am here on holiday and I will be staying with friends for ten days.|at on is do|Sono in vacanza e starò da amici dieci giorni.|«On holiday».|staying=alloggiando
 t|Ha un biglietto di ritorno?|Have you got a return ticket?|at do is|«Have got».|return=ritorno
@@ -194,14 +194,14 @@ s|«Il mio passaporto è scaduto»:|My passport has run out.|My passport has ran
 c|consulate=consolato;renew=rinnovare;expire=scadere;temporary=provvisorio;apply=fare richiesta
 a|You can apply for a temporary document at your consulate in the capital.|at on is do|Puoi chiedere un documento provvisorio al consolato nella capitale.|«Apply for».|consulate=consolato
 t|Devo rinnovare la carta d’identità.|I need to renew my identity card.|at do is|«Renew».|renew=rinnovare
-s|«Ci vogliono due giorni lavorativi»:|It takes two working days.|It wants two days of work.|It takes two days worked.|Ci vogliono due giorni lavorativi.|«It takes».
+s|«Ci vogliono due giorni lavorativi»:|It takes two working days.|It wants two days of work.|It takes two days worked.|Ci vogliono due giorni lavorativi.|«It takes» + tempo; «working days» = giorni lavorativi.
 e|You will need two photographs and a proof of who are you.|are|You will need two photographs and a proof of who you are.|Servono due foto e una prova di chi sei.|Ordine affermativo.
 v|A «consulate» helps citizens of its own country when they are abroad.|Un «consulate» aiuta i connazionali all’estero.|V|A «consulate» helps citizens of its own country when they are abroad.
 d|Had I kept a copy of the old one, the whole business would have been far quicker.|Con una copia del vecchio, tutta la faccenda sarebbe stata molto più rapida.
 t|L’ufficio apre solo di mattina.|The office is only open in the mornings.|at do are|«Only» prima dell’aggettivo.|mornings=mattine
 p|Send a picture of your documents to yourself before you leave.|Mandati una foto dei documenti prima di partire.
 ##LEZ xd|Scrivere al consolato
-s|«Vorrei un appuntamento»:|I would like to make an appointment.|I would like to take an appointment of.|I would like making appointment.|Vorrei un appuntamento.|«Make an appointment».
+s|«Vorrei un appuntamento»:|I would like to make an appointment.|I would like to take an appointment of.|I would like making appointment.|Vorrei un appuntamento.|Un appuntamento si prende con «make».
 c|appointment=appuntamento;citizen=cittadino;form=modulo;signature=firma;proof=prova
 a|Please tell me which forms I have to fill in and how much the fee is.|at on is do|La prego di dirmi quali moduli compilare e quanto è la tassa.|Domanda indiretta.|fee=tassa
 t|Sono un cittadino italiano.|I am an Italian citizen.|at do is|Nazionalità maiuscola.|citizen=cittadino
@@ -212,8 +212,8 @@ d|The woman at the desk could not have been more helpful, although it was nearly
 p|Arrive with every paper you can think of, and you may only need to go once.|Arriva con ogni carta che ti viene in mente e forse basterà andare una volta.
 t|Firmi in fondo alla pagina.|Sign at the bottom of the page.|at do is|«At the bottom».|bottom=fondo
 ##ASC
-k|Dove bisogna andare se si è incerti?|To the red channel|To the green exit|To the café|Anyone who is not sure should walk through the red lane and put a question to the staff.|Al canale rosso.|«The red lane».
-k|Cosa fece il doganiere alla fine?|Noted the village name|Gave the salami back|Fined the grandmother|At the end of the lecture, the young man took a note of where the food came from.|Annotò il paese.|«Where the food came from».
+k|Dove bisogna andare se si è incerti?|To the red channel|To the green exit|To the café|Anyone who is not sure should walk through the red lane and put a question to the staff.|Al canale rosso.|«Walk through the red lane»: il canale rosso, quello delle cose da dichiarare.
+k|Cosa fece il doganiere alla fine?|Noted the village name|Gave the salami back|Fined the grandmother|At the end of the lecture, the young man took a note of where the food came from.|Annotò il paese.|«Took a note of where the food came from»: segnò la provenienza.
 a|Passports must be shown again when you leave the country by ferry.|at on is do|Il passaporto va mostrato di nuovo quando lasci il paese in traghetto.|«Must be shown».|shown=mostrati
 v|To «declare» goods is to tell the officers that you have them.|«Declare» le merci è dire agli agenti che le hai.|V|To «declare» goods is to tell the officers that you have them.
 d|The queue for visitors from abroad was moving far more slowly than the other one.|La coda per gli stranieri scorreva molto più lenta dell’altra.
@@ -277,7 +277,7 @@ p|A good detective says what the clues allow, and not one word more.|Un bravo de
 ##LEZ lez3|L’enigma del rifugio
 r|@t133b|Cosa c’è di strano nelle scarpe?|They are dry|They are new|They are the wrong size|Sono asciutte.|«Perfectly dry».
 r|@t133b|Qual è la spiegazione?|He lives next door and was asleep|He came by helicopter|He was lost for a week|Abita lì dietro e ha dormito.|«A very long nap».
-s|«Non può aver percorso il sentiero»:|He can’t have walked up the path.|He mustn’t have walked up the path.|He can’t had walked up the path.|Non può aver fatto il sentiero.|«Can’t have».
+s|«Non può aver percorso il sentiero»:|He can’t have walked up the path.|He mustn’t have walked up the path.|He can’t had walked up the path.|Non può aver fatto il sentiero.|Deduzione negativa sul passato: can’t have + participio.
 z|He [must have/must of/must had] left in a hurry, [because/although/unless] he has nothing with him.|Deve essere uscito in fretta perché non ha niente con sé.|«Must have»; causa.
 w|It is possible that he was sheltering somewhere close.|MIGHT|He might have been sheltering nearby|Forse si riparava lì vicino.|«Might have been» + -ing.
 a|If he had come up from the valley, his trousers would be wet through.|at on is do|Se fosse salito dalla valle, avrebbe i pantaloni fradici.|«Wet through».|through=completamente
@@ -286,11 +286,11 @@ e|The warden must has known the man for many years.|has|The warden must have kno
 d|The least exciting explanation is, more often than not, the one that turns out to be true.|La spiegazione meno emozionante è quasi sempre quella vera.
 p|Before you decide that something is a mystery, ask who might simply know the answer.|Prima di decidere che è un mistero, chiedi a chi potrebbe semplicemente sapere.
 ##LEZ xa|Deduzioni sul presente
-s|«Deve esserci un errore»:|There must be a mistake.|There must to be a mistake.|It must have there a mistake.|Ci deve essere un errore.|«There must be».
+s|«Deve esserci un errore»:|There must be a mistake.|There must to be a mistake.|It must have there a mistake.|Ci deve essere un errore.|«There must be»: deduzione quasi certa; «must» senza «to».
 c|clue=indizio;guess=ipotesi;certain=certo;likely=probabile;impossible=impossibile
 a|Judging by their accents, they could be from somewhere in the north.|at on is do|Dall’accento potrebbero essere di qualche parte del nord.|«Judging by».|accents=accenti
 t|Stai scherzando, vero?|You must be joking, surely?|at do is|«Must be joking».|joking=scherzando
-s|«Può darsi che non lo sappia»:|She may not know about it.|She mays not know about it.|She may not to know about it.|Forse non lo sa.|«May not».
+s|«Può darsi che non lo sappia»:|She may not know about it.|She mays not know about it.|She may not to know about it.|Forse non lo sa.|«May not» + verbo base; niente -s con i modali.
 e|He is wearing a uniform, so he must work for the railway company surely is.|is|He is wearing a uniform, so he must work for the railway company surely.|Ha la divisa, lavorerà di certo per le ferrovie.|Niente verbo in più.
 v|A «clue» is a piece of information that helps you solve a problem.|Un «clue» è un indizio che aiuta a risolvere.|V|A «clue» is a piece of information that helps you solve a problem.
 d|With that many cameras round his neck, he is hardly likely to be a plumber.|Con tutte quelle macchine al collo, difficile che sia un idraulico.
@@ -308,11 +308,11 @@ v|«Might have done» means that it is possible that someone did it.|«Might hav
 d|The driver can’t have seen us waving, or he would surely have stopped.|L’autista non può averci visto, o si sarebbe fermato.
 p|When something goes missing, look first in the place where you are sure it is not.|Quando sparisce qualcosa, cerca prima dove sei sicuro che non sia.
 ##LEZ xc|Indovinare i posti
-s|«Questo dev’essere il porto vecchio»:|This must be the old harbour.|This must being the old harbour.|This has must be the old harbour.|Questo dev’essere il porto vecchio.|«Must be».
+s|«Questo dev’essere il porto vecchio»:|This must be the old harbour.|This must being the old harbour.|This has must be the old harbour.|Questo dev’essere il porto vecchio.|«Must be» = deve essere (deduzione).
 c|harbour=porto;ruin=rovina;landmark=punto di riferimento;tower=torre;ancient=antico
 a|Those stones may once have been part of an ancient temple or theatre.|at on is do|Quelle pietre forse facevano parte di un antico tempio o teatro.|«May have been».|once=un tempo
 t|La torre non può essere così antica.|The tower can’t be that old.|at do is|«That old» = così vecchia.|tower=torre
-s|«Saremo quasi arrivati»:|We must be nearly there.|We must to be nearly there.|We must been nearly there.|Saremo quasi arrivati.|«Must be there».
+s|«Saremo quasi arrivati»:|We must be nearly there.|We must to be nearly there.|We must been nearly there.|Saremo quasi arrivati.|«We must be nearly there»: modale + verbo base.
 e|There is salt in the air, so the sea must not being far away.|being|There is salt in the air, so the sea must not be far away.|C’è odore di sale, il mare non sarà lontano.|«Must not be» come deduzione.
 v|A «ruin» is what is left of an old building.|Una «ruin» è ciò che resta di un edificio antico.|V|A «ruin» is what is left of an old building.
 d|To judge from the size of the doors, the people who built it must have been rich.|A giudicare dalle porte, chi la costruì doveva essere ricco.
@@ -330,8 +330,8 @@ d|We never did discover who had sent it, and perhaps that is why we still talk a
 p|Every family has one story whose ending nobody has managed to explain.|Ogni famiglia ha una storia il cui finale nessuno è riuscito a spiegare.
 t|Lo straniero deve aver sbagliato porta.|The stranger must have got the wrong door.|at do is|«Get wrong».|stranger=sconosciuto
 ##ASC
-k|Cosa pensa la narratrice che facciano i vicini?|Photograph birds|Look for gold|Work at night|The writer believes that the couple may be waiting with cameras for the birds that live on the wet land.|Fotografano uccelli.|«With cameras for the birds».
-k|Che tempo faceva da mezzogiorno?|It had been raining|It was snowing|It was very hot|Water had been falling from the sky since twelve o’clock when the man appeared.|Pioveva.|«Since twelve o’clock».
+k|Cosa pensa la narratrice che facciano i vicini?|Photograph birds|Look for gold|Work at night|The writer believes that the couple may be waiting with cameras for the birds that live on the wet land.|Fotografano uccelli.|«Waiting with cameras for the birds»: fotografano uccelli.
+k|Che tempo faceva da mezzogiorno?|It had been raining|It was snowing|It was very hot|Water had been falling from the sky since twelve o’clock when the man appeared.|Pioveva.|«Water had been falling from the sky»: pioveva.
 a|There might be a simpler explanation that neither of us has thought of yet.|at on is do|Forse c’è una spiegazione più semplice a cui nessuno ha pensato.|«Think of».|simpler=più semplice
 v|If you are «exhausted», you are extremely tired.|Se sei «exhausted», sei stanchissimo.|V|If you are «exhausted», you are extremely tired.
 d|The smell of fresh bread told us that a bakery could not be more than a street away.|Il profumo di pane ci diceva che un forno era al massimo a una strada.
@@ -395,7 +395,7 @@ p|The end of an indirect question looks exactly like an ordinary sentence.|La fi
 ##LEZ lez3|Perché la cortesia funziona
 r|@t134b|Cosa danno le parole cortesi?|Time to the listener|More information|A better map|Danno tempo a chi ascolta.|«What they give is time».
 r|@t134b|Cosa succede con una domanda brusca?|People point and walk on|People call the police|People laugh loudly|La gente indica e tira dritto.|«Point and walk on».
-s|«Nessuno si è mai perso per troppa cortesia»:|Nobody has ever been lost for being too polite.|Nobody has never been lost for being too polite.|Nobody have ever been lost for be too polite.|Nessuno si è perso per cortesia.|«Nobody … ever».
+s|«Nessuno si è mai perso per troppa cortesia»:|Nobody has ever been lost for being too polite.|Nobody has never been lost for being too polite.|Nobody have ever been lost for be too polite.|Nessuno si è perso per cortesia.|Con «nobody» il verbo è affermativo e al singolare: has.
 z|When you [say/will say/said] «Excuse me», people [usually stop/stop usually to/are usual stop].|Quando dici «scusi», di solito la gente si ferma.|Condizionale zero; posizione avverbio.
 w|I want to find out why this works.|WONDER|I wonder why this works|Mi chiedo perché funzioni.|«Wonder why».
 a|The listener has a moment to look at you and decide whether to help.|at on is do|Chi ascolta ha un momento per guardarti e decidere se aiutare.|«Decide whether».|moment=momento
@@ -408,14 +408,14 @@ s|«Sa se serve prenotare?»:|Do you know if we need to book?|Do you know do we 
 c|admission=ingresso;opening hours=orari di apertura;guided=guidato;queue=coda;reduction=riduzione
 a|Could you tell me whether there is a reduction for people over sixty five?|at on is do|Può dirmi se c’è una riduzione per gli over sessantacinque?|«Over» = più di.|reduction=riduzione
 t|Vorrei sapere a che ora è l’ultima entrata.|I’d like to know when the last admission is.|at does do|Verbo in fondo.|admission=ingresso
-s|«Mi può dire quanto è lunga la visita?»:|Can you tell me how long the visit lasts?|Can you tell me how long lasts the visit?|Can you tell me how much long the visit lasts?|Quanto dura la visita?|«How long it lasts».
+s|«Mi può dire quanto è lunga la visita?»:|Can you tell me how long the visit lasts?|Can you tell me how long lasts the visit?|Can you tell me how much long the visit lasts?|Quanto dura la visita?|Domanda indiretta: how long + soggetto + verbo.
 e|I wonder if could we come back later with the same ticket.|could|I wonder if we could come back later with the same ticket.|Mi chiedo se possiamo tornare più tardi con lo stesso biglietto.|Soggetto prima.
 v|«Admission» is the price or the right to go into a place.|L’«admission» è l’ingresso, o il suo prezzo.|V|«Admission» is the price or the right to go into a place.
 d|Please ask the man at the gate which of the two tickets includes the tower.|Chiedi all’uomo al cancello quale dei due biglietti include la torre.
 t|Sa dov’è il guardaroba?|Do you know where the cloakroom is?|at does do|«Where … is».|cloakroom=guardaroba
 p|Asking when a place is quietest is often more useful than asking when it opens.|Chiedere quando è più tranquillo è spesso più utile che chiedere quando apre.
 ##LEZ xb|Chiedere la strada
-s|«Scusi, sa qual è la strada per il porto?»:|Excuse me, do you know the way to the harbour?|Excuse me, do you know the way of the harbour?|Excuse me, are you know the way to harbour?|Sa la strada per il porto?|«The way to».
+s|«Scusi, sa qual è la strada per il porto?»:|Excuse me, do you know the way to the harbour?|Excuse me, do you know the way of the harbour?|Excuse me, are you know the way to harbour?|Sa la strada per il porto?|«The way to» = la strada per; domanda con «do».
 c|way=strada;crossroads=incrocio;roundabout=rotonda;straight on=dritto;fountain=fontana
 a|I wonder whether you could tell me if this road leads to the cathedral.|at on is do|Mi chiedo se possa dirmi se questa strada porta alla cattedrale.|«Lead to».|leads=porta
 w|How do we get to the market?|KNOW|Do you know how we get to the market|Sa come si arriva al mercato?|Ordine affermativo.
@@ -430,14 +430,14 @@ s|«Può confermarmi a che ora arriva il pulmino?»:|Can you confirm what time t
 c|shuttle=navetta;confirm=confermare;enquiry=richiesta di informazioni;extension=interno;hold=attendere
 a|I am ringing to ask whether it is possible to collect us from the airport.|at on is do|Chiamo per chiedere se è possibile venirci a prendere in aeroporto.|«Ring to ask».|collect=prendere
 t|Vorrei sapere se la navetta è gratuita.|I’d like to know if the shuttle is free.|at does do|«If» + frase affermativa.|shuttle=navetta
-s|«Mi sa dire chi devo contattare?»:|Could you tell me who I should contact?|Could you tell me who should I contact?|Could you tell me who I should to contact?|Chi devo contattare?|«Who I should».
+s|«Mi sa dire chi devo contattare?»:|Could you tell me who I should contact?|Could you tell me who should I contact?|Could you tell me who I should to contact?|Chi devo contattare?|Nella domanda indiretta: who I should contact, soggetto prima del verbo.
 e|Would you mind checking what time does our room become free?|does|Would you mind checking what time our room becomes free?|Può controllare a che ora si libera la camera?|Niente «does».
 v|An «enquiry» is a request for information.|Una «enquiry» è una richiesta di informazioni.|V|An «enquiry» is a request for information.
 d|Hold the line for a moment, please, while I find out whether the driver is available.|Resti in linea mentre verifico se l’autista è disponibile.
 t|Sa se qualcuno parla italiano?|Do you know if anyone speaks Italian?|at does do|«Anyone» nelle domande.|anyone=qualcuno
 p|On the telephone it helps to say first why you are calling.|Al telefono aiuta dire subito perché chiami.
 ##LEZ xd|E-mail di informazioni
-s|«Le scrivo per sapere se offrite visite guidate»:|I am writing to ask if you offer guided tours.|I am writing for asking if you offer guided tours.|I write to ask do you offer guided tours.|Scrivo per sapere se offrite visite.|«Write to ask if».
+s|«Le scrivo per sapere se offrite visite guidate»:|I am writing to ask if you offer guided tours.|I am writing for asking if you offer guided tours.|I write to ask do you offer guided tours.|Scrivo per sapere se offrite visite.|«Ask if» + soggetto + verbo.
 c|brochure=opuscolo;details=dettagli;group rate=tariffa di gruppo;in advance=in anticipo;availability=disponibilità
 a|I would also be grateful if you could let me know how far in advance we must book.|at on is do|Le sarei grato se mi dicesse con quanto anticipo prenotare.|«How far in advance».|advance=anticipo
 t|Potete dirmi quante persone può contenere il gruppo?|Can you tell me how many people the group can hold?|at does do|Soggetto prima di «can».|hold=contenere
@@ -448,8 +448,8 @@ d|Within a day they had replied with a map, a price list and a friendly note abo
 p|Numbering your questions makes it more likely that all of them will be answered.|Numerare le domande rende più probabile che rispondano a tutte.
 t|Mi chiedo se ci sia uno sconto per gli studenti.|I wonder whether students get a discount.|at does do|«Whether».|discount=sconto
 ##ASC
-k|A che ora chiude la stazione?|At midnight|At six|At nine|The person says that, if memory serves, the doors close at twelve at night.|A mezzanotte.|«Twelve at night».
-k|Cosa non succede a chi è troppo gentile?|Being sent the wrong way|Being asked to pay|Being left waiting|According to the article, politeness has never caused anyone to receive bad directions.|Ricevere indicazioni sbagliate.|«Bad directions».
+k|A che ora chiude la stazione?|At midnight|At six|At nine|The person says that, if memory serves, the doors close at twelve at night.|A mezzanotte.|«At twelve at night»: a mezzanotte.
+k|Cosa non succede a chi è troppo gentile?|Being sent the wrong way|Being asked to pay|Being left waiting|According to the article, politeness has never caused anyone to receive bad directions.|Ricevere indicazioni sbagliate.|«Never caused anyone to receive bad directions»: nessuno è stato mandato dalla parte sbagliata.
 a|Do you have any idea why the museum is closed in the middle of the week?|at on is do|Hai idea del perché il museo sia chiuso a metà settimana?|«Any idea why».|middle=metà
 v|A «queue» is a line of people who are waiting.|Una «queue» è una coda di persone in attesa.|V|A «queue» is a line of people who are waiting.
 d|The woman explained where we had gone wrong and even walked part of the way with us.|La donna spiegò dove avevamo sbagliato e fece anche un pezzo di strada con noi.

@@ -41,7 +41,7 @@ p|You can borrow my car this weekend provided that you bring it back clean.|Puoi
 ##LEZ lez3|Un compromesso in riunione
 r|@t82b|Quanti lavoratori in più vuole il direttore del magazzino?|A trio of new employees|Ten|None|Tre.|Nel testo c’è «Three».
 r|@t82b|Come si risolve la questione?|Two now and one in December|None at all|Three now|Due adesso e uno a dicembre.|«Two workers now and a third one in December».
-s|«In cambio, ridurrà gli straordinari»:|In exchange, he will reduce overtime.|In exchange of, he reduces overtime.|On exchange, he will to reduce overtime.|In cambio ridurrà gli straordinari.|«In exchange».
+s|«In cambio, ridurrà gli straordinari»:|In exchange, he will reduce overtime.|In exchange of, he reduces overtime.|On exchange, he will to reduce overtime.|In cambio ridurrà gli straordinari.|«In exchange» = in cambio; poi «will» + verbo base.
 z|Everybody is happy [as long as/unless/in case] the plan is [written/write/writing] down and signed.|Tutti sono contenti purché il piano sia scritto e firmato.|«As long as»; participio passato.
 w|We will meet halfway: you lower the price and we pay faster.|COMPROMISE|We can reach a compromise;Let’s reach a compromise|Possiamo raggiungere un compromesso.|«Reach a compromise».
 a|The budget is tight, so we cannot hire more people at the moment.|are at on is|Il budget è limitato, quindi per il momento non possiamo assumere altre persone.|«The budget is tight».|tight=limitato
@@ -61,7 +61,7 @@ d|The supplier offered us a lower price because we are regular customers.|Il for
 t|Quando pensa di consegnare il materiale?|When do you plan to deliver the material?|are at will|«Plan to».|material=materiale
 p|We would be happy to place a bigger order if the price were a little lower.|Saremmo felici di fare un ordine più grande se il prezzo fosse un po’ più basso.
 ##LEZ xb|Fare una controproposta
-s|«Questa è la mia offerta finale»:|This is my final offer.|This is my last offering price.|This is the end of my offer.|Questa è la mia offerta finale.|«Final offer».
+s|«Questa è la mia offerta finale»:|This is my final offer.|This is my last offering price.|This is the end of my offer.|Questa è la mia offerta finale.|«Final offer» = offerta definitiva.
 c|counteroffer=controproposta;condition=condizione;agree=accordarsi;refuse=rifiutare;deal=accordo
 a|I am afraid we cannot accept that, but we could offer you something different.|are at on is|Temo che non possiamo accettare, ma potremmo offrirvi qualcos’altro.|«I am afraid».|afraid=temere
 w|Let’s agree that you pay half now and half in thirty days.|DEAL|It is a deal if you pay half now;We have a deal if you pay half now|È un accordo se paghi metà adesso.|«Have a deal».
@@ -83,7 +83,7 @@ v|If you «cover» for a colleague, you do their work while they are away.|Se «
 d|My manager said yes, as long as I tell the team a week before.|La mia responsabile ha detto di sì, purché lo dica alla squadra una settimana prima.
 p|I can work extra hours next month in exchange for a long weekend in July.|Posso fare ore extra il mese prossimo in cambio di un lungo fine settimana a luglio.
 ##LEZ xd|Scrivere per negoziare
-s|«Le scrivo per proporre un accordo»:|I am writing to propose an agreement.|I write for to propose an agreement.|I am writing for propose an agreement.|Le scrivo per proporre un accordo.|«I am writing to».
+s|«Le scrivo per proporre un accordo»:|I am writing to propose an agreement.|I write for to propose an agreement.|I am writing for propose an agreement.|Le scrivo per proporre un accordo.|«I am writing to propose»: lo scopo si esprime con «to».
 c|propose=proporre;terms=condizioni;sign=firmare;contract=contratto;agreement=accordo
 a|We are ready to sign the contract as soon as we agree on the terms.|are at on is|Siamo pronti a firmare il contratto non appena ci accordiamo sulle condizioni.|«Terms».|terms=condizioni
 t|Spero che possiamo trovare una soluzione che vada bene a tutti.|I hope we can find a solution that suits everybody.|are at do|«Suits everybody».|solution=soluzione
@@ -94,8 +94,8 @@ d|We can pay the first part now unless you prefer to wait until next week.|Possi
 p|Thank you for your patience, and please let me know if the conditions are acceptable.|Grazie per la pazienza e mi faccia sapere se le condizioni sono accettabili.
 t|Sono disposto a pagare di più per una consegna più rapida.|I am willing to pay more for a faster delivery.|are at do|«Willing to».|delivery=consegna
 ##ASC
-k|Cosa chiede il cliente?|A lower price|A faster delivery|A bigger order|The customer asks for a lower price, but he is ready to order ten machines.|Un prezzo più basso.|«Asks for a lower price».
-k|Entro quando serve la firma?|Friday|Monday|Next year|The contract must be signed by Friday, unless the director changes the date.|Venerdì.|«By Friday».
+k|Cosa chiede il cliente?|A lower price|A faster delivery|A bigger order|The customer asks for a lower price, but he is ready to order ten machines.|Un prezzo più basso.|«Asks for a lower price»: vuole uno sconto sul prezzo.
+k|Entro quando serve la firma?|Friday|Monday|Next year|The contract must be signed by Friday, unless the director changes the date.|Venerdì.|«Must be signed by Friday»: la firma serve entro venerdì.
 a|We will give you a discount provided that you order before the end of the month.|are at on is|Vi daremo uno sconto a condizione che ordiniate entro la fine del mese.|«Provided that».|order=ordinare
 v|The word «unless» means the same as «if not».|La parola «unless» significa come «if not».|V|The word «unless» means the same as «if not».
 d|Both companies accepted the compromise, and the work will start next month.|Entrambe le aziende hanno accettato il compromesso e il lavoro comincerà il mese prossimo.
@@ -146,7 +146,7 @@ e|I would rather to stay at home than go out in this rain.|to|I would rather sta
 d|Many people say that they concentrate better at home than in an open-plan office.|Molte persone dicono di concentrarsi meglio a casa che in un ufficio open space.
 p|I miss my colleagues sometimes, so I meet a friend for lunch instead of eating alone.|A volte mi mancano i colleghi, quindi incontro un amico a pranzo invece di mangiare da solo.
 ##LEZ lez1|Prefer e would rather
-s|«Preferisco il caffè al tè»:|I prefer coffee to tea.|I prefer coffee than tea.|I prefer coffee over to tea.|Preferisco il caffè al tè.|«Prefer A to B».
+s|«Preferisco il caffè al tè»:|I prefer coffee to tea.|I prefer coffee than tea.|I prefer coffee over to tea.|Preferisco il caffè al tè.|«Prefer A to B»: si usa «to», non «than».
 z|I would [rather/better/prefer] have the meeting on Monday [than/to/that] on Friday.|Preferirei fare la riunione lunedì che venerdì.|«Would rather… than».
 w|I like working alone more than working in a team.|PREFER|I prefer working alone to working in a team|Preferisco lavorare da solo che in squadra.|«Prefer… to…».
 t|Preferirei lavorare la sera che la mattina.|I would rather work in the evening than in the morning.|are at do|«Would rather».|evening=sera
@@ -179,7 +179,7 @@ d|Some people work in the kitchen, but I would rather have a separate room.|Alcu
 t|Preferisco lavorare con la musica a basso volume.|I prefer working with quiet music.|are at do|«Quiet music».|music=musica
 p|At first I worked on the sofa, but now I have a proper desk and a comfortable chair.|All’inizio lavoravo sul divano, ma adesso ho una vera scrivania e una sedia comoda.
 ##LEZ xb|Orari e pause da casa
-s|«Faccio una pausa ogni ora»:|I take a break every hour.|I make a pause every hour.|I do a break every hour.|Faccio una pausa ogni ora.|«Take a break».
+s|«Faccio una pausa ogni ora»:|I take a break every hour.|I make a pause every hour.|I do a break every hour.|Faccio una pausa ogni ora.|La pausa si «prende»: take a break.
 c|break=pausa;lunch=pranzo;stretch=sgranchirsi;deadline=scadenza;flexible=flessibile
 a|My working hours are flexible, so I can start early and finish early.|are at on is|Il mio orario è flessibile, quindi posso cominciare presto e finire presto.|«Flexible».|flexible=flessibile
 w|I would not like to answer emails after dinner.|RATHER|I would rather not answer emails after dinner|Preferirei non rispondere alle e-mail dopo cena.|«Would rather not».
@@ -194,7 +194,7 @@ s|«Puoi ripetere? La linea è disturbata»:|Can you repeat? The line is bad.|Ca
 c|meeting=riunione;agenda=ordine del giorno;attend=partecipare;invite=invitare;minutes=verbale
 a|Please send the link to everybody who will attend the meeting tomorrow morning.|are at on is|Per favore manda il link a tutti quelli che parteciperanno alla riunione domani mattina.|«Attend».|attend=partecipare
 t|Preferiamo fare riunioni brevi, di mezz’ora.|We prefer to have short meetings of half an hour.|are at do|«Short meetings».|short=breve
-s|«Preferirei un’altra data»:|I would prefer another date.|I would prefer other date.|I would rather another date to.|Preferirei un’altra data.|«Would prefer».
+s|«Preferirei un’altra data»:|I would prefer another date.|I would prefer other date.|I would rather another date to.|Preferirei un’altra data.|«Another» + nome singolare; «I would prefer».
 e|Would you rather to have the call at ten or at eleven?|to|Would you rather have the call at ten or at eleven?|Preferisci fare la chiamata alle dieci o alle undici?|«Would rather» + verbo base.
 v|The «agenda» is the list of the things that you will talk about in a meeting.|L’«agenda» è l’elenco delle cose di cui si parlerà in una riunione.|V|The «agenda» is the list of the things that you will talk about in a meeting.
 d|After the meeting, somebody writes the minutes and sends them to everybody.|Dopo la riunione qualcuno scrive il verbale e lo manda a tutti.
@@ -212,8 +212,8 @@ d|I think the best solution is to work three days at home and two days in the of
 p|Many companies now let their workers choose where they prefer to work.|Molte aziende ora lasciano che i lavoratori scelgano dove preferiscono lavorare.
 t|Il lavoro da casa mi dà più libertà.|Working from home gives me more freedom.|are at do|«Freedom».|freedom=libertà
 ##ASC
-k|Dove preferisce lavorare Anna?|At home|In the office|In a café|Anna prefers working at home, because she does not like the long journey to the office.|A casa.|«Prefers working at home».
-k|Cosa farebbe Tom piuttosto che prendere il treno?|Go by car|Take a bus|Walk|Tom would rather go by car than take the train in the rush hour.|In macchina.|«Would rather go by car».
+k|Dove preferisce lavorare Anna?|At home|In the office|In a café|Anna prefers working at home, because she does not like the long journey to the office.|A casa.|«Prefers working at home»: preferisce lavorare da casa.
+k|Cosa farebbe Tom piuttosto che prendere il treno?|Go by car|Take a bus|Walk|Tom would rather go by car than take the train in the rush hour.|In macchina.|«Would rather go by car than take the train»: preferisce l’auto.
 a|We would rather have a short call than a long meeting with everybody.|are at on is|Preferiamo una chiamata breve a una lunga riunione con tutti.|«Would rather… than».|short=breve
 v|«Commuting» means travelling every day between home and work.|«Commuting» significa viaggiare ogni giorno tra casa e lavoro.|V|«Commuting» means travelling every day between home and work.
 d|Please mute your microphone until it is your turn to speak.|Per favore silenzia il microfono finché non tocca a te parlare.
@@ -297,7 +297,7 @@ d|Most of the day I answer customers’ questions and prepare their documents.|P
 t|Nessuno dei clienti ha chiesto un rimborso.|None of the customers asked for a refund.|are at do|«None of the».|refund=rimborso
 p|Several customers complained about the long queue, but the clerks worked as fast as they could.|Parecchi clienti si sono lamentati per la lunga coda, ma gli impiegati hanno lavorato il più in fretta possibile.
 ##LEZ xb|Aprire un conto
-s|«Vorrei aprire un conto corrente»:|I would like to open a current account.|I would like to open a running account.|I want open a current account.|Vorrei aprire un conto corrente.|«Current account».
+s|«Vorrei aprire un conto corrente»:|I would like to open a current account.|I would like to open a running account.|I want open a current account.|Vorrei aprire un conto corrente.|«Current account» è il conto corrente.
 c|account=conto;deposit=versare;withdraw=prelevare;balance=saldo;statement=estratto conto
 a|You can deposit money at the counter, and you can withdraw it from any cash machine.|are at on is|Puoi versare denaro allo sportello e prelevarlo da qualsiasi bancomat.|«Deposit… withdraw».|deposit=versare
 w|You can pay with a card in all the shops of this city.|EVERY|You can pay with a card in every shop of this city|Puoi pagare con la carta in ogni negozio di questa città.|«Every» + singolare.
@@ -319,7 +319,7 @@ d|It fits perfectly, but I would like to see it in another colour.|Mi va perfett
 t|Posso pagare con la carta di credito?|Can I pay by credit card?|are at do|«By credit card».|credit=credito
 p|Most of our shoes are made in Italy, and each pair has a one-year guarantee.|La maggior parte delle nostre scarpe è fatta in Italia e ogni paio ha un anno di garanzia.
 ##LEZ xd|Scrivere a un negozio
-s|«Vorrei un rimborso per questo articolo»:|I would like a refund for this item.|I would like a returning for this item.|I want back the money for this item.|Vorrei un rimborso per questo articolo.|«A refund».
+s|«Vorrei un rimborso per questo articolo»:|I would like a refund for this item.|I would like a returning for this item.|I want back the money for this item.|Vorrei un rimborso per questo articolo.|«A refund for» + l’articolo.
 c|refund=rimborso;complaint=reclamo;guarantee=garanzia;damaged=danneggiato;order=ordine
 a|The parcel arrived damaged, so I would like to make a complaint.|are at on is|Il pacco è arrivato danneggiato, quindi vorrei fare un reclamo.|«Make a complaint».|damaged=danneggiato
 t|Avete un buono regalo per ogni cliente?|Do you have a gift card for each customer?|are at will|«Gift card».|gift=regalo
@@ -330,8 +330,8 @@ d|I have kept every receipt, so I can show you the date and the price of the jac
 p|Please contact me as soon as possible, because I need the money for my holiday next week.|Mi contatti il prima possibile, perché ho bisogno dei soldi per la vacanza della prossima settimana.
 t|Ho conservato la ricevuta.|I have kept the receipt.|are at do|«Kept».|receipt=scontrino
 ##ASC
-k|Quando è aperto il negozio?|Every day except Sunday|Only on Monday|Only in the evening|The shop is open every day except Sunday, from nine to seven.|Ogni giorno tranne la domenica.|«Every day except Sunday».
-k|Quanti clienti pagano con la carta?|Most of them|None of them|Only one|Most of the customers pay by card, but several still prefer cash.|La maggior parte.|«Most of the customers».
+k|Quando è aperto il negozio?|Every day except Sunday|Only on Monday|Only in the evening|The shop is open every day except Sunday, from nine to seven.|Ogni giorno tranne la domenica.|«Every day except Sunday» = tutti i giorni tranne la domenica.
+k|Quanti clienti pagano con la carta?|Most of them|None of them|Only one|Most of the customers pay by card, but several still prefer cash.|La maggior parte.|«Most of the customers» = la maggior parte dei clienti.
 a|There is no queue at the counter, so you can go straight to the clerk.|are at on is|Non c’è coda al banco, quindi puoi andare direttamente dall’impiegato.|«No queue».|straight=direttamente
 v|The word «each» is used for one person or thing at a time, in a group.|La parola «each» si usa per una persona o cosa alla volta in un gruppo.|V|The word «each» is used for one person or thing at a time, in a group.
 d|The whole branch will be closed on Monday because of the holiday.|L’intera filiale sarà chiusa lunedì per la festa.
@@ -382,7 +382,7 @@ e|After to fix the bike, he washed his hands.|to|After fixing the bike, he washe
 d|It is very important to check the brakes before every long ride.|È molto importante controllare i freni prima di ogni lunga uscita.
 p|Finally, ride slowly for a few minutes to check that everything is fine.|Infine, vai piano per qualche minuto per controllare che sia tutto a posto.
 ##LEZ lez1|Prima, poi, infine
-s|«Prima accendi il computer, poi apri il programma»:|First turn on the computer, then open the program.|First you turn on the computer, then you opening the program.|First turn on the computer, after then open the program.|Prima accendi il computer, poi apri il programma.|«First… then…».
+s|«Prima accendi il computer, poi apri il programma»:|First turn on the computer, then open the program.|First you turn on the computer, then you opening the program.|First turn on the computer, after then open the program.|Prima accendi il computer, poi apri il programma.|«First… then…» con l’imperativo: verbo base senza soggetto.
 z|Switch off the power [before/after/until] you open the box, and [once/while/since] the box is open, don’t touch anything.|Spegni la corrente prima di aprire la scatola e, una volta aperta, non toccare niente.|«Before»; «once».
 w|Please check that the tap is closed, and then leave the house.|BEFORE|Check that the tap is closed before leaving the house|Controlla che il rubinetto sia chiuso prima di uscire di casa.|«Before leaving».
 t|Prima di usare il trapano, metti gli occhiali.|Before using the drill, put on your glasses.|are at do|«Before using».|drill=trapano
@@ -404,7 +404,7 @@ e|I turned off the water and then I check the pipe.|check|I turned off the water
 d|The plumber came at nine, fixed the leak in half an hour and left at ten.|L’idraulico è venuto alle nove, ha riparato la perdita in mezz’ora ed è andato via alle dieci.
 p|Please call me if the tap starts leaking again, and I will come back and check it free of charge.|Mi chiami se il rubinetto ricomincia a perdere e io tornerò a controllarlo gratuitamente.
 ##LEZ xa|Attrezzi e materiali
-s|«Mi passi il cacciavite?»|Could you pass me the screwdriver?|Could you pass to me the screwdriver?|Could you give pass me the screwdriver?|Mi passi il cacciavite?|«Pass me».
+s|«Mi passi il cacciavite?»|Could you pass me the screwdriver?|Could you pass to me the screwdriver?|Could you give pass me the screwdriver?|Mi passi il cacciavite?|«Pass me» + cosa, senza «to» davanti al pronome.
 c|screwdriver=cacciavite;hammer=martello;nail=chiodo;ladder=scala;glue=colla
 a|I need a hammer and some nails to fix this shelf to the wall.|are at on is|Mi servono un martello e dei chiodi per fissare questa mensola al muro.|«Nails».|shelf=mensola
 t|La scala è troppo corta per arrivare al tetto.|The ladder is too short to reach the roof.|are at do|«Ladder».|roof=tetto
@@ -426,11 +426,11 @@ v|«Maintenance» is the regular work that keeps a machine in good condition.|La
 d|The machine makes a strange noise, and sometimes it stops for no reason.|La macchina fa uno strano rumore e a volte si ferma senza motivo.
 p|We have repaired the fault, but we recommend a full check of the machine next month.|Abbiamo riparato il guasto, ma consigliamo un controllo completo della macchina il mese prossimo.
 ##LEZ xc|I mestieri manuali
-s|«Faccio il falegname da dieci anni»:|I have been a carpenter for ten years.|I am a carpenter since ten years.|I was a carpenter for ten years.|Faccio il falegname da dieci anni.|«Have been… for».
+s|«Faccio il falegname da dieci anni»:|I have been a carpenter for ten years.|I am a carpenter since ten years.|I was a carpenter for ten years.|Faccio il falegname da dieci anni.|Dura ancora: have been + mestiere + for.
 c|carpenter=falegname;plumber=idraulico;electrician=elettricista;mechanic=meccanico;builder=muratore
 a|My brother is an electrician, and he often works on building sites.|are at on is|Mio fratello è un elettricista e lavora spesso nei cantieri.|«Electrician».|electrician=elettricista
 t|Un buon idraulico deve essere preciso e paziente.|A good plumber must be careful and patient.|are at do|«Careful».|patient=paziente
-s|«Lavoro con le mani tutto il giorno»:|I work with my hands all day.|I work with hands all the day.|I work by my hands all day.|Lavoro con le mani tutto il giorno.|«With my hands».
+s|«Lavoro con le mani tutto il giorno»:|I work with my hands all day.|I work with hands all the day.|I work by my hands all day.|Lavoro con le mani tutto il giorno.|Con le parti del corpo si usa il possessivo: with my hands.
 e|A good mechanic knows how to fixing almost every problem.|fixing|A good mechanic knows how to fix almost every problem.|Un buon meccanico sa come riparare quasi ogni problema.|«How to» + verbo base.
 v|A «builder» is a person whose job is to build houses and other buildings.|Un «builder» è una persona il cui lavoro è costruire case e altri edifici.|V|A «builder» is a person whose job is to build houses and other buildings.
 d|My father is a carpenter, and he taught me how to make a table when I was twelve.|Mio padre è falegname e mi ha insegnato a fare un tavolo quando avevo dodici anni.
@@ -448,8 +448,8 @@ d|Read the warning on the box carefully before you start working with the tool.|
 p|Never use the machine with wet hands, and make sure that all the children are far away.|Non usare mai la macchina con le mani bagnate e assicurati che tutti i bambini siano lontani.
 t|Dopo aver finito, spegni sempre la corrente.|After finishing, always switch off the power.|are at do|«After finishing».|power=corrente
 ##ASC
-k|Cosa serve per aggiustare lo scaffale?|A hammer and some nails|A paintbrush|A ladder only|To fix the shelf you need a hammer and some nails, and a ladder to reach the wall.|Un martello e dei chiodi.|«A hammer and some nails».
-k|Quando si può usare la lavastoviglie?|After tomorrow morning|Today|Never|Please do not use the dishwasher until tomorrow morning, because the glue must dry.|Dopo domani mattina.|«Until tomorrow morning».
+k|Cosa serve per aggiustare lo scaffale?|A hammer and some nails|A paintbrush|A ladder only|To fix the shelf you need a hammer and some nails, and a ladder to reach the wall.|Un martello e dei chiodi.|«A hammer and some nails» = un martello e dei chiodi.
+k|Quando si può usare la lavastoviglie?|After tomorrow morning|Today|Never|Please do not use the dishwasher until tomorrow morning, because the glue must dry.|Dopo domani mattina.|«Not until tomorrow morning» = non prima di domattina.
 a|Once the machine is cold, you can open the cover and clean the inside.|are at on is|Una volta che la macchina è fredda, puoi aprire il coperchio e pulire l’interno.|«Once».|cover=coperchio
 v|The word «finally» is used for the last step in a list of instructions.|La parola «finally» si usa per l’ultimo passaggio in un elenco di istruzioni.|V|The word «finally» is used for the last step in a list of instructions.
 d|Before leaving the workshop, switch off the lights and lock the door.|Prima di lasciare l’officina spegni le luci e chiudi a chiave la porta.

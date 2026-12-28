@@ -28,11 +28,11 @@ e|Nobody have been hurt in the fire.|have|Nobody has been hurt in the fire.|Ness
 d|About two hundred people were taken out of the building safely, and the fire brigade arrived within ten minutes.|Circa duecento persone sono state portate fuori dall’edificio in sicurezza e i vigili del fuoco sono arrivati entro dieci minuti.
 p|Last year a similar fire destroyed a warehouse near the station, but nobody was hurt then either.|L’anno scorso un incendio simile distrusse un magazzino vicino alla stazione, ma nemmeno allora nessuno si fece male.
 ##LEZ lez1|Present perfect e past simple
-s|«La polizia ha arrestato due uomini»:|The police have arrested two men.|The police has arrest two men.|The police are arrested two men.|La polizia ha arrestato due uomini.|«Have arrested».
+s|«La polizia ha arrestato due uomini»:|The police have arrested two men.|The police has arrest two men.|The police are arrested two men.|La polizia ha arrestato due uomini.|«Police» è plurale: the police have.
 z|The police [have arrested/arrested/are arresting] two men, and they [were/have been/are] caught at the airport last night.|La polizia ha arrestato due uomini, che sono stati presi all’aeroporto ieri sera.|Present perfect per la notizia, past simple per i dettagli.
 w|The thieves were at the airport last night when the police found them.|CAUGHT|The thieves were caught at the airport last night|I ladri sono stati presi all’aeroporto ieri sera.|«Were caught».
 t|Il prezzo del petrolio è salito del cinque per cento.|The price of oil has risen by five per cent.|are at do|«Has risen».|oil=petrolio
-s|«Secondo il rapporto, i prezzi sono aumentati»:|According to the report, prices have increased.|According the report, prices have increased.|According with the report, prices have increased.|Secondo il rapporto i prezzi sono aumentati.|«According to».
+s|«Secondo il rapporto, i prezzi sono aumentati»:|According to the report, prices have increased.|According the report, prices have increased.|According with the report, prices have increased.|Secondo il rapporto i prezzi sono aumentati.|«According to» = secondo.
 e|According at the report, the number of readers has fallen.|at|According to the report, the number of readers has fallen.|Secondo il rapporto il numero dei lettori è diminuito.|«According to».
 a|Last night a storm hit the coast and thousands of homes lost power.|are at on is|Ieri sera una tempesta ha colpito la costa e migliaia di case sono rimaste senza corrente.|Past simple.|storm=tempesta
 v|A «headline» is the title of a newspaper article, printed in big letters.|Un «headline» è il titolo di un articolo di giornale, stampato a lettere grandi.|V|A «headline» is the title of a newspaper article, printed in big letters.
@@ -41,7 +41,7 @@ p|Yesterday the minister resigned, and this morning the newspapers are full of t
 ##LEZ lez3|Una lettera al direttore
 r|@t95b|Perché scrive il signor Hill?|To complain about the quality of the articles|To praise the newspaper|To sell something|Per lamentarsi della qualità degli articoli.|«The quality… has fallen».
 r|@t95b|Dove è apparsa la correzione?|Several pages inside the paper|On the front page|Nowhere|A pagina dodici.|Nel testo c’è «On page twelve».
-s|«Leggo questo giornale da vent’anni»:|I have been reading this newspaper for twenty years.|I read this newspaper since twenty years.|I am reading this newspaper for twenty years.|Leggo questo giornale da vent’anni.|«Have been reading… for».
+s|«Leggo questo giornale da vent’anni»:|I have been reading this newspaper for twenty years.|I read this newspaper since twenty years.|I am reading this newspaper for twenty years.|Leggo questo giornale da vent’anni.|Dura ancora: have been reading + for.
 z|Last week you [published/have published/publish] a headline that [was/is/has been] wrong.|La settimana scorsa avete pubblicato un titolo che era sbagliato.|Past simple.
 w|Many journalists write in a hurry, and they do not check the facts.|SEEM|Many journalists seem to write in a hurry|Molti giornalisti sembrano scrivere di fretta.|«Seem to».
 a|I would like to see more local news and fewer stories about famous people.|are at on is|Vorrei vedere più notizie locali e meno storie su persone famose.|«Fewer».|fewer=meno
@@ -54,14 +54,14 @@ s|«Leggo le notizie ogni mattina»:|I read the news every morning.|I read the n
 c|newspaper=giornale;article=articolo;headline=titolo;journalist=giornalista;editor=direttore
 a|The journalist interviewed the mayor and wrote a long article about the new bridge.|are at on is|Il giornalista ha intervistato il sindaco e ha scritto un lungo articolo sul nuovo ponte.|Past simple.|bridge=ponte
 t|Ascolto la radio mentre vado al lavoro.|I listen to the radio on my way to work.|are at do|«On my way».|radio=radio
-s|«Il giornale è uscito oggi»:|The newspaper came out today.|The newspaper come out today.|The newspaper has came out today.|Il giornale è uscito oggi.|«Came out».
+s|«Il giornale è uscito oggi»:|The newspaper came out today.|The newspaper come out today.|The newspaper has came out today.|Il giornale è uscito oggi.|«Come out» = uscire; passato «came out».
 e|The newspaper are published every morning.|are|The newspaper is published every morning.|Il giornale viene pubblicato ogni mattina.|«Newspaper» è singolare.
 v|A «journalist» is a person who writes news stories for a newspaper or a website.|Un «journalist» è una persona che scrive notizie per un giornale o un sito.|V|A «journalist» is a person who writes news stories for a newspaper or a website.
 d|I usually read the headlines first and then choose the articles that interest me.|Di solito leggo prima i titoli e poi scelgo gli articoli che mi interessano.
 t|Alcuni giornali sono gratuiti.|Some newspapers are free.|are at do|«Free».|free=gratuiti
 p|Some people read the news on their phone, but I prefer a paper newspaper on Sunday morning.|Alcune persone leggono le notizie sul telefono, ma io preferisco un giornale di carta la domenica mattina.
 ##LEZ xb|Il telegiornale
-s|«Il telegiornale è alle otto»:|The news is at eight o’clock.|The news are at eight o’clock.|The news is on eight o’clock.|Il telegiornale è alle otto.|«The news is at».
+s|«Il telegiornale è alle otto»:|The news is at eight o’clock.|The news are at eight o’clock.|The news is on eight o’clock.|Il telegiornale è alle otto.|«News» è singolare; «at» per l’ora.
 c|broadcast=trasmissione;report=servizio;reporter=inviato;interview=intervista;weather forecast=previsioni del tempo
 a|The reporter is standing outside the building and describing what has happened.|are at on is|L’inviato è davanti all’edificio e descrive quello che è successo.|Present continuous.|describing=descrivendo
 w|I saw the interview. It was on television last night.|WATCHED|I watched the interview on television last night|Ho guardato l’intervista in televisione ieri sera.|«Watched».
@@ -72,18 +72,18 @@ v|A «reporter» is a journalist who goes to a place to see what is happening an
 d|During the news they showed pictures of the flood, and many people sent messages to offer help.|Durante il telegiornale hanno mostrato le immagini dell’alluvione e molte persone hanno mandato messaggi per offrire aiuto.
 p|If you miss the news, you can watch it again on the website at any time.|Se perdi il telegiornale puoi riguardarlo sul sito in qualsiasi momento.
 ##LEZ xc|Fonti e rettifiche
-s|«Ci scusiamo per l’errore»:|We apologise for the mistake.|We apologise of the mistake.|We are apologising for mistake.|Ci scusiamo per l’errore.|«Apologise for».
+s|«Ci scusiamo per l’errore»:|We apologise for the mistake.|We apologise of the mistake.|We are apologising for mistake.|Ci scusiamo per l’errore.|«Apologise for» + la cosa per cui ci si scusa.
 c|mistake=errore;correction=rettifica;fact=fatto;source=fonte;rumour=voce
 a|It is only a rumour, and the newspaper has not found a reliable source.|are at on is|È solo una voce e il giornale non ha trovato una fonte affidabile.|«Reliable».|reliable=affidabile
 t|Prima di credere a una notizia controllo sempre la fonte.|Before I believe a story, I always check the source.|are at do|«Check the source».|believe=credere
-s|«Non è vero, è solo una voce»:|It isn’t true, it is only a rumour.|It not true, it is only rumour.|It isn’t true, is only a rumour.|Non è vero, è solo una voce.|«Rumour».
+s|«Non è vero, è solo una voce»:|It isn’t true, it is only a rumour.|It not true, it is only rumour.|It isn’t true, is only a rumour.|Non è vero, è solo una voce.|Servono soggetto e articolo: it is only a rumour.
 e|The journalist has not check the facts before the story was published.|check|The journalist had not checked the facts before the story was published.|Il giornalista non aveva controllato i fatti prima che l’articolo fosse pubblicato.|«Had not checked».
 v|A «source» is the person or place that gives you information.|Una «source» è la persona o il luogo che ti dà un’informazione.|V|A «source» is the person or place that gives you information.
 d|A good journalist always asks two different people before printing a story.|Un buon giornalista chiede sempre a due persone diverse prima di pubblicare una notizia.
 t|Una voce non è una notizia.|A rumour is not news.|are at do|«News».|news=notizia
 p|When a newspaper makes a mistake, it should print a correction on the same page.|Quando un giornale sbaglia dovrebbe pubblicare una rettifica nella stessa pagina.
 ##LEZ xd|Scrivere al direttore
-s|«Scrivo per esprimere la mia opinione»:|I am writing to give my opinion.|I am writing for give my opinion.|I write to giving my opinion.|Scrivo per esprimere la mia opinione.|«Writing to».
+s|«Scrivo per esprimere la mia opinione»:|I am writing to give my opinion.|I am writing for give my opinion.|I write to giving my opinion.|Scrivo per esprimere la mia opinione.|«I am writing to give»: lo scopo con «to».
 c|opinion=opinione;complain=lamentarsi;article=articolo;editor=direttore;reader=lettore
 a|I am writing to complain about the article that was published in yesterday’s edition.|are at on is|Scrivo per lamentarmi dell’articolo pubblicato nell’edizione di ieri.|«Complain about».|edition=edizione
 t|Vorrei che il giornale pubblicasse più notizie locali.|I would like the newspaper to publish more local news.|are at do|«Would like somebody to».|publish=pubblicare
@@ -94,8 +94,8 @@ d|I would be grateful if you could print a correction in your next edition.|Le s
 p|Thank you for taking the time to read my letter, and I look forward to your reply.|La ringrazio per aver dedicato tempo alla mia lettera e attendo una sua risposta.
 t|Distribuiscono il giornale gratis alla stazione.|They give out the newspaper for free at the station.|are at do|«Give out».|station=stazione
 ##ASC
-k|Dov’è scoppiato l’incendio?|In a shopping centre|In a school|In a factory|A fire broke out in a shopping centre yesterday afternoon, and nobody has been hurt.|In un centro commerciale.|«In a shopping centre».
-k|Cosa vuole leggere il lettore?|More local news|More sport|More famous people|The reader thinks that the newspaper should print more local news and fewer stories about celebrities.|Più notizie locali.|«More local news».
+k|Dov’è scoppiato l’incendio?|In a shopping centre|In a school|In a factory|A fire broke out in a shopping centre yesterday afternoon, and nobody has been hurt.|In un centro commerciale.|«A fire broke out in a shopping centre»: in un centro commerciale.
+k|Cosa vuole leggere il lettore?|More local news|More sport|More famous people|The reader thinks that the newspaper should print more local news and fewer stories about celebrities.|Più notizie locali.|«More local news»: più notizie locali.
 a|The news has just been announced, and the newspapers will print the full story tomorrow.|are at on is|La notizia è appena stata annunciata e i giornali pubblicheranno la storia completa domani.|Passivo.|announced=annunciata
 v|We use the present perfect to give news and the past simple to give the details.|Usiamo il present perfect per dare la notizia e il past simple per i dettagli.|V|We use the present perfect to give news and the past simple to give the details.
 d|According to the report, the number of people who read the news online has doubled in five years.|Secondo il rapporto, il numero di persone che leggono le notizie online si è raddoppiato in cinque anni.
@@ -139,14 +139,14 @@ r|@t96a|Dove prendono le notizie oggi più persone?|On sites and apps where peop
 r|@t96a|Cosa succede quando un post viene condiviso molto?|It spreads faster|It disappears|It becomes true|Si diffonde più in fretta.|«The faster it spreads».
 r|@t96a|Perché le notizie sui social sono meno affidabili?|Anybody can write a post|They are always short|They have photos|Perché chiunque può scrivere un post.|«A post can be written by anybody».
 c|post=messaggio;share=condividere;spread=diffondersi;reliable=affidabile;truth=verità
-s|«Più condividi, più si diffonde»:|The more you share, the more it spreads.|The more you share, the most it spreads.|More you share, more it spreads.|Più condividi, più si diffonde.|«The more… the more».
+s|«Più condividi, più si diffonde»:|The more you share, the more it spreads.|The more you share, the most it spreads.|More you share, more it spreads.|Più condividi, più si diffonde.|«The more…, the more…»: due comparativi con «the».
 a|Young people spend far more time online than their parents.|are at on is|I giovani passano molto più tempo online dei loro genitori.|«Far more».|parents=genitori
 t|In poche ore milioni di persone possono leggere la stessa notizia.|In a few hours millions of people can read the same story.|are at do|«Can read».|millions=milioni
 e|The news on social media is not as reliable like in a newspaper.|like|The news on social media is not as reliable as in a newspaper.|Le notizie sui social non sono affidabili come quelle di un giornale.|«As… as».
 d|However, news on social media is not as reliable as news in a good newspaper.|Tuttavia le notizie sui social non sono affidabili come quelle di un buon giornale.
 p|The author often does not give the source, so it is difficult to know if the story is true.|L’autore spesso non indica la fonte, quindi è difficile sapere se la storia sia vera.
 ##LEZ lez1|The more… the more, as… as
-s|«Prima controlli, meglio è»:|The sooner you check, the better.|The sooner you check, the best.|Sooner you check, better it is.|Prima controlli, meglio è.|«The sooner… the better».
+s|«Prima controlli, meglio è»:|The sooner you check, the better.|The sooner you check, the best.|Sooner you check, better it is.|Prima controlli, meglio è.|«The sooner…, the better» = prima è, meglio è.
 z|The [more/most/much] you read, the [more/most/many] you understand, and it is [not as/not so/not like] difficult [as/than/like] before.|Più leggi, più capisci e non è difficile come prima.|«The more… the more»; «as… as».
 w|My brother has four hundred followers. I have two hundred.|TWICE|My brother has twice as many followers as I have|Mio fratello ha il doppio dei miei follower.|«Twice as many… as».
 t|Più ci penso, meno mi convince.|The more I think about it, the less it convinces me.|are at do|«The more… the less».|convinces=convince
@@ -159,7 +159,7 @@ p|The more people talk about a story, the harder it is to know what really happe
 ##LEZ lez3|Un messaggio su una notizia falsa
 r|@t96b|Quante volte è stato condiviso il post?|Over 10,000 shares|Twice|Never|Più di diecimila volte.|Nel testo c’è «More than ten thousand times».
 r|@t96b|Cosa manca nell’articolo?|The name of the author|The date|The photo|Il nome dell’autore.|«Does not say who wrote it».
-s|«Penso che sia falso»:|I think it is fake.|I think that is fake it.|I think it fake is.|Penso che sia falso.|«It is fake».
+s|«Penso che sia falso»:|I think it is fake.|I think that is fake it.|I think it fake is.|Penso che sia falso.|Ordine: I think + soggetto + verbo.
 z|The [sooner/soon/more soon] we check, the [better/best/more good], and it is [not as/not so/less] important [as/than/that] the post says.|Prima controlliamo, meglio è, e non è importante come dice il post.|«The sooner… the better»; «not as… as».
 w|There is nothing about this story on the website of a big newspaper.|LOOKED|I looked on the website of a big newspaper|Ho guardato sul sito di un grande giornale.|«Looked on».
 a|Please do not share it until we know the facts, because it could be false.|are at on is|Per favore non condividerlo finché non conosciamo i fatti, perché potrebbe essere falso.|«Until».|until=finché
@@ -168,7 +168,7 @@ e|It is not as important than the post says.|than|It is not as important as the 
 d|Did you see that post about the new law? It has been shared more than ten thousand times.|Hai visto quel post sulla nuova legge? È stato condiviso più di diecimila volte.
 p|The more we wait, the more people will believe the story, so let’s write to the author now.|Più aspettiamo, più persone crederanno alla storia, quindi scriviamo subito all’autore.
 ##LEZ xa|Social network
-s|«Seguo molte persone su un social»:|I follow many people on a social network.|I follow many persons in a social network.|I am follow many people on social network.|Seguo molte persone su un social network.|«Follow».
+s|«Seguo molte persone su un social»:|I follow many people on a social network.|I follow many persons in a social network.|I am follow many people on social network.|Seguo molte persone su un social network.|Il plurale di «person» è «people»; «on» un social.
 c|follow=seguire;follower=seguace;like=mi piace;comment=commento;platform=piattaforma
 a|She has more than two thousand followers, and her videos get a lot of likes.|are at on is|Ha più di duemila follower e i suoi video ricevono molti «mi piace».|«Followers».|videos=video
 t|Pubblico una foto ogni settimana.|I post a photo every week.|are at do|«Post».|photo=foto
@@ -201,7 +201,7 @@ d|The more sources you read, the easier it is to understand what really happened
 t|Un buon articolo dà prove, non solo opinioni.|A good article gives evidence, not only opinions.|are at do|«Evidence».|only=solo
 p|Teachers should show young people how to find reliable information, because they spend so much time online.|Gli insegnanti dovrebbero mostrare ai giovani come trovare informazioni affidabili, perché passano così tanto tempo online.
 ##LEZ xd|Scrivere sui social e le notizie
-s|«Penso che i social siano utili ma pericolosi»:|I think social media is useful but dangerous.|I think social media are useful but danger.|I think that social media is useful, but dangerously.|Penso che i social siano utili ma pericolosi.|«Dangerous».
+s|«Penso che i social siano utili ma pericolosi»:|I think social media is useful but dangerous.|I think social media are useful but danger.|I think that social media is useful, but dangerously.|Penso che i social siano utili ma pericolosi.|«Social media is»; dopo «be» gli aggettivi (dangerous).
 c|useful=utile;dangerous=pericoloso;advantage=vantaggio;risk=rischio;privacy=privacy
 a|The risk is that you can easily share private information without thinking.|are at on is|Il rischio è che si possano condividere facilmente informazioni private senza pensarci.|«Private information».|private=privato
 t|Non è così pericoloso come dicono.|It is not as dangerous as they say.|are at do|«Not as… as».|dangerous=pericoloso
@@ -212,8 +212,8 @@ d|In my opinion, social media can be useful, but we must learn to use it careful
 p|I would like to find out the truth more easily, so I am going to follow only people who give their sources.|Vorrei scoprire la verità più facilmente, quindi seguirò solo persone che indicano le loro fonti.
 t|Ho letto la notizia prima di dormire.|I read the story before I went to sleep.|are at do|«Went to sleep».|sleep=dormire
 ##ASC
-k|Quante volte è stato condiviso il post?|More than ten thousand times|Twice|Never|It has been shared more than ten thousand times, but I think it is fake.|Più di diecimila volte.|«Ten thousand times».
-k|Cosa succede più in fretta sui social?|News spreads faster|News disappears|News is checked|The more people share a post, the faster it spreads.|Le notizie si diffondono più in fretta.|«The faster it spreads».
+k|Quante volte è stato condiviso il post?|More than ten thousand times|Twice|Never|It has been shared more than ten thousand times, but I think it is fake.|Più di diecimila volte.|«More than ten thousand times»: oltre diecimila volte.
+k|Cosa succede più in fretta sui social?|News spreads faster|News disappears|News is checked|The more people share a post, the faster it spreads.|Le notizie si diffondono più in fretta.|«The faster it spreads»: si diffonde più in fretta.
 a|The sooner you check the source, the better, because false stories can cause a lot of problems.|are at on is|Prima controlli la fonte meglio è, perché le storie false possono causare molti problemi.|«The sooner… the better».|source=fonte
 v|«Not as… as» means that the second thing is stronger or bigger than the first.|«Not as… as» significa che la seconda cosa è più forte o più grande della prima.|V|«Not as… as» means that the second thing is stronger or bigger than the first.
 d|He has far more followers than his brother, but the stories that he posts are not as interesting.|Ha molti più follower di suo fratello, ma le storie che pubblica non sono altrettanto interessanti.
@@ -268,7 +268,7 @@ s|«Studiare all’estero è costoso»:|Studying abroad is expensive.|Study abro
 z|[Living/Live/To living] in a city [is/are/be] exciting, but it [is/are/does] expensive to find a flat.|Vivere in una città è emozionante, ma trovare un appartamento è costoso.|Gerundio soggetto; «it is expensive».
 w|The disadvantage is that the traffic is heavy in the city.|OF|The disadvantage of living in a city is the heavy traffic|Lo svantaggio del vivere in città è il traffico intenso.|«Disadvantage of living».
 t|È difficile trovare un posto tranquillo per studiare.|It is difficult to find a quiet place to study.|are at do|«It is difficult to».|quiet=tranquillo
-s|«Secondo me i vantaggi superano gli svantaggi»:|In my opinion, the advantages are greater than the disadvantages.|In my opinion, the advantages are more big than the disadvantages.|In my opinion the advantages is greater of the disadvantages.|Secondo me i vantaggi superano gli svantaggi.|«Greater than».
+s|«Secondo me i vantaggi superano gli svantaggi»:|In my opinion, the advantages are greater than the disadvantages.|In my opinion, the advantages are more big than the disadvantages.|In my opinion the advantages is greater of the disadvantages.|Secondo me i vantaggi superano gli svantaggi.|Aggettivo «great» → greater than.
 e|Work from home it saves a lot of time.|it|Working from home saves a lot of time.|Lavorare da casa fa risparmiare molto tempo.|Gerundio soggetto, senza «it».
 a|Another advantage is that you can choose your own timetable and organise your day freely.|are at on is|Un altro vantaggio è che puoi scegliere il tuo orario e organizzare la giornata liberamente.|«Another advantage».|timetable=orario
 v|«On the other hand» introduces a different point of view.|«On the other hand» introduce un punto di vista diverso.|V|«On the other hand» introduces a different point of view.
@@ -277,7 +277,7 @@ p|Being independent is one of the most important things for young people, but it
 ##LEZ lez3|Un messaggio sul forum
 r|@t97b|Cosa vuole fare Elena l’anno prossimo?|Study abroad|Change job|Buy a flat|Studiare all’estero.|«Studying abroad next year».
 r|@t97b|Qual è il primo problema?|How expensive it is|The language|The weather|Il costo.|Nel testo c’è «The cost».
-s|«Imparerei una nuova lingua in fretta»:|I would learn a new language quickly.|I will learn a new language quickly.|I would learned a new language quick.|Imparerei una nuova lingua in fretta.|«Would learn».
+s|«Imparerei una nuova lingua in fretta»:|I would learn a new language quickly.|I will learn a new language quickly.|I would learned a new language quick.|Imparerei una nuova lingua in fretta.|«Would» + verbo base.
 z|Meeting people from different countries [is/are/be] interesting, but being far from my family [could/can/will] be difficult.|Incontrare persone di paesi diversi è interessante, ma stare lontano dalla famiglia potrebbe essere difficile.|Gerundio soggetto.
 w|My family is far away, and that could be a problem for me.|BEING|Being far from my family could be difficult|Stare lontano dalla mia famiglia potrebbe essere difficile.|«Being far».
 a|Renting a room abroad is expensive, so I would have to find a part-time job.|are at on is|Affittare una stanza all’estero è costoso, quindi dovrei trovare un lavoro part-time.|«Renting».|abroad=all’estero
@@ -290,14 +290,14 @@ s|«In città c’è molto rumore»:|There is a lot of noise in the city.|There 
 c|noise=rumore;traffic=traffico;crowded=affollato;cost of living=costo della vita;public transport=trasporti pubblici
 a|Public transport is more frequent in the city, but the streets are crowded and noisy.|are at on is|I trasporti pubblici sono più frequenti in città, ma le strade sono affollate e rumorose.|«Crowded».|frequent=frequenti
 t|Vivere in campagna è più tranquillo ma può essere solitario.|Living in the countryside is quieter, but it can be lonely.|are at do|«Quieter».|lonely=solitario
-s|«Il costo della vita è alto»:|The cost of living is high.|The cost of live is high.|The costs of living are high is.|Il costo della vita è alto.|«Cost of living».
+s|«Il costo della vita è alto»:|The cost of living is high.|The cost of live is high.|The costs of living are high is.|Il costo della vita è alto.|«Cost of living» = costo della vita.
 e|Driving in the city it is very stressful.|it|Driving in the city is very stressful.|Guidare in città è molto stressante.|Gerundio soggetto.
 v|If a place is «crowded», there are too many people in it.|Se un posto è «crowded» ci sono troppe persone.|V|If a place is «crowded», there are too many people in it.
 d|There are more jobs and more entertainment in the city, but the cost of living is also higher.|In città ci sono più lavori e più divertimenti, ma anche il costo della vita è più alto.
 t|Ci sono molti più negozi in centro.|There are many more shops in the centre.|are at do|«Many more».|shops=negozi
 p|On the other hand, life in a small town is calmer, and people usually know their neighbours.|D’altra parte la vita in una piccola città è più calma e di solito si conoscono i vicini.
 ##LEZ xb|Studiare all’estero
-s|«Vorrei studiare in un altro paese»:|I would like to study in another country.|I would like study in other country.|I would like studying in another country.|Vorrei studiare in un altro paese.|«Would like to».
+s|«Vorrei studiare in un altro paese»:|I would like to study in another country.|I would like study in other country.|I would like studying in another country.|Vorrei studiare in un altro paese.|«Would like to» + verbo; «another» + singolare.
 c|scholarship=borsa di studio;tuition=tasse;abroad=all’estero;degree=laurea;accommodation=alloggio
 a|The university offers a scholarship that covers the tuition and part of the accommodation.|are at on is|L’università offre una borsa di studio che copre le tasse e una parte dell’alloggio.|«Scholarship».|covers=copre
 w|The course costs a lot, but you can get some money from the university.|SCHOLARSHIP|You can get a scholarship from the university|Puoi ottenere una borsa di studio dall’università.|«Scholarship».
@@ -308,18 +308,18 @@ v|«Tuition» is the money that you pay to study at a university.|«Tuition» è
 d|The main disadvantage of studying abroad is that you can feel lonely at the beginning.|Il principale svantaggio dello studiare all’estero è che all’inizio ci si può sentire soli.
 p|However, I think that it is worth the effort, because it is an experience that you will remember all your life.|Tuttavia penso che ne valga la pena, perché è un’esperienza che ricorderai per tutta la vita.
 ##LEZ xc|Organizzare un saggio
-s|«Per prima cosa vorrei dire che…»:|Firstly, I would like to say that…|At first I would like to say that…|First of all I would like say that…|Per prima cosa vorrei dire che…|«Firstly».
+s|«Per prima cosa vorrei dire che…»:|Firstly, I would like to say that…|At first I would like to say that…|First of all I would like say that…|Per prima cosa vorrei dire che…|«Firstly» = per prima cosa; «at first» vuol dire «all’inizio».
 c|introduction=introduzione;paragraph=paragrafo;conclusion=conclusione;argument=argomento;example=esempio
 a|Each paragraph of an essay should start with a clear sentence that gives the main idea.|are at on is|Ogni paragrafo di un saggio dovrebbe cominciare con una frase chiara che dà l’idea principale.|«Paragraph».|should=dovrebbe
 t|Alla fine si dà una conclusione e si ripete l’opinione.|At the end you give a conclusion and repeat your opinion.|are at do|«Conclusion».|repeat=ripetere
-s|«In conclusione, credo che…»:|In conclusion, I believe that…|At the conclusion, I believe that…|In conclusions, I believe that…|In conclusione, credo che…|«In conclusion».
+s|«In conclusione, credo che…»:|In conclusion, I believe that…|At the conclusion, I believe that…|In conclusions, I believe that…|In conclusione, credo che…|«In conclusion», al singolare e con «in».
 e|There are two sides in every argument: for and against.|in|There are two sides to every argument: for and against.|Ogni questione ha due lati: pro e contro.|«Two sides to».
 v|An «example» helps the reader to understand your idea.|Un «example» aiuta chi legge a capire la tua idea.|V|An «example» helps the reader to understand your idea.
 d|For example, many young people cannot afford a flat in the city, so they stay with their parents.|Per esempio molti giovani non possono permettersi un appartamento in città, quindi restano con i genitori.
 t|Un buon saggio ha un’introduzione, due o tre paragrafi e una conclusione.|A good essay has an introduction, two or three paragraphs and a conclusion.|are at do|«Introduction».|paragraphs=paragrafi
 p|Before you write, make a list of the pros and cons, and then choose the three most important ideas.|Prima di scrivere fa’ un elenco dei pro e dei contro e poi scegli le tre idee più importanti.
 ##LEZ xd|Scrivere un saggio
-s|«Alcuni pensano che… ma altri pensano che…»:|Some people think that…, but others believe that…|Some people think that…, but another believe that…|Some peoples think that…, but others thinks that…|Alcuni pensano che… ma altri credono che…|«Some… others».
+s|«Alcuni pensano che… ma altri pensano che…»:|Some people think that…, but others believe that…|Some people think that…, but another believe that…|Some peoples think that…, but others thinks that…|Alcuni pensano che… ma altri credono che…|«Some… others…»; «people» è già plurale.
 c|opinion=opinione;reason=motivo;support=sostenere;disagree=non essere d’accordo;balance=equilibrio
 a|It is important to give reasons for your opinion, and to support them with examples.|are at on is|È importante dare dei motivi per la propria opinione e sostenerli con degli esempi.|«Give reasons».|reasons=motivi
 t|Non sono d’accordo, perché i costi sono troppo alti.|I disagree, because the costs are too high.|are at do|«Disagree».|costs=costi
@@ -330,8 +330,8 @@ d|Nowadays more and more people believe that a good balance between work and fre
 p|I strongly believe that governments should help young people to find a flat at a reasonable price.|Credo fermamente che i governi dovrebbero aiutare i giovani a trovare un appartamento a un prezzo ragionevole.
 t|Esprimere un’opinione non è sempre facile.|Expressing an opinion is not always easy.|are at do|Gerundio soggetto.|expressing=esprimere
 ##ASC
-k|Cosa vorrebbe fare Elena l’anno prossimo?|Study abroad|Change job|Buy a flat|I am thinking about studying abroad next year, and I would like to hear your opinions.|Studiare all’estero.|«Studying abroad».
-k|Qual è la conclusione del saggio?|Live at home for a short time|Never move out|Move out at once|I believe that the best solution is to live at home for a short period and then to move out.|Vivere a casa per poco e poi andarsene.|«A short period».
+k|Cosa vorrebbe fare Elena l’anno prossimo?|Study abroad|Change job|Buy a flat|I am thinking about studying abroad next year, and I would like to hear your opinions.|Studiare all’estero.|«Studying abroad» = studiare all’estero.
+k|Qual è la conclusione del saggio?|Live at home for a short time|Never move out|Move out at once|I believe that the best solution is to live at home for a short period and then to move out.|Vivere a casa per poco e poi andarsene.|«For a short period and then to move out»: poco in casa, poi fuori.
 a|Living in a big city is exciting, but it is also very expensive, and the air is not clean.|are at on is|Vivere in una grande città è emozionante, ma è anche molto costoso e l’aria non è pulita.|Gerundio soggetto.|clean=pulita
 v|«Firstly», «secondly» and «finally» help the reader to follow the order of your ideas.|«Firstly», «secondly» e «finally» aiutano chi legge a seguire l’ordine delle tue idee.|V|«Firstly», «secondly» and «finally» help the reader to follow the order of your ideas.
 d|The advantage of travelling is that you learn about other cultures, but a disadvantage is the cost.|Il vantaggio del viaggiare è che si impara a conoscere altre culture, ma uno svantaggio è il costo.
@@ -386,7 +386,7 @@ s|«Nonostante il freddo, siamo usciti»:|Despite the cold, we went out.|Despite
 z|[Although/Despite/However] it was late, we continued. [Despite/Although/However] the noise, we slept well.|Anche se era tardi, abbiamo continuato. Nonostante il rumore abbiamo dormito bene.|«Although» + frase; «despite» + nome.
 w|He was tired, but he went to work.|SPITE|In spite of being tired, he went to work|Nonostante fosse stanco è andato al lavoro.|«In spite of» + -ing.
 t|Il piano è buono. Tuttavia è troppo costoso.|The plan is good. However, it is too expensive.|are at do|«However,» e virgola.|expensive=costoso
-s|«Mio fratello ama la città, mentre io preferisco la campagna»:|My brother likes the city, whereas I prefer the countryside.|My brother likes the city, whereas but I prefer the countryside.|My brother likes the city, although I prefer the countryside, whereas.|Mio fratello ama la città, mentre io preferisco la campagna.|«Whereas».
+s|«Mio fratello ama la città, mentre io preferisco la campagna»:|My brother likes the city, whereas I prefer the countryside.|My brother likes the city, whereas but I prefer the countryside.|My brother likes the city, although I prefer the countryside, whereas.|Mio fratello ama la città, mentre io preferisco la campagna.|«Whereas» contrappone due fatti; si usa una volta sola.
 e|Although it was expensive, but we bought it.|but|Although it was expensive, we bought it.|Anche se era costoso, l’abbiamo comprato.|Con «although» non si usa «but».
 a|Even though he is very young, he already has a lot of experience.|are at on is|Anche se è molto giovane, ha già molta esperienza.|«Even though».|experience=esperienza
 v|«Nevertheless» means «in spite of what has just been said».|«Nevertheless» significa «nonostante quanto appena detto».|V|«Nevertheless» means «in spite of what has just been said».
@@ -395,7 +395,7 @@ p|Although the weather was bad, the match was not cancelled, and the stadium was
 ##LEZ lez3|Un’e-mail per il nuovo ufficio
 r|@t98b|Cosa pensa Tom del luogo del nuovo ufficio?|It is perfect|It is too far|It is too noisy|Pensa che sia perfetto.|«The location is perfect».
 r|@t98b|Di cosa ha dubbi?|How much money it will take|The people|The colour|Del costo.|Nel testo c’è «The cost».
-s|«Anche se l’affitto è più basso, lo spazio è più grande»:|Although the rent is lower, the space is bigger.|Although the rent is lower, but the space is bigger.|Despite the rent is lower, the space is bigger.|Anche se l’affitto è più basso, lo spazio è più grande.|«Although».
+s|«Anche se l’affitto è più basso, lo spazio è più grande»:|Although the rent is lower, the space is bigger.|Although the rent is lower, but the space is bigger.|Despite the rent is lower, the space is bigger.|Anche se l’affitto è più basso, lo spazio è più grande.|Con «although» non si aggiunge «but».
 z|I agree that the place is perfect. [However/Although/Despite], I have some doubts about the cost. [Although/However/Despite] it is cheaper, we would pay for more space.|Sono d’accordo che il posto sia perfetto. Tuttavia ho dei dubbi sul costo. Anche se costa meno, pagheremmo per più spazio.|«However,»; «although».
 w|Some colleagues want to move there. Others want to stay where they are.|WHEREAS|Some colleagues would like to move there, whereas others prefer to stay|Alcuni colleghi vorrebbero trasferirsi, mentre altri preferiscono restare.|«Whereas».
 a|Nevertheless, I think that a visit is a good idea, because we need more information.|are at on is|Nondimeno penso che una visita sia una buona idea, perché abbiamo bisogno di più informazioni.|«Nevertheless».|information=informazioni
@@ -404,11 +404,11 @@ e|I have some doubts, however I think we should go.|however|I have some doubts. 
 d|Thank you for your message about the new office. I agree that the location is perfect.|Grazie per il suo messaggio sul nuovo ufficio. Sono d’accordo che la posizione sia perfetta.
 p|Although the rent is lower than in the centre, we would have to pay for a bigger space.|Anche se l’affitto è più basso che in centro, dovremmo pagare per uno spazio più grande.
 ##LEZ xa|Una gita e il maltempo
-s|«Anche se pioveva, ci siamo divertiti»:|Although it was raining, we had a good time.|Although it was raining, but we had a good time.|Although raining, we had a good time it.|Anche se pioveva ci siamo divertiti.|«Although».
+s|«Anche se pioveva, ci siamo divertiti»:|Although it was raining, we had a good time.|Although it was raining, but we had a good time.|Although raining, we had a good time it.|Anche se pioveva ci siamo divertiti.|«Although» + soggetto e verbo, senza «but».
 c|despite=nonostante;although=anche se;however=tuttavia;whereas=mentre;nevertheless=nondimeno
 a|In spite of the bad weather, the excursion was a great success.|are at on is|Nonostante il maltempo la gita è stata un grande successo.|«In spite of».|excursion=gita
 t|Il tempo era brutto, tuttavia siamo andati lo stesso.|The weather was bad. However, we went anyway.|are at do|«However,».|anyway=lo stesso
-s|«Io amo la montagna, mentre mia moglie preferisce il mare»:|I love the mountains, whereas my wife prefers the sea.|I love the mountains, whereas my wife prefer the sea.|I love the mountains, whereas but my wife prefers sea.|Io amo la montagna, mentre mia moglie preferisce il mare.|«Whereas».
+s|«Io amo la montagna, mentre mia moglie preferisce il mare»:|I love the mountains, whereas my wife prefers the sea.|I love the mountains, whereas my wife prefer the sea.|I love the mountains, whereas but my wife prefers sea.|Io amo la montagna, mentre mia moglie preferisce il mare.|«My wife» è singolare: prefers; dopo «whereas» niente «but».
 e|Despite it was cold, we walked for two hours.|it|Despite the cold, we walked for two hours.|Nonostante il freddo abbiamo camminato per due ore.|«Despite» + nome.
 v|You say «anyway» when something happens in spite of a problem.|Si dice «anyway» quando qualcosa succede nonostante un problema.|V|You say «anyway» when something happens in spite of a problem.
 d|Even though the path was steep, the children walked all the way to the top.|Anche se il sentiero era ripido i bambini hanno camminato fino in cima.
@@ -426,7 +426,7 @@ v|A «defect» is a fault or a problem in something.|Un «defect» è un difetto
 d|On the one hand, the flat is in a beautiful area. On the other hand, it is too small for a family.|Da un lato l’appartamento è in una bella zona. Dall’altro è troppo piccolo per una famiglia.
 p|In spite of the disadvantages, I think that this is the best choice for us at the moment.|Nonostante gli svantaggi penso che questa sia la scelta migliore per noi in questo momento.
 ##LEZ xc|Opinioni equilibrate
-s|«Capisco il tuo punto di vista, ma non sono d’accordo»:|I understand your point of view, but I disagree.|I understand your point of view, however I disagree it.|I understand your viewpoint but I not agree.|Capisco il tuo punto di vista, ma non sono d’accordo.|«Disagree».
+s|«Capisco il tuo punto di vista, ma non sono d’accordo»:|I understand your point of view, but I disagree.|I understand your point of view, however I disagree it.|I understand your viewpoint but I not agree.|Capisco il tuo punto di vista, ma non sono d’accordo.|«I disagree» non vuole complemento; si nega con «don’t agree».
 c|view=punto di vista;balanced=equilibrato;doubt=dubbio;agree=essere d’accordo;concern=preoccupazione
 a|I have some doubts, although I can see that the idea has several advantages.|are at on is|Ho dei dubbi, anche se vedo che l’idea ha diversi vantaggi.|«Although».|doubts=dubbi
 t|Da un lato sono d’accordo, dall’altro ho dei dubbi.|On the one hand I agree, on the other hand I have some doubts.|are at do|«On the one hand».|doubts=dubbi
@@ -437,7 +437,7 @@ d|It is a good idea, but we should think carefully about the costs before we dec
 t|Capisco la tua preoccupazione.|I understand your concern.|are at do|«Concern».|concern=preoccupazione
 p|Even though many people disagree with me, I still believe that this is the right thing to do.|Anche se molti non sono d’accordo con me, credo comunque che sia la cosa giusta da fare.
 ##LEZ xd|Scrivere con i connettivi
-s|«Ho scritto una lettera, tuttavia nessuno ha risposto»:|I wrote a letter. However, nobody replied.|I wrote a letter, however nobody replied.|I wrote a letter however, nobody replied.|Ho scritto una lettera. Tuttavia nessuno ha risposto.|«However,».
+s|«Ho scritto una lettera, tuttavia nessuno ha risposto»:|I wrote a letter. However, nobody replied.|I wrote a letter, however nobody replied.|I wrote a letter however, nobody replied.|Ho scritto una lettera. Tuttavia nessuno ha risposto.|«However» dopo il punto, seguito da una virgola.
 c|link=collegare;contrast=contrasto;sentence=frase;comma=virgola;paragraph=paragrafo
 a|Good writers use words like «however» and «although» to link ideas and to show contrast.|are at on is|I buoni scrittori usano parole come «however» e «although» per collegare le idee e mostrare il contrasto.|«Link».|writers=scrittori
 t|Dopo «however» di solito si mette la virgola.|After «however» you usually put a comma.|are at do|«Comma».|comma=virgola
@@ -448,8 +448,8 @@ d|Although I am not sure that I agree, I think that your idea deserves to be dis
 p|Despite the difficulties, they decided to continue, because they believed that the result would be worth it.|Nonostante le difficoltà decisero di continuare, perché credevano che il risultato sarebbe valso la pena.
 t|Anche se è tardi, finiamo il lavoro.|Even though it is late, let us finish the work.|are at do|«Even though».|finish=finire
 ##ASC
-k|Come considera l’autore il luogo del nuovo ufficio?|Perfect|Too far|Too noisy|I agree that the location is perfect. However, I have some doubts about the cost.|Perfetto.|«The location is perfect».
-k|Cosa succede alle vendite delle auto elettriche?|They are growing|They are falling|They have stopped|Although electric cars are expensive, their sales are growing every year.|Stanno crescendo.|«Sales are growing».
+k|Come considera l’autore il luogo del nuovo ufficio?|Perfect|Too far|Too noisy|I agree that the location is perfect. However, I have some doubts about the cost.|Perfetto.|«The location is perfect»: il posto è perfetto.
+k|Cosa succede alle vendite delle auto elettriche?|They are growing|They are falling|They have stopped|Although electric cars are expensive, their sales are growing every year.|Stanno crescendo.|«Their sales are growing»: in crescita.
 a|Although I understand your point of view, I still think that the plan is too risky.|are at on is|Anche se capisco il tuo punto di vista, penso comunque che il piano sia troppo rischioso.|«Although».|risky=rischioso
 v|«Despite» and «in spite of» are followed by a noun or an -ing form.|«Despite» e «in spite of» sono seguiti da un nome o da una forma in -ing.|V|«Despite» and «in spite of» are followed by a noun or an -ing form.
 d|My sister likes quiet evenings at home, whereas I prefer to go out and meet people.|A mia sorella piacciono le serate tranquille a casa, mentre io preferisco uscire e incontrare gente.
