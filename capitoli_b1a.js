@@ -12,14 +12,14 @@ E|Could you possibly let me know the price of the course?|Potrebbe farmi sapere 
 E|Thank you for your prompt reply.|Grazie per la sua pronta risposta.
 X|I want to know the price of the course.|I would like to know the price of the course.|«I want» è troppo diretto: in un’e-mail formale usa «I would like».
 X|Dear Sir or Madam, … Yours sincerely,|Dear Sir or Madam, … Yours faithfully,|Se non conosci il nome si chiude con «Yours faithfully».
-##SCENA c66a|✉️|Aiutare un collega con un’e-mail|a colleague who has to write a formal email to a supplier|help your colleague decide how to start, what to ask and how to end the email|aiuta il collega a scegliere come iniziare, cosa chiedere e come chiudere l’e-mail|un collega|margaret|5|Proponi un saluto adatto;Spieghi cosa chiedere con cortesia;Suggerisci una chiusura
-##SCENA c66b|📋|Chiedere informazioni a un’azienda|the HR office of a company that has just published a job advert|ask about the job, the working hours and how to send your application|chiedi informazioni sul lavoro, sull’orario e su come inviare la candidatura|l’ufficio personale di un’azienda|david|5|Chiedi informazioni sul lavoro;Chiedi l’orario di lavoro;Chiedi come inviare la candidatura
+##SCENA c66a|✉️|Aiutare un collega con un’e-mail|a colleague who has to write a formal email to a supplier|help your colleague decide how to start, what to ask and how to end the email|Help your colleague decide how to start, what to ask and how to end the email|a colleague who has to write a formal email to a supplier|margaret|5|Suggest a suitable greeting;Explain what to ask politely;Suggest an ending
+##SCENA c66b|📋|Chiedere informazioni a un’azienda|the HR office of a company that has just published a job advert|ask about the job, the working hours and how to send your application|Ask about the job, the working hours and how to send your application|the HR office of a company that has just published a job advert|david|5|Ask about the job;Ask about the working hours;Ask how to send your application
 ##TESTO t66a|Dear Sir or Madam, I am writing to enquire about the evening English course advertised on your website. Could you please tell me when the next course starts and how much it costs? I would also be grateful if you could send me information about the level test. I work during the day, so I can only attend classes after six o’clock. I look forward to hearing from you. Yours faithfully, Paola Rossi
 ##TESTO t66b|Dear Ms Rossi, Thank you for your email. The next evening course starts on 12 March and runs for ten weeks. Classes are on Tuesdays and Thursdays from 6.30 to 8.30 p.m. The fee is 280 euros, including the books. The level test is free and you can take it online. Please find attached the registration form. If you have any further questions, please do not hesitate to contact us. Yours sincerely, Mark Taylor, Course Coordinator
 ##LEZ lez0|Leggere un’e-mail formale
-r|@t66a|Perché scrive Paola?|To ask about an English course|To apply for a job|To complain about a class|Chiede informazioni su un corso di inglese.|Dice «enquire about the evening English course».
-r|@t66a|Quando può seguire le lezioni?|Any time from early evening|In the morning|At the weekend|Dopo le sei.|Nel testo c’è «After six o’clock».
-r|@t66a|Come chiude l’e-mail Paola?|With a formal closing: “Yours faithfully”|Yours sincerely|See you soon|Con «Yours faithfully».|Nel testo c’è «Yours faithfully».
+r|@t66a|Why is Paola writing?|To ask about an English course|To apply for a job|To complain about a class|Chiede informazioni su un corso di inglese.|Dice «enquire about the evening English course».
+r|@t66a|When can she attend classes?|Any time from early evening|In the morning|At the weekend|Dopo le sei.|Nel testo c’è «After six o’clock».
+r|@t66a|How does Paola end the email?|With a formal closing: “Yours faithfully”|Yours sincerely|See you soon|Con «Yours faithfully».|Nel testo c’è «Yours faithfully».
 c|enquire=chiedere informazioni;advertised=pubblicizzato;fee=quota;attend=frequentare;further=ulteriore
 s|«Sarei grata se potesse mandarmi le informazioni»:|I would be grateful if you could send me the information.|I will be grateful if you can send me the information.|I am grateful if you send me information.|Sarei grata se potesse mandarmi le informazioni.|«Would be grateful if you could» è la formula cortese.
 a|I am writing to enquire about the course advertised on your website.|are for at on|Scrivo per chiedere informazioni sul corso pubblicizzato sul vostro sito.|«To enquire about».|enquire=chiedere informazioni
@@ -61,9 +61,9 @@ d|Could you let me know if there are any rooms available next week?|Potrebbe far
 t|Gradirei ricevere la vostra risposta entro lunedì.|I would appreciate your reply by Monday.|are at will|«Would appreciate».|appreciate=apprezzare
 p|I would be very grateful if you could provide me with a detailed quote.|Le sarei molto grato se potesse fornirmi un preventivo dettagliato.
 ##LEZ xb|Leggere la risposta
-r|@t66b|Quando inizia il prossimo corso?|In the second week of March|On 12 May|On 2 March|Il 12 marzo.|Nel testo c’è «On 12 March».
-r|@t66b|Quanto costa il corso?|280 euros, books included|280 euros, books not included|180 euros|280 euro, libri compresi.|«Including the books».
-r|@t66b|Come si fa il test di livello?|Online, and it is free|At the school, for a fee|By telephone|Online e gratuito.|«Free and you can take it online».
+r|@t66b|When does the next course start?|In the second week of March|On 12 May|On 2 March|Il 12 marzo.|Nel testo c’è «On 12 March».
+r|@t66b|How much is the course?|280 euros, books included|280 euros, books not included|180 euros|280 euro, libri compresi.|«Including the books».
+r|@t66b|How do you take the level test?|Online, and it is free|At the school, for a fee|By telephone|Online e gratuito.|«Free and you can take it online».
 z|The fee is 280 euros, [including/excluding/against] the books, and the level test is [free/cheap/expensive].|La quota è di 280 euro, libri compresi, e il test è gratuito.|«Including» = compreso.
 w|The classes are on Tuesdays and Thursdays.|TAKE|The classes take place on Tuesdays and Thursdays;Classes take place on Tuesdays and Thursdays|Le lezioni si tengono il martedì e il giovedì.|«Take place» = avere luogo.
 a|The level test is free and you can take it online.|are will at|Il test di livello è gratuito e si può fare online.|«Take a test».|level=livello
@@ -91,11 +91,11 @@ s|Quale frase è più formale?|I would be grateful if you could reply soon.|Repl
 e|We are writting to inform you of a change in the timetable.|writting|We are writing to inform you of a change in the timetable.|Le scriviamo per informarla di una modifica all’orario.|Si scrive «writing» con una t.
 v|«Yours sincerely» goes with «Dear Mr Evans», and «Yours faithfully» goes with «Dear Sir or Madam».|«Yours sincerely» va con «Dear Mr Evans» e «Yours faithfully» con «Dear Sir or Madam».|V|«Yours sincerely» goes with «Dear Mr Evans», and «Yours faithfully» goes with «Dear Sir or Madam».
 d|Please accept our apologies for the delay.|Ci scusiamo per il ritardo.
-x|Scrivi un’e-mail formale all’ufficio informazioni di un museo: chiedi gli orari di apertura e il prezzo del biglietto per un gruppo di dieci persone.|40|Saluto formale;Motivo per cui scrivi;Richiesta di orari e prezzo;Chiusura e firma|Dear Sir or Madam, I am writing to enquire about…
+x|Write a formal email to a museum information office: ask about the opening hours and the ticket price for a group of ten people.|40|Formal greeting;Reason for writing;Ask about opening hours and price;Closing and signature|Dear Sir or Madam, I am writing to enquire about…
 p|I would be grateful if you could confirm the opening hours and the price of a group ticket.|Le sarei grato se potesse confermare gli orari di apertura e il prezzo del biglietto per un gruppo.
 ##ASC
-k|Cosa vuole sapere la donna?|The price and the starting date|The address of the school|The teacher’s name|I am writing to ask about the price of the course and about the starting date.|Il prezzo e la data di inizio.|«Price» e «starting date».
-k|Perché scrive Marco al direttore?|To apologise for being late|To ask for a day off|To say thank you for a gift|I am writing to apologise for arriving late at yesterday’s meeting. There was a problem with my train.|Per scusarsi del ritardo.|«To apologise for arriving late»: scrive per scusarsi del ritardo.
+k|What does the woman want to know?|The price and the starting date|The address of the school|The teacher’s name|I am writing to ask about the price of the course and about the starting date.|Il prezzo e la data di inizio.|«Price» e «starting date».
+k|Why is Marco writing to the manager?|To apologise for being late|To ask for a day off|To say thank you for a gift|I am writing to apologise for arriving late at yesterday’s meeting. There was a problem with my train.|Per scusarsi del ritardo.|«To apologise for arriving late»: scrive per scusarsi del ritardo.
 a|Please find attached the report you asked for, and let me know if you need anything else.|are at on is|Allego il rapporto che ha chiesto; mi faccia sapere se le serve altro.|«Let me know».|report=rapporto
 v|At the end of a formal email you can write «Best regards» or «Kind regards».|Alla fine di un’e-mail formale puoi scrivere «Best regards» o «Kind regards».|V|At the end of a formal email you can write «Best regards» or «Kind regards».
 d|Thank you for your quick reply to my message.|Grazie per la rapida risposta al mio messaggio.
@@ -130,14 +130,14 @@ E|I missed the bus, so I was late for the meeting.|Ho perso l’autobus, quindi 
 E|First I read the email, then I wrote a reply, and finally I sent it.|Prima ho letto l’e-mail, poi ho scritto una risposta e infine l’ho inviata.
 X|Although it was raining, but we went out.|Although it was raining, we went out.|Con «although» non si usa «but».
 X|I was tired, because I went to bed early.|I was tired, so I went to bed early.|«So» dà la conseguenza, «because» dà la causa.
-##SCENA c67a|👋|Raccontare la tua giornata a un collega|a friendly colleague who asks how your first week in a new office is going|tell what you like, what is difficult and what you did, linking your ideas|racconta cosa ti piace, cosa è difficile e cosa hai fatto, collegando le idee|un collega|jack|5|Dici cosa ti piace;Dici cosa è difficile usando but o however;Racconti cosa hai fatto in ordine (first, then, finally)
-##SCENA c67b|✉️|Notizie a un amico all’estero|a friend who lives abroad and wants news about your new job|tell the news, explain why you took the job and say what you will do next|racconta la novità, spiega perché hai accettato il lavoro e cosa farai dopo|un amico all’estero|lily|5|Racconti la novità;Spieghi il motivo con because o so;Dici cosa farai dopo
+##SCENA c67a|👋|Raccontare la tua giornata a un collega|a friendly colleague who asks how your first week in a new office is going|tell what you like, what is difficult and what you did, linking your ideas|Tell what you like, what is difficult and what you did, linking your ideas|a friendly colleague who asks how your first week in a new office is going|jack|5|Say what you like;Say what is difficult, using but or however;Tell what you did in order (first, then, finally)
+##SCENA c67b|✉️|Notizie a un amico all’estero|a friend who lives abroad and wants news about your new job|tell the news, explain why you took the job and say what you will do next|Tell the news, explain why you took the job and say what you will do next|a friend who lives abroad and wants news about your new job|lily|5|Give your news;Explain why, with because or so;Say what you will do next
 ##TESTO t67a|Hi Sam, Thanks for your email! I hope you are well. Guess what? I started my new job last Monday. The office is quite small, but everybody is very friendly. Although the work is difficult at the moment, I am learning a lot. First I had a long meeting with my boss, then I met the team, and finally I got my own computer! I have to go now because we have a meeting in five minutes. Write soon! Best wishes, Anna
 ##TESTO t67b|Hi Anna, Congratulations on the new job! I am so happy for you. I was a bit nervous when I started my last job, so I know how you feel. However, after a couple of weeks everything felt easier. Why don’t we have a coffee on Saturday? You can tell me everything. Let me know what time suits you. Talk soon, Sam
 ##LEZ lez0|Leggere un’e-mail tra amici
-r|@t67a|Quando ha iniziato il lavoro Anna?|At the beginning of this week|Last Friday|Yesterday|Lunedì scorso.|Nel testo c’è «Last Monday».
-r|@t67a|Com’è l’ufficio?|Small but friendly|Big and noisy|Far from home|Piccolo ma accogliente.|«Quite small, but everybody is very friendly».
-r|@t67a|Perché Anna deve salutare Sam?|She has a meeting soon|She is ill|She is on holiday|Ha una riunione fra poco.|«Because we have a meeting in five minutes».
+r|@t67a|When did Anna start the job?|At the beginning of this week|Last Friday|Yesterday|Lunedì scorso.|Nel testo c’è «Last Monday».
+r|@t67a|What is the office like?|Small but friendly|Big and noisy|Far from home|Piccolo ma accogliente.|«Quite small, but everybody is very friendly».
+r|@t67a|Why does Anna have to say hello to Sam?|She has a meeting soon|She is ill|She is on holiday|Ha una riunione fra poco.|«Because we have a meeting in five minutes».
 c|guess what=indovina un po’;colleague=collega;boss=capo;nervous=nervoso;suits=va bene a
 s|«Scrivimi presto!» in un’e-mail a un amico:|Write soon!|Writing you early!|Please write you.|Scrivimi presto!|«Write soon» è una chiusura tipica.
 a|Thanks for your email, I hope you are well.|are at on is|Grazie per la tua e-mail, spero che tu stia bene.|«Thanks for».|hope=sperare
@@ -157,8 +157,8 @@ v|«However» can be used at the beginning of a sentence, followed by a comma.|�
 d|After that we had a short break and went back to work.|Dopo di che abbiamo fatto una breve pausa e siamo tornati al lavoro.
 p|Although the work is hard, I enjoy it because my colleagues are so friendly.|Anche se il lavoro è duro, mi piace perché i miei colleghi sono così simpatici.
 ##LEZ lez3|Rispondere a un amico
-r|@t67b|Come si sentiva Sam quando ha iniziato l’ultimo lavoro?|Slightly worried|Very happy|Bored|Un po’ nervoso.|Nel testo c’è «A bit nervous».
-r|@t67b|Cosa propone Sam?|Meeting for a drink at the weekend|A phone call on Monday|A dinner on Friday|Un caffè sabato.|Nel testo c’è «A coffee on Saturday».
+r|@t67b|How did Sam feel when he started his last job?|Slightly worried|Very happy|Bored|Un po’ nervoso.|Nel testo c’è «A bit nervous».
+r|@t67b|What does Sam suggest?|Meeting for a drink at the weekend|A phone call on Monday|A dinner on Friday|Un caffè sabato.|Nel testo c’è «A coffee on Saturday».
 s|«Congratulazioni per il nuovo lavoro!»|Congratulations on the new job!|Congratulations for the new job!|Congratulate on the new job!|Congratulazioni per il nuovo lavoro!|«Congratulations on» + la cosa festeggiata.
 z|I was [nervous/boring/bored of] at first, [however/because/and] after two weeks everything felt easier.|All’inizio ero nervoso, tuttavia dopo due settimane tutto sembrava più facile.|«Nervous» (agitato); «however» per il contrasto.
 w|I was nervous, but I enjoyed it.|ALTHOUGH|Although I was nervous, I enjoyed it;I enjoyed it although I was nervous|Anche se ero nervoso, mi è piaciuto.|«Although» + soggetto e verbo.
@@ -209,11 +209,11 @@ s|«Anche se è stancante, mi piace»:|Although it is tiring, I like it.|Althoug
 e|Thank for your email, it was very nice.|Thank|Thanks for your email, it was very nice.|Grazie per la tua e-mail, è stata molto gradita.|Si dice «Thanks for» o «Thank you for».
 v|It is a good idea to use linking words like «and», «but» and «so» in your emails.|È una buona idea usare connettivi come «and», «but» e «so» nelle e-mail.|V|It is a good idea to use linking words like «and», «but» and «so» in your emails.
 d|Write soon, and tell me how the new job is going.|Scrivimi presto e dimmi come va il nuovo lavoro.
-x|Scrivi un’e-mail a un amico: racconta com’è andata la tua prima settimana in un nuovo lavoro, usando almeno tre connettivi (and, but, so, because, however…).|40|Saluto amichevole;Racconti la tua settimana;Usi almeno tre connettivi;Chiusura informale|Hi Sam, thanks for your email…
+x|Write an email to a friend: tell them how your first week in a new job went, using at least three linking words (and, but, so, because, however…).|40|Friendly greeting;Tell them about your week;Use at least three linking words;Informal ending|Hi Sam, thanks for your email…
 p|I hope you are well, and I am sorry for not writing earlier.|Spero che tu stia bene e mi dispiace di non averti scritto prima.
 ##ASC
-k|Com’è andata la settimana di Luca?|Busy but interesting|Boring and quiet|Short and easy|My first week was very busy, but it was also really interesting, and I have learned a lot.|Intensa ma interessante.|«Very busy, but also really interesting»: intensa ma interessante.
-k|Perché Eva non è venuta alla festa?|She had to work late|She was on holiday|She was ill|I could not come to the party because I had to work late, so I am sorry.|Doveva lavorare fino a tardi.|«I had to work late»: ha dovuto lavorare fino a tardi.
+k|How was Luca’s week?|Busy but interesting|Boring and quiet|Short and easy|My first week was very busy, but it was also really interesting, and I have learned a lot.|Intensa ma interessante.|«Very busy, but also really interesting»: intensa ma interessante.
+k|Why didn’t Eva come to the party?|She had to work late|She was on holiday|She was ill|I could not come to the party because I had to work late, so I am sorry.|Doveva lavorare fino a tardi.|«I had to work late»: ha dovuto lavorare fino a tardi.
 a|We were late because the traffic was terrible, so we missed the beginning.|are at on is|Eravamo in ritardo perché il traffico era terribile, quindi abbiamo perso l’inizio.|«Because… so».|traffic=traffico
 v|You can start an email to a friend with «Dear Sir or Madam».|Puoi iniziare un’e-mail a un amico con «Dear Sir or Madam».|F|You can start an email to a friend with «Dear Sir or Madam».
 d|Although I was tired, I stayed until the end of the party.|Anche se ero stanco, sono rimasto fino alla fine della festa.
@@ -246,14 +246,14 @@ E|I’m afraid Mr Hill is in a meeting. Can I take a message?|Temo che il signor
 E|Could you spell your surname, please?|Può fare lo spelling del suo cognome, per favore?
 X|I want to speak with Mr Hill.|Could I speak to Mr Hill, please?|Più cortese e naturale.
 X|I call you for the invoice.|I’m calling about the invoice.|Per dire il motivo: «I’m calling about…».
-##SCENA c68a|📞|Chiamare un cliente|a client who asked for a price quote last week|introduce yourself, explain why you are calling and agree on a time to talk again|presentati, spiega perché chiami e accordati su quando risentirvi|un cliente|david|5|Ti presenti e dici chi sei;Spieghi il motivo della chiamata;Fissi quando risentirvi
-##SCENA c68b|☎️|Lasciare un messaggio in ufficio|a receptionist in a company where the person you want is not available|ask for the person, understand why they are not available and leave a clear message|chiedi della persona, capisci perché non c’è e lascia un messaggio chiaro|la receptionista di un’azienda|margaret|5|Chiedi della persona;Lasci nome e numero;Chiedi di essere richiamato
+##SCENA c68a|📞|Chiamare un cliente|a client who asked for a price quote last week|introduce yourself, explain why you are calling and agree on a time to talk again|Introduce yourself, explain why you are calling and agree on a time to talk again|a client who asked for a price quote last week|david|5|Introduce yourself and say who you are;Explain why you are calling;Arrange when to speak again
+##SCENA c68b|☎️|Lasciare un messaggio in ufficio|a receptionist in a company where the person you want is not available|ask for the person, understand why they are not available and leave a clear message|Ask for the person, understand why they are not available and leave a clear message|a receptionist in a company where the person you want is not available|margaret|5|Ask for the person;Leave your name and number;Ask them to call you back
 ##TESTO t68a|Hello, this is Paul Green from Green and Co. I am calling about the delivery that was supposed to arrive on Monday. It has not arrived yet, and our customers are waiting. Could someone please call me back as soon as possible? My number is 5550 1234. I will be in the office until five o’clock. Thank you.
 ##TESTO t68b|Message for Ms Clark. Mr Hill from Delta Tools called at ten past eleven. He would like to move tomorrow’s meeting from nine to half past ten because his train is late. Please call him back on 3347 5502 before lunch. Message taken by Jo.
 ##LEZ lez0|Capire un messaggio
-r|@t68a|Perché chiama Paul?|A delivery has not arrived|He wants a job|He wants to cancel an order|Una consegna non è arrivata.|«It has not arrived yet».
-r|@t68a|Fino a che ora resta in ufficio?|Till 5 p.m.|Until noon|Until nine|Fino alle cinque.|Nel testo c’è «Until five o’clock».
-r|@t68a|Cosa chiede Paul?|To be called back soon|To receive a refund|To send a new price list|Di essere richiamato presto.|«Call me back as soon as possible».
+r|@t68a|Why is Paul calling?|A delivery has not arrived|He wants a job|He wants to cancel an order|Una consegna non è arrivata.|«It has not arrived yet».
+r|@t68a|How late is he staying in the office?|Till 5 p.m.|Until noon|Until nine|Fino alle cinque.|Nel testo c’è «Until five o’clock».
+r|@t68a|What does Paul ask for?|To be called back soon|To receive a refund|To send a new price list|Di essere richiamato presto.|«Call me back as soon as possible».
 c|delivery=consegna;customer=cliente;call back=richiamare;receptionist=receptionist;available=disponibile
 s|«Sono Marco Neri della Delta Tools»:|This is Marco Neri from Delta Tools.|I am Marco Neri of Delta Tools.|It is Marco Neri by Delta Tools.|Sono Marco Neri della Delta Tools.|Al telefono: «This is…».
 a|Good afternoon, could I speak to Ms Clark, please?|are at on is|Buon pomeriggio, potrei parlare con la signora Clark, per favore?|«Could I speak to».|afternoon=pomeriggio
@@ -273,8 +273,8 @@ v|When you answer the phone at work, you can say «How can I help you?».|Quando
 d|I will call you back this afternoon with the information.|La richiamo oggi pomeriggio con le informazioni.
 p|Hello, this is Anna Rossi from Blue Line. I am calling about your order.|Salve, sono Anna Rossi della Blue Line. La chiamo per il suo ordine.
 ##LEZ lez3|Il messaggio scritto
-r|@t68b|A che ora ha chiamato il signor Hill?|Shortly after eleven|At half past ten|At nine|Alle undici e dieci.|Nel testo c’è «At ten past eleven».
-r|@t68b|Perché vuole spostare la riunione?|Because he will arrive late|He is ill|He has a visit|Il suo treno è in ritardo.|Nel testo c’è «His train is late».
+r|@t68b|What time did Mr Hill call?|Shortly after eleven|At half past ten|At nine|Alle undici e dieci.|Nel testo c’è «At ten past eleven».
+r|@t68b|Why does he want to move the meeting?|Because he will arrive late|He is ill|He has a visit|Il suo treno è in ritardo.|Nel testo c’è «His train is late».
 s|«Gli dica di richiamarmi prima di pranzo»:|Please tell him to call me back before lunch.|Please say him to call me back before lunch.|Please tell him calling me back before lunch.|Gli dica di richiamarmi prima di pranzo.|«Tell him to…»: «say» non regge direttamente la persona.
 z|Please [call/calling/to call] him back [on/at/in] 3347 5502 before lunch.|Lo richiami al 3347 5502 prima di pranzo.|«Call back on» + numero.
 w|He cannot come to the meeting on time.|LATE|He will be late for the meeting;He is going to be late for the meeting|Sarà in ritardo alla riunione.|«Be late for».
@@ -325,11 +325,11 @@ e|He asked me spelled my name.|spelled|He asked me to spell my name.|Mi ha chies
 v|It is a good idea to repeat the phone number to be sure it is correct.|È una buona idea ripetere il numero di telefono per essere sicuri che sia giusto.|V|It is a good idea to repeat the phone number to be sure it is correct.
 d|It is urgent, so please call me back this afternoon.|È urgente, quindi mi richiami questo pomeriggio.
 s|Come concludi cortesemente la chiamata?|Thank you for calling Blue Line. Goodbye.|Finish now. Good.|I leave you now for me.|Grazie per aver chiamato. Buona giornata.|Chiusura cortese.
-x|Scrivi il messaggio che lasceresti in segreteria a un cliente: dici chi sei, perché chiami, quando puoi essere richiamato e il tuo numero.|40|Dici chi sei;Spieghi il motivo;Dici quando puoi essere richiamato;Lasci il tuo numero|Hello, this is…
+x|Write the message you would leave on a client’s voicemail: say who you are, why you are calling, when they can call you back and your number.|40|Say who you are;Explain the reason;Say when they can call you back;Leave your number|Hello, this is…
 p|Please call me back on my mobile number as soon as you receive this message.|Per favore mi richiami sul cellulare appena riceve questo messaggio.
 ##ASC
-k|Perché chiama la donna?|She wants to change the date|She wants to buy a car|She wants a job|Hello, I am calling about our appointment on Tuesday. I am afraid I cannot come, so could we change it to Thursday?|Vuole cambiare la data.|«Could we change it to Thursday?»: vuole cambiare giorno.
-k|Cosa deve fare Mark?|Call back this afternoon|Send an email|Go to the office|Mark, Ms Smith called while you were out. Please call her back this afternoon on her mobile.|Richiamare nel pomeriggio.|«Please call her back this afternoon»: deve richiamare nel pomeriggio.
+k|Why is the woman calling?|She wants to change the date|She wants to buy a car|She wants a job|Hello, I am calling about our appointment on Tuesday. I am afraid I cannot come, so could we change it to Thursday?|Vuole cambiare la data.|«Could we change it to Thursday?»: vuole cambiare giorno.
+k|What does Mark have to do?|Call back this afternoon|Send an email|Go to the office|Mark, Ms Smith called while you were out. Please call her back this afternoon on her mobile.|Richiamare nel pomeriggio.|«Please call her back this afternoon»: deve richiamare nel pomeriggio.
 a|Could you hold the line for a moment? I will see if she is available.|are at on is|Può restare in linea un momento? Vedo se è disponibile.|«Hold the line».|moment=momento
 v|If the line is bad, it is polite to say «Could you speak up, please?».|Se la linea è disturbata, è educato dire «Could you speak up, please?».|V|If the line is bad, it is polite to say «Could you speak up, please?».
 d|Thank you for your call, and goodbye for now.|Grazie per la chiamata, e arrivederci per ora.
@@ -364,14 +364,14 @@ E|Why don’t we ask the customers what they think?|Perché non chiediamo ai cli
 E|I’m afraid I don’t agree with that.|Temo di non essere d’accordo.
 X|I am agree with you.|I agree with you.|«Agree» è un verbo: non si usa «am».
 X|How about to move the meeting?|How about moving the meeting?|Dopo «How about» il verbo va in -ing.
-##SCENA c69a|🧑‍💼|Dire la tua in una riunione|a team leader who asks what you think about moving the team to a new office|give your opinion, agree or disagree politely and make one suggestion|dai la tua opinione, sii d’accordo o in disaccordo con garbo e fai un suggerimento|il capo del team|jack|5|Dai la tua opinione;Dici se sei d’accordo con garbo;Fai un suggerimento
-##SCENA c69b|📝|Organizzare una riunione|a colleague who wants to arrange a meeting for the whole team|suggest a day and a time, ask for a different opinion and agree on a plan|proponi un giorno e un orario, chiedi un altro parere e accordatevi su un piano|una collega|lily|5|Proponi giorno e orario;Chiedi cosa ne pensa;Vi accordate sul piano
+##SCENA c69a|🧑‍💼|Dire la tua in una riunione|a team leader who asks what you think about moving the team to a new office|give your opinion, agree or disagree politely and make one suggestion|Give your opinion, agree or disagree politely and make one suggestion|a team leader who asks what you think about moving the team to a new office|jack|5|Give your opinion;Disagree or agree politely;Make a suggestion
+##SCENA c69b|📝|Organizzare una riunione|a colleague who wants to arrange a meeting for the whole team|suggest a day and a time, ask for a different opinion and agree on a plan|Suggest a day and a time, ask for a different opinion and agree on a plan|a colleague who wants to arrange a meeting for the whole team|lily|5|Suggest a day and time;Ask what they think;Agree on the plan
 ##TESTO t69a|Notes from the team meeting. The manager asked everybody to give an opinion about working four days a week. Sara said that, in her opinion, it would be good for people with young children. Tom disagreed: he thinks customers will be unhappy if the shop is closed on Fridays. In the end the team agreed to try the new timetable for three months and to ask the customers how they feel about it.
 ##TESTO t69b|From: Kate. To: the team. Subject: Friday meeting. Hi everyone, I think we should meet on Friday at ten to talk about the new project. How about meeting in the small room on the second floor? I will bring the plans. If you cannot come, please let me know by Wednesday. Thanks, Kate
 ##LEZ lez0|Leggere i verbali
-r|@t69a|Su cosa chiede un parere il capo?|A shorter working week|Moving to a new office|Buying a new shop|Sul lavorare quattro giorni a settimana.|Nel testo c’è «Working four days a week».
-r|@t69a|Cosa pensa Tom?|The clients will not like it|It will be good for everybody|It costs too much|Che i clienti saranno scontenti.|Nel testo c’è «Customers will be unhappy».
-r|@t69a|Cosa decide alla fine il team?|To test the new hours for a quarter of a year|To close the shop on Fridays|To work five days again|Di provare il nuovo orario per tre mesi.|Nel testo c’è «To try the new timetable for three months».
+r|@t69a|What does the boss want an opinion on?|A shorter working week|Moving to a new office|Buying a new shop|Sul lavorare quattro giorni a settimana.|Nel testo c’è «Working four days a week».
+r|@t69a|What does Tom think?|The clients will not like it|It will be good for everybody|It costs too much|Che i clienti saranno scontenti.|Nel testo c’è «Customers will be unhappy».
+r|@t69a|What does the team decide in the end?|To test the new hours for a quarter of a year|To close the shop on Fridays|To work five days again|Di provare il nuovo orario per tre mesi.|Nel testo c’è «To try the new timetable for three months».
 c|opinion=opinione;agree=essere d’accordo;disagree=non essere d’accordo;suggest=suggerire;point=punto
 s|«Secondo me, dovremmo iniziare il mese prossimo»:|In my opinion, we should start next month.|According to my opinion, we should to start next month.|For me opinion, we start next month.|Secondo me, dovremmo iniziare il mese prossimo.|«In my opinion» (e «according to» solo per opinioni altrui).
 a|What do you think about the new schedule for the team?|are at on is|Cosa ne pensi del nuovo orario per il team?|«What do you think about».|schedule=orario
@@ -413,9 +413,9 @@ d|That is a fair point, and I would like to add something.|È un punto giusto e 
 t|Hai ragione, dovremmo parlarne con il capo.|You are right, we should talk to the boss about it.|am at will|«You are right».|boss=capo
 p|I completely understand your concern, but I think we can find a solution.|Capisco perfettamente la tua preoccupazione, ma penso che possiamo trovare una soluzione.
 ##LEZ xb|Leggere un invito
-r|@t69b|Quando propone di incontrarsi Kate?|At the end of the week, mid-morning|On Wednesday at ten|On Friday at two|Venerdì alle dieci.|Nel testo c’è «On Friday at ten».
-r|@t69b|Dove propone di fare la riunione?|Upstairs, in a little meeting room|In the main hall|At a café|Nella saletta al secondo piano.|Nel testo c’è «In the small room on the second floor».
-r|@t69b|Cosa deve fare chi non può venire?|Let Kate know by Wednesday|Call the manager|Send a message on Friday|Avvisare Kate entro mercoledì.|«Please let me know by Wednesday».
+r|@t69b|When does Kate suggest meeting?|At the end of the week, mid-morning|On Wednesday at ten|On Friday at two|Venerdì alle dieci.|Nel testo c’è «On Friday at ten».
+r|@t69b|Where does she suggest holding the meeting?|Upstairs, in a little meeting room|In the main hall|At a café|Nella saletta al secondo piano.|Nel testo c’è «In the small room on the second floor».
+r|@t69b|What should people do if they can’t come?|Let Kate know by Wednesday|Call the manager|Send a message on Friday|Avvisare Kate entro mercoledì.|«Please let me know by Wednesday».
 z|I think we should [meet/meeting/to meet] on Friday [to/for to/at] talk about the project.|Penso che dovremmo vederci venerdì per parlare del progetto.|«Should» + verbo base; «to talk» per lo scopo.
 w|We should meet on Friday at ten.|HOW|How about meeting on Friday at ten;How about we meet on Friday at ten|Che ne dici di vederci venerdì alle dieci?|«How about meeting».
 a|Please let me know by Wednesday if you cannot come to the meeting.|are at on is|Fammi sapere entro mercoledì se non puoi venire alla riunione.|«Let me know».|Wednesday=mercoledì
@@ -443,11 +443,11 @@ e|We discuss the budget in yesterday’s meeting.|discuss|We discussed the budge
 v|«Minutes» are the written record of what was said and decided in a meeting.|I «minutes» sono il verbale scritto di ciò che è stato detto e deciso in una riunione.|V|«Minutes» are the written record of what was said and decided in a meeting.
 d|Everybody agreed to send their ideas by email before the next meeting.|Tutti hanno accettato di mandare le idee via e-mail prima della prossima riunione.
 s|«Il prossimo passo è…»|The next step is to contact the supplier.|The next step it is contact the supplier.|The step next is to contacting the supplier.|Il prossimo passo è contattare il fornitore.|«The next step is to» + verbo, senza ripetere il soggetto.
-x|Scrivi un’e-mail ai colleghi: proponi una riunione, dai la tua opinione su un progetto e fai un suggerimento.|45|Saluto e motivo;Proponi giorno e orario;Dai la tua opinione;Fai un suggerimento|Hi everyone, I think we should…
+x|Write an email to your colleagues: suggest a meeting, give your opinion about a project and make a suggestion.|45|Greeting and reason;Suggest a day and time;Give your opinion;Make a suggestion|Hi everyone, I think we should…
 p|To sum up, we have agreed to try the new plan for a month and then review it.|Riassumendo, abbiamo deciso di provare il nuovo piano per un mese e poi di rivederlo.
 ##ASC
-k|Cosa propone Anna?|To meet on Thursday|To cancel the meeting|To call the client|I think we should meet on Thursday, because on Friday most of us will be away.|Di vedersi giovedì.|«I think we should meet on Thursday»: propone giovedì.
-k|Cosa pensa Marco del piano?|It is too expensive|It is perfect|It is too slow|In my opinion the plan is too expensive for us, and I would suggest a smaller test first.|Che costa troppo.|«The plan is too expensive»: costa troppo.
+k|What does Anna suggest?|To meet on Thursday|To cancel the meeting|To call the client|I think we should meet on Thursday, because on Friday most of us will be away.|Di vedersi giovedì.|«I think we should meet on Thursday»: propone giovedì.
+k|What does Marco think of the plan?|It is too expensive|It is perfect|It is too slow|In my opinion the plan is too expensive for us, and I would suggest a smaller test first.|Che costa troppo.|«The plan is too expensive»: costa troppo.
 a|Does anybody have any other opinions before we make the final decision?|are at on is|Qualcuno ha altri pareri prima di prendere la decisione finale?|«Final decision».|decision=decisione
 v|«How about meeting on Monday?» is a suggestion.|«How about meeting on Monday?» è un suggerimento.|V|«How about meeting on Monday?» is a suggestion.
 d|I agree with Tom, and I would like to add one more idea.|Sono d’accordo con Tom e vorrei aggiungere un’altra idea.

@@ -12,14 +12,14 @@ E|The long drive made the baby cry.|Il lungo viaggio ha fatto piangere il bimbo.
 E|Parents are allowed to take a pushchair to the gate.|I genitori possono portare il passeggino fino all’imbarco.
 X|We let them to stay up late.|We let them stay up late.|Dopo «let» niente «to».
 X|Mum made me to wear a coat.|Mum made me wear a coat.|Dopo «make» niente «to».
-##SCENA c147a|👶|Al banco con i bambini|a check-in agent at the airport|travel with two young children: ask about seats together, the pushchair and early boarding|viaggia con due bimbi: chiedi posti vicini, passeggino e imbarco anticipato|l’addetta|margaret|8|Chiedi posti vicini;Chiedi del passeggino;Chiedi l’imbarco prima;Ringrazi
-##SCENA c147b|🧸|La giornata storta|another parent on the train|describe a difficult day with the children, what you let them do and what you made them do|racconta una giornata difficile: cosa hai lasciato fare e cosa hai imposto|un altro genitore|david|8|Racconta un problema;Usi let o made;Chiedi un consiglio;Offri un aiuto
+##SCENA c147a|👶|Al banco con i bambini|a check-in agent at the airport|travel with two young children: ask about seats together, the pushchair and early boarding|Travel with two young children: ask about seats together, the pushchair and early boarding|a check-in agent at the airport|margaret|8|Ask for seats close together;Ask about the pushchair;Ask to board first;Say thank you
+##SCENA c147b|🧸|La giornata storta|another parent on the train|describe a difficult day with the children, what you let them do and what you made them do|Describe a difficult day with the children, what you let them do and what you made them do|another parent on the train|david|8|Tell about a problem;Use let or made;Ask for advice;Offer some help
 ##TESTO t147a|Advice. Travelling with small children is slower, noisier and often more fun than travelling alone. Book flights around their naps if you can. Pack a change of clothes for everyone, including yourself, in the hand luggage. Let each child carry a tiny bag with one favourite thing in it. Do not promise too much: two sights a day are plenty. And if a stranger offers to hold the baby while you find your tickets, smile and say you can manage.
 ##TESTO t147b|Message. Survived the ferry! Ollie was sick twice and then ate a whole plate of chips. Molly made friends with a retired couple who let her help with their crossword, although she cannot yet read. The staff would not allow us to stay in the car, so we were made to carry three bags and a sleeping child up four flights of stairs. Worth it, though. You should have seen their faces when the cliffs appeared.
 ##LEZ lez0|Consigli per genitori
-r|@t147a|Quando conviene volare?|Around the children’s naps|Always at night|Only at weekends|Intorno ai pisolini.|«Book flights around their naps».
-r|@t147a|Cosa mettere nel bagaglio a mano?|Spare clothes for the whole family|Only toys|Heavy books|Un cambio per tutti.|Nel testo c’è «A change of clothes for everyone».
-r|@t147a|Quanti monumenti al giorno?|A couple|Five|As many as possible|Due bastano.|Nel testo c’è «Two».
+r|@t147a|When is it best to fly?|Around the children’s naps|Always at night|Only at weekends|Intorno ai pisolini.|«Book flights around their naps».
+r|@t147a|What should go in the hand luggage?|Spare clothes for the whole family|Only toys|Heavy books|Un cambio per tutti.|Nel testo c’è «A change of clothes for everyone».
+r|@t147a|How many monuments a day?|A couple|Five|As many as possible|Due bastano.|Nel testo c’è «Two».
 c|nap=pisolino;hand luggage=bagaglio a mano;plenty=più che abbastanza;stranger=estraneo;manage=cavarsela
 s|«Lasciateli portare uno zainetto»:|Let them carry a little bag.|Let them to carry a little bag.|Make them to carry little bag.|Lasciateli portare uno zainetto.|«Let» + base.
 a|If you book the early train, the little ones may doze most of the way.|at has is do|Col treno presto i piccoli potrebbero dormicchiare quasi tutto il viaggio.|«May» = possibilità.|doze=dormicchiare
@@ -39,8 +39,8 @@ v|After «let» we use the verb without «to».|Dopo «let» il verbo va senza �
 d|No amount of pleading would make her put her sandals back on.|Nessuna supplica la convinceva a rimettersi i sandali.
 p|Letting children help to plan the day makes them far less likely to complain.|Farli partecipare al programma li rende molto meno lamentosi.
 ##LEZ lez3|Il traghetto
-r|@t147b|Cosa è successo a Ollie?|He was sick twice|He got lost|He fell asleep at once|Ha vomitato due volte.|«Ollie was sick twice».
-r|@t147b|Con chi ha fatto amicizia Molly?|Two older people who had stopped working|A sailor|Another little girl|Una coppia di pensionati.|Nel testo c’è «A retired couple».
+r|@t147b|What happened to Ollie?|He was sick twice|He got lost|He fell asleep at once|Ha vomitato due volte.|«Ollie was sick twice».
+r|@t147b|Who did Molly make friends with?|Two older people who had stopped working|A sailor|Another little girl|Una coppia di pensionati.|Nel testo c’è «A retired couple».
 s|«Ci hanno lasciato aiutare col cruciverba»:|They let her help with the crossword.|They let her to help with the crossword.|They allowed her help at crossword.|La fecero aiutare.|«Let someone» + verbo base, senza «to».
 z|The staff would not [allow/let/make] us to stay, so we [were made to/made to/were made] carry the bags upstairs.|Non ci lasciarono restare e dovemmo portare i bagagli.|«Allow … to».
 w|The sight of the cliffs made the children very happy.|LOVED|The children loved seeing the cliffs|I bimbi adorarono vedere le scogliere.|«Love» + -ing.
@@ -88,14 +88,14 @@ c|memory=ricordo;sandcastle=castello di sabbia;tantrum=capriccio;giggle=risatina
 a|There was one enormous tantrum on the first day and none at all after that.|at has is do|Un capriccio enorme il primo giorno e poi nessuno.|«None at all».|tantrum=capriccio
 t|Hanno costruito un castello con un fossato.|They built a castle with a moat.|at have does|Passato di «build».|moat=fossato
 e|We had such a fun that the children have already asked to go back.|a|We had such fun that the children have already asked to go back.|Ci siamo divertiti così tanto che vogliono tornare.|«Fun» senza articolo.
-x|Scrivi un messaggio a un parente che racconta una vacanza con i bambini: un momento difficile, cosa li hai lasciati fare, cosa hai imposto e il momento più bello.|80|Usi let o allow;Usi make;Racconti un guaio;Dici il momento più bello|We are back, sunburnt and very happy. The flight was hard: Leo cried and Nina was made to stay in her seat for two hours, which she did not enjoy. Once we arrived, though, they were wonderful. We let them eat ice cream before lunch and allowed Leo to stay up to see the fireworks. I made them both wear hats, naturally. The best moment was Nina swimming without armbands for the first time.
+x|Write a message to a relative about a holiday with children: a difficult moment, what you let them do, what you made them do and the best moment.|80|Use let or allow;Use make;Tell about a mishap;Say what the best moment was|We are back, sunburnt and very happy. The flight was hard: Leo cried and Nina was made to stay in her seat for two hours, which she did not enjoy. Once we arrived, though, they were wonderful. We let them eat ice cream before lunch and allowed Leo to stay up to see the fireworks. I made them both wear hats, naturally. The best moment was Nina swimming without armbands for the first time.
 v|A «tantrum» is a sudden burst of childish temper.|Un «tantrum» è un capriccio.|V|A «tantrum» is a sudden burst of childish temper.
 d|In a few years they will not want to come, so we are making the most of it.|Tra qualche anno non vorranno più venire, quindi ce le godiamo.
 p|Tired parents still take out the same photographs and smile at them.|I genitori sfiniti riguardano le stesse foto e sorridono.
 t|Ci mancheranno le serate in spiaggia.|We are going to miss the evenings on the beach.|at has does|Futuro con «going to».|miss=mancheranno
 ##ASC
-k|Quante volte è stato male Ollie?|Twice|Once|Not at all|The boy was ill on two separate occasions during the crossing.|Due volte.|«On two separate occasions»: due volte.
-k|Cosa consiglia il testo per ogni bambino?|A tiny bag with a favourite thing|A large suitcase|A new tablet|Every child should carry their own little bag holding something they love.|Uno zainetto.|«Their own little bag holding something they love»: uno zainetto con una cosa cara.
+k|How many times was Ollie sick?|Twice|Once|Not at all|The boy was ill on two separate occasions during the crossing.|Due volte.|«On two separate occasions»: due volte.
+k|What does the text advise for each child?|A tiny bag with a favourite thing|A large suitcase|A new tablet|Every child should carry their own little bag holding something they love.|Uno zainetto.|«Their own little bag holding something they love»: uno zainetto con una cosa cara.
 a|A spare jumper is worth its weight in gold on a chilly evening ferry.|at has is do|Un maglione di scorta vale oro su un traghetto serale fresco.|«Worth its weight in gold».|jumper=maglione
 v|A «pushchair» is what British people call a stroller.|«Pushchair» è il passeggino in inglese britannico.|V|A «pushchair» is what British people call a stroller.
 d|By the second week they had stopped asking for the television altogether.|Alla seconda settimana avevano smesso del tutto di chiedere la tv.
@@ -130,14 +130,14 @@ E|We are thinking of trying a week of canoeing.|Stiamo pensando di provare una s
 E|He is not used to carrying a heavy pack.|Non è abituato a portare uno zaino pesante.
 X|I am keen in sailing.|I am keen on sailing.|«Keen on».
 X|I’m not used to sleep on the floor.|I’m not used to sleeping on the floor.|«Be used to» + -ing.
-##SCENA c148a|🧗|Il briefing|an instructor before your first climb|say how you feel, ask about the equipment and check the safety instructions|di’ come ti senti, chiedi dell’attrezzatura e conferma le istruzioni|l’istruttore|jack|8|Dici come ti senti;Chiedi dell’attrezzatura;Ripeti un’istruzione;Fai una domanda
-##SCENA c148b|🛶|Convinci l’amico|a friend who is nervous about an adventure holiday|persuade them to join you, answer their worries and suggest an easier option|convincilo a venire, rispondi ai timori e proponi un’alternativa|un amico prudente|david|8|Proponi la vacanza;Rispondi a un timore;Proponi un’alternativa;Arrivate a un accordo
+##SCENA c148a|🧗|Il briefing|an instructor before your first climb|say how you feel, ask about the equipment and check the safety instructions|Say how you feel, ask about the equipment and check the safety instructions|an instructor before your first climb|jack|8|Say how you feel;Ask about the equipment;Repeat an instruction;Ask a question
+##SCENA c148b|🛶|Convinci l’amico|a friend who is nervous about an adventure holiday|persuade them to join you, answer their worries and suggest an easier option|Persuade them to join you, answer their worries and suggest an easier option|a friend who is nervous about an adventure holiday|david|8|Suggest the holiday;Answer a worry;Suggest an alternative;Reach an agreement
 ##TESTO t148a|Briefing. Welcome, everyone. Before we get on the water, a few things. Wear your helmet and lifejacket at all times. If you fall out of the kayak, do not try to stand up where the river is fast; lie on your back with your feet pointing downstream. Stay behind me and in front of Kirsty. Whatever you do, do not paddle under the fallen tree. And if you are frightened, say so. There is no prize for suffering in silence.
 ##TESTO t148b|Journal. I am not an outdoor person. I agreed to come because my friends were so keen and I did not dare admit that I hate being cold. On the first day I was bad at everything. By the third, something had changed. I still wasn’t good at it, but I had stopped being afraid of looking foolish. At the top of the gorge I looked down, shook like a leaf and abseiled anyway. I have never been so proud of anything so badly done.
 ##LEZ lez0|Il briefing sul fiume
-r|@t148a|Cosa indossare sempre?|Something to protect your head and help you float|Boots and gloves|A harness only|Casco e giubbotto.|Nel testo c’è «Helmet and lifejacket».
-r|@t148a|Cosa fare se si cade nella corrente?|Lie on your back with feet downstream|Stand up quickly|Swim upstream|Schiena e piedi a valle.|«Feet pointing downstream».
-r|@t148a|Dove non pagaiare?|Beneath the tree that has come down|Near Kirsty|Behind the guide|Sotto l’albero caduto.|Nel testo c’è «Under the fallen tree».
+r|@t148a|What should you always wear?|Something to protect your head and help you float|Boots and gloves|A harness only|Casco e giubbotto.|Nel testo c’è «Helmet and lifejacket».
+r|@t148a|What should you do if you fall into the current?|Lie on your back with feet downstream|Stand up quickly|Swim upstream|Schiena e piedi a valle.|«Feet pointing downstream».
+r|@t148a|Where shouldn’t you paddle?|Beneath the tree that has come down|Near Kirsty|Behind the guide|Sotto l’albero caduto.|Nel testo c’è «Under the fallen tree».
 c|helmet=casco;paddle=pagaiare;downstream=a valle;prize=premio;frightened=spaventato
 s|«Se hai paura, dillo»:|If you are frightened, say so.|If you have fear, tell it.|If you are frighten, say that so.|Se hai paura, dillo.|«Say so» = dillo; «frightened» = spaventato.
 a|Keep your weight low and your eyes on the water ahead of you.|at has is do|Tieni il peso basso e gli occhi sull’acqua davanti.|Istruzioni con imperativo.|weight=peso
@@ -157,8 +157,8 @@ v|«I’m used to it» means «it is normal for me».|«I’m used to it» vuol 
 d|I was so pleased with myself for reaching the hut that I forgot my blisters.|Ero così fiero di essere arrivato al rifugio che scordai le vesciche.
 p|Being bad at something new is the price of ever becoming good at it.|Essere scarsi all’inizio è il prezzo per diventare bravi.
 ##LEZ lez3|Il diario
-r|@t148b|Perché ha accettato di venire?|Didn’t dare say they hate the cold|Loves the outdoors|Won a free holiday|Non osava ammettere di odiare il freddo.|«Did not dare admit».
-r|@t148b|Cosa è cambiato al terzo giorno?|She no longer minded seeming silly|Became an expert|Went home|Non temeva più la figuraccia.|Nel testo c’è «Stopped being afraid of looking foolish».
+r|@t148b|Why did she agree to come?|Didn’t dare say they hate the cold|Loves the outdoors|Won a free holiday|Non osava ammettere di odiare il freddo.|«Did not dare admit».
+r|@t148b|What changed on the third day?|She no longer minded seeming silly|Became an expert|Went home|Non temeva più la figuraccia.|Nel testo c’è «Stopped being afraid of looking foolish».
 s|«Tremavo come una foglia»:|I was shaking like a leaf.|I was shaking as leaf one.|I shaked like a leaf was.|Tremavo come una foglia.|«Shake like a leaf» = tremare come una foglia.
 z|I still [wasn’t/didn’t/haven’t] good at it, but I had stopped [being/to be/be] afraid.|Non ero ancora bravo ma non avevo più paura.|«Stop» + -ing.
 w|My friends really wanted to do the trip.|KEEN|My friends were keen on the trip|Gli amici tenevano al viaggio.|«Keen on».
@@ -206,14 +206,14 @@ c|challenge=sfida;achievement=conquista;blister=vescica;campfire=falò;team=squa
 a|Around the campfire that night everyone claimed to have enjoyed every minute.|at has is do|Quella sera al falò tutti giurarono di aver amato ogni minuto.|«Claim to have».|claimed=giurarono
 t|Ci siamo aiutati a vicenda.|We helped each other.|at have does|«Each other».|other=vicenda
 e|Despite of the rain, not one of us wanted to give up and go home.|of|Despite the rain, not one of us wanted to give up and go home.|Malgrado la pioggia nessuno voleva mollare.|«Despite» senza «of».
-x|Racconta un’esperienza avventurosa (vera o immaginata): di cosa avevi paura, cosa ti hanno detto di fare, com’è andata e come ti sei sentito.|80|Usi afraid of o keen on;Riporti un’istruzione;Racconti il momento difficile;Dici come ti sei sentito|Last August I went canyoning, although I am not keen on cold water. The guide told us to keep our knees bent and never to jump before he signalled. The first jump was only two metres, but I stood there for ages, afraid of looking silly and more afraid of falling. In the end I shut my eyes and went. It was freezing and wonderful. I came up shouting. By the last pool I was the one asking to do it again.
+x|Write about an adventurous experience (real or imagined): what you were afraid of, what you were told to do, how it went and how you felt.|80|Use afraid of or keen on;Report an instruction;Describe the difficult moment;Say how you felt|Last August I went canyoning, although I am not keen on cold water. The guide told us to keep our knees bent and never to jump before he signalled. The first jump was only two metres, but I stood there for ages, afraid of looking silly and more afraid of falling. In the end I shut my eyes and went. It was freezing and wonderful. I came up shouting. By the last pool I was the one asking to do it again.
 v|A «challenge» is something difficult that tests you.|Una «challenge» è una sfida.|V|A «challenge» is something difficult that tests you.
 d|We parted on Sunday with sore arms, wet shoes and vague plans for next year.|Ci salutammo domenica con braccia doloranti, scarpe bagnate e vaghi progetti.
 p|An adventure is mostly discomfort seen from a safe distance.|L’avventura è perlopiù disagio visto da lontano.
 t|È stata dura ma divertente.|It was tough but fun.|at has does|Aggettivi contrari.|tough=dura
 ##ASC
-k|Cosa non riceve premi secondo l’istruttore?|Suffering in silence|Being the fastest|Falling in the river|Nobody will be rewarded for keeping quiet when they are scared.|Soffrire in silenzio.|«Nobody will be rewarded for keeping quiet»: soffrire in silenzio.
-k|Come si sentiva dopo la discesa?|Very proud|Ashamed|Bored|The writer felt enormous satisfaction, even though the technique was poor.|Fiero.|«Enormous satisfaction»: molto orgoglio.
+k|What gets no prizes, according to the instructor?|Suffering in silence|Being the fastest|Falling in the river|Nobody will be rewarded for keeping quiet when they are scared.|Soffrire in silenzio.|«Nobody will be rewarded for keeping quiet»: soffrire in silenzio.
+k|How did they feel after the descent?|Very proud|Ashamed|Bored|The writer felt enormous satisfaction, even though the technique was poor.|Fiero.|«Enormous satisfaction»: molto orgoglio.
 a|The centre lends wetsuits to anyone who has not brought one of their own.|at has was do|Il centro presta la muta a chi non ne ha una.|«Lend».|wetsuits=mute
 v|«Keen» means enthusiastic.|«Keen» vuol dire appassionato.|V|«Keen» means enthusiastic.
 d|If I could do it shaking like that, I suspect that almost anybody could.|Se ce l’ho fatta tremando così, ce la fa quasi chiunque.
@@ -248,14 +248,14 @@ E|Something ought to be done before the season starts.|Si dovrebbe fare qualcosa
 E|If tourists stayed longer, the city would be less rushed.|Se i turisti restassero di più, la città sarebbe meno frenetica.
 X|The rules should be respect.|The rules should be respected.|Dopo «be» il participio.
 X|It would be better if people would walk.|It would be better if people walked.|Dopo «if» il past simple.
-##SCENA c149a|🏝️|L’assemblea di quartiere|the chair of a residents’ meeting|give your opinion on tourism in your town, one problem and two possible solutions|dai la tua opinione sul turismo, un problema e due soluzioni|la presidente|margaret|8|Dici il problema;Proponi due soluzioni;Usi should be;Rispondi a un’obiezione
-##SCENA c149b|🌱|Viaggiare meglio|a friend who says one tourist makes no difference|disagree politely, give examples and suggest small changes|dissenti con garbo, porta esempi e proponi piccoli cambiamenti|un amico scettico|jack|8|Esprimi disaccordo;Fai un esempio;Proponi un’abitudine;Trovi un punto in comune
+##SCENA c149a|🏝️|L’assemblea di quartiere|the chair of a residents’ meeting|give your opinion on tourism in your town, one problem and two possible solutions|Give your opinion on tourism in your town, one problem and two possible solutions|the chair of a residents’ meeting|margaret|8|Say what the problem is;Suggest two solutions;Use should be;Answer an objection
+##SCENA c149b|🌱|Viaggiare meglio|a friend who says one tourist makes no difference|disagree politely, give examples and suggest small changes|Disagree politely, give examples and suggest small changes|a friend who says one tourist makes no difference|jack|8|Disagree;Give an example;Suggest a habit;Find some common ground
 ##TESTO t149a|Article. The village of Saltmarsh has four hundred residents and, on a warm Saturday, six thousand visitors. Cars are abandoned on the verges and the footpath to the beach is being worn into a trench. Yet the café owners say that without summer crowds they could not survive the winter. The council now proposes a parking charge, a shuttle bus and a limit on new holiday homes. Nobody is entirely happy with the plan, which may be a sign that it is fair.
 ##TESTO t149b|Letter. Sir, your article treats visitors as a kind of weather, something that simply happens to us. It does not. For thirty years this council has spent money attracting people and none looking after them. There are two lavatories for the whole beach. Before residents are asked to accept charges, the money already raised from tourism should be accounted for. I am not against visitors; I married one. I am against being surprised by them every July. M. Hale
 ##LEZ lez0|Saltmarsh
-r|@t149a|Quanti visitatori in un sabato caldo?|About six thousand people|Four hundred|Sixty|Seimila.|Nel testo c’è «Six thousand».
-r|@t149a|Cosa dicono i baristi?|The business would fail without the tourists in July and August|There are too many buses|The beach is closed|Senza estate non reggono l’inverno.|Nel testo c’è «Without summer crowds they could not survive».
-r|@t149a|Cosa propone il comune?|A parking charge and a shuttle bus|Closing the beach|Building hotels|Parcheggio a pagamento e navetta.|«Parking charge, a shuttle bus».
+r|@t149a|How many visitors on a hot Saturday?|About six thousand people|Four hundred|Sixty|Seimila.|Nel testo c’è «Six thousand».
+r|@t149a|What do the bar staff say?|The business would fail without the tourists in July and August|There are too many buses|The beach is closed|Senza estate non reggono l’inverno.|Nel testo c’è «Without summer crowds they could not survive».
+r|@t149a|What does the council propose?|A parking charge and a shuttle bus|Closing the beach|Building hotels|Parcheggio a pagamento e navetta.|«Parking charge, a shuttle bus».
 c|verge=ciglio;trench=solco;council=comune;charge=tariffa;shuttle=navetta
 s|«Il sentiero si sta consumando»:|The path is being worn away.|The path is wearing away being.|The path is been worn away.|Il sentiero si consuma.|Passivo continuo.
 a|Measures that nobody likes completely are sometimes the only ones that can pass.|at has is do|Misure che non piacciono del tutto a nessuno a volte sono le sole approvabili.|«Measures» = provvedimenti.|measures=misure
@@ -275,8 +275,8 @@ v|«Overtourism» means too many visitors for a place to cope with.|«Overtouris
 d|Once a meadow has been turned into a car park, it is rarely turned back.|Un prato diventato parcheggio di rado torna prato.
 p|Rules that are explained politely are far more likely to be obeyed.|Le regole spiegate con garbo si rispettano molto di più.
 ##LEZ lez3|La lettera
-r|@t149b|Cosa critica chi scrive?|Money spent attracting people but none looking after them|The weather|The café prices|Soldi per attirare, niente per gestire.|«None looking after them».
-r|@t149b|Quanti bagni ci sono in spiaggia?|Only a pair|Twenty|None|Due.|Nel testo c’è «Two».
+r|@t149b|What does the writer criticise?|Money spent attracting people but none looking after them|The weather|The café prices|Soldi per attirare, niente per gestire.|«None looking after them».
+r|@t149b|How many toilets are there on the beach?|Only a pair|Twenty|None|Due.|Nel testo c’è «Two».
 s|«Non sono contro i visitatori»:|I am not against visitors.|I am not contrary to the visitors.|I don’t be against visitors.|Non sono contro i turisti.|«Against» regge il nome senza «to».
 z|Before residents [are asked/ask/are asking] to pay, the money [should be accounted/should account/should be accounting] for.|Prima di far pagare si renda conto dei soldi.|Due passivi.
 w|People have attracted visitors here for thirty years.|BEEN|Visitors have been attracted here for thirty years|Da trent’anni si attirano turisti.|Present perfect passivo.
@@ -324,14 +324,14 @@ c|whereas=mentre;moreover=inoltre;nevertheless=tuttavia;therefore=quindi;overall
 a|Tourism brings money; nevertheless, the cost to those who live here is considerable.|at has is do|Il turismo porta soldi, tuttavia il costo per chi ci vive è notevole.|«Nevertheless».|considerable=notevole
 t|Nel complesso i vantaggi sono maggiori.|Overall the benefits are greater.|at has does|«Overall».|greater=maggiori
 e|On the other side many families would have no income without summer visitors.|side|On the other hand many families would have no income without summer visitors.|D’altra parte tante famiglie non avrebbero reddito.|«On the other hand».
-x|Scrivi un testo di opinione: il turismo fa più bene o più male al posto dove vivi? Un vantaggio, uno svantaggio, una proposta e la tua conclusione.|80|Dai un vantaggio e uno svantaggio;Usi un passivo;Proponi una soluzione;Concludi con la tua opinione|Tourism keeps my town alive, but it also wears it out. On the one hand, hundreds of families are supported by hotels and restaurants. On the other hand, rents have risen and the historic centre is being emptied of residents. In my view, short lets should be limited and part of the tourist tax should be spent on housing. Overall, I am in favour of visitors, provided that the town remains somewhere people can actually live.
+x|Write an opinion text: does tourism do more good or more harm to the place where you live? One advantage, one disadvantage, a suggestion and your conclusion.|80|Give an advantage and a disadvantage;Use a passive;Suggest a solution;End with your opinion|Tourism keeps my town alive, but it also wears it out. On the one hand, hundreds of families are supported by hotels and restaurants. On the other hand, rents have risen and the historic centre is being emptied of residents. In my view, short lets should be limited and part of the tourist tax should be spent on housing. Overall, I am in favour of visitors, provided that the town remains somewhere people can actually live.
 v|«Whereas» is used to compare two different facts.|«Whereas» serve a contrapporre due fatti.|V|«Whereas» is used to compare two different facts.
 d|A fair essay gives the other side its strongest argument before answering it.|Un testo onesto dà all’altra parte il suo argomento migliore prima di rispondere.
 p|Readers trust an opinion more when its author admits what can be said against it.|Ci si fida di più di chi ammette cosa gli si può obiettare.
 t|Secondo me serve un equilibrio.|In my view a balance is needed.|at do does|Passivo breve.|balance=equilibrio
 ##ASC
-k|Perché il piano potrebbe essere giusto?|Because nobody is entirely happy with it|Because everybody loves it|Because it is free|The writer suggests that general mild discontent might show the proposal is balanced.|Perché nessuno è del tutto contento.|«General mild discontent»: nessuno è del tutto contento.
-k|Chi ha sposato l’autore della lettera?|A visitor|A councillor|A café owner|The person who wrote admits that their own spouse first came here as a tourist.|Un turista.|«Their own spouse first came here as a tourist»: un visitatore.
+k|Why might the plan be right?|Because nobody is entirely happy with it|Because everybody loves it|Because it is free|The writer suggests that general mild discontent might show the proposal is balanced.|Perché nessuno è del tutto contento.|«General mild discontent»: nessuno è del tutto contento.
+k|Who did the letter writer marry?|A visitor|A councillor|A café owner|The person who wrote admits that their own spouse first came here as a tourist.|Un turista.|«Their own spouse first came here as a tourist»: un visitatore.
 a|The dunes will take twenty years to recover, provided that they are left alone.|at has is do|Le dune si riprenderanno in vent’anni, se lasciate in pace.|«Provided that».|recover=riprendersi
 v|A «resident» is someone who lives in a place.|Un «resident» è chi ci abita.|V|A «resident» is someone who lives in a place.
 d|The shuttle bus is free, frequent and, to general astonishment, rather popular.|La navetta è gratis, frequente e, tra lo stupore generale, piuttosto usata.
@@ -366,14 +366,14 @@ E|I thought she said thirteen, but she meant thirty.|Credevo avesse detto tredic
 E|There is no exact word for it in my language.|Nella mia lingua non c’è una parola precisa.
 X|What means this word?|What does this word mean?|Domanda con «does».
 X|She said me that the shop was closed.|She told me that the shop was closed.|«Tell somebody».
-##SCENA c150a|🗣️|Non mi viene la parola|a shop assistant in a hardware store|you need an object but do not know its name: describe it and check you have the right one|ti serve un oggetto ma non sai il nome: descrivilo e controlla|il commesso|david|8|Descrivi l’oggetto;Dici a cosa serve;Rispondi a una domanda;Confermi
-##SCENA c150b|🤝|L’equivoco|someone who thinks you agreed to meet yesterday|sort out a misunderstanding about a date and arrange a new one politely|risolvi un equivoco sulla data e accordatevi di nuovo|un conoscente|lily|8|Chiedi chiarimenti;Spieghi cosa intendevi;Ti scusi;Fissi una nuova data
+##SCENA c150a|🗣️|Non mi viene la parola|a shop assistant in a hardware store|you need an object but do not know its name: describe it and check you have the right one|You need an object but do not know its name: describe it and check you have the right one|a shop assistant in a hardware store|david|8|Describe the item;Say what it is for;Answer a question;Confirm
+##SCENA c150b|🤝|L’equivoco|someone who thinks you agreed to meet yesterday|sort out a misunderstanding about a date and arrange a new one politely|Sort out a misunderstanding about a date and arrange a new one politely|someone who thinks you agreed to meet yesterday|lily|8|Ask for clarification;Explain what you meant;Apologise;Arrange a new date
 ##TESTO t150a|Story. My first week in England I asked a baker for a sleeping bread. I meant a soft one. In the second week I told my landlady I was very embarrassed, using the Italian word in an English coat, and she congratulated me warmly, having understood that I was expecting a baby. Since then I have learnt two things. The first is that false friends are not friends. The second is that people will forgive almost anything if you laugh first.
 ##TESTO t150b|Guide. If you don’t understand, say so early. A smile and a nod may get you through a minute, but they can also get you a second portion of something you did not like. Ask people to slow down rather than to shout. Repeat numbers and times back to them. When a word escapes you, go round it: describe, point, draw. A translation app is useful for menus and medicines, though it is a poor companion at a dinner table.
 ##LEZ lez0|Errori veri
-r|@t150a|Cosa voleva chiedere al fornaio?|A soft loaf|A bed|A cake|Un pane morbido.|«I meant a soft one».
-r|@t150a|Cosa capì la padrona di casa?|A baby was coming|A new job was starting|The rent was late|Che aspettasse un figlio.|«Expecting a baby».
-r|@t150a|Cosa fa perdonare quasi tutto?|Laughing first|Speaking loudly|Paying more|Ridere per primi.|«If you laugh first».
+r|@t150a|What did they want to ask the baker?|A soft loaf|A bed|A cake|Un pane morbido.|«I meant a soft one».
+r|@t150a|What did the landlady understand?|A baby was coming|A new job was starting|The rent was late|Che aspettasse un figlio.|«Expecting a baby».
+r|@t150a|What makes people forgive almost anything?|Laughing first|Speaking loudly|Paying more|Ridere per primi.|«If you laugh first».
 c|baker=fornaio;landlady=padrona di casa;embarrassed=imbarazzato;false friend=falso amico;forgive=perdonare
 s|«Intendevo un’altra cosa»:|I meant something else.|I mean another one thing.|I was meaning other thing.|Intendevo altro.|«I meant» = intendevo; «something else» = altro.
 a|The word looked so much like ours that I never thought of checking it.|at has is do|La parola somigliava tanto alla nostra che non pensai di controllare.|«Think of» + -ing.|checking=controllare
@@ -393,8 +393,8 @@ v|«I didn’t catch that» means «I didn’t hear or understand».|«I didn’
 d|He repeated the whole sentence at exactly the same speed, only considerably louder.|Ripeté la frase alla stessa velocità, solo molto più forte.
 p|Admitting that you are lost in a conversation takes less courage than pretending.|Ammettere di essersi persi costa meno che fingere.
 ##LEZ lez3|La guida
-r|@t150b|Cosa rischi se annuisci soltanto?|A second portion of something you didn’t like|A fine|A lost ticket|Il bis di ciò che non ti piace.|«A second portion».
-r|@t150b|Dove l’app è poco utile?|When people are eating together|With menus|With medicines|A tavola.|Nel testo c’è «At a dinner table».
+r|@t150b|What do you risk if you just nod?|A second portion of something you didn’t like|A fine|A lost ticket|Il bis di ciò che non ti piace.|«A second portion».
+r|@t150b|Where is the app not much use?|When people are eating together|With menus|With medicines|A tavola.|Nel testo c’è «At a dinner table».
 s|«Chiedi di rallentare, non di urlare»:|Ask them to slow down, not to shout.|Ask them slowing down, not shouting to.|Ask to them to slow, no shout.|Chiedi di rallentare.|«Ask someone to…, not to…».
 z|When a word [escapes/leaves to/goes from] you, go [round/over to/from] it by describing it.|Quando ti sfugge una parola, aggirala.|«Go round».
 w|You should repeat the times so that you are sure.|BACK|Repeat the times back to them to be sure|Ripeti gli orari per conferma.|«Repeat back».
@@ -442,14 +442,14 @@ c|translate=tradurre;pronounce=pronunciare;guess=indovinare;nod=annuire;gesture=
 a|It was only when the bill arrived that I understood what I had agreed to.|at has is do|Solo col conto capii a cosa avevo detto sì.|«It was only when».|agreed=detto sì
 t|Ho annuito senza capire.|I nodded without understanding.|at have does|«Without» + -ing.|nodded=annuito
 e|I could not make me understood, so in the end I drew a picture of a toothbrush.|me|I could not make myself understood, so in the end I drew a picture of a toothbrush.|Non mi facevo capire e disegnai uno spazzolino.|«Make myself understood».
-x|Racconta un equivoco dovuto alla lingua (vero o inventato): cosa volevi dire, cosa hanno capito, come si è chiarito e cosa hai imparato.|80|Racconti cosa volevi dire;Usi told o asked;Spieghi come si è risolto;Dici cosa hai imparato|In a small shop in Bath I wanted some matches and asked for a match. The man told me there was no game on until Saturday. I did not understand, so I nodded. He then told me which team to support. After several minutes I made the gesture of lighting a candle and he started to laugh. He gave me the box for nothing. Since then I always add the plural and, when in doubt, I use my hands.
+x|Tell about a misunderstanding caused by language (real or invented): what you wanted to say, what they understood, how it was cleared up and what you learnt.|80|Say what you wanted to say;Use told or asked;Explain how it was solved;Say what you have learnt|In a small shop in Bath I wanted some matches and asked for a match. The man told me there was no game on until Saturday. I did not understand, so I nodded. He then told me which team to support. After several minutes I made the gesture of lighting a candle and he started to laugh. He gave me the box for nothing. Since then I always add the plural and, when in doubt, I use my hands.
 v|To «make yourself understood» is to get your meaning across.|«Make yourself understood» è farsi capire.|V|To «make yourself understood» is to get your meaning across.
 d|We parted the best of friends, neither of us any the wiser about what the other had said.|Ci lasciammo amicissimi, senza aver capito nulla l’uno dell’altro.
 p|A shared laugh repairs what grammar cannot.|Una risata insieme ripara ciò che la grammatica non può.
 t|Ora lo so pronunciare.|Now I know how to pronounce it.|at does has|«Know how to».|pronounce=pronunciare
 ##ASC
-k|Che errore fece la seconda settimana?|Used an Italian word the wrong way|Broke a window|Forgot the rent|She borrowed a term from home and gave it an English look, with surprising results.|Un falso amico.|«A term from home with an English look»: una parola italiana «inglesizzata».
-k|Cosa consiglia la guida per i numeri?|Repeat them back|Guess them|Write them in Italian|Say the figures and hours again to the speaker to check them.|Ripeterli.|«Say the figures and hours again»: ripetili.
+k|What mistake did they make in the second week?|Used an Italian word the wrong way|Broke a window|Forgot the rent|She borrowed a term from home and gave it an English look, with surprising results.|Un falso amico.|«A term from home with an English look»: una parola italiana «inglesizzata».
+k|What does the guide advise for numbers?|Repeat them back|Guess them|Write them in Italian|Say the figures and hours again to the speaker to check them.|Ripeterli.|«Say the figures and hours again»: ripetili.
 a|If the meaning still escapes you, ask them to put it another way.|at has is do|Se il senso ti sfugge ancora, chiedi di dirlo in altro modo.|«Put it another way».|meaning=senso
 v|«Slang» words are the ones you rarely meet in a school book.|Lo «slang» di rado si trova nei libri di scuola.|V|«Slang» words are the ones you rarely meet in a school book.
 d|My accent amused them as much as theirs had puzzled me.|Il mio accento li divertiva quanto il loro mi aveva confuso.
@@ -484,14 +484,14 @@ E|You’re not supposed to feed the monkeys, however politely they ask.|Non si d
 E|If we had booked earlier, we would have got a room with a view.|Prenotando prima avremmo avuto una camera con vista.
 X|When we will arrive, we’ll ring you.|When we arrive, we’ll ring you.|Dopo «when» il presente.
 X|Could you tell me where is the exit?|Could you tell me where the exit is?|Nella domanda indiretta verbo in fondo.
-##SCENA c151a|🌍|Il viaggio dei sogni|a travel agent planning a long trip with you|plan a two-week trip: destination, transport, budget, one activity and one worry|programma due settimane: meta, mezzi, budget, un’attività e un timore|l’agente|lily|10|Dici la meta e perché;Parli del budget;Scegli un’attività;Esprimi un timore
-##SCENA c151b|🆘|Tutto storto|the duty manager of a hotel|your room was given away and your bag is missing: explain, ask for solutions and agree|la camera è stata data ad altri e manca il bagaglio: spiega, chiedi e accordati|il responsabile|jack|10|Spieghi cosa è successo;Usi had o was;Chiedi una soluzione;Accetti o rilanci
+##SCENA c151a|🌍|Il viaggio dei sogni|a travel agent planning a long trip with you|plan a two-week trip: destination, transport, budget, one activity and one worry|Plan a two-week trip: destination, transport, budget, one activity and one worry|a travel agent planning a long trip with you|lily|10|Say where and why;Talk about the budget;Choose an activity;Express a fear
+##SCENA c151b|🆘|Tutto storto|the duty manager of a hotel|your room was given away and your bag is missing: explain, ask for solutions and agree|Your room was given away and your bag is missing: explain, ask for solutions and agree|the duty manager of a hotel|jack|10|Explain what happened;Use had or was;Ask for a solution;Accept or suggest something else
 ##TESTO t151a|Email. Dear Sir, I am writing about our stay from the second to the ninth of August. We had booked a quiet room overlooking the garden. On arrival we were told that it had been given to another family and were offered one above the kitchen, which was hot and noisy until midnight. Your staff were kind, and breakfast was excellent. However, we paid for something we did not receive, and I would be grateful if part of the charge could be refunded.
 ##TESTO t151b|Blog. People ask what I have learnt from a year of travelling. Less than they hope. I can sleep on anything that does not move too much. I know that the second bus is usually the right one. I have been lost in six countries and found in all of them, generally by somebody’s grandmother. Would I do it again? Tomorrow. But I would take one pair of shoes, not three, and I would ring my mother more often.
 ##LEZ lez0|Il reclamo
-r|@t151a|Cosa avevano prenotato?|A peaceful room with a view of the garden|A room near the kitchen|Two family suites|Una camera tranquilla sul giardino.|Nel testo c’è «A quiet room overlooking the garden».
-r|@t151a|Cosa è stato apprezzato?|The staff and breakfast|The noise|The room|Personale e colazione.|«Your staff were kind».
-r|@t151a|Cosa chiede?|A partial refund|A free dinner|Another holiday|Un rimborso parziale.|«Part of the charge could be refunded».
+r|@t151a|What had they booked?|A peaceful room with a view of the garden|A room near the kitchen|Two family suites|Una camera tranquilla sul giardino.|Nel testo c’è «A quiet room overlooking the garden».
+r|@t151a|What was appreciated?|The staff and breakfast|The noise|The room|Personale e colazione.|«Your staff were kind».
+r|@t151a|What are they asking for?|A partial refund|A free dinner|Another holiday|Un rimborso parziale.|«Part of the charge could be refunded».
 c|overlooking=con vista su;on arrival=all’arrivo;refund=rimborso;charge=addebito;grateful=grato
 s|«Ci dissero che era stata data ad altri»:|We were told it had been given away.|They told that it had gave away.|We were said it was been given.|Ci dissero che era stata assegnata.|Due passivi.
 a|I enclose a copy of the confirmation in which the garden view is clearly stated.|at has was do|Allego la conferma dove la vista giardino è indicata chiaramente.|«In which».|enclose=allego
@@ -511,8 +511,8 @@ v|After «as soon as» we use a present tense to talk about the future.|Dopo «a
 d|Travellers must have been crossing this pass for at least two thousand years.|Da almeno duemila anni i viaggiatori devono attraversare questo passo.
 p|Plans are made to be changed, preferably before the money has been paid.|I programmi si cambiano, meglio prima di aver pagato.
 ##LEZ lez3|Un anno in viaggio
-r|@t151b|Da chi viene ritrovato di solito?|An elderly relative of one of the players|The police|A guide|Dalla nonna di qualcuno.|Nel testo c’è «Somebody’s grandmother».
-r|@t151b|Cosa cambierebbe?|Take one pair of shoes and ring home more|Travel less far|Sleep in hotels|Meno scarpe e più telefonate.|«One pair of shoes».
+r|@t151b|Who usually finds it again?|An elderly relative of one of the players|The police|A guide|Dalla nonna di qualcuno.|Nel testo c’è «Somebody’s grandmother».
+r|@t151b|What would they change?|Take one pair of shoes and ring home more|Travel less far|Sleep in hotels|Meno scarpe e più telefonate.|«One pair of shoes».
 s|«Lo rifarei domani»:|I would do it again tomorrow.|I would make it again tomorrow.|I will have done it again tomorrow.|Lo rifarei subito.|Un’azione si «fa» di nuovo con «do».
 z|I have [been lost/lost been/being lost] in six countries and [found/find/finding] in all of them.|Perso in sei paesi e ritrovato in tutti.|Passivo.
 w|A year of travel taught me less than people expect.|LEARNT|I have learnt less than people expect|Ho imparato meno di quanto si creda.|«Learn».
@@ -560,14 +560,14 @@ c|harbour=porto;sunset=tramonto;stall=bancarella;footpath=sentiero;postcard=cart
 a|Whenever I smell oranges I am back at that stall beside the harbour.|at has was do|Quando sento odore d’arance torno a quella bancarella al porto.|«Whenever».|whenever=ogni volta che
 t|Vorrei tanto tornarci.|I wish I could go back.|at does has|«Wish» + could.|back=tornarci
 e|The people what we met there still send us a card every December.|what|The people that we met there still send us a card every December.|Le persone conosciute lì ci scrivono ancora.|Relativo «that/who».
-x|Scrivi il bilancio dei tuoi viaggi: un posto che ricordi, un guaio risolto, una cosa che hai imparato e un consiglio a chi parte.|100|Usi il past perfect;Usi un passivo;Usi un condizionale;Dai un consiglio|The place I think of most is a small harbour in the north of Spain. We had not planned to stop there: our train had been cancelled and we were put on a bus that went the long way round. We lost a day and gained an evening I shall never forget. If we had arrived on time, we would have missed it. My advice to anyone setting off is to carry less, to ask more questions and to leave at least one afternoon empty.
+x|Write a summary of your travels: a place you remember, a problem you solved, something you learnt and a tip for people setting off.|100|Use the past perfect;Use a passive;Use a conditional;Give a tip|The place I think of most is a small harbour in the north of Spain. We had not planned to stop there: our train had been cancelled and we were put on a bus that went the long way round. We lost a day and gained an evening I shall never forget. If we had arrived on time, we would have missed it. My advice to anyone setting off is to carry less, to ask more questions and to leave at least one afternoon empty.
 v|«Whenever» means «every time that».|«Whenever» vuol dire «ogni volta che».|V|«Whenever» means «every time that».
 d|In the end we brought home no souvenirs at all, only a stone from the beach.|Alla fine nessun ricordino, solo un sasso della spiaggia.
 p|Every journey ends at a front door that looks smaller than you remembered.|Ogni viaggio finisce a una porta di casa che pare più piccola.
 t|Buon viaggio e mandami una cartolina.|Have a good trip and send me a postcard.|at has does|Augurio e imperativo.|trip=viaggio
 ##ASC
-k|Quale camera hanno ricevuto?|One above the kitchen|One facing the garden|A suite on the top floor|They ended up sleeping directly over the place where the meals were cooked.|Sopra la cucina.|«Directly over the place where the meals were cooked»: sopra la cucina.
-k|Quante scarpe porterebbe la prossima volta?|One pair|Three pairs|None|The blogger says that a single pair would have been plenty.|Un paio.|«A single pair would have been plenty»: un paio bastava.
+k|Which room did they get?|One above the kitchen|One facing the garden|A suite on the top floor|They ended up sleeping directly over the place where the meals were cooked.|Sopra la cucina.|«Directly over the place where the meals were cooked»: sopra la cucina.
+k|How many shoes would they take next time?|One pair|Three pairs|None|The blogger says that a single pair would have been plenty.|Un paio.|«A single pair would have been plenty»: un paio bastava.
 a|The border was quiet, and our papers were handed back almost before we had offered them.|at has was do|Alla frontiera calma i documenti tornarono quasi prima di porgerli.|Passivo e past perfect.|border=frontiera
 v|A «vacancy» in a hotel is a free room.|Una «vacancy» è una camera libera.|V|A «vacancy» in a hotel is a free room.
 d|Somewhere between the second ferry and the third, I stopped counting the days.|Tra il secondo e il terzo traghetto smisi di contare i giorni.

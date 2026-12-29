@@ -12,14 +12,14 @@ E|It was only after we had paid that we noticed the mistake.|Solo dopo aver paga
 E|She had already been to Japan twice when I met her.|Era già stata due volte in Giappone quando l’ho conosciuta.
 X|When we arrived, the film already started.|When we arrived, the film had already started.|Prima del passato: «had» + participio.
 X|I have never flown before that day.|I had never flown before that day.|Riferito al passato: «had never».
-##SCENA c143a|🧳|Com’è andato il viaggio?|a friend who meets you the day after you got back|tell the story of your trip: how it started, something that had gone wrong and how it ended|racconta il viaggio: com’è iniziato, cosa era andato storto e com’è finito|un amico|jack|8|Dici dove sei andato;Racconti un imprevisto;Usi had + participio;Dici com’è finito
-##SCENA c143b|📸|La foto più strana|a colleague looking at your holiday pictures|explain what was happening when you took a photo and what had happened just before|spiega cosa succedeva quando hai scattato la foto e cosa era appena successo|una collega|lily|8|Descrivi la foto;Dici cosa succedeva;Dici cosa era successo prima;Rispondi a una domanda
+##SCENA c143a|🧳|Com’è andato il viaggio?|a friend who meets you the day after you got back|tell the story of your trip: how it started, something that had gone wrong and how it ended|Tell the story of your trip: how it started, something that had gone wrong and how it ended|a friend who meets you the day after you got back|jack|8|Say where you went;Tell about something unexpected;Use had + past participle;Say how it ended
+##SCENA c143b|📸|La foto più strana|a colleague looking at your holiday pictures|explain what was happening when you took a photo and what had happened just before|Explain what was happening when you took a photo and what had happened just before|a colleague looking at your holiday pictures|lily|8|Describe the photo;Say what was happening;Say what had happened before;Answer a question
 ##TESTO t143a|Story. We had planned the trip for months, so naturally nothing went as expected. By the time we reached the airport, the flight had been moved to the following morning. We slept on a bench. When we finally landed in Lisbon, our bags had gone to Madrid. My sister, who had packed everything she owned, burst into tears. I had brought only a small rucksack and felt rather pleased with myself, until I discovered that I had left my wallet on the plane.
 ##TESTO t143b|Message. Home at last! The last day was the best one. It had rained all week, but that morning the sky was perfectly clear. We walked up to the castle before the crowds had arrived and sat on the wall without speaking. Afterwards we had lunch at a tiny place we had walked past every day without noticing. The owner had cooked one dish only, and we ate it twice. I have already started saving for next year.
 ##LEZ lez0|Il volo per Lisbona
-r|@t143a|Perché dormirono su una panchina?|The flight had been moved to the next morning|The hotel was full|They had lost the tickets|Il volo era stato spostato.|«Moved to the following morning».
-r|@t143a|Dove erano finite le valigie?|In Madrid|In Lisbon|At home|A Madrid.|«Our bags had gone to Madrid».
-r|@t143a|Cosa aveva dimenticato chi scrive?|The wallet|The passport|The camera|Il portafoglio.|«I had left my wallet on the plane».
+r|@t143a|Why did they sleep on a bench?|The flight had been moved to the next morning|The hotel was full|They had lost the tickets|Il volo era stato spostato.|«Moved to the following morning».
+r|@t143a|Where had the suitcases ended up?|In Madrid|In Lisbon|At home|A Madrid.|«Our bags had gone to Madrid».
+r|@t143a|What had the writer forgotten?|The wallet|The passport|The camera|Il portafoglio.|«I had left my wallet on the plane».
 c|flight=volo;rucksack=zaino;burst into tears=scoppiare in lacrime;pleased=soddisfatto;bench=panchina
 s|«Il volo era già partito»:|The flight had already left.|The flight has already left yesterday.|The flight had already leave.|Il volo era già partito.|«Had» + participio.
 a|By the time our bags turned up, the holiday was almost over.|at has is do|Quando le valigie ricomparvero la vacanza era quasi finita.|«Turn up» = ricomparire.|turned up=ricomparse
@@ -39,8 +39,8 @@ v|«Eventually» in English does not mean «possibly».|«Eventually» vuol dire
 d|Hardly anyone had warned us that the museums would be shut on a Monday.|Quasi nessuno ci aveva avvertito che il lunedì i musei erano chiusi.
 p|Telling a story well depends on making clear what happened before what.|Raccontare bene dipende dal rendere chiaro cosa è successo prima di cosa.
 ##LEZ lez3|L’ultimo giorno
-r|@t143b|Che tempo aveva fatto in settimana?|Every day of the week had been wet|It had been sunny|It had snowed|Aveva piovuto tutta la settimana.|Nel testo c’è «It had rained all week».
-r|@t143b|Quanti piatti aveva cucinato il proprietario?|One only|Three|A whole menu|Uno solo.|«One dish only».
+r|@t143b|What had the weather been like during the week?|Every day of the week had been wet|It had been sunny|It had snowed|Aveva piovuto tutta la settimana.|Nel testo c’è «It had rained all week».
+r|@t143b|How many dishes had the owner cooked?|One only|Three|A whole menu|Uno solo.|«One dish only».
 s|«Passavamo davanti senza accorgercene»:|We had walked past without noticing.|We had walked past without to notice.|We were walked past without noticed.|Ci passavamo senza notarlo.|«Without» + -ing.
 z|We climbed up [before/after/until] the crowds [had arrived/have arrived/arriving], and sat [without speaking/without speak/not speaking us].|Salimmo prima della folla e restammo seduti senza parlare.|Sequenza.
 w|I began saving for next year and I am still saving.|STARTED|I have already started saving|Ho già iniziato a risparmiare.|«Start» + -ing.
@@ -88,14 +88,14 @@ c|jet lag=fuso;souvenir=ricordino;unpack=disfare le valigie;sunburn=scottatura;h
 a|I had not unpacked my case before my mother was asking when we would go again.|at has is do|Non avevo ancora disfatto la valigia e mia madre chiedeva quando saremmo ripartiti.|«Unpack».|case=valigia
 t|Ho portato a tutti un ricordino.|I brought everyone a souvenir.|at had does|Due oggetti.|everyone=a tutti
 e|It took me three days for getting over the jet lag.|for|It took me three days to get over the jet lag.|Mi ci vollero tre giorni per il fuso.|«It takes … to».
-x|Racconta un viaggio che hai fatto: la partenza, qualcosa che era già successo prima, un imprevisto, un incontro e il ritorno.|80|Usi il past perfect;Racconti un imprevisto;Descrivi lo sfondo;Dici com’è finito|Two summers ago we drove to the south of France. We had booked a small house near the sea, but when we got there the owner had already let it to somebody else. It was getting late and we were all hungry. A woman in the village, who had heard us arguing, offered us two rooms above her shop. We stayed the whole week. By the time we left, we had learned three card games and how to make fish soup.
+x|Tell about a trip you took: the departure, something that had already happened before, something unexpected, a meeting and the journey home.|80|Use the past perfect;Tell about something unexpected;Set the scene;Say how it ended|Two summers ago we drove to the south of France. We had booked a small house near the sea, but when we got there the owner had already let it to somebody else. It was getting late and we were all hungry. A woman in the village, who had heard us arguing, offered us two rooms above her shop. We stayed the whole week. By the time we left, we had learned three card games and how to make fish soup.
 v|To be «homesick» is to miss your home.|Essere «homesick» è sentire nostalgia di casa.|V|To be «homesick» is to miss your home.
 d|The photographs never show what the place smelled like or how tired our feet were.|Le foto non mostrano mai che odore c’era né quanto erano stanchi i piedi.
 p|A journey is only really finished once the last sock has been washed.|Un viaggio finisce davvero quando è lavato l’ultimo calzino.
 t|Non mi ero reso conto di quanto fossi stanco.|I had not realised how tired I was.|at has does|Past perfect.|realised=reso conto
 ##ASC
-k|Che cosa aveva chi scrive come bagaglio?|A small rucksack|Three suitcases|A trunk|The writer travelled light, carrying just one little bag on the back.|Un piccolo zaino.|«Just one little bag on the back»: uno zainetto.
-k|Quando salirono al castello?|Before the crowds arrived|At sunset|After lunch|They went up early, while there was still hardly anyone about.|Prima della folla.|«While there was still hardly anyone about»: prima della folla.
+k|What luggage did the writer have?|A small rucksack|Three suitcases|A trunk|The writer travelled light, carrying just one little bag on the back.|Un piccolo zaino.|«Just one little bag on the back»: uno zainetto.
+k|When did they go up to the castle?|Before the crowds arrived|At sunset|After lunch|They went up early, while there was still hardly anyone about.|Prima della folla.|«While there was still hardly anyone about»: prima della folla.
 a|Nobody had told us that the road over the pass closes at the first snow.|at has is do|Nessuno ci aveva detto che la strada del passo chiude alla prima neve.|«Had told».|pass=passo
 v|The «past perfect» is formed with «had» and a past participle.|Il «past perfect» si forma con «had» + participio.|V|The «past perfect» is formed with «had» and a past participle.
 d|We came home with less money, more friends and a recipe written on a napkin.|Tornammo con meno soldi, più amici e una ricetta su un tovagliolo.
@@ -130,14 +130,14 @@ E|Trust me, you won’t find better ice cream anywhere.|Credetemi, un gelato mig
 E|The beach is tiny, but it is absolutely gorgeous.|La spiaggia è minuscola ma stupenda.
 X|The sunset was very amazing.|The sunset was absolutely amazing.|Con gli aggettivi forti «absolutely».
 X|The hotel was absolutely good.|The hotel was really good.|«Absolutely» solo con aggettivi forti.
-##SCENA c144a|💻|L’idea per il post|the editor of a small travel blog|propose a post: where, why readers will care, what you will include and a title|proponi un post: dove, perché interessa, cosa ci metti e un titolo|la redattrice|margaret|8|Dici il luogo;Dici perché interessa;Elenchi i contenuti;Proponi un titolo
-##SCENA c144b|💬|Commenti dei lettori|a reader who comments on your post|answer a reader who wants details and disagrees with one of your tips|rispondi a un lettore che chiede dettagli e non è d’accordo su un consiglio|un lettore|david|8|Dai un dettaglio;Difendi un consiglio;Ammetti un limite;Ringrazi
+##SCENA c144a|💻|L’idea per il post|the editor of a small travel blog|propose a post: where, why readers will care, what you will include and a title|Propose a post: where, why readers will care, what you will include and a title|the editor of a small travel blog|margaret|8|Say the place;Say why it is interesting;List what it includes;Suggest a title
+##SCENA c144b|💬|Commenti dei lettori|a reader who comments on your post|answer a reader who wants details and disagrees with one of your tips|Answer a reader who wants details and disagrees with one of your tips|a reader who comments on your post|david|8|Give a detail;Defend a piece of advice;Admit a limit;Say thank you
 ##TESTO t144a|Blog. Three days in Ghent on a shoestring. I nearly skipped this city, and I am so glad I didn’t. The old harbour at night is absolutely magical. My hostel was tiny and rather noisy, but the staff were brilliant. Eat at the Friday market, where a huge bowl of soup costs next to nothing. Don’t bother with the boat tour: you can see the same things on foot. Trust me on this one, and take good shoes.
 ##TESTO t144b|Comment. Great post, but I have to disagree about the boat. My father can’t walk far, and for him the tour was the highlight of the whole trip. The captain was hilarious and we were the only passengers. Also, a warning to anyone going in July: the city holds a big festival and every bed is taken months ahead. We ended up sleeping twenty kilometres away, which was not quite the magical experience described above.
 ##LEZ lez0|Gand
-r|@t144a|Com’era l’ostello?|Small and not very quiet|Huge and quiet|Expensive|Piccolissimo e rumoroso.|Nel testo c’è «Tiny and rather noisy».
-r|@t144a|Dove mangiare spendendo poco?|The stalls that are open one day a week near the end of the week|At the harbour restaurant|On the boat|Al mercato del venerdì.|Nel testo c’è «At the Friday market».
-r|@t144a|Cosa sconsiglia?|Going on the trip by boat|The old harbour|The market|Il giro in battello.|Nel testo c’è «The boat tour».
+r|@t144a|What was the hostel like?|Small and not very quiet|Huge and quiet|Expensive|Piccolissimo e rumoroso.|Nel testo c’è «Tiny and rather noisy».
+r|@t144a|Where can you eat cheaply?|The stalls that are open one day a week near the end of the week|At the harbour restaurant|On the boat|Al mercato del venerdì.|Nel testo c’è «At the Friday market».
+r|@t144a|What do they advise against?|Going on the trip by boat|The old harbour|The market|Il giro in battello.|Nel testo c’è «The boat tour».
 c|on a shoestring=con pochi soldi;hostel=ostello;staff=personale;bowl=scodella;highlight=momento migliore
 s|«Il porto è semplicemente magico»:|The harbour is absolutely magical.|The harbour is very magical absolutely.|The harbour is absolutely very magic.|Il porto è magico.|«Absolutely» + aggettivo forte.
 a|I almost left this town out of my plan, which would have been a great pity.|at has is do|Quasi lasciavo fuori la città, sarebbe stato un peccato.|«Leave out».|pity=peccato
@@ -157,8 +157,8 @@ v|We can say «very big» and «absolutely huge».|Si dice «very big» e «abso
 d|The description sounded too good to be true, and for once it was not.|La descrizione pareva troppo bella per essere vera, e per una volta lo era.
 p|One precise detail persuades better than a row of enthusiastic adjectives.|Un dettaglio preciso convince più di una fila di aggettivi entusiasti.
 ##LEZ lez3|Il commento
-r|@t144b|Perché il battello è stato utile?|The father can’t walk far|It was raining|It was free|Il padre cammina poco.|«My father can’t walk far».
-r|@t144b|Che succede a luglio?|A big festival fills every bed|The boats stop|The market closes|C’è un festival e tutto è pieno.|«Every bed is taken months ahead».
+r|@t144b|Why was the boat useful?|The father can’t walk far|It was raining|It was free|Il padre cammina poco.|«My father can’t walk far».
+r|@t144b|What happens in July?|A big festival fills every bed|The boats stop|The market closes|C’è un festival e tutto è pieno.|«Every bed is taken months ahead».
 s|«Devo dissentire sul battello»:|I have to disagree about the boat.|I must to disagree on the boat.|I am disagree with the boat.|Non sono d’accordo sul battello.|«I have to disagree about»: «disagree» è un verbo.
 z|Every bed [is taken/takes/is taking] months [ahead/before of/in front], so we [ended up/finished to/ended at] far away.|I letti sono presi con mesi di anticipo e finimmo lontano.|«End up».
 w|The festival organisers fill the city every July.|HELD|A big festival is held there every July|Ogni luglio vi si tiene un festival.|Passivo «is held».
@@ -206,14 +206,14 @@ c|comment=commento;follow=seguire;share=condividere;subscribe=iscriversi;next ti
 a|Let me know in the comments if I have missed anything you loved.|at has is do|Fatemi sapere nei commenti se ho saltato qualcosa che avete amato.|«Let me know».|missed=saltato
 t|La settimana prossima vi parlerò di Bruges.|Next week I will be writing about Bruges.|at has does|Futuro continuo.|writing=scrivendo
 e|I look forward to hear from those of you who know the city better.|hear|I look forward to hearing from those of you who know the city better.|Aspetto notizie da chi conosce meglio la città.|«Look forward to» + -ing.
-x|Scrivi un post per un blog di viaggio su un posto che consigli: titolo, apertura che incuriosisce, due aggettivi forti, un consiglio e una cosa da evitare.|80|Scrivi un titolo;Usi due aggettivi forti;Dai un consiglio;Sconsigli qualcosa|Matera: the city that stopped me in my tracks. I had seen the photographs, but nothing prepared me for that first evening. The old town is absolutely breathtaking when the lamps come on. My room was tiny, carved out of the rock, and rather damp, to be honest. Eat the bread, which is unbelievably good. Don’t bother driving in: park outside and walk. Take a torch, and give yourself at least two nights.
+x|Write a post for a travel blog about a place you recommend: a title, an opening that makes people curious, two strong adjectives, a tip and one thing to avoid.|80|Write a headline;Use two strong adjectives;Give a tip;Advise against something|Matera: the city that stopped me in my tracks. I had seen the photographs, but nothing prepared me for that first evening. The old town is absolutely breathtaking when the lamps come on. My room was tiny, carved out of the rock, and rather damp, to be honest. Eat the bread, which is unbelievably good. Don’t bother driving in: park outside and walk. Take a torch, and give yourself at least two nights.
 v|To «share» a post is to let other people see it.|«Share» un post è condividerlo.|V|To «share» a post is to let other people see it.
 d|That is all for now; my feet and my notebook both need a rest.|Per ora è tutto: piedi e taccuino chiedono riposo.
 p|Ending with a question invites the reader to stay and join in.|Chiudere con una domanda invita il lettore a restare e partecipare.
 t|Grazie per avermi letto fino in fondo.|Thank you for reading to the very end.|at has does|«For» + -ing.|end=fondo
 ##ASC
-k|Quanto costa la zuppa al mercato?|Next to nothing|A small fortune|It is free for guests|A very large serving of soup can be had for hardly any money at all.|Pochissimo.|«For hardly any money at all»: quasi niente.
-k|Dove dormirono i commentatori?|Twenty kilometres away|In the hostel|On the boat|Because the town was full, they had to find a bed a fair distance outside it.|A venti chilometri.|«A fair distance outside it»: fuori città.
+k|How much is the soup at the market?|Next to nothing|A small fortune|It is free for guests|A very large serving of soup can be had for hardly any money at all.|Pochissimo.|«For hardly any money at all»: quasi niente.
+k|Where did the commenters sleep?|Twenty kilometres away|In the hostel|On the boat|Because the town was full, they had to find a bed a fair distance outside it.|A venti chilometri.|«A fair distance outside it»: fuori città.
 a|If you have only one evening, spend it wandering along the old waterfront.|at has is do|Se avete una sola sera, passatela girando sul vecchio lungacqua.|«Spend it» + -ing.|waterfront=lungacqua
 v|«Stunning» is a strong adjective.|«Stunning» è un aggettivo forte.|V|«Stunning» is a strong adjective.
 d|I went for the paintings and came home raving about the waffles.|Andai per i quadri e tornai entusiasta delle cialde.
@@ -248,14 +248,14 @@ E|Weather’s awful but the food makes up for it.|Il tempo è orribile ma il cib
 E|Would you mind feeding the cat until Sunday?|Ti dispiacerebbe dar da mangiare al gatto fino a domenica?
 X|I wish you are here.|I wish you were here.|Dopo «wish» il passato.
 X|Looking forward to see you.|Looking forward to seeing you.|«Look forward to» + -ing.
-##SCENA c145a|📮|Il messaggio vocale|a close friend you are sending news from holiday|chat informally: where you are, how it is going, one funny thing and when you will be back|parla in modo informale: dove sei, come va, una cosa buffa e quando torni|un amico|david|8|Dici dove sei;Dici come va;Racconti una cosa buffa;Dici quando torni
-##SCENA c145b|🔑|Un favore da lontano|a neighbour who is looking after your house|thank them, ask for one more favour and agree when you will see each other|ringrazia, chiedi un altro favore e accordati per vedervi|la vicina|margaret|8|Ringrazi;Chiedi un favore;Rispondi a un problema;Fissi un incontro
+##SCENA c145a|📮|Il messaggio vocale|a close friend you are sending news from holiday|chat informally: where you are, how it is going, one funny thing and when you will be back|Chat informally: where you are, how it is going, one funny thing and when you will be back|a close friend you are sending news from holiday|david|8|Say where you are;Say how things are going;Tell a funny story;Say when you will be back
+##SCENA c145b|🔑|Un favore da lontano|a neighbour who is looking after your house|thank them, ask for one more favour and agree when you will see each other|Thank them, ask for one more favour and agree when you will see each other|a neighbour who is looking after your house|margaret|8|Say thank you;Ask a favour;Respond to a problem;Arrange to meet
 ##TESTO t145a|Postcard. Hiya Gran! Greetings from the Isle of Skye. Been here since Monday and haven’t seen the sun once, but don’t worry, we’re loving it. Yesterday a sheep got into the car and refused to leave. Dad tried bargaining with it, using a biscuit. Guess who won? Found you a scarf in a little shop by the harbour. Home on the ninth. Keep the kettle warm. Lots of love, Megan.
 ##TESTO t145b|Messages. Morning! Just to say the plants are fine and the cat is fatter. One thing: a parcel came for you, rather a big one, and it’s making a ticking noise. I expect it’s a clock? Hope so. Also, your kitchen tap was dripping, so I got my nephew to fix it. No charge, but he won’t say no to chocolate. Are you still back on Friday? I could leave some milk and bread in the fridge. Jo
 ##LEZ lez0|La cartolina da Skye
-r|@t145a|Che tempo c’è a Skye?|No sun since Monday|Hot and sunny|Snow every day|Sole mai visto.|«Haven’t seen the sun once».
-r|@t145a|Cosa è entrato in macchina?|A farm animal|A dog|A seagull|Una pecora.|Nel testo c’è «A sheep».
-r|@t145a|Quando torna Megan?|The ninth day of the month|On Monday|Next month|Il nove.|Nel testo c’è «On the ninth».
+r|@t145a|What is the weather like on Skye?|No sun since Monday|Hot and sunny|Snow every day|Sole mai visto.|«Haven’t seen the sun once».
+r|@t145a|What got into the car?|A farm animal|A dog|A seagull|Una pecora.|Nel testo c’è «A sheep».
+r|@t145a|When is Megan coming back?|The ninth day of the month|On Monday|Next month|Il nove.|Nel testo c’è «On the ninth».
 c|greetings=saluti;kettle=bollitore;scarf=sciarpa;bargain=contrattare;biscuit=biscotto
 s|«Ci stiamo divertendo un mondo»:|We’re having a brilliant time.|We’re passing a brilliant time.|We make a brilliant time.|Ci divertiamo un sacco.|«Have a brilliant time» = divertirsi un mondo.
 a|You would have laughed to see my father trying to reason with a sheep.|at has is do|Avresti riso a vedere mio padre ragionare con una pecora.|«Reason with».|sheep=pecora
@@ -275,8 +275,8 @@ v|«Hiya» is an informal greeting.|«Hiya» è un saluto informale.|V|«Hiya» 
 d|Running out of space, so the rest of the story will have to wait.|Finisco lo spazio: il resto della storia aspetterà.
 p|Friends rarely mind a missing pronoun as long as the news is good.|Agli amici un pronome mancante non pesa, se le notizie sono buone.
 ##LEZ lez3|La vicina
-r|@t145b|Cosa è arrivato?|A large parcel|A letter from the bank|A new cat|Un grosso pacco.|«A parcel came for you».
-r|@t145b|Chi ha riparato il rubinetto?|Jo’s nephew|A plumber|Jo’s husband|Il nipote di Jo.|«I got my nephew to fix it».
+r|@t145b|What has arrived?|A large parcel|A letter from the bank|A new cat|Un grosso pacco.|«A parcel came for you».
+r|@t145b|Who fixed the tap?|Jo’s nephew|A plumber|Jo’s husband|Il nipote di Jo.|«I got my nephew to fix it».
 s|«Ho fatto riparare il rubinetto da mio nipote»:|I got my nephew to fix the tap.|I got my nephew fix the tap.|I made my nephew to fix the tap.|L’ho fatto riparare a mio nipote.|«Get someone to do something» = far fare qualcosa a qualcuno.
 z|The tap [was dripping/is drip/dripped been], so I [had/made to/let to] it [seen to/see to/saw].|Il rubinetto gocciolava e l’ho fatto vedere.|«Have something done».
 w|I am sure he would accept some chocolate.|SAY|He won’t say no to chocolate|La cioccolata non la rifiuta.|«Won’t say no to».
@@ -324,14 +324,14 @@ c|regards=saluti;sincerely=cordialmente;dear=gentile;enquiry=richiesta;attach=al
 a|I am writing to enquire whether my umbrella was found after our stay.|at has was do|Scrivo per chiedere se è stato ritrovato il mio ombrello.|Registro formale.|enquire=chiedere
 t|Attendo una sua risposta.|I look forward to your reply.|at has does|Formula formale.|reply=risposta
 e|Please find attach a copy of the receipt for the extra night.|attach|Please find attached a copy of the receipt for the extra night.|Allego la ricevuta della notte in più.|«Find attached».
-x|Scrivi due testi brevi sullo stesso viaggio: una cartolina informale a un amico e due righe formali all’albergo per un oggetto dimenticato.|80|Usi un soggetto sottinteso;Chiudi in modo informale;Usi una formula formale;Fai una richiesta educata|Hi Tom! Loving Cornwall. Been swimming twice and survived. Wish you were here to carry the bags. See you Sunday, love, Sam. Dear Sir or Madam, I stayed at your hotel from the third to the sixth of June. I believe I left a blue raincoat in room twelve. I would be grateful if you could let me know whether it has been found. I look forward to hearing from you. Kind regards, Samuel Price
+x|Write two short texts about the same trip: an informal postcard to a friend and two formal lines to the hotel about something you left behind.|80|Leave out the subject;End informally;Use a formal expression;Make a polite request|Hi Tom! Loving Cornwall. Been swimming twice and survived. Wish you were here to carry the bags. See you Sunday, love, Sam. Dear Sir or Madam, I stayed at your hotel from the third to the sixth of June. I believe I left a blue raincoat in room twelve. I would be grateful if you could let me know whether it has been found. I look forward to hearing from you. Kind regards, Samuel Price
 v|A letter beginning «Dear Sir or Madam» ends with «Yours faithfully».|Con «Dear Sir or Madam» si chiude «Yours faithfully».|V|A letter beginning «Dear Sir or Madam» ends with «Yours faithfully».
 d|What sounds friendly in a text may sound careless in a letter to a stranger.|Ciò che suona amichevole in un messaggio può suonare sciatto in una lettera.
 p|Choosing the right tone is half the job of writing anything at all.|Scegliere il tono giusto è metà del lavoro di ogni scritto.
 t|La ringrazio per la pronta risposta.|Thank you for your prompt reply.|at has does|Formale.|prompt=pronta
 ##ASC
-k|Cosa ha usato il papà per convincere la pecora?|A biscuit|A carrot|A rope|He held out something sweet and crunchy from the packet, without success.|Un biscotto.|«Something sweet and crunchy from the packet»: un biscotto.
-k|Che rumore fa il pacco?|A ticking noise|A buzzing noise|No noise at all|Jo can hear a regular tick coming from inside the box.|Un ticchettio.|«A regular tick»: un ticchettio.
+k|What did Dad use to persuade the sheep?|A biscuit|A carrot|A rope|He held out something sweet and crunchy from the packet, without success.|Un biscotto.|«Something sweet and crunchy from the packet»: un biscotto.
+k|What noise is the parcel making?|A ticking noise|A buzzing noise|No noise at all|Jo can hear a regular tick coming from inside the box.|Un ticchettio.|«A regular tick»: un ticchettio.
 a|Just a quick note to say that we arrived safely and the bed is enormous.|at has was do|Due righe per dire che siamo arrivati e il letto è enorme.|«Just a quick note».|note=riga
 v|A «parcel» is something wrapped and sent by post.|Un «parcel» è un pacco.|V|A «parcel» is something wrapped and sent by post.
 d|Save us a seat on Saturday, as we are sure to be late.|Tienici un posto sabato: faremo tardi di sicuro.
@@ -366,14 +366,14 @@ E|The insurance doesn’t cover damage to the windscreen.|L’assicurazione non 
 E|Take the second exit at the next roundabout.|Alla prossima rotonda prendete la seconda uscita.
 X|You mustn’t to park here.|You mustn’t park here.|Dopo «must» niente «to».
 X|We have a puncture tyre.|We have a flat tyre.|«Flat tyre» o «puncture».
-##SCENA c146a|🚗|Al banco del noleggio|a clerk at a car hire desk|pick up your car: say what you booked, ask about insurance, fuel and the deposit|ritira l’auto: di’ cosa hai prenotato, chiedi assicurazione, carburante e cauzione|l’impiegato|jack|8|Dici cosa hai prenotato;Chiedi l’assicurazione;Chiedi il carburante;Chiedi la cauzione
-##SCENA c146b|🛠️|Soccorso stradale|the person who answers the breakdown line|report a problem with the car: what happened, where you are and what you need|segnala un guasto: cosa è successo, dove sei e cosa ti serve|l’operatrice|lily|8|Descrivi il guasto;Dici dove sei;Dici se qualcuno è ferito;Chiedi i tempi
+##SCENA c146a|🚗|Al banco del noleggio|a clerk at a car hire desk|pick up your car: say what you booked, ask about insurance, fuel and the deposit|Pick up your car: say what you booked, ask about insurance, fuel and the deposit|a clerk at a car hire desk|jack|8|Say what you have booked;Ask about insurance;Ask about fuel;Ask about the deposit
+##SCENA c146b|🛠️|Soccorso stradale|the person who answers the breakdown line|report a problem with the car: what happened, where you are and what you need|Report a problem with the car: what happened, where you are and what you need|the person who answers the breakdown line|lily|8|Describe the breakdown;Say where you are;Say if anyone is hurt;Ask how long it will take
 ##TESTO t146a|Terms. Drivers must be over twenty-one and have held a full licence for at least a year. A deposit is taken from your card when you collect the vehicle and returned within ten days. The basic insurance does not cover tyres, windscreen or keys. The car is supplied with a full tank and should be returned full. You may drive abroad only if you tell us beforehand. Smoking is not allowed. Any parking fines will be passed on to the driver, together with a charge.
 ##TESTO t146b|Account. We had been driving for two hours when the little orange light came on. My husband said it was nothing. Ten minutes later there was a loud bang and we were on the grass with a flat tyre. The spare was in the boot, under all our luggage. Neither of us had changed a wheel since our twenties. A man on a tractor stopped, did it in six minutes and refused any money. He did, however, mention that we had been driving with the handbrake partly on.
 ##LEZ lez0|Le condizioni
-r|@t146a|Che età minima serve?|At least twenty-two|Over eighteen|Over twenty-five|Più di ventun anni.|Nel testo c’è «Over twenty-one».
-r|@t146a|Cosa non copre l’assicurazione base?|Tyres, windscreen and keys|The engine only|Nothing at all|Gomme, parabrezza e chiavi.|«Does not cover tyres, windscreen or keys».
-r|@t146a|Si può andare all’estero?|Only if you tell them beforehand|Never|Always|Solo avvisando prima.|«Only if you tell us beforehand».
+r|@t146a|What is the minimum age?|At least twenty-two|Over eighteen|Over twenty-five|Più di ventun anni.|Nel testo c’è «Over twenty-one».
+r|@t146a|What doesn’t basic insurance cover?|Tyres, windscreen and keys|The engine only|Nothing at all|Gomme, parabrezza e chiavi.|«Does not cover tyres, windscreen or keys».
+r|@t146a|Can you drive abroad?|Only if you tell them beforehand|Never|Always|Solo avvisando prima.|«Only if you tell us beforehand».
 c|licence=patente;deposit=cauzione;windscreen=parabrezza;beforehand=in anticipo;fine=multa
 s|«Il serbatoio va riportato pieno»:|The tank should be returned full.|The tank should return full.|The tank must be returning full.|Riconsegnare col pieno.|Passivo con modale.
 a|You need to have held your licence for twelve months before you can hire.|at has was do|Serve la patente da dodici mesi per noleggiare.|«Have held».|hire=noleggiare
@@ -393,8 +393,8 @@ v|«You mustn’t» and «you don’t have to» mean different things.|«Mustn�
 d|The sign was half hidden by a hedge, which did nothing to reduce the fine.|Il cartello era mezzo coperto da una siepe, ma la multa restò intera.
 p|Local drivers know exactly which rules are enforced and which are merely hoped for.|Gli automobilisti del posto sanno quali regole si fanno rispettare davvero.
 ##LEZ lez3|La gomma a terra
-r|@t146b|Cosa si accese?|A little orange light|The radio|The headlights|Una spia arancione.|«The little orange light came on».
-r|@t146b|Chi cambiò la ruota?|A farmer driving his farm vehicle|The husband|The breakdown service|Un uomo col trattore.|Nel testo c’è «A man on a tractor».
+r|@t146b|What light came on?|A little orange light|The radio|The headlights|Una spia arancione.|«The little orange light came on».
+r|@t146b|Who changed the wheel?|A farmer driving his farm vehicle|The husband|The breakdown service|Un uomo col trattore.|Nel testo c’è «A man on a tractor».
 s|«Guidavamo da due ore»:|We had been driving for two hours.|We were driving since two hours.|We have driven from two hours then.|Guidavamo da due ore.|Past perfect continuous.
 z|[Neither/Either/None] of us [had changed/has change/were changing] a wheel [since/for/from] our twenties.|Nessuno dei due cambiava una ruota dai vent’anni.|«Neither of us».
 w|He would not accept any money.|REFUSED|He refused to take any money|Rifiutò i soldi.|«Refuse to».
@@ -442,14 +442,14 @@ c|fill up=fare il pieno;receipt=ricevuta;damage=danno;refund=rimborso;mileage=ch
 a|Keep the fuel receipt in case they claim that the tank was not full.|at has was do|Tieni lo scontrino se dicono che il serbatoio non era pieno.|«In case».|claim=sostengono
 t|Non abbiamo avuto alcun problema.|We haven’t had any problems.|at has does|Present perfect.|problems=problemi
 e|We have been charged twice and we would like a refund of one from the payments.|from|We have been charged twice and we would like a refund of one of the payments.|Addebitati due volte: rimborso di uno.|«One of».
-x|Scrivi un’e-mail a un autonoleggio: hai ricevuto un addebito per un graffio che c’era già. Spiega, allega le prove e chiedi il rimborso.|80|Spieghi la prenotazione;Usi il past perfect;Citi le foto;Chiedi il rimborso|Dear Sir or Madam, I hired a car from your airport office from the fourth to the eleventh of May. Today I noticed a charge of two hundred pounds for a scratch on the rear door. That mark had been there before I collected the vehicle. I showed it to your colleague, who noted it on the form. I attach a copy and two photographs taken at the time. I would be grateful if you could refund the full amount. Yours faithfully, M. Conti
+x|Write an email to a car hire company: you have been charged for a scratch that was already there. Explain, attach your evidence and ask for a refund.|80|Explain the booking;Use the past perfect;Mention the photos;Ask for a refund|Dear Sir or Madam, I hired a car from your airport office from the fourth to the eleventh of May. Today I noticed a charge of two hundred pounds for a scratch on the rear door. That mark had been there before I collected the vehicle. I showed it to your colleague, who noted it on the form. I attach a copy and two photographs taken at the time. I would be grateful if you could refund the full amount. Yours faithfully, M. Conti
 v|A «refund» is money given back to a customer.|Un «refund» è un rimborso.|V|A «refund» is money given back to a customer.
 d|Nobody was at the desk, so we posted the keys through a slot in the wall.|Al banco non c’era nessuno e infilammo le chiavi in una fessura.
 p|A signature on the return form is worth more than any amount of friendly reassurance.|Una firma sul modulo di riconsegna vale più di mille rassicurazioni.
 t|Può darmi una ricevuta?|Could you give me a receipt?|at has does|Richiesta cortese.|receipt=ricevuta
 ##ASC
-k|Quando torna la cauzione?|Within ten days|Immediately|After a month|The money held on your card comes back in no more than a week and a half.|Entro dieci giorni.|«No more than a week and a half»: entro dieci giorni.
-k|Cosa notò il trattorista?|The handbrake was partly on|The lights were off|The tank was empty|He pointed out that the hand brake had not been fully released.|Freno a mano tirato.|«The hand brake had not been fully released»: freno a mano un po’ tirato.
+k|When is the deposit returned?|Within ten days|Immediately|After a month|The money held on your card comes back in no more than a week and a half.|Entro dieci giorni.|«No more than a week and a half»: entro dieci giorni.
+k|What did the tractor driver notice?|The handbrake was partly on|The lights were off|The tank was empty|He pointed out that the hand brake had not been fully released.|Freno a mano tirato.|«The hand brake had not been fully released»: freno a mano un po’ tirato.
 a|The speed limit in towns here is thirty miles an hour unless a sign says otherwise.|at has was do|Il limite in paese è trenta miglia salvo diverso cartello.|«Unless».|otherwise=diversamente
 v|A «spare» wheel is an extra one for emergencies.|Una ruota «spare» è di scorta.|V|A «spare» wheel is an extra one for emergencies.
 d|I have driven on three continents and I still cannot park between two vans.|Ho guidato in tre continenti e ancora non so parcheggiare tra due furgoni.

@@ -41,7 +41,7 @@ for(const testo of window.CAP_TESTI||[]){
   if(r==='##PAROLE'){sez='par';continue}
   if(sez==='gram'){const f=r.split('|');if(f[0]==='F')G.forme.push([f[1],f[2]]);else if(f[0]==='E'){G.es.push([f[1],f[2]]);window.GRAU.es.push({t:'es',au:f[1]})}else G.err.push([f[1],f[2],f[3]]);continue}
   if(sez==='par'){U._p.push(r.split('|'));continue}
-  (sez[0]==='x'?window.XL['x'+n+sez[1]]:U[sez]).push(riga(r));
+  const o=riga(r);if(o&&+n>=66)o.en=1;/* B1: consegne in inglese */(sez[0]==='x'?window.XL['x'+n+sez[1]]:U[sez]).push(o);
  }
  chiudi();
 }

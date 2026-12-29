@@ -12,14 +12,14 @@ E|The woman I was sitting next to never stopped talking.|La donna accanto a cui 
 E|It is a region about which very little has been written.|È una regione di cui si è scritto pochissimo.
 X|The man with who I spoke was kind.|The man with whom I spoke was kind.|Dopo una preposizione si usa «whom».
 X|The house where we stayed in was old.|The house where we stayed was old.|Con «where» niente preposizione.
-##SCENA c139a|🗺️|Il posto di cui parlavo|a friend looking at your holiday photos|explain who and what is in the photos using sentences like the place we stayed in and the man I spoke to|spiega le foto con frasi come il posto dove stavamo e l’uomo con cui ho parlato|un amico|david|8|Descrivi un posto;Descrivi una persona;Usi una preposizione in fondo;Rispondi a una domanda
-##SCENA c139b|📦|Ho dimenticato qualcosa|the owner of the guest house you have just left|explain which object you left, describing the room you slept in and the drawer you put it in|spiega quale oggetto hai lasciato, descrivendo la stanza e il cassetto|la proprietaria|margaret|8|Descrivi la stanza;Descrivi l’oggetto;Dici dove l’hai messo;Organizzi la spedizione
+##SCENA c139a|🗺️|Il posto di cui parlavo|a friend looking at your holiday photos|explain who and what is in the photos using sentences like the place we stayed in and the man I spoke to|Explain who and what is in the photos using sentences like the place we stayed in and the man I spoke to|a friend looking at your holiday photos|david|8|Describe a place;Describe a person;Use a preposition at the end;Answer a question
+##SCENA c139b|📦|Ho dimenticato qualcosa|the owner of the guest house you have just left|explain which object you left, describing the room you slept in and the drawer you put it in|Explain which object you left, describing the room you slept in and the drawer you put it in|the owner of the guest house you have just left|margaret|8|Describe the room;Describe the item;Say where you put it;Arrange the delivery
 ##TESTO t139a|Email. Dear Lisa, you asked about the village I keep mentioning. It is the one my grandfather came from. The house he was born in is still standing, although the family to which it now belongs have painted it blue. The woman who showed us round, whose mother had known him, took us to the fountain he used to drink from. There is a bench there on which he carved his initials. I sat on it for a long time, thinking about a man I never met.
 ##TESTO t139b|Notice. The walking group with which you have booked will meet at the old bridge. The person to whom payment should be made is our secretary, Mrs Hale. Please bring the form you were sent and a pair of boots in which you feel comfortable. The farm at which we stop for lunch does not take cards. Members whose dogs are coming along should keep them on a lead near the sheep. The leader you will be walking with has done this route for twenty years.
 ##LEZ lez0|Il paese del nonno
-r|@t139a|Da dove veniva il nonno?|From the village she keeps mentioning|From a big city|From another country|Dal paese di cui parla sempre.|«The one my grandfather came from».
-r|@t139a|Di che colore è ora la casa?|The colour of the sky|White|Red|Blu.|Nel testo c’è «Blue».
-r|@t139a|Cosa c’è sulla panchina?|The first letters of his name|A photograph|A little plaque|Le sue iniziali.|Nel testo c’è «His initials».
+r|@t139a|Where did the grandfather come from?|From the village she keeps mentioning|From a big city|From another country|Dal paese di cui parla sempre.|«The one my grandfather came from».
+r|@t139a|What colour is the house now?|The colour of the sky|White|Red|Blu.|Nel testo c’è «Blue».
+r|@t139a|What is on the bench?|The first letters of his name|A photograph|A little plaque|Le sue iniziali.|Nel testo c’è «His initials».
 c|bench=panchina;carve=incidere;fountain=fontana;mention=menzionare;belong to=appartenere a
 s|«La casa in cui nacque è ancora in piedi»:|The house he was born in is still standing.|The house in he was born is still standing.|The house where he was born in is still standing.|La casa dove nacque è ancora in piedi.|Preposizione in fondo.
 a|The woman who took us round the village had a mother who knew my grandfather.|at on is do|La donna che ci guidò aveva una madre che conosceva mio nonno.|«Take somebody round».|round=in giro
@@ -39,8 +39,8 @@ v|After a preposition we cannot use «that» as a relative pronoun.|Dopo una pre
 d|The man from whom I hired the bicycle assured me that the brakes had just been checked.|L’uomo da cui noleggiai la bici mi assicurò che i freni erano appena stati controllati.
 p|In conversation almost nobody puts the preposition first, except for effect.|Parlando quasi nessuno mette prima la preposizione, se non per fare effetto.
 ##LEZ lez3|Il gruppo di cammino
-r|@t139b|A chi si paga?|To Mrs Hale|To the leader|To the farmer|Alla signora Hale.|«The person to whom payment should be made».
-r|@t139b|Cosa non accetta la fattoria?|Payment by bank card|Dogs|Cash|Le carte.|Nel testo c’è «Cards».
+r|@t139b|Who do you pay?|To Mrs Hale|To the leader|To the farmer|Alla signora Hale.|«The person to whom payment should be made».
+r|@t139b|What doesn’t the farm accept?|Payment by bank card|Dogs|Cash|Le carte.|Nel testo c’è «Cards».
 s|«Il modulo che vi è stato mandato»:|The form you were sent.|The form you were send.|The form to you was sent which.|Il modulo che vi è stato mandato.|Relativo sottinteso + passivo.
 z|Wear boots [in which/in that/which in] you feel comfortable, and keep dogs [on/in/at] a lead.|Porta scarponi comodi e tieni i cani al guinzaglio.|«In which»; «on a lead».
 w|You have booked with a walking group and it meets at the bridge.|WHICH|The group with which you have booked meets at the bridge|Il gruppo con cui hai prenotato si trova al ponte.|«With which».
@@ -88,14 +88,14 @@ c|memory=ricordo;childhood=infanzia;kindness=gentilezza;occasion=occasione;journ
 a|The kindness with which they received us is something that I shall not forget.|at of do|La gentilezza con cui ci accolsero è qualcosa che non dimenticherò.|«With which».|received=accolsero
 t|È il viaggio di cui vado più fiero.|It is the journey I am most proud of.|at do does|«Proud of».|proud=fiero
 e|There are moments of that one only understands the value years later.|that|There are moments of which one only understands the value years later.|Ci sono momenti di cui si capisce il valore solo anni dopo.|«Of which».
-x|Scrivi un ricordo di un luogo: la casa dove stavi, le persone con cui eri, la cosa di cui ti ricordi di più. Usa frasi relative con preposizione.|80|Usi una preposizione in fondo;Usi with whom o to which;Usi where o whose;Descrivi un ricordo|The summer I turned ten we stayed in a farmhouse at the end of a long white road. The woman we rented it from kept rabbits, to which my sister became very attached. There was a barn in which we played on wet afternoons and a boy next door with whom I quarrelled every single day. The thing I remember best is the smell of the kitchen where bread was baked on Saturdays. I have been back once, and everything seemed smaller.
+x|Write about a memory of a place: the house where you stayed, the people you were with, the thing you remember most. Use relative clauses with prepositions.|80|Use a preposition at the end;Use with whom or to which;Use where or whose;Describe a memory|The summer I turned ten we stayed in a farmhouse at the end of a long white road. The woman we rented it from kept rabbits, to which my sister became very attached. There was a barn in which we played on wet afternoons and a boy next door with whom I quarrelled every single day. The thing I remember best is the smell of the kitchen where bread was baked on Saturdays. I have been back once, and everything seemed smaller.
 v|«To whom» is more formal than «who … to».|«To whom» è più formale di «who … to».|V|«To whom» is more formal than «who … to».
 d|We still exchange cards with the family at whose table we ate that first evening.|Ci scambiamo ancora auguri con la famiglia alla cui tavola mangiammo la prima sera.
 p|Memories are attached to particular rooms far more often than to whole countries.|I ricordi si legano a singole stanze molto più che a interi paesi.
 t|È qualcosa a cui non avevo pensato.|It is something I had not thought of.|at do does|«Think of».|something=qualcosa
 ##ASC
-k|Chi ha mostrato il paese?|A woman whose mother knew the grandfather|A tour company|The mayor|Their guide was a lady, and her own mother had been acquainted with the old man.|Una donna la cui madre lo conosceva.|«A lady, and her own mother had been acquainted with the old man»: sua madre conosceva il nonno.
-k|Dove si incontra il gruppo?|At the old bridge|At the farm|At the inn|Walkers are asked to gather by the ancient crossing over the river.|Al vecchio ponte.|«The ancient crossing over the river»: il vecchio ponte.
+k|Who showed them round the town?|A woman whose mother knew the grandfather|A tour company|The mayor|Their guide was a lady, and her own mother had been acquainted with the old man.|Una donna la cui madre lo conosceva.|«A lady, and her own mother had been acquainted with the old man»: sua madre conosceva il nonno.
+k|Where does the group meet?|At the old bridge|At the farm|At the inn|Walkers are asked to gather by the ancient crossing over the river.|Al vecchio ponte.|«The ancient crossing over the river»: il vecchio ponte.
 a|The ferry on which we had meant to travel was cancelled because of the storm.|at of is do|Il traghetto su cui dovevamo viaggiare fu annullato per la tempesta.|«On which».|meant=intendevamo
 v|A «lead» is what you use to hold a dog.|Un «lead» è il guinzaglio.|V|A «lead» is what you use to hold a dog.
 d|The path we had been warned about turned out to be the loveliest part of the walk.|Il sentiero di cui ci avevano avvertiti risultò la parte più bella.
@@ -130,14 +130,14 @@ E|It is one of the few places where you can still hear silence.|È uno dei pochi
 E|If I were you, I would see the museum early and the river at sunset.|Fossi in te, vedrei il museo presto e il fiume al tramonto.
 X|It is one of the most old town.|It is one of the oldest towns.|«One of the» + superlativo + plurale.
 X|The tower is worth to climb.|The tower is worth climbing.|Dopo «worth» il gerundio.
-##SCENA c140a|🏙️|Cosa vedere in tre giorni|a local who loves the city|say how long you are staying and what you like, ask for the best sights and compare two options|di’ quanto resti e cosa ti piace, chiedi il meglio e confronta due opzioni|una guida locale|lily|8|Dici quanto resti;Dici cosa ti piace;Chiedi il meglio;Confronti due proposte
-##SCENA c140b|🏛️|La tua città|a tourist who is thinking of visiting your town|recommend your town: its best sight, a lively area, something to avoid and why|consiglia la tua città: il meglio, una zona vivace, cosa evitare e perché|un turista|david|8|Consigli il monumento;Indichi una zona vivace;Dici cosa evitare;Spieghi perché
+##SCENA c140a|🏙️|Cosa vedere in tre giorni|a local who loves the city|say how long you are staying and what you like, ask for the best sights and compare two options|Say how long you are staying and what you like, ask for the best sights and compare two options|a local who loves the city|lily|8|Say how long you are staying;Say what you like;Ask for the best option;Compare two suggestions
+##SCENA c140b|🏛️|La tua città|a tourist who is thinking of visiting your town|recommend your town: its best sight, a lively area, something to avoid and why|Recommend your town: its best sight, a lively area, something to avoid and why|a tourist who is thinking of visiting your town|david|8|Recommend the monument;Point out a lively area;Say what to avoid;Explain why
 ##TESTO t140a|Guide. Most visitors to Porto head straight for the riverside, and they are not wrong. It is easily the prettiest part of the city. But the hill above it is well worth the climb. The narrow lanes there are quieter, the washing hangs between the windows, and the best cheap lunch I have ever eaten was served on a doorstep. Cross the upper level of the iron bridge at dusk. It is one of the most beautiful walks in Europe, though not one for people who dislike heights.
 ##TESTO t140b|Email. You asked whether to choose Bologna or Verona. If you want my honest opinion, Bologna. Verona is lovely and far more famous, but in summer it can be the most crowded place on earth. Bologna is livelier in the evening and much cheaper to eat in. It has more covered walkways than any other city, so you will stay dry. The only thing against it is that you will put on weight. If I were you, I would stay three nights.
 ##LEZ lez0|Porto
-r|@t140a|Qual è la parte più bella?|The path along the water|The airport road|The new district|Il lungofiume.|Nel testo c’è «The riverside».
-r|@t140a|Cosa c’è sulla collina?|Quieter narrow lanes|A shopping centre|A large park|Vicoli più tranquilli.|«The narrow lanes there are quieter».
-r|@t140a|Chi dovrebbe evitare il ponte?|Anyone who is afraid of high places|Children|Cyclists|Chi soffre l’altezza.|Nel testo c’è «People who dislike heights».
+r|@t140a|Which is the most beautiful part?|The path along the water|The airport road|The new district|Il lungofiume.|Nel testo c’è «The riverside».
+r|@t140a|What is on the hill?|Quieter narrow lanes|A shopping centre|A large park|Vicoli più tranquilli.|«The narrow lanes there are quieter».
+r|@t140a|Who should avoid the bridge?|Anyone who is afraid of high places|Children|Cyclists|Chi soffre l’altezza.|Nel testo c’è «People who dislike heights».
 c|riverside=lungofiume;lane=vicolo;doorstep=soglia;dusk=crepuscolo;heights=altezze
 s|«La salita vale la pena»:|The climb is well worth it.|The climb worths it well.|It is worth well to climb.|La salita vale la pena.|«Be worth it» = valere la pena.
 a|The best lunch that I have ever eaten cost me less than a bus ticket.|at of is do|Il miglior pranzo della mia vita mi è costato meno di un biglietto del bus.|«Ever» con superlativo.|cost=costato
@@ -157,8 +157,8 @@ v|After «one of the» and a superlative we use a plural noun.|Dopo «one of the
 d|The nearer you get to the cathedral, the dearer the coffee becomes.|Più ti avvicini alla cattedrale, più il caffè diventa caro.
 p|The most famous sight is not necessarily the one that will move you most.|Il monumento più famoso non è per forza quello che ti commuoverà di più.
 ##LEZ lez3|Bologna o Verona
-r|@t140b|Quale consiglia?|The city of Bologna|Verona|Neither|Bologna.|Nel testo c’è «Bologna».
-r|@t140b|Qual è il difetto di Verona in estate?|It can be very crowded|It is too cold|The food is bad|Può essere affollatissima.|«The most crowded place on earth».
+r|@t140b|Which one do they recommend?|The city of Bologna|Verona|Neither|Bologna.|Nel testo c’è «Bologna».
+r|@t140b|What is bad about Verona in summer?|It can be very crowded|It is too cold|The food is bad|Può essere affollatissima.|«The most crowded place on earth».
 s|«È molto meno cara per mangiare»:|It is much cheaper to eat in.|It is much more cheaper to eat.|It is very cheaper for eating in.|È molto più economica per mangiare.|«Much» + comparativo.
 z|If I [were/am/would be] you, I [would stay/will stay/stayed] three nights.|Fossi in te, resterei tre notti.|Secondo condizionale.
 w|Verona is not as lively as Bologna in the evening.|LIVELIER|Bologna is livelier than Verona in the evening|La sera Bologna è più vivace di Verona.|Comparativo.
@@ -206,14 +206,14 @@ c|skyline=profilo della città;harbour=porto;atmosphere=atmosfera;architecture=a
 a|The town is surrounded by hills and divided in two by a slow green river.|at of is do|La città è circondata da colline e divisa in due da un fiume lento e verde.|«Surrounded by».|surrounded=circondata
 t|L’atmosfera è rilassata e accogliente.|The atmosphere is relaxed and welcoming.|at do does|Aggettivi dopo «be».|welcoming=accogliente
 e|It is a city with a population of nearly two hundred thousands people.|thousands|It is a city with a population of nearly two hundred thousand people.|È una città di quasi duecentomila abitanti.|«Thousand» invariato.
-x|Scrivi la presentazione di una città per un sito di viaggi: dov’è, per cosa è famosa, cosa non perdere, un posto poco conosciuto e un consiglio pratico.|80|Usi due superlativi;Dici per cosa è famosa;Consigli un posto poco noto;Dai un consiglio pratico|Lucca is one of the most relaxing towns in Tuscany. It is famous for its walls, which are so wide that people cycle and picnic on top of them. You mustn’t miss the oval square, built on the shape of a Roman theatre. My favourite spot, however, is a tiny garden behind a palace, where hardly anybody goes. The best time to visit is the end of September. If I were you, I would leave the car outside and hire a bicycle.
+x|Write a presentation of a city for a travel website: where it is, what it is famous for, what not to miss, a little-known place and a practical tip.|80|Use two superlatives;Say what it is famous for;Recommend a little-known place;Give a practical tip|Lucca is one of the most relaxing towns in Tuscany. It is famous for its walls, which are so wide that people cycle and picnic on top of them. You mustn’t miss the oval square, built on the shape of a Roman theatre. My favourite spot, however, is a tiny garden behind a palace, where hardly anybody goes. The best time to visit is the end of September. If I were you, I would leave the car outside and hire a bicycle.
 v|The «skyline» is the shape of buildings against the sky.|La «skyline» è il profilo degli edifici contro il cielo.|V|The «skyline» is the shape of buildings against the sky.
 d|From the ferry the skyline looks exactly as it does on the label of the local beer.|Dal traghetto il profilo sembra quello sull’etichetta della birra locale.
 p|Every city has one hour of the day at which it is at its very best.|Ogni città ha un’ora del giorno in cui dà il meglio.
 t|Non c’è posto migliore per guardare il tramonto.|There is no better place to watch the sunset.|at do does|«No better».|sunset=tramonto
 ##ASC
-k|Dove è stato servito il pranzo memorabile?|On a doorstep|In a famous restaurant|On a boat|The writer says that the cheapest and finest meal was eaten on the step in front of a house.|Sulla soglia di casa.|«On the step in front of a house»: sul gradino di una porta.
-k|Perché a Bologna si resta asciutti?|Because of the covered walkways|Because it never rains|Because of the buses|The city has so many arcades that you can cross it without getting wet.|Per i portici.|«So many arcades»: i portici.
+k|Where was the memorable lunch served?|On a doorstep|In a famous restaurant|On a boat|The writer says that the cheapest and finest meal was eaten on the step in front of a house.|Sulla soglia di casa.|«On the step in front of a house»: sul gradino di una porta.
+k|Why do you stay dry in Bologna?|Because of the covered walkways|Because it never rains|Because of the buses|The city has so many arcades that you can cross it without getting wet.|Per i portici.|«So many arcades»: i portici.
 a|The city walls are lit every evening until well after midnight.|at of is do|Le mura sono illuminate ogni sera fin ben oltre mezzanotte.|«Well after».|walls=mura
 v|A «lively» area is full of activity and people.|Una zona «lively» è piena di vita.|V|A «lively» area is full of activity and people.
 d|We had meant to stay for one night and were still there at the end of the week.|Volevamo restare una notte ed eravamo ancora lì a fine settimana.
@@ -248,14 +248,14 @@ E|We managed to reach the top before the clouds came down.|Siamo riusciti ad arr
 E|Please avoid leaving the marked path.|Si prega di non lasciare il sentiero segnato.
 X|I enjoy to swim in the sea.|I enjoy swimming in the sea.|«Enjoy» vuole -ing.
 X|We decided climbing the hill.|We decided to climb the hill.|«Decide» vuole «to».
-##SCENA c141a|🥾|Scegliere il sentiero|a ranger at the park information hut|say what kind of walk you fancy, ask how long and how hard it is and what you should not do|di’ che passeggiata ti va, chiedi durata e difficoltà e cosa non fare|un guardaparco|jack|8|Dici cosa ti va;Chiedi la durata;Chiedi la difficoltà;Chiedi le regole
-##SCENA c141b|🏞️|Il mio paesaggio|a friend who loves the outdoors|describe your favourite landscape, what you enjoy doing there and what has changed|descrivi il tuo paesaggio preferito, cosa ti piace farci e cosa è cambiato|un’amica|lily|8|Descrivi il paesaggio;Dici cosa ti piace fare;Dici cosa è cambiato;Chiedi il suo
+##SCENA c141a|🥾|Scegliere il sentiero|a ranger at the park information hut|say what kind of walk you fancy, ask how long and how hard it is and what you should not do|Say what kind of walk you fancy, ask how long and how hard it is and what you should not do|a ranger at the park information hut|jack|8|Say what you feel like doing;Ask how long it takes;Ask how difficult it is;Ask about the rules
+##SCENA c141b|🏞️|Il mio paesaggio|a friend who loves the outdoors|describe your favourite landscape, what you enjoy doing there and what has changed|Describe your favourite landscape, what you enjoy doing there and what has changed|a friend who loves the outdoors|lily|8|Describe the landscape;Say what you like doing;Say what has changed;Ask about theirs
 ##TESTO t141a|Leaflet. The Raven Valley path takes about four hours and is suitable for anyone who does not mind climbing. Start early to avoid walking in the heat. After the old mill you will hear the waterfall before you see it. Stop to admire it, but please do not try to swim: the rocks are slippery and the water is colder than it looks. Keep dogs on a lead because of the sheep. Above all, remember to take your rubbish home with you.
 ##TESTO t141b|Diary. I had not expected to like the desert. I had imagined it flat, yellow and dull. Instead I spent three days watching it change colour from hour to hour. We stopped to sleep where the guide chose, lit a small fire and stopped talking without deciding to. I have never managed to describe that silence to anybody. My brother, who was there, has given up trying. We simply look at each other when somebody says the word, and change the subject.
 ##LEZ lez0|La valle del Corvo
-r|@t141a|Quanto dura il sentiero?|Around four hours’ walking|Half an hour|A whole day|Circa quattro ore.|Nel testo c’è «About four hours».
-r|@t141a|Perché non nuotare?|You could fall, and it is very chilly|It is private|There are boats|Rocce scivolose e acqua fredda.|Nel testo c’è «The rocks are slippery and the water is cold».
-r|@t141a|Perché i cani al guinzaglio?|To protect the farm animals|Because of the snakes|Because of the mill|Per le pecore.|Nel testo c’è «Because of the sheep».
+r|@t141a|How long is the path?|Around four hours’ walking|Half an hour|A whole day|Circa quattro ore.|Nel testo c’è «About four hours».
+r|@t141a|Why shouldn’t you swim?|You could fall, and it is very chilly|It is private|There are boats|Rocce scivolose e acqua fredda.|Nel testo c’è «The rocks are slippery and the water is cold».
+r|@t141a|Why should dogs be on a lead?|To protect the farm animals|Because of the snakes|Because of the mill|Per le pecore.|Nel testo c’è «Because of the sheep».
 c|path=sentiero;waterfall=cascata;mill=mulino;slippery=scivoloso;rubbish=rifiuti
 s|«Non mi dispiace salire»:|I don’t mind climbing.|I don’t mind to climb.|I am not minding climb.|Non mi dispiace salire.|«Mind» + -ing.
 a|Set out early if you want to avoid doing the steep part in the heat.|at of is do|Parti presto se vuoi evitare la parte ripida col caldo.|«Avoid» + -ing.|steep=ripida
@@ -275,8 +275,8 @@ v|«Stop to smoke» and «stop smoking» do not mean the same thing.|«Stop to s
 d|Nobody can afford to ignore the weather once they are above the last trees.|Oltre gli ultimi alberi nessuno può permettersi di ignorare il tempo.
 p|Learning to read a map is worth far more than buying an expensive pair of boots.|Imparare a leggere una carta vale molto più che comprare scarponi costosi.
 ##LEZ lez3|Il deserto
-r|@t141b|Come immaginava il deserto?|As a boring, level, yellow place|Full of colours|Cold and green|Piatto, giallo e noioso.|Nel testo c’è «Flat, yellow and dull».
-r|@t141b|Cosa fa il fratello quando se ne parla?|He looks and changes the subject|He describes it at length|He shows photos|Guarda e cambia discorso.|«We simply look at each other».
+r|@t141b|How did she imagine the desert?|As a boring, level, yellow place|Full of colours|Cold and green|Piatto, giallo e noioso.|Nel testo c’è «Flat, yellow and dull».
+r|@t141b|What does the brother do when people talk about it?|He looks and changes the subject|He describes it at length|He shows photos|Guarda e cambia discorso.|«We simply look at each other».
 s|«Non sono mai riuscito a descriverlo»:|I have never managed to describe it.|I have never managed describing it.|I never managed have to describe it.|Non sono mai riuscito a descriverlo.|«Manage to» = riuscire a.
 z|We [stopped to/stopped for/stop to] sleep, and then we [stopped talking/stopped to talking/stop talk].|Ci fermammo a dormire e poi smettemmo di parlare.|Due usi di «stop».
 w|He does not try to describe it any more.|GIVEN|He has given up trying|Ha rinunciato a provarci.|«Give up» + -ing.
@@ -324,14 +324,14 @@ c|hike=escursione;view=panorama;blister=vescica;summit=cima;shelter=riparo
 a|By the time we reached the summit I had given up pretending that I was not tired.|at by is do|Arrivati in cima avevo smesso di fingere di non essere stanco.|«Give up» + -ing.|pretending=fingere
 t|Ci siamo fermati a mangiare al riparo di una roccia.|We stopped to eat in the shelter of a rock.|at do does|«Stop to».|shelter=riparo
 e|My boots gave me blisters, so I could not help to limp on the way down.|to|My boots gave me blisters, so I could not help limping on the way down.|Gli scarponi mi fecero le vesciche e scendendo zoppicavo.|«Can’t help» + -ing.
-x|Scrivi di un’escursione o di un paesaggio che ami: come ci si arriva, cosa si vede, cosa ti piace fare lì e una regola da rispettare.|80|Usi un verbo con -ing;Usi un verbo con to;Descrivi il paesaggio;Citi una regola|Behind my town there is a ridge that I love walking along. You can reach it in an hour if you do not mind starting with a steep climb through chestnut woods. At the top the trees stop and you can see the plain on one side and the sea on the other. I usually stop to eat bread and cheese by a ruined hut. Please remember to close the gates, because shepherds still use these meadows.
+x|Write about a walk or a landscape you love: how to get there, what you can see, what you like doing there and a rule to follow.|80|Use a verb with -ing;Use a verb with to;Describe the landscape;Mention a rule|Behind my town there is a ridge that I love walking along. You can reach it in an hour if you do not mind starting with a steep climb through chestnut woods. At the top the trees stop and you can see the plain on one side and the sea on the other. I usually stop to eat bread and cheese by a ruined hut. Please remember to close the gates, because shepherds still use these meadows.
 v|A «summit» is the highest point of a mountain.|Un «summit» è la cima.|V|A «summit» is the highest point of a mountain.
 d|We had intended to turn round at noon, but the view kept persuading us to go on.|Volevamo tornare a mezzogiorno, ma il panorama ci convinceva a proseguire.
 p|The walk down is where most people discover which muscles they had forgotten about.|È in discesa che si scoprono i muscoli dimenticati.
 t|Non vedo l’ora di tornarci.|I can’t wait to go back.|at do does|«Can’t wait to».|wait=aspettare
 ##ASC
-k|Cosa si sente prima di vedere?|The waterfall|The sheep|The mill wheel|Walkers will notice the noise of falling water while it is still hidden from view.|La cascata.|«The noise of falling water»: la cascata.
-k|Quanti giorni nel deserto?|Three|One|Ten|The writer passed three whole days looking at the sand and the sky.|Tre.|«Three whole days»: tre giorni interi.
+k|What can you hear before you see it?|The waterfall|The sheep|The mill wheel|Walkers will notice the noise of falling water while it is still hidden from view.|La cascata.|«The noise of falling water»: la cascata.
+k|How many days in the desert?|Three|One|Ten|The writer passed three whole days looking at the sand and the sky.|Tre.|«Three whole days»: tre giorni interi.
 a|The footpath is closed in spring so that the young birds can be left in peace.|at by is do|In primavera il sentiero è chiuso per lasciare in pace i piccoli.|«So that … can».|peace=pace
 v|A «cliff» is a high steep face of rock.|Una «cliff» è una parete di roccia alta e ripida.|V|A «cliff» is a high steep face of rock.
 d|On the way back we met an old man who had been walking that path for sixty years.|Tornando incontrammo un vecchio che percorreva quel sentiero da sessant’anni.
@@ -366,14 +366,14 @@ E|Several villages were cut off by the flood.|Diversi paesi furono isolati dall�
 E|You had better take shelter until the storm has passed.|Meglio ripararsi finché la tempesta non è passata.
 X|It is raining very strong.|It is raining very hard.|La pioggia è «hard» o «heavily», non «strong».
 X|If it will snow, we will stay here.|If it snows, we will stay here.|Dopo «if» niente «will».
-##SCENA c142a|🌩️|Il tempo per domani|a mountain hut warden who knows the weather|ask about tomorrow’s forecast, say where you meant to walk and decide what to do|chiedi le previsioni, di’ dove volevi andare e decidi|il gestore del rifugio|david|8|Chiedi le previsioni;Dici il tuo programma;Chiedi un consiglio;Decidi
-##SCENA c142b|🚨|L’allerta|a neighbour during a weather warning|discuss what has happened, what might happen and what you should both do|parlate di cosa è successo, cosa può succedere e cosa fare|una vicina|margaret|8|Dici cosa è successo;Ipotizzi cosa può succedere;Proponi cosa fare;Offri aiuto
+##SCENA c142a|🌩️|Il tempo per domani|a mountain hut warden who knows the weather|ask about tomorrow’s forecast, say where you meant to walk and decide what to do|Ask about tomorrow’s forecast, say where you meant to walk and decide what to do|a mountain hut warden who knows the weather|david|8|Ask about the forecast;Say what your plan is;Ask for advice;Decide
+##SCENA c142b|🚨|L’allerta|a neighbour during a weather warning|discuss what has happened, what might happen and what you should both do|Discuss what has happened, what might happen and what you should both do|a neighbour during a weather warning|margaret|8|Say what happened;Guess what might happen;Suggest what to do;Offer help
 ##TESTO t142a|Forecast. Good evening. A band of heavy rain is moving in from the west and is likely to reach the hills by midnight. There is a risk of flooding near the lower bridge. Winds will be strong on the coast, gusting up to ninety kilometres an hour, so ferry services may be cancelled. Tomorrow afternoon should be brighter, with sunny spells, although it will feel cold. If you live beside the river, move your car to higher ground tonight.
 ##TESTO t142b|Account. The earthquake came a little after four in the morning. I woke because the bed was walking across the floor. My wife was already shouting for the children. We had been told a hundred times what to do, and for a few seconds I could remember none of it. Then we got under the big kitchen table and held on. It lasted twenty seconds. When we went outside, the whole street was standing there in pyjamas, and a stranger handed my daughter a blanket.
 ##LEZ lez0|Il bollettino
-r|@t142a|Da dove arriva la pioggia?|It comes in from the Atlantic side|From the north|From the sea to the south|Da ovest.|Nel testo c’è «From the west».
-r|@t142a|Cosa potrebbe essere annullato?|Some boats|School buses|Flights to the capital|I traghetti.|Nel testo c’è «Ferry services».
-r|@t142a|Cosa fare se abiti vicino al fiume?|Park your vehicle somewhere higher|Stay in the car|Open the windows|Spostare l’auto in alto.|Nel testo c’è «Move your car to higher ground».
+r|@t142a|Where is the rain coming from?|It comes in from the Atlantic side|From the north|From the sea to the south|Da ovest.|Nel testo c’è «From the west».
+r|@t142a|What might be cancelled?|Some boats|School buses|Flights to the capital|I traghetti.|Nel testo c’è «Ferry services».
+r|@t142a|What should you do if you live near the river?|Park your vehicle somewhere higher|Stay in the car|Open the windows|Spostare l’auto in alto.|Nel testo c’è «Move your car to higher ground».
 c|forecast=previsione;flooding=allagamento;gust=raffica;spell=intervallo;ground=terreno
 s|«È probabile che piova entro mezzanotte»:|It is likely to rain by midnight.|It is likely raining by midnight.|It is likely that rain by midnight will.|Probabile pioggia entro mezzanotte.|«Likely to» + verbo; «by midnight» = entro mezzanotte.
 a|Winds on the coast could reach ninety kilometres an hour during the night.|at of is do|Sulla costa il vento potrebbe toccare i novanta all’ora nella notte.|«An hour» = all’ora.|reach=raggiungere
@@ -393,8 +393,8 @@ v|«It may well rain» means that rain is quite possible.|«It may well rain» v
 d|Unless the wind drops, there is no prospect of any boat leaving the harbour today.|Se il vento non cala, oggi nessuna barca lascerà il porto.
 p|Clouds that pile up over the hills after lunch usually mean an early return.|Nuvole che si ammassano sui monti dopo pranzo di solito vogliono dire rientro.
 ##LEZ lez3|La notte del terremoto
-r|@t142b|A che ora è successo?|Just after 4 a.m.|At midnight|In the afternoon|Poco dopo le quattro.|Nel testo c’è «A little after four in the morning».
-r|@t142b|Dove si sono riparati?|Under the kitchen table|In the car|In the cellar|Sotto il tavolo di cucina.|«Under the big kitchen table».
+r|@t142b|What time did it happen?|Just after 4 a.m.|At midnight|In the afternoon|Poco dopo le quattro.|Nel testo c’è «A little after four in the morning».
+r|@t142b|Where did they take shelter?|Under the kitchen table|In the car|In the cellar|Sotto il tavolo di cucina.|«Under the big kitchen table».
 s|«Mi sono svegliato perché il letto si muoveva»:|I woke because the bed was moving.|I woke up because the bed has moved.|I was wake because the bed was moving.|Mi svegliai perché il letto si muoveva.|Past continuous per l’azione in corso.
 z|We [had been told/have told/were telling] what to do, but I [could remember/can remember/remembered can] nothing.|Ci avevano detto cosa fare ma non ricordavo nulla.|Past perfect passivo; «could».
 w|The shaking continued for twenty seconds.|LASTED|It lasted twenty seconds|Durò venti secondi.|«Last».
@@ -442,14 +442,14 @@ c|thunder=tuono;lightning=fulmine;hail=grandine;puddle=pozzanghera;soaked=fradic
 a|Lightning struck the old tree at the end of the garden and split it in two.|at of is do|Un fulmine colpì il vecchio albero in fondo al giardino e lo spaccò in due.|«Strike, struck».|split=spaccò
 t|Eravamo fradici fino all’osso.|We were soaked to the skin.|at do does|«Soaked to the skin».|skin=pelle
 e|Hailstones as big like walnuts were bouncing off the cars.|like|Hailstones as big as walnuts were bouncing off the cars.|Chicchi di grandine grossi come noci rimbalzavano sulle auto.|«As … as».
-x|Scrivi il racconto di un giorno di tempo eccezionale: cosa dicevano le previsioni, cosa stavi facendo, cosa è successo e cosa avete fatto dopo.|80|Citi le previsioni;Usi while o when col past continuous;Descrivi l’intensità;Racconti il dopo|The forecast had mentioned a few showers, so we set off for the beach in high spirits. We were unpacking the lunch when the sky turned a strange yellow. Within minutes it was hailing so hard that we could not hear each other. We ran for a little bar, which was already full of dripping strangers. The owner handed round towels and hot coffee. When it was over, the sand was white and the children thought it was snow.
+x|Write about a day of extreme weather: what the forecast said, what you were doing, what happened and what you did afterwards.|80|Mention the forecast;Use while or when with the past continuous;Describe how strong it was;Say what happened afterwards|The forecast had mentioned a few showers, so we set off for the beach in high spirits. We were unpacking the lunch when the sky turned a strange yellow. Within minutes it was hailing so hard that we could not hear each other. We ran for a little bar, which was already full of dripping strangers. The owner handed round towels and hot coffee. When it was over, the sand was white and the children thought it was snow.
 v|«Thunder» is the noise and «lightning» is the flash.|«Thunder» è il rumore e «lightning» il lampo.|V|«Thunder» is the noise and «lightning» is the flash.
 d|Had we listened to the woman at the kiosk, we would have been home before the first drop.|Se avessimo ascoltato la donna del chiosco saremmo arrivati prima della prima goccia.
 p|A really violent storm has a way of turning strangers into temporary friends.|Una tempesta violenta sa trasformare gli sconosciuti in amici di un’ora.
 t|I tuoni facevano tremare i vetri.|The thunder was rattling the windows.|at do does|Past continuous.|rattling=tremare
 ##ASC
-k|Quando dovrebbe migliorare?|Tomorrow afternoon|Tonight|Next week|According to the forecast, the sun should show itself again after midday tomorrow.|Domani pomeriggio.|«After midday tomorrow»: domani pomeriggio.
-k|Cosa diede lo sconosciuto alla figlia?|A blanket|A torch|A sandwich|In the street, a man they did not know gave the girl something warm to wrap herself in.|Una coperta.|«Something warm to wrap herself in»: una coperta.
+k|When should it improve?|Tomorrow afternoon|Tonight|Next week|According to the forecast, the sun should show itself again after midday tomorrow.|Domani pomeriggio.|«After midday tomorrow»: domani pomeriggio.
+k|What did the stranger give the daughter?|A blanket|A torch|A sandwich|In the street, a man they did not know gave the girl something warm to wrap herself in.|Una coperta.|«Something warm to wrap herself in»: una coperta.
 a|Trains may be delayed tomorrow as a result of leaves and branches on the line.|at of is do|Domani i treni potrebbero ritardare per foglie e rami sui binari.|«As a result of».|branches=rami
 v|A «gust» is a sudden strong rush of wind.|Una «gust» è una raffica.|V|A «gust» is a sudden strong rush of wind.
 d|By morning the water had gone down, leaving a line of mud along every wall.|Al mattino l’acqua era calata lasciando una riga di fango su ogni muro.

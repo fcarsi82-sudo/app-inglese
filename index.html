@@ -209,28 +209,28 @@ main.lez .chip{font-size:17px;padding:10px 14px}main.lez .say{font-size:17.5px}m
 <script src="capitoli_a2d.js?v=49"></script>
 <script src="capitoli_a2e.js?v=50"></script>
 <script src="capitoli_a2f.js?v=51"></script>
-<script src="capitoli_b1a.js?v=82"></script>
-<script src="capitoli_b1b.js?v=83"></script>
-<script src="capitoli_b1c.js?v=84"></script>
-<script src="capitoli_b1d.js?v=85"></script>
-<script src="capitoli_b1e.js?v=86"></script>
-<script src="capitoli_b1f.js?v=87"></script>
-<script src="capitoli_b1g.js?v=88"></script>
-<script src="capitoli_b2a.js?v=89"></script>
-<script src="capitoli_b2b.js?v=90"></script>
-<script src="capitoli_b2c.js?v=91"></script>
-<script src="capitoli_b2d.js?v=92"></script>
-<script src="capitoli_b2e.js?v=93"></script>
-<script src="capitoli_b2f.js?v=94"></script>
-<script src="capitoli_b2g.js?v=95"></script>
-<script src="capitoli_b3a.js?v=96"></script>
-<script src="capitoli_b3b.js?v=97"></script>
-<script src="capitoli_b3c.js?v=98"></script>
-<script src="capitoli_b3d.js?v=99"></script>
-<script src="capitoli_b3e.js?v=100"></script>
-<script src="capitoli_b3f.js?v=101"></script>
-<script src="capitoli_b3g.js?v=102"></script>
-<script src="capitoli.js?v=37"></script>
+<script src="capitoli_b1a.js?v=83"></script>
+<script src="capitoli_b1b.js?v=84"></script>
+<script src="capitoli_b1c.js?v=85"></script>
+<script src="capitoli_b1d.js?v=86"></script>
+<script src="capitoli_b1e.js?v=87"></script>
+<script src="capitoli_b1f.js?v=88"></script>
+<script src="capitoli_b1g.js?v=89"></script>
+<script src="capitoli_b2a.js?v=90"></script>
+<script src="capitoli_b2b.js?v=91"></script>
+<script src="capitoli_b2c.js?v=92"></script>
+<script src="capitoli_b2d.js?v=93"></script>
+<script src="capitoli_b2e.js?v=94"></script>
+<script src="capitoli_b2f.js?v=95"></script>
+<script src="capitoli_b2g.js?v=96"></script>
+<script src="capitoli_b3a.js?v=97"></script>
+<script src="capitoli_b3b.js?v=98"></script>
+<script src="capitoli_b3c.js?v=99"></script>
+<script src="capitoli_b3d.js?v=100"></script>
+<script src="capitoli_b3e.js?v=101"></script>
+<script src="capitoli_b3f.js?v=102"></script>
+<script src="capitoli_b3g.js?v=103"></script>
+<script src="capitoli.js?v=38"></script>
 <script src="b1.js"></script>
 <script src="b1ui.js"></script>
 <script>
@@ -325,7 +325,7 @@ function correggi(it){if(it.t!=='errore'||!it.par||!it.fix)return;
  if(G.length===P.length){const d=P.map((w,i)=>w!==G[i]?i:-1).filter(i=>i>=0);if(d.length===1&&d[0]===it.a)return}
  else if(G.length===P.length-1&&P.filter((w,i)=>i!==it.a).join(' ')===G.join(' '))return;
  const extra=it.par.filter(w=>!G.includes(n(w))).slice(0,3);
- Object.assign(it,{t:'tessere',q:'Correggi la frase',it:'<small>Questa frase è sbagliata</small>'+it.par.join(' '),sol:F,par:F.concat(extra)})}
+ Object.assign(it,{t:'tessere',q:'Correggi la frase',it:'<small>'+(it.en?'This sentence is wrong':'Questa frase è sbagliata')+'</small>'+it.par.join(' '),sol:F,par:F.concat(extra)})}
 UNITS().forEach(U=>['lez0','lez1','lez3','xa','xb','xc','xd'].forEach(k=>(U[k]||[]).forEach(correggi)));
 const unitOf=i=>UNITS()[(NODES[i>0?i:0]||NODES[0]).u-1];
 function findItem(k){const m=/^u(\d+)\.(\w+):(\d+)$/.exec(k||'');if(!m)return null;const U=UNITS()[+m[1]-1];return U&&U[m[2]]?U[m[2]][+m[3]]:null}
@@ -739,14 +739,15 @@ function lettura(t){let tipo='';const m=String(t).match(/^([A-Z][\w’'-]*(?: [\
  const f=String(t).replace(/\b(Mr|Mrs|Ms|Dr|St|a\.m|p\.m|e\.g|i\.e)\./g,'$1§').match(/[^.!?]+(?:[.!?]+[”"’)]*|$)\s*/g)||[t],out=[];let cur='';
  f.forEach(x=>{cur+=x;if(cur.split(/\s+/).length>=28){out.push(cur);cur=''}});if(cur.trim()){if(out.length&&cur.split(/\s+/).length<10)out[out.length-1]+=cur;else out.push(cur)}
  return `<div class="card read">${tipo?`<span class="tipo">${escH(tipo)}</span>`:''}${out.map(p=>`<p>${escH(p.replace(/§/g,'.').trim())}</p>`).join('')}</div>`}
-function bodyItem(){const it=cur();let h=`<h2>${it.q}</h2>`;
- if(it.t==='dettato'){h+=`<div style="display:flex;gap:8px"><button class="snd" data-say="${it.au}">🔊 <span class="wave">ılıılıılı</span></button><button class="snd" data-slow="${it.au}">🐢</button></div><textarea id="dett" rows="3" ${st.ck?'disabled':''} placeholder="Scrivi qui in inglese…" style="width:100%;font:inherit;font-size:18px;padding:12px;border:2px solid var(--line);border-radius:16px;margin-top:6px">${st.txt||''}</textarea>`}
- else if(it.t==='errore'){h+=`<div class="card" style="font-size:20px;font-weight:700;line-height:2">${it.par.map((w,i)=>`<button class="chip ${st.ck?(i===it.a?'':''):''}" style="${st.sel===i?'border-color:var(--blue);background:#eaf2ff':''}${st.ck&&i===it.a?';background:var(--ok);border-color:var(--okb)':st.ck&&i===st.sel?';background:var(--no);border-color:var(--nob)':''}" data-sel="${i}">${w}</button>`).join('')}</div><p class="mut">Tocca la parola che non va.</p>`}
+const EN_Q={'Scegli la risposta':'Choose the answer','Traduci questa frase':'Translate this sentence','Seleziona ciò che senti':'Select what you hear','Vero o falso?':'True or false?','Scrivi ciò che senti':'Write what you hear','Tocca la parola sbagliata':'Tap the wrong word','Correggi la frase':'Correct the sentence','Ripeti dopo Oscar':'Repeat after Oscar','Seleziona le coppie':'Match the pairs','Completa il testo':'Complete the text','Riscrivi la frase':'Rewrite the sentence','Scrivi e fatti correggere':'Write and get feedback','Completa la frase':'Complete the sentence'};
+function bodyItem(){const it=cur(),T=(a,b)=>it.en?b:a;let h=`<h2>${it.en&&EN_Q[it.q]||it.q}</h2>`;
+ if(it.t==='dettato'){h+=`<div style="display:flex;gap:8px"><button class="snd" data-say="${it.au}">🔊 <span class="wave">ılıılıılı</span></button><button class="snd" data-slow="${it.au}">🐢</button></div><textarea id="dett" rows="3" ${st.ck?'disabled':''} placeholder="${it.en?'Write here…':'Scrivi qui in inglese…'}" style="width:100%;font:inherit;font-size:18px;padding:12px;border:2px solid var(--line);border-radius:16px;margin-top:6px">${st.txt||''}</textarea>`}
+ else if(it.t==='errore'){h+=`<div class="card" style="font-size:20px;font-weight:700;line-height:2">${it.par.map((w,i)=>`<button class="chip ${st.ck?(i===it.a?'':''):''}" style="${st.sel===i?'border-color:var(--blue);background:#eaf2ff':''}${st.ck&&i===it.a?';background:var(--ok);border-color:var(--okb)':st.ck&&i===st.sel?';background:var(--no);border-color:var(--nob)':''}" data-sel="${i}">${w}</button>`).join('')}</div><p class="mut">${T('Tocca la parola che non va.','Tap the word that is wrong.')}</p>`}
  else if(it.t==='gruppi'){const n=it.words.length,k=st.pp;h+=`<div class="flash" style="min-height:140px;cursor:default;${k>=n?'background:var(--ok)':''}"><div>${k>=n?'✓':it.words[k][0]}<small>${k>=n?'Tutte al posto giusto':(k+1)+' di '+n}</small></div></div>${k<n?`<button class="snd" data-say="${it.words[k][0]}">🔊 Ascolta</button>`:''}<div class="r2">${it.cats.map((c,i)=>`<button class="opt" style="text-align:center;margin:0" data-gr="${i}">${c}</button>`).join('')}</div>`}
  else if(it.t==='cloze'){if(!st.cz)st.cz=[];let gi=0;h+=`<div class="card" style="font-size:18px;line-height:2.1">${it.parts.map((x,i)=>{if(i%2===0)return escH(x);const k=(i-1)/2,o=st.shufG&&st.shufG[k]||(st.shufG=st.shufG||[],st.shufG[k]=shuf(it.gaps[k]));const v=st.cz[k],c=st.ck?(v===it.gaps[k][0]?'background:var(--ok);border-color:var(--okb)':'background:var(--no);border-color:var(--nob)'):'';return `<select data-cz="${k}" ${st.ck?'disabled':''} style="font:inherit;padding:3px 6px;border:2px solid var(--line);border-radius:10px;${c}"><option value=""></option>${o.map(w=>`<option ${v===w?'selected':''}>${escH(w)}</option>`).join('')}</select>`}).join('')}</div>`}
- else if(it.t==='riscrivi'){h+=`<div class="scene"><div class="char">${figL()}</div><div class="say">${escH(it.orig)}<br><b>${escH(it.kw)}</b></div></div><p class="mut">Riscrivi la frase con la parola data, senza cambiare il senso.</p><textarea id="dett" rows="3" ${st.ck?'disabled':''} placeholder="Scrivi qui in inglese…" style="width:100%;font:inherit;font-size:18px;padding:12px;border:2px solid var(--line);border-radius:16px">${escH(st.txt||'')}</textarea>`}
- else if(it.t==='scrivi'){const n=nPar(st.txt),ok=n>=it.min,W=st.wr||(st.wr={fb:null,busy:false,err:''});h+=`<div class="card"><b>Compito:</b> ${escH(it.task)}${it.chk.length?`<br><span class="mut">Da inserire: ${it.chk.map(escH).join(' · ')}</span>`:''}</div><textarea id="dett" rows="7" ${st.ck||W.busy?'disabled':''} placeholder="Scrivi qui in inglese…" style="width:100%;font:inherit;font-size:17px;padding:12px;border:2px solid var(--line);border-radius:16px">${escH(st.txt||'')}</textarea><div id="wcnt" style="font-weight:800;margin:4px 0;color:${ok?'#2f8f3a':'#cc3d42'}">${n} / ${it.min} parole minime</div>${W.fb?wrFb(W.fb,st.txt):W.busy?'<p class="mut">Gemini sta leggendo il tuo testo…</p>':`<button class="pill" data-wcor ${ok?'':'style="opacity:.4"'}>✏️ Fammi correggere</button>${W.err?`<p style="color:#cc3d42">${escH(W.err)}</p>`:''}`}`}
- else if(it.t==='scelta'){if(it.pass)h=`<h2>Leggi e rispondi</h2>${lettura(it.pass)}<p><b>${escH(it.q)}</b></p>`;else if(!it.fr&&!it.au)h=`<h2>Scegli la risposta</h2><div class="scene"><div class="char">${figL()}</div><div class="say">${it.q}</div></div>`;h+=(it.au?`<button class="snd" data-say="${it.au}">🔊 <span class="wave">ılıılıılı</span></button>`:'')+(it.fr?`<div class="scene"><div class="char">${/^Lily:/.test(it.fr)?fig('lily'):figL()}</div><div class="say">${it.fr}</div></div>`:'')+(it.qq?`<p><b>${it.qq}</b></p>`:'')+ordine(it).map(i=>`<button class="opt ${st.ck?(i===it.a?'ok':i===st.sel?'no':''):st.sel===i?'sel':''}" data-sel="${i}">${it.o[i]}</button>`).join('')}
+ else if(it.t==='riscrivi'){h+=`<div class="scene"><div class="char">${figL()}</div><div class="say">${escH(it.orig)}<br><b>${escH(it.kw)}</b></div></div><p class="mut">${T('Riscrivi la frase con la parola data, senza cambiare il senso.','Rewrite the sentence using the word given, without changing the meaning.')}</p><textarea id="dett" rows="3" ${st.ck?'disabled':''} placeholder="${it.en?'Write here…':'Scrivi qui in inglese…'}" style="width:100%;font:inherit;font-size:18px;padding:12px;border:2px solid var(--line);border-radius:16px">${escH(st.txt||'')}</textarea>`}
+ else if(it.t==='scrivi'){const n=nPar(st.txt),ok=n>=it.min,W=st.wr||(st.wr={fb:null,busy:false,err:''});h+=`<div class="card"><b>${T('Compito:','Task:')}</b> ${escH(it.task)}${it.chk.length?`<br><span class="mut">${T('Da inserire:','Include:')} ${it.chk.map(escH).join(' · ')}</span>`:''}</div><textarea id="dett" rows="7" ${st.ck||W.busy?'disabled':''} placeholder="${it.en?'Write here…':'Scrivi qui in inglese…'}" style="width:100%;font:inherit;font-size:17px;padding:12px;border:2px solid var(--line);border-radius:16px">${escH(st.txt||'')}</textarea><div id="wcnt" style="font-weight:800;margin:4px 0;color:${ok?'#2f8f3a':'#cc3d42'}">${n} / ${it.min} ${T('parole minime','words minimum')}</div>${W.fb?wrFb(W.fb,st.txt):W.busy?'<p class="mut">Gemini sta leggendo il tuo testo…</p>':`<button class="pill" data-wcor ${ok?'':'style="opacity:.4"'}>✏️ Fammi correggere</button>${W.err?`<p style="color:#cc3d42">${escH(W.err)}</p>`:''}`}`}
+ else if(it.t==='scelta'){if(it.pass)h=`<h2>${T('Leggi e rispondi','Read and answer')}</h2>${lettura(it.pass)}<p><b>${escH(it.q)}</b></p>`;else if(!it.fr&&!it.au)h=`<h2>${T('Scegli la risposta','Choose the answer')}</h2><div class="scene"><div class="char">${figL()}</div><div class="say">${it.q}</div></div>`;h+=(it.au?`<button class="snd" data-say="${it.au}">🔊 <span class="wave">ılıılıılı</span></button>`:'')+(it.fr?`<div class="scene"><div class="char">${/^Lily:/.test(it.fr)?fig('lily'):figL()}</div><div class="say">${it.fr}</div></div>`:'')+(it.qq?`<p><b>${it.qq}</b></p>`:'')+ordine(it).map(i=>`<button class="opt ${st.ck?(i===it.a?'ok':i===st.sel?'no':''):st.sel===i?'sel':''}" data-sel="${i}">${it.o[i]}</button>`).join('')}
  else if(it.t==='tessere'||it.t==='ascolta'){h+=it.t==='ascolta'?`<div style="display:flex;gap:8px"><button class="snd" data-say="${it.au}">🔊 <span class="wave">ılıılıılı</span></button><button class="snd" data-slow="${it.au}" aria-label="Più lento">🐢</button></div>`:`<div class="scene"><div class="char">${figL()}</div><div class="say">${it.it}</div></div>`;
   h+=`<div class="slot">${st.ord.map((w,i)=>`<button class="chip" data-un="${i}">${w}</button>`).join('')}</div><div>${(st.tl||(st.tl=shuf(it.par))).map((w,i)=>`<button class="chip ${st.oi.includes(i)?'used':''}" data-w="${w}" data-wi="${i}">${w}</button>`).join('')}</div>`}
  else if(it.t==='coppie'){if(!st.shuf)st.shuf=shuf(it.pairs.map(p=>p[1]));
@@ -781,7 +782,7 @@ function conv(){const C=st.C;if(!C.sc)C.sc='hotel';const sc=scenOf(C),P=persOf(C
   const fbx=f?(f[0]==='ok'?`<div class="bonus" style="background:#1f6b3a"><b>✅ Perfetto, continua così!</b></div>`:`<div class="bonus" style="background:#8a4a14"><b>✏️ Quasi!</b><div>❌ Hai detto: «${escH(f[1].said)}»<br>✅ Si dice: «<b>${escH(f[1].correct)}</b>»${f[1].it?`<br>🇮🇹 ${escH(f[1].it)}`:''}${f[1].why?`<br>📘 ${escH(f[1].why)}`:''}</div></div>`):'';
   const wn=C.wnew&&f?`<div class="bonus"><b>💡 Nuova parola</b><div>${escH(C.wnew)}</div></div>`:'';
   const allChk=(C.cdone||[]).length>=chkOf(C).length,need=needT(C);
-  const chkBox=chkOf(C).length?`<div class="bonus" style="background:#26324a"><b>🎯 Compito · ${C.uturns} / ${need} scambi</b><div>${chkOf(C).map((t,i)=>((C.cdone||[]).includes(i+1)?'✅ ':'⬜ ')+escH(t)).join('<br>')}</div></div>`:'';
+  const chkBox=chkOf(C).length?`<div class="bonus" style="background:#26324a"><b>🎯 ${C.sc&&/^c(6[6-9]|[7-9]\d|1\d\d|2\d\d)/.test(C.sc)?`Task · ${C.uturns} / ${need} exchanges`:`Compito · ${C.uturns} / ${need} scambi`}</b><div>${chkOf(C).map((t,i)=>((C.cdone||[]).includes(i+1)?'✅ ':'⬜ ')+escH(t)).join('<br>')}</div></div>`:'';
   const goal=C.uturns>=need&&allChk&&!C.busy&&!C.goalOff?`<div class="bonus"><b>⚡ BEL LAVORO! ${C.uturns} scambi</b><div class="r2" style="margin-top:8px"><button class="pill" style="background:#2f80ff;color:#fff;border-color:#2f80ff" data-cend>Concludi</button><button class="pill" style="background:#2a3345;color:#fff;border-color:#2a3345" data-cgo>Continua</button></div></div>`:'';
   const bravo=(C.bravo||[]).length&&f?`<div class="bonus" style="background:#1f6b3a"><b>🔁 Recuperato!</b><div>${C.bravo.map(escH).join('<br>')}</div></div>`:'';
   return `<div class="vid n"><div class="topbar" style="padding-top:30px"><button class="x" data-x style="color:#fff">✕</button><div class="prog"><i style="width:${Math.min(100,C.uturns/needT(C)*100)}%"></i></div><b style="color:#fff">${P.n}</b></div><div class="face">${P.f}</div>
@@ -1164,7 +1165,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button,select');
  else if(d.sc!==undefined){sfx('xp');markDone(st.scrI,30,1);st.screen=null}
  else return;
  draw()});
-document.addEventListener('input',e=>{if(e.target.id==='dett'){st.txt=e.target.value;const it=cur&&st.L?cur():null,b=document.querySelector('[data-check]');if(it&&it.t==='scrivi'){const n=nPar(st.txt),c=document.getElementById('wcnt');if(c){c.textContent=n+' / '+it.min+' parole minime';c.style.color=n>=it.min?'#2f8f3a':'#cc3d42'}if(b)b.classList.toggle('off',!(st.wr&&st.wr.fb&&n>=it.min))}else if(b)b.classList.toggle('off',!(st.txt.trim()))}});
+document.addEventListener('input',e=>{if(e.target.id==='dett'){st.txt=e.target.value;const it=cur&&st.L?cur():null,b=document.querySelector('[data-check]');if(it&&it.t==='scrivi'){const n=nPar(st.txt),c=document.getElementById('wcnt');if(c){c.textContent=n+' / '+it.min+(it.en?' words minimum':' parole minime');c.style.color=n>=it.min?'#2f8f3a':'#cc3d42'}if(b)b.classList.toggle('off',!(st.wr&&st.wr.fb&&n>=it.min))}else if(b)b.classList.toggle('off',!(st.txt.trim()))}});
 document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target&&(e.target.id==='pw'||e.target.id==='em'))entra();else if(e.key==='Enter'&&e.target&&e.target.id==='ctx')sendTxt()});
 document.addEventListener('change',e=>{if(e.target.dataset&&e.target.dataset.cz!==undefined&&!st.ck){(st.cz=st.cz||[])[+e.target.dataset.cz]=e.target.value||null;const b=document.querySelector('[data-check]');if(b){const it=cur();b.classList.toggle('off',!it.gaps.every((g,i)=>st.cz[i]!=null))}return}const k=e.target.dataset&&e.target.dataset.imp;if(k==='prom'){promemoria(e.target.value);return}if(k==='sfida'){cambiaSfida(e.target.value==='1');return}if(k==='min'){st.prof.obiettivo_minuti=+e.target.value;if(sess)manda('/rest/v1/profiles?id=eq.'+sess.user.id,'PATCH',{obiettivo_minuti:+e.target.value},{Prefer:'return=minimal'});draw();return}if(k==='cc'){setImp({cc:e.target.value==='1'});draw();return}if(e.target.dataset&&e.target.dataset.user!==undefined){st.user=e.target.value}});
 draw();

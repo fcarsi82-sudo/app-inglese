@@ -12,14 +12,14 @@ E|This graph shows how sales have changed over the last year.|Questo grafico mos
 E|That brings me to my final point.|Questo mi porta all’ultimo punto.
 X|I speak about our new product.|I’m going to talk about our new product.|Per annunciare il tema: «I’m going to talk about».
 X|The sales increased of ten per cent.|The sales increased by ten per cent.|Con le percentuali si usa «by».
-##SCENA c70a|🎤|Provare una presentazione|a colleague who listens to your short presentation about a new product before the real meeting|introduce yourself and your topic, present two main points and finish by asking for questions|presentati e presenta il tema, spiega due punti principali e concludi chiedendo se ci sono domande|un collega|jack|5|Apri la presentazione e annunci il tema;Presenti due punti principali con first e then;Concludi chiedendo se ci sono domande
-##SCENA c70b|❓|Rispondere alle domande|a manager who asks difficult questions after your presentation|answer politely, say when you are not sure and promise to find out more|rispondi con cortesia, di’ quando non sei sicuro e prometti di informarti meglio|il direttore|david|5|Rispondi a una domanda con chiarezza;Dici con garbo quando non sai;Prometti di informarti e rispondere dopo
+##SCENA c70a|🎤|Provare una presentazione|a colleague who listens to your short presentation about a new product before the real meeting|introduce yourself and your topic, present two main points and finish by asking for questions|Introduce yourself and your topic, present two main points and finish by asking for questions|a colleague who listens to your short presentation about a new product before the real meeting|jack|5|Open the presentation and announce the topic;Present two main points with first and then;Finish by asking if there are any questions
+##SCENA c70b|❓|Rispondere alle domande|a manager who asks difficult questions after your presentation|answer politely, say when you are not sure and promise to find out more|Answer politely, say when you are not sure and promise to find out more|a manager who asks difficult questions after your presentation|david|5|Answer a question clearly;Say politely when you don’t know;Promise to find out and reply later
 ##TESTO t70a|Good morning, everyone, and thank you for coming. My name is Laura and I work in the marketing team. Today I am going to talk about our new mobile app. I will start with the main problem our customers have. Then I will show you the solution and some first results. At the end, there will be time for questions. Let me begin with the first slide.
 ##TESTO t70b|As you can see on this chart, the number of users rose by twenty per cent in the first three months. In April we had about two thousand users, but by the end of June there were nearly three thousand. However, the number of complaints also increased slightly. This brings me to my next point: how we can improve the support service.
 ##LEZ lez0|Ascoltare un’apertura
-r|@t70a|Di cosa parlerà Laura?|Of a new mobile app|Of a new office|Of a holiday|Di una nuova app per cellulari.|«About our new mobile app».
-r|@t70a|Con cosa comincia la presentazione?|With the main problem of the customers|With the results|With the questions|Con il problema principale dei clienti.|«I will start with the main problem».
-r|@t70a|Quando ci sarà tempo per le domande?|After the talk has finished|At the beginning|In the middle|Alla fine.|Nel testo c’è «At the end».
+r|@t70a|What is Laura going to talk about?|Of a new mobile app|Of a new office|Of a holiday|Di una nuova app per cellulari.|«About our new mobile app».
+r|@t70a|What does the presentation start with?|With the main problem of the customers|With the results|With the questions|Con il problema principale dei clienti.|«I will start with the main problem».
+r|@t70a|When will there be time for questions?|After the talk has finished|At the beginning|In the middle|Alla fine.|Nel testo c’è «At the end».
 c|slide=diapositiva;chart=grafico;results=risultati;main=principale;improve=migliorare
 s|«Oggi parlerò della nostra nuova app»:|Today I am going to talk about our new app.|Today I speak about our new app.|Today I will talk of our new app to you.|Oggi parlerò della nostra nuova app.|«I am going to talk about» annuncia l’argomento.
 a|Good morning, everyone, and thank you all for being here today.|are at on is|Buongiorno a tutti e grazie di essere qui oggi.|«Thank you for being here».|everyone=tutti
@@ -39,8 +39,8 @@ v|At the end of a presentation, it is usual to ask the audience if they have any
 d|If you look at this slide, you can see the figures for each month.|Se guardate questa diapositiva, potete vedere le cifre di ogni mese.
 p|Before I finish, let me remind you of the three main points of my talk.|Prima di finire, vi ricordo i tre punti principali del mio intervento.
 ##LEZ lez3|Descrivere un grafico
-r|@t70b|Di quanto sono aumentati gli utenti nei primi tre mesi?|By a fifth|By two per cent|By thirty per cent|Del venti per cento.|Nel testo c’è «By twenty per cent».
-r|@t70b|Quanti utenti c’erano a fine giugno?|A bit fewer than 3,000|About two thousand|Almost five thousand|Quasi tremila.|Nel testo c’è «Nearly three thousand».
+r|@t70b|How much did user numbers grow in the first three months?|By a fifth|By two per cent|By thirty per cent|Del venti per cento.|Nel testo c’è «By twenty per cent».
+r|@t70b|How many users were there at the end of June?|A bit fewer than 3,000|About two thousand|Almost five thousand|Quasi tremila.|Nel testo c’è «Nearly three thousand».
 s|«Le vendite sono scese del cinque per cento»:|Sales fell by five per cent.|Sales fell of five per cent.|Sales were fallen by five per cent.|Le vendite sono scese del cinque per cento.|«Fall» è irregolare: fell.
 z|The number of customers [rose/raised/rised] [by/of/for] ten per cent.|Il numero di clienti è aumentato del dieci per cento.|«Rose» (passato di rise, senza oggetto); «by».
 w|Profits went up by three per cent.|INCREASED|Profits increased by three per cent|Gli utili sono aumentati del tre per cento.|«Increase by».
@@ -91,11 +91,11 @@ e|I am nervous because I never done a presentation before.|done|I am nervous bec
 v|Looking at the audience and speaking slowly will help you to look more confident.|Guardare il pubblico e parlare lentamente ti aiuterà a sembrare più sicuro.|V|Looking at the audience and speaking slowly will help you to look more confident.
 d|Speak clearly, use simple words and do not read everything from the slides.|Parla con chiarezza, usa parole semplici e non leggere tutto dalle diapositive.
 s|«Quale frase è un buon inizio?»|Good morning, everyone. Today I would like to talk about…|Hey you, listen, I speak now.|Today there is me with a talk.|Una frase di apertura chiara e cortese.|Saluto e annuncio del tema sono il modo standard di iniziare.
-x|Scrivi il testo di apertura di una presentazione di due minuti sul tuo lavoro o su un progetto: saluta, presentati, di’ di cosa parlerai e annuncia i punti principali.|45|Saluto e presentazione;Argomento annunciato;Almeno due punti principali con first e then;Cenno alle domande finali|Good morning, everyone. My name is…
+x|Write the opening of a two-minute presentation about your job or a project: greet the audience, introduce yourself, say what you will talk about and announce the main points.|45|Greeting and introduction;The topic is announced;At least two main points with first and then;Mention questions at the end|Good morning, everyone. My name is…
 p|Take a deep breath, smile and begin with a clear sentence that everybody can hear.|Fai un respiro profondo, sorridi e comincia con una frase chiara che tutti possano sentire.
 ##ASC
-k|Quanto durerà l’intervento?|About ten minutes|About one hour|About two minutes|Good morning, everyone. My talk will last about ten minutes, and there will be time for questions at the end.|Circa dieci minuti.|«Will last about ten minutes»: durerà circa dieci minuti.
-k|Cosa è successo alle vendite?|They rose by ten per cent|They fell by ten per cent|They stayed the same|As you can see from this slide, our sales rose by ten per cent compared with last year.|Sono aumentate del dieci per cento.|«Our sales rose by ten per cent»: sono salite del 10%.
+k|How long will the talk last?|About ten minutes|About one hour|About two minutes|Good morning, everyone. My talk will last about ten minutes, and there will be time for questions at the end.|Circa dieci minuti.|«Will last about ten minutes»: durerà circa dieci minuti.
+k|What happened to sales?|They rose by ten per cent|They fell by ten per cent|They stayed the same|As you can see from this slide, our sales rose by ten per cent compared with last year.|Sono aumentate del dieci per cento.|«Our sales rose by ten per cent»: sono salite del 10%.
 a|I would like to thank you for your attention and wish you a pleasant afternoon.|are at on is|Vorrei ringraziarvi per l’attenzione e augurarvi un buon pomeriggio.|«Thank you for your attention».|attention=attenzione
 v|The word «overview» means a short description of the main points.|La parola «overview» significa una breve descrizione dei punti principali.|V|The word «overview» means a short description of the main points.
 d|Please feel free to interrupt me if something is not clear.|Sentitevi liberi di interrompermi se qualcosa non è chiaro.
@@ -130,14 +130,14 @@ E|I had to work late yesterday, so I missed the bus.|Ieri ho dovuto lavorare fin
 E|You don’t have to wear a tie, but you mustn’t wear jeans.|Non devi mettere la cravatta, ma non puoi mettere i jeans.
 X|You mustn’t come on Sunday, it’s optional.|You don’t have to come on Sunday, it’s optional.|«Mustn’t» è un divieto; «don’t have to» = non è necessario.
 X|I must to leave early today.|I must leave early today.|Dopo «must» il verbo base, senza «to».
-##SCENA c71a|📋|Le regole del primo giorno|an HR officer who explains the rules to a new employee on the first day|ask what you must do, what you must not do and what you are allowed to do|chiedi cosa devi fare, cosa non devi fare e cosa ti è permesso|una responsabile del personale|margaret|5|Chiedi cosa sei obbligato a fare;Chiedi cosa è vietato;Chiedi cosa ti è permesso
-##SCENA c71b|🗓️|Chiedere un permesso al capo|your boss, who is busy but listens to your request for some time off|ask politely for a day off, explain why and say how you will do your work|chiedi con cortesia un giorno di permesso, spiega il motivo e dici come svolgerai il lavoro|il tuo capo|jack|5|Chiedi il permesso con garbo;Spieghi il motivo;Dici come recupererai il lavoro
+##SCENA c71a|📋|Le regole del primo giorno|an HR officer who explains the rules to a new employee on the first day|ask what you must do, what you must not do and what you are allowed to do|Ask what you must do, what you must not do and what you are allowed to do|an HR officer who explains the rules to a new employee on the first day|margaret|5|Ask what you have to do;Ask what is not allowed;Ask what you are allowed to do
+##SCENA c71b|🗓️|Chiedere un permesso al capo|your boss, who is busy but listens to your request for some time off|ask politely for a day off, explain why and say how you will do your work|Ask politely for a day off, explain why and say how you will do your work|your boss, who is busy but listens to your request for some time off|jack|5|Ask for permission politely;Explain the reason;Say how you will catch up on your work
 ##TESTO t71a|Welcome to Brightway Ltd. Here are some important rules. All employees must wear a badge in the building and visitors must report to reception. You have to start work at nine, but you do not have to stay after five if you have finished your tasks. You must not use your personal phone in the laboratory. You are allowed to work from home on Fridays, but you need to tell your manager the day before.
 ##TESTO t71b|Dear Mr Davis, I would like to ask if I could take next Thursday off. My daughter has a school event in the morning, and I would like to be there. I will finish the report before I go, so you do not need to worry about the deadline. If it is not possible, I could work on Saturday instead. Best regards, Elena
 ##LEZ lez0|Leggere le regole
-r|@t71a|Cosa devono fare i visitatori?|Go to the front desk and say they have arrived|Wear a uniform|Work from home|Presentarsi alla reception.|Nel testo c’è «Report to reception».
-r|@t71a|Alle cinque bisogna per forza restare?|No, not if the tasks are finished|Yes, always|Only on Fridays|No, se i compiti sono finiti.|«You do not have to stay after five if you have finished».
-r|@t71a|Cosa è vietato nel laboratorio?|Using a personal phone|Drinking water|Wearing a badge|Usare il telefono personale.|«You must not use your personal phone in the laboratory».
+r|@t71a|What must visitors do?|Go to the front desk and say they have arrived|Wear a uniform|Work from home|Presentarsi alla reception.|Nel testo c’è «Report to reception».
+r|@t71a|Do you have to stay at five o’clock?|No, not if the tasks are finished|Yes, always|Only on Fridays|No, se i compiti sono finiti.|«You do not have to stay after five if you have finished».
+r|@t71a|What is not allowed in the lab?|Using a personal phone|Drinking water|Wearing a badge|Usare il telefono personale.|«You must not use your personal phone in the laboratory».
 c|badge=tesserino;visitor=visitatore;task=compito;laboratory=laboratorio;rule=regola
 s|«Devi portare il tesserino»:|You must wear a badge.|You must to wear a badge.|You are must wear a badge.|Devi portare il tesserino.|Dopo «must» il verbo base.
 a|All employees have to arrive before nine o’clock.|are at on is|Tutti i dipendenti devono arrivare prima delle nove.|«Have to».|employees=dipendenti
@@ -157,8 +157,8 @@ v|«Mustn’t» and «don’t have to» have the same meaning.|«Mustn’t» e �
 d|You don’t have to wear a suit, but you have to look neat.|Non devi indossare l’abito, ma devi avere un aspetto curato.
 p|We had to work late every night last week because the deadline was on Monday.|La settimana scorsa abbiamo dovuto lavorare fino a tardi ogni sera perché la scadenza era lunedì.
 ##LEZ lez3|Chiedere un permesso
-r|@t71b|Che cosa chiede Elena?|To take Thursday off|To change office|To get a pay rise|Di avere giovedì libero.|«Take next Thursday off».
-r|@t71b|Perché vuole il permesso?|Her daughter has a school event|She is ill|She is moving house|Sua figlia ha un evento a scuola.|«My daughter has a school event».
+r|@t71b|What is Elena asking for?|To take Thursday off|To change office|To get a pay rise|Di avere giovedì libero.|«Take next Thursday off».
+r|@t71b|Why does she want the day off?|Her daughter has a school event|She is ill|She is moving house|Sua figlia ha un evento a scuola.|«My daughter has a school event».
 s|«Posso uscire prima oggi?»|Can I leave early today?|Can I to leave early today?|May I leaving early today?|Posso uscire prima oggi?|«Can I leave…?»: dopo «can» niente «to».
 z|Would it be [possible/able/capable] to leave early on Friday? I [could/must/will to] make up the hours on Saturday.|Sarebbe possibile uscire prima venerdì? Potrei recuperare le ore sabato.|«Would it be possible»; «I could».
 w|Is it all right if I take the day off?|MIND|Would you mind if I took the day off;Do you mind if I take the day off|Le dispiace se mi prendo la giornata libera?|«Mind if».
@@ -209,11 +209,11 @@ e|The staff have not to wear jewellery in the kitchen.|have|The staff are not al
 v|A policy is a set of official rules that a company asks everyone to follow.|Un regolamento è un insieme di regole ufficiali che un’azienda chiede a tutti di rispettare.|V|A policy is a set of official rules that a company asks everyone to follow.
 d|Employees who break the rules may have to pay a fine.|I dipendenti che infrangono le regole possono dover pagare una multa.
 s|«Quale frase indica un permesso?»|You can leave early on Fridays.|You must leave early on Fridays.|You mustn’t leave early on Fridays.|Puoi uscire prima il venerdì.|«Can» dà il permesso.
-x|Scrivi un’e-mail al tuo capo per chiedere un giorno di permesso: spiega il motivo, di’ come svolgerai il tuo lavoro e proponi un’alternativa se non è possibile.|45|Saluto e richiesta cortese;Motivo del permesso;Come recuperi o svolgi il lavoro;Alternativa e chiusura|Dear Mr Davis, I would like to ask…
+x|Write an email to your boss asking for a day off: explain why, say how your work will get done and offer an alternative if it isn’t possible.|45|Polite greeting and request;Reason for the day off;How your work will get done;Alternative and ending|Dear Mr Davis, I would like to ask…
 p|If the rules change, we will have to explain them to all the new colleagues.|Se le regole cambiano, dovremo spiegarle a tutti i nuovi colleghi.
 ##ASC
-k|Cosa non è obbligatorio per Tom?|Wearing a tie|Wearing a badge|Arriving on time|You have to wear a badge and be here by nine, but you do not have to wear a tie.|Mettere la cravatta.|«You do not have to wear a tie»: la cravatta non è obbligatoria.
-k|Perché Rosa chiede un permesso?|She has a doctor’s appointment|She is on holiday|She has a new job|Could I leave an hour earlier today? I have a doctor’s appointment at four o’clock.|Ha una visita medica.|«I have a doctor’s appointment»: ha una visita medica.
+k|What doesn’t Tom have to do?|Wearing a tie|Wearing a badge|Arriving on time|You have to wear a badge and be here by nine, but you do not have to wear a tie.|Mettere la cravatta.|«You do not have to wear a tie»: la cravatta non è obbligatoria.
+k|Why is Rosa asking for time off?|She has a doctor’s appointment|She is on holiday|She has a new job|Could I leave an hour earlier today? I have a doctor’s appointment at four o’clock.|Ha una visita medica.|«I have a doctor’s appointment»: ha una visita medica.
 a|Visitors must sign the book at reception before they go in.|are at on is|I visitatori devono firmare il registro alla reception prima di entrare.|«Must sign».|visitors=visitatori
 v|When you say «You mustn’t», you are telling somebody that it is forbidden.|Quando dici «You mustn’t» stai dicendo a qualcuno che è vietato.|V|When you say «You mustn’t», you are telling somebody that it is forbidden.
 d|You are allowed to take a short break every two hours.|Ti è permesso fare una breve pausa ogni due ore.
@@ -248,14 +248,14 @@ E|Let me see what I can do for you.|Vediamo cosa posso fare per lei.
 E|We’ll look into it right away and call you back.|Ce ne occuperemo subito e la richiameremo.
 X|I make a complaint for the product.|I’d like to make a complaint about the product.|«About» + argomento del reclamo.
 X|My order didn’t arrived yesterday.|My order didn’t arrive yesterday.|Dopo «didn’t» il verbo resta alla forma base.
-##SCENA c72a|😠|Un cliente scontento|an angry customer whose order arrived damaged and who wants a solution|listen to the customer, apologise and offer a replacement or a refund|ascolta il cliente, scusati e offri una sostituzione o un rimborso|un cliente arrabbiato|david|5|Ti scusi con il cliente;Mostri di capire il problema;Proponi una sostituzione o un rimborso
-##SCENA c72b|📦|Protestare con un fornitore|a supplier whose delivery was three days late and who has not called you back|explain the problem calmly, say what it has caused and ask what the supplier will do|spiega il problema con calma, di’ che cosa ha causato e chiedi cosa farà il fornitore|un fornitore|jack|5|Spieghi il problema con calma;Dici quali problemi ha causato;Chiedi cosa farà il fornitore
+##SCENA c72a|😠|Un cliente scontento|an angry customer whose order arrived damaged and who wants a solution|listen to the customer, apologise and offer a replacement or a refund|Listen to the customer, apologise and offer a replacement or a refund|an angry customer whose order arrived damaged and who wants a solution|david|5|Apologise to the customer;Show that you understand the problem;Offer a replacement or a refund
+##SCENA c72b|📦|Protestare con un fornitore|a supplier whose delivery was three days late and who has not called you back|explain the problem calmly, say what it has caused and ask what the supplier will do|Explain the problem calmly, say what it has caused and ask what the supplier will do|a supplier whose delivery was three days late and who has not called you back|jack|5|Explain the problem calmly;Say what problems it has caused;Ask what the supplier will do
 ##TESTO t72a|Dear Sir or Madam, I am writing to complain about an order I placed on 3 March. The parcel arrived five days late, and two of the six cups were broken. I phoned your customer service twice, but nobody called me back. I would like a replacement for the broken cups or a refund. I look forward to hearing from you. Yours faithfully, Helen Moore
 ##TESTO t72b|Dear Ms Moore, Thank you for your email, and please accept our apologies for the problems with your order. We understand how disappointing this must be. We have already sent you two new cups by express delivery, and they will arrive tomorrow. We have also refunded the delivery charge. If there is anything else we can do, please let us know. Yours sincerely, Customer Service
 ##LEZ lez0|Leggere un reclamo
-r|@t72a|Perché scrive Helen Moore?|Because she is unhappy with something she bought|To ask for a job|To thank a company|Per fare un reclamo su un ordine.|Nel testo c’è «To complain about an order».
-r|@t72a|Cosa non è andato bene?|The parcel was late and some cups were broken|The price was too high|The colour was wrong|Il pacco era in ritardo e alcune tazze rotte.|«Five days late… two cups broken».
-r|@t72a|Cosa chiede Helen?|A replacement or a refund|A discount on the next order|A phone call from the manager|Una sostituzione o un rimborso.|«A replacement… or a refund».
+r|@t72a|Why is Helen Moore writing?|Because she is unhappy with something she bought|To ask for a job|To thank a company|Per fare un reclamo su un ordine.|Nel testo c’è «To complain about an order».
+r|@t72a|What went wrong?|The parcel was late and some cups were broken|The price was too high|The colour was wrong|Il pacco era in ritardo e alcune tazze rotte.|«Five days late… two cups broken».
+r|@t72a|What is Helen asking for?|A replacement or a refund|A discount on the next order|A phone call from the manager|Una sostituzione o un rimborso.|«A replacement… or a refund».
 c|complaint=reclamo;replacement=sostituzione;refund=rimborso;damaged=danneggiato;apology=scuse
 s|«Il pacco è arrivato rotto»:|The parcel arrived broken.|The parcel has arrived to break.|The parcel arrived to be broken.|Il pacco è arrivato rotto.|«Arrive» + aggettivo.
 a|I phoned your customer service twice, but nobody called me back.|are at on is|Ho telefonato due volte al vostro servizio clienti, ma nessuno mi ha richiamato.|«Called me back».|twice=due volte
@@ -275,8 +275,8 @@ v|«I’m afraid» is a polite way to give bad news.|«I’m afraid» è un modo
 d|We apologise for the delay and we will refund the delivery charge.|Ci scusiamo per il ritardo e rimborseremo le spese di consegna.
 p|Thank you for letting us know about the problem, and please accept our apologies.|Grazie per averci informato del problema e accetti le nostre scuse.
 ##LEZ lez3|Rispondere a un reclamo
-r|@t72b|Cosa hanno già fatto per Helen?|Sent two new cups by express delivery|Called her at home|Changed the price|Hanno spedito due tazze nuove con corriere espresso.|«Sent you two new cups by express delivery».
-r|@t72b|Quando arriveranno le nuove tazze?|The day after the message|Next week|In an hour|Domani.|Nel testo c’è «Tomorrow».
+r|@t72b|What have they already done for Helen?|Sent two new cups by express delivery|Called her at home|Changed the price|Hanno spedito due tazze nuove con corriere espresso.|«Sent you two new cups by express delivery».
+r|@t72b|When will the new mugs arrive?|The day after the message|Next week|In an hour|Domani.|Nel testo c’è «Tomorrow».
 s|«Abbiamo già rimborsato le spese di spedizione»:|We have already refunded the delivery charge.|We already refunded the delivery charge since.|We are already refund the delivery charge.|Abbiamo già rimborsato le spese di spedizione.|Present perfect con «already».
 z|We [apologise/apologised of/regret for] the problems, and we have [already/yet/ever] sent a new parcel.|Ci scusiamo per i problemi e abbiamo già spedito un nuovo pacco.|«Apologise for» / «already» nelle frasi affermative.
 w|Please tell us if you need anything else.|LET|Please let us know if you need anything else|Se avete bisogno di altro, fatecelo sapere.|«Let us know».
@@ -327,11 +327,11 @@ e|I am writting to complain about my order.|writting|I am writing to complain ab
 v|In a complaint letter it is better to explain the problem clearly and ask for a precise solution.|In una lettera di reclamo è meglio spiegare chiaramente il problema e chiedere una soluzione precisa.|V|In a complaint letter it is better to explain the problem clearly and ask for a precise solution.
 d|I would be grateful if you could look into this matter as soon as possible.|Le sarei grato se potesse occuparsi di questa questione al più presto.
 s|«Quale frase è più adatta a un reclamo scritto?»|I am extremely disappointed with the service.|You are terrible and I hate you.|This service is bad, bad, bad.|Sono estremamente deluso dal servizio.|Forte, ma educato.
-x|Scrivi un’e-mail di reclamo a un negozio online: spiega cosa hai ordinato, cosa non va e cosa vuoi che facciano.|45|Saluto formale e motivo;Cosa hai ordinato e cosa è successo;Cosa chiedi (rimborso o sostituzione);Chiusura formale|Dear Sir or Madam, I am writing to complain about…
+x|Write an email of complaint to an online shop: explain what you ordered, what is wrong and what you want them to do.|45|Formal greeting and reason;What you ordered and what happened;What you want (refund or replacement);Formal ending|Dear Sir or Madam, I am writing to complain about…
 p|I would appreciate it if you could reply within five working days.|Gradirei una risposta entro cinque giorni lavorativi.
 ##ASC
-k|Cosa vuole il cliente?|A refund|A new colour|A discount|The vacuum cleaner stopped working after one week, so I would like a refund, please.|Un rimborso.|«I would like a refund»: vuole il rimborso.
-k|Cosa propone l’impiegato?|To send a replacement|To repair it tomorrow|To cancel the order|I’m very sorry about that. We can send you a replacement today, and it will arrive tomorrow morning.|Di mandare una sostituzione.|«We can send you a replacement»: propone un sostituto.
+k|What does the customer want?|A refund|A new colour|A discount|The vacuum cleaner stopped working after one week, so I would like a refund, please.|Un rimborso.|«I would like a refund»: vuole il rimborso.
+k|What does the employee offer?|To send a replacement|To repair it tomorrow|To cancel the order|I’m very sorry about that. We can send you a replacement today, and it will arrive tomorrow morning.|Di mandare una sostituzione.|«We can send you a replacement»: propone un sostituto.
 a|I am afraid we cannot give you a refund without the receipt.|are at on is|Temo che non possiamo darle un rimborso senza lo scontrino.|«Without the receipt».|without=senza
 v|When a customer complains, it is a good idea to listen carefully before you answer.|Quando un cliente si lamenta è una buona idea ascoltare con attenzione prima di rispondere.|V|When a customer complains, it is a good idea to listen carefully before you answer.
 d|We take all complaints very seriously and we always try to improve our service.|Prendiamo molto sul serio tutti i reclami e cerchiamo sempre di migliorare il nostro servizio.
@@ -366,14 +366,14 @@ E|The new machine was installed last week.|La nuova macchina è stata installata
 E|Your order will be delivered within three days.|Il vostro ordine sarà consegnato entro tre giorni.
 X|The report was wrote by Anna.|The report was written by Anna.|Nel passivo si usa il participio passato: «written».
 X|The parcels is sent every day.|The parcels are sent every day.|Il soggetto è plurale: «are».
-##SCENA c73a|🏭|Mostrare l’azienda a un visitatore|a visitor who asks how things are made and checked in your company|explain how the products are made, checked and delivered|spiega come si fanno, si controllano e si consegnano i prodotti|un visitatore|margaret|5|Spieghi come sono fatti i prodotti;Spieghi come vengono controllati;Spieghi come vengono consegnati
-##SCENA c73b|✅|Fare il punto con un collega|a colleague who asks what has been done on a project and what still has to be done|say what has been done, what is being done now and what will be done next week|di’ cosa è stato fatto, cosa si sta facendo adesso e cosa sarà fatto la settimana prossima|un collega|lily|5|Dici cosa è già stato fatto;Dici cosa si sta facendo adesso;Dici cosa sarà fatto la settimana prossima
+##SCENA c73a|🏭|Mostrare l’azienda a un visitatore|a visitor who asks how things are made and checked in your company|explain how the products are made, checked and delivered|Explain how the products are made, checked and delivered|a visitor who asks how things are made and checked in your company|margaret|5|Explain how the products are made;Explain how they are checked;Explain how they are delivered
+##SCENA c73b|✅|Fare il punto con un collega|a colleague who asks what has been done on a project and what still has to be done|say what has been done, what is being done now and what will be done next week|Say what has been done, what is being done now and what will be done next week|a colleague who asks what has been done on a project and what still has to be done|lily|5|Say what has already been done;Say what is being done now;Say what will be done next week
 ##TESTO t73a|Our company was founded in 1985 and it is now one of the largest producers of furniture in the region. Most of our chairs are made from wood that comes from local forests. Every piece is checked by hand before it is packed. The furniture is then sent all over Europe by lorry, and orders are usually delivered within a week. Last year a new factory was opened in the north, and two hundred new workers were hired.
 ##TESTO t73b|Incident report. On Tuesday morning a water pipe was damaged in the storeroom. The water was turned off immediately and the maintenance team was called. The floor was cleaned by two employees, and the boxes that had got wet were moved to another room. The pipe has been repaired, but some goods have been lost. A full list of the damaged items will be sent to the insurance company by the end of the week.
 ##LEZ lez0|Come funziona l’azienda
-r|@t73a|Quando è stata fondata l’azienda?|In the mid-eighties|In 2005|In 1958|Nel 1985.|Nel testo c’è «In 1985».
-r|@t73a|Come vengono controllate le sedie?|By hand, one by one|By a machine|By the customers|A mano, una per una.|«Every piece is checked by hand».
-r|@t73a|Cosa è stato fatto l’anno scorso?|The company built a new production site|The company was sold|The prices were changed|È stata aperta una nuova fabbrica.|Nel testo c’è «A new factory was opened».
+r|@t73a|When was the company founded?|In the mid-eighties|In 2005|In 1958|Nel 1985.|Nel testo c’è «In 1985».
+r|@t73a|How are the chairs checked?|By hand, one by one|By a machine|By the customers|A mano, una per una.|«Every piece is checked by hand».
+r|@t73a|What was done last year?|The company built a new production site|The company was sold|The prices were changed|È stata aperta una nuova fabbrica.|Nel testo c’è «A new factory was opened».
 c|founded=fondata;producer=produttore;lorry=camion;hired=assunti;packed=imballato
 s|«Le sedie sono fatte con legno locale»:|The chairs are made from local wood.|The chairs make from local wood.|The chairs are making from local wood.|Le sedie sono fatte con legno locale.|Passivo presente.
 a|Every piece of furniture is checked by hand before it is packed.|are at on is|Ogni mobile viene controllato a mano prima di essere imballato.|«Is checked».|furniture=mobili
@@ -393,8 +393,8 @@ v|In a passive sentence, the person who does the action is not always mentioned.
 d|The meeting room is cleaned every morning before nine o’clock.|La sala riunioni è pulita ogni mattina prima delle nove.
 p|All the invoices are checked twice before they are sent to the customers.|Tutte le fatture sono controllate due volte prima di essere inviate ai clienti.
 ##LEZ lez3|Un rapporto su un incidente
-r|@t73b|Cosa è successo martedì mattina?|A pipe broke|The shop was robbed|A machine was stolen|Un tubo dell’acqua si è danneggiato.|Nel testo c’è «A water pipe was damaged».
-r|@t73b|Cosa è stato fatto subito?|Someone stopped the water supply|The boxes were sold|The workers were sent home|L’acqua è stata chiusa.|Nel testo c’è «The water was turned off».
+r|@t73b|What happened on Tuesday morning?|A pipe broke|The shop was robbed|A machine was stolen|Un tubo dell’acqua si è danneggiato.|Nel testo c’è «A water pipe was damaged».
+r|@t73b|What was done immediately?|Someone stopped the water supply|The boxes were sold|The workers were sent home|L’acqua è stata chiusa.|Nel testo c’è «The water was turned off».
 s|«Il tubo è stato riparato»:|The pipe has been repaired.|The pipe has repaired.|The pipe is been repaired.|Il tubo è stato riparato.|Present perfect passivo.
 z|Some goods [have/has/is] been lost, and a list [will/would/has] be sent to the insurance company.|Alcune merci sono andate perse e un elenco sarà inviato all’assicurazione.|«Have been lost»; «will be sent».
 w|Two employees cleaned the floor.|BY|The floor was cleaned by two employees|Il pavimento è stato pulito da due dipendenti.|Passivo + «by».
@@ -445,11 +445,11 @@ e|The accident was happened last Tuesday.|happened|The accident happened last Tu
 v|In a short report we often use the passive because the action is more important than the person.|In un breve rapporto spesso si usa il passivo perché l’azione è più importante della persona.|V|In a short report we often use the passive because the action is more important than the person.
 d|Nobody was hurt, but the machine was damaged and had to be replaced.|Nessuno si è fatto male, ma la macchina è stata danneggiata e ha dovuto essere sostituita.
 s|«Quale frase è tipica di un rapporto?»|The area was closed and the police were informed.|We closed the area and we told police to come.|Area closed, police telled by us.|L’area è stata chiusa e la polizia è stata informata.|Passivo, stile formale.
-x|Scrivi un breve rapporto su un piccolo problema avvenuto al lavoro (vero o inventato): cosa è successo, cosa è stato fatto e cosa sarà fatto dopo. Usa il passivo.|50|Cosa è successo (passivo);Cosa è stato fatto;Cosa sarà fatto dopo;Almeno tre frasi al passivo|Last Tuesday a pipe was damaged…
+x|Write a short report about a small problem at work (real or invented): what happened, what was done and what will be done next. Use the passive.|50|What happened (passive);What was done;What will be done next;At least three passive sentences|Last Tuesday a pipe was damaged…
 p|A report on the accident will be written by the safety officer and sent to the director.|Un rapporto sull’incidente sarà scritto dal responsabile della sicurezza e inviato al direttore.
 ##ASC
-k|Quando sarà consegnato l’ordine?|On Friday|On Monday|Next month|Your order has been packed and it will be delivered on Friday morning.|Venerdì.|«Will be delivered on Friday»: arriva venerdì.
-k|Cosa è stato fatto al computer?|It was repaired|It was stolen|It was sold|The computer was broken, but it has been repaired and it can be used again.|È stato riparato.|«It has been repaired»: è stato riparato.
+k|When will the order be delivered?|On Friday|On Monday|Next month|Your order has been packed and it will be delivered on Friday morning.|Venerdì.|«Will be delivered on Friday»: arriva venerdì.
+k|What was done to the computer?|It was repaired|It was stolen|It was sold|The computer was broken, but it has been repaired and it can be used again.|È stato riparato.|«It has been repaired»: è stato riparato.
 a|The office is cleaned every evening, and the rubbish is collected twice a week.|are at on is|L’ufficio è pulito ogni sera e la spazzatura è raccolta due volte alla settimana.|«Is cleaned».|rubbish=spazzatura
 v|The sentence «A letter was sent to the client» is in the passive.|La frase «A letter was sent to the client» è al passivo.|V|The sentence «A letter was sent to the client» is in the passive.
 d|The new rules were announced in an email which was sent to everybody.|Le nuove regole sono state annunciate in un’e-mail inviata a tutti.
